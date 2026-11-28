@@ -799,14 +799,16 @@ def pick_species_practice_target_with_media(
     )
 
 
-def create_species_practice_question(game: Game) -> Question:
+def create_species_practice_question(
+    game: Game, target: tuple[Species, int] | None = None,
+) -> Question:
     """Advanced MC drill focused on one species and taxonomically related options."""
     target_pool = species_practice_target_pool_ids(game)
     option_pool = candidate_species_ids(game)
     if not target_pool:
         raise ValueError(f'Species practice game {game.id} has no eligible practice species')
 
-    species, number = pick_species_practice_target_with_media(game, target_pool)
+    species, number = target or pick_species_practice_target_with_media(game, target_pool)
     sequence, _ = _next_sequence_and_question_count(game)
 
     options = advanced_option_species(option_pool, species)
@@ -847,7 +849,9 @@ def beginner_option_species(
     return options
 
 
-def create_pair_practice_question(game: Game) -> Question:
+def create_pair_practice_question(
+    game: Game, target: tuple[Species, int] | None = None,
+) -> Question:
     """Two-option drill between a fixed species pair."""
     low_id = game.pair_species_low_id
     high_id = game.pair_species_high_id
@@ -857,7 +861,7 @@ def create_pair_practice_question(game: Game) -> Question:
     pool = [low_id, high_id]
     sequence, question_count = _next_sequence_and_question_count(game)
     pick_pool, used_ids = _pick_target_pool(game, pool, question_count)
-    species, number = pick_species_with_eligible_media(game, pick_pool, used_ids)
+    species, number = target or pick_species_with_eligible_media(game, pick_pool, used_ids)
 
     species_map = _species_map(pool)
     options = [species_map[low_id], species_map[high_id]]
@@ -875,7 +879,9 @@ def create_pair_practice_question(game: Game) -> Question:
     return question
 
 
-def create_mixup_practice_question(game: Game) -> Question:
+def create_mixup_practice_question(
+    game: Game, target: tuple[Species, int] | None = None,
+) -> Question:
     """Drill within a mixed-up flock: every flock species is an option."""
     pool = sorted(game.mixup_species.values_list('id', flat=True))
     if len(pool) < 2:
@@ -883,7 +889,7 @@ def create_mixup_practice_question(game: Game) -> Question:
 
     sequence, question_count = _next_sequence_and_question_count(game)
     pick_pool, used_ids = _pick_target_pool(game, pool, question_count)
-    species, number = pick_species_with_eligible_media(game, pick_pool, used_ids)
+    species, number = target or pick_species_with_eligible_media(game, pick_pool, used_ids)
 
     species_map = _species_map(pool)
     options = [species_map[sid] for sid in pool if sid in species_map]
@@ -901,14 +907,75 @@ def create_mixup_practice_question(game: Game) -> Question:
     return question
 
 
+def reserve_next_question_media(game: Game) -> Media:
+    """Reserve one target, not a Question row. Caller must hold the game lock."""
+    from jizz.question_play import active_play_media, fetch_eligible_media_for_species
+
+    media_type = media_type_for_game(game)
+    if game.prefetched_media_id:
+        reserved = game.prefetched_media
+        eligible = fetch_eligible_media_for_species(reserved.species_id, media_type)
+        if any(item.id == reserved.id for item in eligible):
+            return reserved
+
+    if game.game_type == Game.GAME_TYPE_SPECIES_PRACTICE:
+        species, number = pick_species_practice_target_with_media(
+            game, species_practice_target_pool_ids(game)
+        )
+    else:
+        if game.game_type == Game.GAME_TYPE_PAIR_PRACTICE:
+            target_ids = [game.pair_species_low_id, game.pair_species_high_id]
+        elif game.game_type == Game.GAME_TYPE_MIXUP_PRACTICE:
+            target_ids = sorted(game.mixup_species.values_list('id', flat=True))
+        else:
+            target_ids = question_target_species_ids(game)
+        _, question_count = _next_sequence_and_question_count(game)
+        pool, used_ids = _pick_target_pool(game, target_ids, question_count)
+        species, number = pick_species_with_eligible_media(game, pool, used_ids)
+
+    eligible = fetch_eligible_media_for_species(species.id, media_type)
+    active = active_play_media(eligible, number)
+    if not active:
+        raise ValueError(f'No eligible media for next question in game {game.pk}')
+    reserved = active[0]
+    game.prefetched_media = reserved
+    game.save(update_fields=['prefetched_media'])
+    return reserved
+
+
 def create_question_for_game(game: Game) -> Question:
     """Build next question + options; caller holds game lock."""
+    from jizz.question_play import fetch_eligible_media_for_species
+
+    reserved = game.prefetched_media
+    target = None
+    if reserved is not None:
+        eligible = fetch_eligible_media_for_species(
+            reserved.species_id, media_type_for_game(game)
+        )
+        if any(item.id == reserved.id for item in eligible):
+            target = (reserved.species, 0)
+        else:
+            reserved = None
+        game.prefetched_media = None
+        game.save(update_fields=['prefetched_media'])
+
+    question = _create_question_for_game(game, target)
+    if reserved is not None:
+        question.media = reserved
+        question.save(update_fields=['media'])
+    return question
+
+
+def _create_question_for_game(
+    game: Game, target: tuple[Species, int] | None = None,
+) -> Question:
     if game.game_type == Game.GAME_TYPE_PAIR_PRACTICE:
-        return create_pair_practice_question(game)
+        return create_pair_practice_question(game, target)
     if game.game_type == Game.GAME_TYPE_SPECIES_PRACTICE:
-        return create_species_practice_question(game)
+        return create_species_practice_question(game, target)
     if game.game_type == Game.GAME_TYPE_MIXUP_PRACTICE:
-        return create_mixup_practice_question(game)
+        return create_mixup_practice_question(game, target)
 
     option_ids = candidate_species_ids(game)
     target_ids = question_target_species_ids(game, option_ids)
@@ -919,7 +986,7 @@ def create_question_for_game(game: Game) -> Question:
 
     sequence, question_count = _next_sequence_and_question_count(game)
     pool, used_ids = _pick_target_pool(game, target_ids, question_count)
-    species, number = pick_species_with_eligible_media(game, pool, used_ids)
+    species, number = target or pick_species_with_eligible_media(game, pool, used_ids)
 
     if game.level == 'advanced':
         options = advanced_option_species(option_ids, species)

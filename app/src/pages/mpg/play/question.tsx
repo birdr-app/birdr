@@ -46,6 +46,7 @@ import {
 } from "../../../core/question-media-index"
 import { QuestionLoadingFeather } from "../../../components/question-loading-feather"
 import { bindHtmlMediaCanPlay } from "../../../core/html-media-canplay"
+import { usePrefetchNextQuestionMedia } from "../../../core/use-prefetch-next-question-media"
 import {
   mergeSessionAnswers,
   practiceFailed,
@@ -76,6 +77,8 @@ export const QuestionComponent = () => {
   const [audioPlaying, setAudioPlaying] = useState(true)
   const [advancingQuestion, setAdvancingQuestion] = useState(false)
   const mediaPostedKey = useRef<string | null>(null)
+
+  usePrefetchNextQuestionMedia(question?.id, player?.token)
 
   const isPairPractice = game?.game_type === 'pair_practice'
   const isSpeciesPractice = game?.game_type === 'species_practice'

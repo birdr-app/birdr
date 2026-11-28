@@ -36,7 +36,7 @@ from jizz.marketing import course as marketing_course
 from jizz.marketing import taxa as marketing_taxa
 
 from jizz.views import CountryDetailView, CountryViewSet, SpeciesListView, SpeciesDetailView, SpeciesBySlugView, SpeciesCoverView, GameListView, \
-    GameDetailView, GameDetailWithAnswersByPlayerTokenView, QuestionDetailView, QuestionMediaReadyView, QuestionNextMediaView, PlayerCreateView, PlayerView, PlayerLinkView, AnswerView, AnswerDetail, \
+    GameDetailView, GameDetailWithAnswersByPlayerTokenView, QuestionDetailView, QuestionMediaReadyView, QuestionNextMediaView, QuestionPrefetchMediaView, PlayerCreateView, PlayerView, PlayerLinkView, AnswerView, AnswerDetail, \
     PlayerScoreListView, \
     PlayerStatsView, MemberStatsView, FeedbackListView, QuestionView, \
     ReactionView, \
@@ -578,6 +578,7 @@ urlpatterns = [
     path('api/compare/species-description/<int:species_id>/', SpeciesDescriptionView.as_view(), name='species-description'),
 
     re_path(r"^api/questions/(?P<pk>\d+)/next-media/$", QuestionNextMediaView.as_view(), name="question-next-media"),
+    re_path(r"^api/questions/(?P<pk>\d+)/prefetch-media/$", QuestionPrefetchMediaView.as_view(), name="question-prefetch-media"),
     re_path(r"^api/questions/(?P<pk>\d+)/media-ready/$", QuestionMediaReadyView.as_view(), name="question-media-ready"),
     re_path(r"^api/questions/(?P<pk>\w+)/$", QuestionDetailView.as_view(), name="question-detail"),
     re_path(r"^api/scores/$", PlayerScoreListView.as_view(), name="scores"),

@@ -49,6 +49,7 @@ import { postQuestionMediaReady } from '../../api/question-media-ready';
 import { postQuestionNextMedia } from '../../api/question-next-media';
 import { answersEnabledForMedia, normalizeGameMedia } from '../../core/media-answer-gate';
 import { prefetchQuestionPlayMedia } from '../../core/prefetch-play-media';
+import { usePrefetchNextQuestionMedia } from '../../core/use-prefetch-next-question-media';
 import { bindHtmlMediaCanPlay } from '../../core/html-media-canplay';
 import { fetchSpeciesByCountry } from '../../api/fetch-species-detail';
 
@@ -92,6 +93,7 @@ export function BirdrJourneyPlayPage() {
   const [timerExpired, setTimerExpired] = useState(false);
   const mediaPostedForQuestionId = useRef<number | null>(null);
   const playerTokenRef = useRef<string | null>(null);
+  usePrefetchNextQuestionMedia(question?.id, playerTokenRef.current ?? undefined);
   const submittingRef = useRef(false);
   const questionFetchGenRef = useRef(0);
   const questionRef = useRef<Question | null>(null);

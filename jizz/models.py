@@ -675,6 +675,14 @@ class Game(models.Model):
     multiplayer = models.BooleanField(default=False)
     length = models.IntegerField(default=0)
     media = models.CharField(max_length=10, default='images', choices=MEDIA_CHOICES)
+    prefetched_media = models.ForeignKey(
+        'media.Media',
+        null=True,
+        blank=True,
+        related_name='+',
+        on_delete=models.SET_NULL,
+        help_text='Reserved media for the next question; does not start that question.',
+    )
     repeat = models.BooleanField(default=False)
     RARIT_FAMILIAR = 'familiar'
     RARIT_REGULAR = 'regular'
