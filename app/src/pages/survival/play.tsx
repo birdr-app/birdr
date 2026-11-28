@@ -17,6 +17,7 @@ import { Answer, Question, Species } from '../../core/app-context';
 import { isStalePlayQuestion } from '../../core/apply-incoming-question';
 import { currentPlayMediaItem } from '../../core/question-media-index';
 import { prefetchQuestionPlayMedia } from '../../core/prefetch-play-media';
+import { usePrefetchNextQuestionMedia } from '../../core/use-prefetch-next-question-media';
 import { postQuestionMediaReady } from '../../api/question-media-ready';
 import { postQuestionNextMedia } from '../../api/question-next-media';
 import { playFullSrc, playPreviewSrc } from '../../utils/play-image-url';
@@ -64,6 +65,7 @@ export function SurvivalPlayPage() {
   const [timerExpired, setTimerExpired] = useState(false);
   const [streak, setStreak] = useState(0);
   const [runOver, setRunOver] = useState(false);
+  usePrefetchNextQuestionMedia(runOver ? undefined : question?.id, playerToken);
   const [milestone, setMilestone] = useState<SurvivalMilestoneKind | null>(null);
 
   const mediaPostedForQuestionId = useRef<number | null>(null);

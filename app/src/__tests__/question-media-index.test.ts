@@ -47,6 +47,29 @@ describe('playMediaUrlFromQuestion', () => {
 });
 
 describe('prefetchPlayMedia', () => {
+  it('uses the displayed image size rather than fetching the original', () => {
+    const image = document.createElement('img');
+    const constructor = jest.spyOn(window, 'Image').mockImplementation(() => image);
+    try {
+      prefetchPlayMedia('https://inaturalist-open-data.s3.amazonaws.com/photos/123/original.jpg', 'images');
+      expect(image.src).toBe('https://inaturalist-open-data.s3.amazonaws.com/photos/123/medium.jpg');
+    } finally {
+      constructor.mockRestore();
+    }
+  });
+
+  it('warms extensionless audio through a media element without a CORS fetch', () => {
+    const audio = document.createElement('audio');
+    const constructor = jest.spyOn(window, 'Audio').mockImplementation(() => audio);
+    try {
+      prefetchPlayMedia('https://xeno-canto.org/123/download', 'audio');
+      expect(audio.preload).toBe('auto');
+      expect(audio.src).toBe('https://xeno-canto.org/123/download');
+    } finally {
+      constructor.mockRestore();
+    }
+  });
+
   it('assigns image src so the browser starts fetching', () => {
     const srcs: string[] = [];
     const OriginalImage = global.Image;

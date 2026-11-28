@@ -898,6 +898,61 @@ class QuestionMediaReadyView(APIView):
         return Response({'ok': True, 'ready_at': ts.isoformat()})
 
 
+class QuestionPrefetchMediaView(APIView):
+    """Reserve the next round's media without advancing or starting its timer."""
+
+    permission_classes = [AllowAny]
+
+    def post(self, request, pk):
+        from jizz.game_question_selection import reserve_next_question_media
+        from jizz.serializers import current_question_media
+        from media.display_urls import media_object_display_url
+
+        player_token = request.data.get('player_token')
+        if not player_token:
+            return Response({'error': 'player_token required'}, status=400)
+        question = get_object_or_404(Question, pk=pk)
+        if not PlayerScore.objects.filter(
+            player__token=player_token, game_id=question.game_id
+        ).exists():
+            return Response({'error': 'Player is not in this game'}, status=403)
+
+        with transaction.atomic():
+            game = Game.objects.select_for_update(of=('self',)).get(pk=question.game_id)
+            current = game.question
+            if (
+                game.ended
+                or current is None
+                or current.pk != question.pk
+                or (
+                    game.game_type != Game.GAME_TYPE_SURVIVAL
+                    and question.sequence >= game.length
+                )
+            ):
+                return Response({'media': None})
+            if game.questions_pregenerated or game.game_type == Game.GAME_TYPE_FLOCK_CHALLENGE:
+                upcoming = (
+                    game.questions.filter(done=False, sequence__gt=question.sequence)
+                    .select_related('media', 'game')
+                    .order_by('sequence')
+                    .first()
+                )
+                media = current_question_media(upcoming) if upcoming else None
+            else:
+                try:
+                    media = reserve_next_question_media(game)
+                except ValueError as exc:
+                    logger.warning('Cannot reserve next question media: %s', exc)
+                    raise NoSpeciesForGame() from exc
+
+        kind = {'image': 'images', 'video': 'video', 'audio': 'audio'}
+        payload = (
+            {'url': media_object_display_url(media), 'kind': kind[media.type]}
+            if media else None
+        )
+        return Response({'media': payload})
+
+
 class QuestionNextMediaView(APIView):
     """POST after flagging media: advance to next eligible image/video/sound for this question."""
 
