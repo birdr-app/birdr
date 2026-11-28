@@ -18,6 +18,7 @@ from jizz.models import (
     LeagueMembership,
     LeagueNotificationLog,
     LeagueWeekResult,
+    Player,
     PlayerScore,
     QuestionOption,
     UserProfile,
@@ -172,6 +173,20 @@ class LeagueTestCase(TestCase):
         incomplete = self.client.post(f"/api/league/attempts/{first.data['attempt_id']}/complete/")
         self.assertEqual(incomplete.status_code, 400)
 
+    def test_game_language_follows_profile_over_stale_player_language(self):
+        UserProfile.objects.update_or_create(user=self.alice, defaults={'language': 'lt', 'app_language': 'en'})
+        Player.objects.create(user=self.alice, name='Alice', language='en')
+        day = league.get_or_create_league_day(self.country, league.league_today(self.country))
+        attempt, _ = league.start_attempt(day, User.objects.get(pk=self.alice.pk))
+        self.assertEqual(attempt.game.language, 'lt')
+
+    def test_default_en_profile_does_not_override_player_language(self):
+        UserProfile.objects.update_or_create(user=self.bob, defaults={'language': 'en'})
+        Player.objects.create(user=self.bob, name='Bob', language='nl')
+        day = league.get_or_create_league_day(self.country, league.league_today(self.country))
+        attempt, _ = league.start_attempt(day, User.objects.get(pk=self.bob.pk))
+        self.assertEqual(attempt.game.language, 'nl')
+
     def test_league_games_are_timed_and_time_up_records_a_wrong_answer(self):
         from jizz.consumers import timed_out_answer_species_id
 
@@ -265,6 +280,35 @@ class LeagueTestCase(TestCase):
         attempt.completed_at = timezone.now()
         attempt.save()
         return attempt
+
+    def test_leaderboard_steps_back_through_weeks(self):
+        today = league.league_today(self.country)
+        this_monday = league.week_start_for(today)
+        self._attempt(self.alice, this_monday - timedelta(days=7), 300)
+        self._attempt(self.bob, this_monday - timedelta(days=14), 200)
+        url = '/api/league/NL/leaderboard/?period=last_week'
+        one = self.client.get(url).data
+        self.assertEqual([r['name'] for r in one['rows']], ['alice'])
+        self.assertEqual(one['weeks_back'], 1)
+        self.assertEqual(one['week_start'], (this_monday - timedelta(days=7)).isoformat())
+        self.assertTrue(one['has_previous'])
+        two = self.client.get(url + '&weeks_back=2').data
+        self.assertEqual([r['name'] for r in two['rows']], ['bob'])
+        self.assertFalse(two['has_previous'])
+        self.assertEqual(self.client.get(url + '&weeks_back=junk').data['weeks_back'], 1)
+        self.assertEqual(self.client.get(url + '&weeks_back=0').data['weeks_back'], 1)
+
+    def test_caps_board_shows_top_week_score_and_percent_correct(self):
+        monday = date(2026, 10, 12)
+        for offset, score, correct in ((0, 300, 5), (1, 200, 5), (7, 400, 10)):
+            self._attempt(self.alice, monday + timedelta(days=offset), score, correct=correct)
+        day = LeagueDay.objects.get(country=self.country, date=monday)
+        day.winner = self.alice
+        day.save()
+        row = league.caps_standings(self.country)[0]
+        self.assertEqual(row['top_week_score'], 500)
+        length = sum(LeagueDay.objects.filter(country=self.country).values_list('length', flat=True))
+        self.assertEqual(row['percent_correct'], round(100 * 20 / length))
 
     def test_close_day_crowns_winner_and_finishes_partial_attempts(self):
         friday = date(2026, 10, 16)
