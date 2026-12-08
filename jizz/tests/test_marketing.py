@@ -1135,7 +1135,8 @@ class MarketingPagesTests(TestCase):
         self.assertIn('https://motmot.club/site/survival/', body)
         self.assertNotIn('/site/my-edits/', body)
 
-        countries = self.client.get('/sitemap-countries.xml').content.decode()
+        with patch('jizz.marketing.sitemaps.MIN_COUNTRY_SITEMAP_SPECIES', 0):
+            countries = self.client.get('/sitemap-countries.xml').content.decode()
         self.assertIn('/site/countries/netherlands/', countries)
         self.assertNotIn('/site/countries/world/', countries)
 
@@ -1147,6 +1148,32 @@ class MarketingPagesTests(TestCase):
 
         self.assertEqual(self.client.get('/sitemap-nope.xml').status_code, 404)
         self.assertEqual(self.client.get('/sitemap-birds.xml?page=2').status_code, 404)
+
+    def test_birds_sitemap_is_capped_to_the_widest_species(self):
+        with patch('jizz.marketing.sitemaps.BIRDS_SITEMAP_LIMIT', 0):
+            birds = self.client.get('/sitemap-birds.xml').content.decode()
+        self.assertNotIn('/site/birds/', birds)
+
+    def test_countries_sitemap_skips_countries_with_few_species(self):
+        # The test fixture lists a single species per country, far below the threshold.
+        countries = self.client.get('/sitemap-countries.xml').content.decode()
+        self.assertNotIn('/site/countries/netherlands/', countries)
+        with patch('jizz.marketing.sitemaps.MIN_COUNTRY_SITEMAP_SPECIES', 1):
+            countries = self.client.get('/sitemap-countries.xml').content.decode()
+        self.assertIn('/site/countries/netherlands/', countries)
+        # The page itself stays live.
+        self.assertEqual(self.client.get('/site/countries/netherlands/').status_code, 200)
+
+    def test_country_title_uses_search_abbreviation(self):
+        for code, name, slug, short in (('GB', 'United Kingdom', 'united-kingdom', 'UK'),
+                                        ('US', 'United States', 'united-states', 'USA')):
+            row, _ = Country.objects.update_or_create(code=code, defaults={'name': name})
+            CountrySpecies.objects.get_or_create(country=row, species=self.sparrow)
+            html = self.client.get(f'/site/countries/{slug}/').content.decode()
+            self.assertIn(f'<title>Bird ID Quiz: {name} ({short}) – Identify the Birds | Motmot</title>', html)
+            self.assertIn(f'<h1>Birds of {name}</h1>', html)
+        plain = self.client.get('/site/countries/netherlands/').content.decode()
+        self.assertIn('<title>Bird ID Quiz: Netherlands – Identify the Birds | Motmot</title>', plain)
 
     def test_region_pages_world_and_sitemap(self):
         def country(code, name, **fields):
@@ -1204,9 +1231,12 @@ class MarketingPagesTests(TestCase):
         divider = us_page.index('class="pill-divider"', eastern)
         self.assertLess(divider, us_page.index('/site/countries/united-states/alaska/'))
 
-        countries = self.client.get('/sitemap-countries.xml').content.decode()
-        self.assertIn('https://motmot.club/site/countries/united-states/georgia/', countries)
-        self.assertIn('https://motmot.club/nl/site/countries/united-states/alaska/', countries)
+        # Region pages stay live but are not in the sitemap.
+        with patch('jizz.marketing.sitemaps.MIN_COUNTRY_SITEMAP_SPECIES', 0):
+            countries = self.client.get('/sitemap-countries.xml').content.decode()
+        self.assertIn('https://motmot.club/site/countries/united-states/', countries)
+        self.assertNotIn('/united-states/georgia/', countries)
+        self.assertNotIn('/united-states/alaska/', countries)
         self.assertNotIn('texel', countries)
 
     def test_order_family_and_group_pages(self):
@@ -1423,6 +1453,40 @@ class MarketingPagesTests(TestCase):
         self.assertNotIn('hreflang="fr"', body)
         self.assertIn('hreflang="nl"', body)
         self.assertNotIn(stale_pair, body)
+
+    def test_compare_sitemap_is_capped_to_the_pairs_of_the_widest_birds(self):
+        cache.clear()
+        wide_pair, _stale = self._stale_and_translated_pairs()
+        nl = Country.objects.get(code='NL')
+        for bird in (self.sparrow, self.goshawk):
+            CountrySpecies.objects.get_or_create(country=nl, species=bird)
+        # A second same-family pair with current text, whose bird is on no country list.
+        self.sparrow.refresh_from_db()
+        local = Species.objects.create(
+            name='Local Finch', name_latin='Fringilla localis', code='locfin',
+            taxonomic_family=self.sparrow.taxonomic_family,
+        )
+        local.refresh_from_db()
+        low, high = (self.sparrow, local) if self.sparrow.id < local.id else (local, self.sparrow)
+        SpeciesComparison.objects.create(
+            comparison_type='species', species_1=low, species_2=high,
+            summary='Close.', detailed_comparison='Two finches.',
+            ai_model=comparison_model_name(), ai_prompt_version=comparison_prompt_version(),
+        )
+        narrow_pair = f'{low.slug}-vs-{high.slug}'
+
+        both = self.client.get('/sitemap-compare.xml').content.decode()
+        self.assertIn(f'/site/compare/{wide_pair}/', both)
+        self.assertIn(f'/site/compare/{narrow_pair}/', both)
+
+        cache.clear()
+        with patch('jizz.marketing.sitemaps.COMPARE_SITEMAP_LIMIT', 1):
+            capped = self.client.get('/sitemap-compare.xml').content.decode()
+        self.assertIn(f'/site/compare/{wide_pair}/', capped)
+        self.assertNotIn(narrow_pair, capped)
+        # The capped page stays live and indexable.
+        html = self.client.get(f'/site/compare/{narrow_pair}/').content.decode()
+        self.assertNotIn('<meta name="robots" content="noindex', html)
 
     def test_a_pair_from_different_families_is_not_listed_or_indexed(self):
         cache.clear()
