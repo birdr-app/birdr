@@ -1135,7 +1135,8 @@ class MarketingPagesTests(TestCase):
         self.assertIn('https://motmot.club/site/survival/', body)
         self.assertNotIn('/site/my-edits/', body)
 
-        countries = self.client.get('/sitemap-countries.xml').content.decode()
+        with patch('jizz.marketing.sitemaps.MIN_COUNTRY_SITEMAP_SPECIES', 0):
+            countries = self.client.get('/sitemap-countries.xml').content.decode()
         self.assertIn('/site/countries/netherlands/', countries)
         self.assertNotIn('/site/countries/world/', countries)
 
@@ -1156,6 +1157,16 @@ class MarketingPagesTests(TestCase):
         self.assertIn('Was Motmot called Birdr before?', faq)
         nl = self.client.get('/nl/site/faq/').content.decode()
         self.assertIn('Heette Motmot eerst Birdr?', nl)
+
+    def test_countries_sitemap_skips_countries_with_few_species(self):
+        # The test fixture lists a single species per country, far below the threshold.
+        countries = self.client.get('/sitemap-countries.xml').content.decode()
+        self.assertNotIn('/site/countries/netherlands/', countries)
+        with patch('jizz.marketing.sitemaps.MIN_COUNTRY_SITEMAP_SPECIES', 1):
+            countries = self.client.get('/sitemap-countries.xml').content.decode()
+        self.assertIn('/site/countries/netherlands/', countries)
+        # The page itself stays live.
+        self.assertEqual(self.client.get('/site/countries/netherlands/').status_code, 200)
 
     def test_birds_sitemap_is_capped_to_the_widest_species(self):
         with patch('jizz.marketing.sitemaps.BIRDS_SITEMAP_LIMIT', 0):
@@ -1240,9 +1251,12 @@ class MarketingPagesTests(TestCase):
         divider = us_page.index('class="pill-divider"', eastern)
         self.assertLess(divider, us_page.index('/site/countries/united-states/alaska/'))
 
-        countries = self.client.get('/sitemap-countries.xml').content.decode()
-        self.assertIn('https://motmot.club/site/countries/united-states/georgia/', countries)
-        self.assertIn('https://motmot.club/nl/site/countries/united-states/alaska/', countries)
+        # Region pages stay live but are not in the sitemap.
+        with patch('jizz.marketing.sitemaps.MIN_COUNTRY_SITEMAP_SPECIES', 0):
+            countries = self.client.get('/sitemap-countries.xml').content.decode()
+        self.assertIn('https://motmot.club/site/countries/united-states/', countries)
+        self.assertNotIn('/united-states/georgia/', countries)
+        self.assertNotIn('/united-states/alaska/', countries)
         self.assertNotIn('texel', countries)
 
     def test_order_family_and_group_pages(self):

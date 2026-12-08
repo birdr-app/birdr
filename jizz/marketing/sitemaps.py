@@ -20,7 +20,7 @@ from compare.models import CommunityComparison, SpeciesDescription
 from jizz.marketing.i18n import INDEXED_LOCALES, localize_path
 from jizz.marketing.pages import INTENT_PAGES, canonical_origin, public_species_qs
 from jizz.marketing.slugs import compare_pair_slug
-from jizz.marketing.views import _indexable_countries, _indexable_regions
+from jizz.marketing.views import _indexable_countries
 from jizz.update_i18n import DEFAULT_LANGUAGE
 
 
@@ -236,10 +236,22 @@ def pages_lastmods() -> dict[str, date]:
     return lastmods
 
 
+# Small island territories and uninhabited dependencies (Bouvet, Heard Island, Tokelau, Niue,
+# Pitcairn ...) have a few dozen species, so their quiz pages are thin and almost nobody
+# searches for them. Search Console shows most of the country sitemap as not indexed on this
+# young domain; keeping these out of it leaves Google's crawl for the pages that can rank.
+# The pages stay live, indexable and linked from the country list.
+MIN_COUNTRY_SITEMAP_SPECIES = 100
+
+
 def countries_paths() -> list[str]:
-    paths = [row['url'] for row in _indexable_countries()]
-    paths.extend(region['url'] for group in _indexable_regions() for region in group['regions'])
-    return paths
+    # State, province and regional-list pages are not listed either: ~115 pages (x2 languages)
+    # that Google mostly has not crawled yet. They stay live, indexable and linked from their
+    # country page; add them back once the country pages are indexed.
+    return [
+        row['url'] for row in _indexable_countries()
+        if row['count'] >= MIN_COUNTRY_SITEMAP_SPECIES
+    ]
 
 
 # Only the most widespread birds are listed. motmot.club is a young domain and Google
