@@ -9,7 +9,9 @@ from django.test import SimpleTestCase, TestCase, override_settings
 
 from jizz.models import Species
 from media.display_urls import media_display_url, media_object_display_url
-from media.mirror import commons_file_title, mirror_key, mirror_thumb_urls, mirrored_url, shrink_image
+from media.mirror import (
+    commons_file_title, is_external_mirror_url, mirror_key, mirror_thumb_urls, mirrored_url, shrink_image,
+)
 from media.models import Media, MediaReview
 
 ORIGINAL = 'https://upload.wikimedia.org/wikipedia/commons/f/fb/Northern_Wheatear_%28Oenanthe%29.jpg'
@@ -311,3 +313,114 @@ class MirrorFollowsCommonsTests(TestCase):
         self.assertFalse(self.media.hide)
         self.assertIsNone(self.media.mirrored_at)
         self.assertIn('failed=1', out)
+
+
+ARTS = 'https://www.artsobservasjoner.no/MediaLibrary/2026/1/f7017cc4-1f25-4005-9a94-fa731bbb458a_image.jpg'
+ARTS_MIRRORED = f'{BASE}/www.artsobservasjoner.no/MediaLibrary/2026/1/f7017cc4-1f25-4005-9a94-fa731bbb458a_image.jpg'
+
+
+@override_settings(MEDIA_MIRROR_BASE_URL=BASE)
+class ExternalMirrorUrlTests(SimpleTestCase):
+    def test_recognises_external_hosts(self):
+        self.assertTrue(is_external_mirror_url(ARTS))
+        self.assertTrue(is_external_mirror_url(ARTS.replace('https://', 'http://')))
+        self.assertFalse(is_external_mirror_url('https://www.artsobservasjoner.no/'))
+        self.assertFalse(is_external_mirror_url('https://static.inaturalist.org/photos/1/medium.jpg'))
+        self.assertFalse(is_external_mirror_url(None))
+
+    def test_mirrored_url_keeps_host_and_path(self):
+        self.assertEqual(mirrored_url(ARTS), ARTS_MIRRORED)
+
+    @override_settings(MEDIA_MIRROR_BASE_URL='')
+    def test_mirrored_url_off_without_base(self):
+        self.assertIsNone(mirrored_url(ARTS))
+
+    def test_media_served_from_bucket_only_once_copied(self):
+        self.assertEqual(media_display_url(ARTS), ARTS)
+        self.assertEqual(media_display_url(ARTS, mirrored=True), ARTS_MIRRORED)
+
+
+@override_settings(**S3)
+class MirrorExternalCommandTests(TestCase):
+    def setUp(self):
+        self.species = Species.objects.create(name='Eurasian Blackcap', name_latin='Sylvia atricapilla', code='eurbla1')
+        self.media = Media.objects.create(species=self.species, type='image', source='gbif', url=ARTS)
+        self.client_mock = mock.Mock()
+        patches = [
+            mock.patch('media.management.commands.mirror_external_media.bucket_client', return_value=self.client_mock),
+            mock.patch('media.management.commands.mirror_external_media.time.sleep'),
+        ]
+        for p in patches:
+            p.start()
+            self.addCleanup(p.stop)
+
+    def run_command(self, *args, get=None, head_status=200):
+        with mock.patch('requests.Session.get', side_effect=get or (lambda *a, **k: _response())), \
+                mock.patch('requests.head', return_value=mock.Mock(status_code=head_status)):
+            out = StringIO()
+            call_command('mirror_external_media', *args, stdout=out, stderr=StringIO())
+            return out.getvalue()
+
+    def test_copies_one_scaled_public_object(self):
+        wide = _jpeg(1600, 1000)
+        downloads = []
+        self.run_command(get=lambda url, **k: downloads.append(url) or _response(content=wide))
+        self.assertEqual(downloads, [ARTS])
+        self.client_mock.put_object.assert_called_once()
+        put = self.client_mock.put_object.call_args.kwargs
+        self.assertEqual(put['Key'], 'www.artsobservasjoner.no/MediaLibrary/2026/1/f7017cc4-1f25-4005-9a94-fa731bbb458a_image.jpg')
+        self.assertEqual(put['ACL'], 'public-read')
+        self.assertEqual(put['ContentType'], 'image/jpeg')
+        with Image.open(BytesIO(put['Body'])) as img:
+            self.assertEqual(img.width, 960)
+        self.media.refresh_from_db()
+        self.assertIsNotNone(self.media.mirrored_at)
+
+    def test_ignores_other_hosts_and_mirrored(self):
+        Media.objects.create(species=self.species, type='image', url='https://static.inaturalist.org/photos/1/medium.jpg')
+        self.run_command()
+        self.assertEqual(self.client_mock.put_object.call_count, 1)
+        self.client_mock.reset_mock()
+        self.run_command()
+        self.client_mock.put_object.assert_not_called()
+
+    def test_hidden_photos_only_with_flag(self):
+        Media.objects.filter(pk=self.media.pk).update(hide=True)
+        self.run_command()
+        self.client_mock.put_object.assert_not_called()
+        self.run_command('--include-hidden')
+        self.client_mock.put_object.assert_called_once()
+
+    def test_retries_after_502(self):
+        responses = iter([_response(502), _response(502), _response()])
+        out = self.run_command(get=lambda *a, **k: next(responses))
+        self.media.refresh_from_db()
+        self.assertIsNotNone(self.media.mirrored_at)
+        self.assertIn('copied=1', out)
+
+    def test_failed_download_not_marked(self):
+        out = self.run_command(get=lambda *a, **k: _response(404))
+        self.media.refresh_from_db()
+        self.assertIsNone(self.media.mirrored_at)
+        self.assertIn('failed=1', out)
+
+    def test_html_error_page_not_copied(self):
+        self.run_command(get=lambda *a, **k: _response(content=b'<html>', content_type='text/html'))
+        self.client_mock.put_object.assert_not_called()
+        self.media.refresh_from_db()
+        self.assertIsNone(self.media.mirrored_at)
+
+    def test_stops_when_objects_not_public(self):
+        from django.core.management.base import CommandError
+
+        with self.assertRaises(CommandError):
+            self.run_command(head_status=403)
+        self.media.refresh_from_db()
+        self.assertIsNone(self.media.mirrored_at)
+
+    def test_dry_run_uploads_nothing(self):
+        out = self.run_command('--dry-run')
+        self.client_mock.put_object.assert_not_called()
+        self.assertIn('copied=1', out)
+        self.media.refresh_from_db()
+        self.assertIsNone(self.media.mirrored_at)
