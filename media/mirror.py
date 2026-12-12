@@ -24,6 +24,22 @@ MIRROR_STEPS = (500, 960)
 
 CACHE_CONTROL = 'public, max-age=31536000, immutable'
 
+# Hosts whose photos are copied as one file (no Wikimedia-style thumbnail steps).
+# These origins are small and now and then answer 502, which breaks a question in
+# the middle of a game. ``mirror_external_media`` copies them; the bucket key is the
+# original URL without the scheme, like the Wikimedia keys.
+EXTERNAL_MIRROR_HOSTS = ('www.artsobservasjoner.no',)
+# Width the single copy is scaled down to (the Wikimedia full size).
+EXTERNAL_MIRROR_WIDTH = MIRROR_STEPS[-1]
+
+
+def is_external_mirror_url(url: str | None) -> bool:
+    """True for a photo on one of EXTERNAL_MIRROR_HOSTS."""
+    if not url:
+        return False
+    parsed = urlparse(url)
+    return parsed.scheme in ('http', 'https') and parsed.netloc.lower() in EXTERNAL_MIRROR_HOSTS and len(parsed.path) > 1
+
 
 def mirror_thumb_urls(url: str | None) -> list[str]:
     """Wikimedia thumbnail URLs to copy for a stored Media.url ([] if not a Commons photo)."""
@@ -42,9 +58,17 @@ def mirror_key(thumb_url: str) -> str:
 
 
 def mirrored_url(thumb_url: str | None) -> str | None:
-    """Bucket URL for a Wikimedia thumbnail, or None when serving the mirror is off or not copied."""
+    """Bucket URL for a Wikimedia thumbnail or an external-host photo, or None when serving the mirror is off.
+
+    The caller only asks for media whose ``mirrored_at`` is set, so a photo on an
+    external host maps straight to its bucket copy.
+    """
     base = (getattr(settings, 'MEDIA_MIRROR_BASE_URL', '') or '').rstrip('/')
-    if not base or not thumb_url or not is_wikimedia_upload(thumb_url):
+    if not base or not thumb_url:
+        return None
+    if is_external_mirror_url(thumb_url):
+        return f'{base}/{quote(mirror_key(thumb_url))}'
+    if not is_wikimedia_upload(thumb_url):
         return None
     path = urlparse(thumb_url).path
     if not any(f'/{step}px-' in path for step in MIRROR_STEPS) or '/thumb/' not in path:
