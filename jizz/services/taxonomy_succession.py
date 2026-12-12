@@ -508,6 +508,64 @@ def reconcile_countries(
     return stats
 
 
+def repair_species_countries(
+    species: list[Species], *, fetch: Callable[[str], list[str] | None],
+    cache: dict[str, list[str] | None] | None = None, apply: bool = False,
+) -> dict[str, Any]:
+    """Give each of these species exactly the regions eBird lists it in, with no TaxonomyChange record.
+
+    For splits that were never recorded (the continuing species kept the old lumped country
+    list, the new ones only a few rows). Every country and state with an eBird region code is
+    checked; regions eBird does not know (aggregates, 'world') and regions whose list could not
+    be fetched or came back empty are left as they are. A new row borrows status and commonness
+    from a row of one of these species in the same region (the lumped one), so the next
+    commonness rescoring only has to refine it. Removed rows are returned (snapshots) so the
+    change can be undone. Nothing is written unless ``apply``.
+    """
+    cache = cache if cache is not None else {}
+    ids = [sp.id for sp in species]
+    existing: dict[str, dict[int, CountrySpecies]] = {}
+    for row in CountrySpecies.objects.filter(species_id__in=ids):
+        existing.setdefault(row.country_id, {})[row.species_id] = row
+    regions = list(
+        Country.objects.exclude(kind=Country.KIND_AGGREGATE).exclude(code='world')
+        .values_list('code', flat=True).order_by('code')
+    )
+    stats: dict[str, Any] = {'regions': 0, 'unverified': 0, 'added': 0, 'removed': 0, 'removed_snapshot': [],
+                             'per_species': {sp.code: {'added': 0, 'removed': 0} for sp in species}}
+    for code in regions:
+        if code not in cache:
+            cache[code] = fetch(code)
+        listed = cache[code]
+        if not listed:  # None (not fetched / unknown region) or empty: do not guess
+            stats['unverified'] += 1
+            continue
+        stats['regions'] += 1
+        here = existing.get(code, {})
+        seed = next((r for r in here.values() if r.frequency), None) or next(iter(here.values()), None)
+        for sp in species:
+            row = here.get(sp.id)
+            if sp.code in listed and row is None:
+                stats['added'] += 1
+                stats['per_species'][sp.code]['added'] += 1
+                if apply:
+                    CountrySpecies.objects.create(
+                        country_id=code, species=sp, status=(seed.status if seed else 'native') or 'native',
+                        frequency=seed.frequency if seed else None,
+                        frequency_pct=seed.frequency_pct if seed else None,
+                    )
+            elif sp.code not in listed and row is not None:
+                stats['removed'] += 1
+                stats['per_species'][sp.code]['removed'] += 1
+                stats['removed_snapshot'].append({
+                    'country_id': code, 'species_id': sp.id, 'species_code': sp.code, 'status': row.status,
+                    'frequency': row.frequency, 'frequency_pct': row.frequency_pct,
+                })
+                if apply:
+                    row.delete()
+    return stats
+
+
 # ---------------------------------------------------------------------------
 # new media
 # ---------------------------------------------------------------------------
