@@ -200,7 +200,7 @@ SITES = {
                 'title': 'This course is still in development',
                 'body': (
                     'You are looking at an early preview. The lessons and quizzes work, but the course is not finished: '
-                    'the photos still have to be selected and checked, so some pictures may be missing, weak or show the wrong bird. '
+                    'the photos still have to be selected and checked, so some pictures may be weak or not show the right plumage. '
                     'Texts and lessons will change.'
                 ),
                 'cta': 'What do you think?',
