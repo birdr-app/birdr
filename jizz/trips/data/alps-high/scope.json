@@ -1,0 +1,47 @@
+{
+  "country": "ALPS-HIGH",
+  "notes": "High Alps above the tree line: the cable-car, pass and high-hut birds of the Jungfrau region, Zermatt, Engadin and Swiss National Park, Grimsel and Susten, the Grossglockner road, Hohe Tauern, Silvretta and Dachstein. Hand-picked, because the model has no elevation input and scores these birds as it would for the valley below (Rock Ptarmigan, Alpine Accentor, White-winged Snowfinch and Rock Partridge are all under 0.3 or mid-ranked). Rock Ptarmigan, Snowfinch and Rock Partridge are hard to find in a short visit: the writer should say so on the cards. Alpine Chough, Golden Eagle, Water Pipit and Northern Wheatear are in the pack and not the country trip because a visitor meets them mostly at altitude. Photos: White-winged Snowfinch and Rock Bunting reuse the unreviewed picks of the South-eastern Europe mountains pack; Citril Finch has no approved photos, so its picks (card 1070428, 1070451, 1070437) are chosen by eye from a contact sheet of unreviewed candidates, most of them small or distant: approve them on /trip-photos. Everything else uses approved photos.",
+  "manual": true,
+  "add": [
+    "yebcho1",
+    "goleag",
+    "watpip1",
+    "norwhe",
+    "rocpta1",
+    "alpacc1",
+    "whwsno1",
+    "wallcr1",
+    "lammer1",
+    "rocpar2",
+    "rocbun1",
+    "blagro1",
+    "eurgri1",
+    "rtrthr1",
+    "citfin1",
+    "rinouz1"
+  ],
+  "drop": [],
+  "first_day": [],
+  "lookalikes": [
+    {
+      "here": "yebcho1",
+      "home": "eurjac"
+    },
+    {
+      "here": "watpip1",
+      "home": "meapip1"
+    },
+    {
+      "here": "alpacc1",
+      "home": "dunnoc1"
+    },
+    {
+      "here": "goleag",
+      "home": "combuz1"
+    },
+    {
+      "here": "rocbun1",
+      "home": "reebun"
+    }
+  ]
+}
