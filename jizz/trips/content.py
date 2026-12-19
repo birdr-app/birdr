@@ -301,7 +301,7 @@ TRIPS: dict[str, dict] = {
     # The Alps: Switzerland and Austria as one trip (a row per country in the trip list), with four packs.
     # Some photos are unreviewed picks, see each scope.json and approve them on /trip-photos.
     'ALPS': {
-        'name': {'en': 'Switzerland and Austria: the Alps', 'nl': 'Zwitserland en Oostenrijk: de Alpen'},
+        'name': {'en': 'Alps', 'nl': 'Alpen'},
         'languages': ('en', 'nl'),
         'countries': ['CH', 'AT'],
     },
@@ -332,7 +332,7 @@ TRIPS: dict[str, dict] = {
     # The Nordics: Norway, Sweden and Finland as one trip (a row per country in the trip list), with three packs.
     # Some photos are unreviewed picks, see each scope.json and approve them on /trip-photos.
     'NORDICS': {
-        'name': {'en': 'Norway, Sweden and Finland: the Nordics', 'nl': 'Noorwegen, Zweden en Finland: de Noordse landen'},
+        'name': {'en': 'Nordics', 'nl': 'Noordse landen'},
         'languages': ('en', 'nl'),
         'countries': ['NO', 'SE', 'FI'],
     },
