@@ -1,0 +1,179 @@
+{
+  "country": "US-ALASKA",
+  "intro": {
+    "en": "Alaska in summer: seabird cliffs on the Pribilofs and at Gambell, tundra at Nome and Utqiagvik, and spruce forest and mountains around Anchorage, Fairbanks and Denali. Go between late May and early July for breeding birds and long days, and add a late-summer boat trip from Seward or Homer for puffins and murrelets. Many birds here are Asian visitors found nowhere else in North America. This pack adds 65 species.",
+    "nl": "Alaska in de zomer: vogelrotsen op de Pribilofeilanden en bij Gambell, toendra bij Nome en Utqiagvik, en sparrenbos en bergen rond Anchorage, Fairbanks en Denali. Ga tussen eind mei en begin juli voor de broedvogels en de lange dagen, en voeg een bootreis vanuit Seward of Homer toe voor papegaaiduikers en alken. Veel vogels hier zijn Aziatische gasten die je nergens anders in Noord-Amerika vindt. Dit pakket voegt 65 soorten toe."
+  },
+  "units": {
+    "tundra-geese-and-eiders": {
+      "title": {
+        "en": "Geese and eiders of the tundra coast",
+        "nl": "Ganzen en eiders van de toendrakust"
+      },
+      "intro": {
+        "en": "Emperor Goose, Spectacled Eider, Steller's Eider and King Eider are the prize birds of the Bering and Arctic coasts. Look around Nome, Gambell and Utqiagvik in late May and June, when pairs sit on tundra pools. Brent Goose, the American Black Brant, nests on the coastal tundra.",
+        "nl": "Keizergans, brileider, Stellers eider en koningseider zijn de topvogels van de kust van de Beringzee en de Noordelijke IJszee. Zoek rond Nome, Gambell en Utqiagvik eind mei en in juni, als paartjes op toendrameertjes zitten. De rotgans, in Amerika Black Brant, broedt op de kusttoendra."
+      }
+    },
+    "sea-ducks": {
+      "title": {
+        "en": "Sea ducks of rivers and coast",
+        "nl": "Zee-eenden van rivier en kust"
+      },
+      "intro": {
+        "en": "Harlequin Duck breeds on fast mountain streams and winters on rocky shores, so Seward and Homer are good in any season. White-winged Scoter, the American form of the Velvet Scoter, nests by forest lakes and tundra pools. Look for the white patch on the wing and the knob on the bill.",
+        "nl": "De harlekijneend broedt op snelle bergbeken en overwintert aan rotskusten, dus Seward en Homer werken in elk seizoen. De Amerikaanse grote zee-eend, de Amerikaanse vorm van de grote zee-eend, broedt bij meren in het bos en op toendraplassen. Let op de witte vlek in de vleugel en de knobbel op de snavel."
+      }
+    },
+    "ptarmigans-and-grouse": {
+      "title": {
+        "en": "Ptarmigans and grouse",
+        "nl": "Sneeuwhoenders en hoenders"
+      },
+      "intro": {
+        "en": "Willow Ptarmigan is common on tundra and willow flats from Nome to Denali, and often sits in the open. Rock Ptarmigan lives on higher, stonier ground. Spruce Grouse is a quiet bird of the northern forest and often walks on trails.",
+        "nl": "Het moerassneeuwhoen is algemeen op toendra en wilgenvlakten van Nome tot Denali en zit vaak in het open. Het alpensneeuwhoen leeft op hogere, stenigere grond. Het bossneeuwhoen is een rustige vogel van het noordelijke bos en loopt vaak over paden."
+      }
+    },
+    "tundra-waders": {
+      "title": {
+        "en": "Waders of tundra and coast",
+        "nl": "Steltlopers van toendra en kust"
+      },
+      "intro": {
+        "en": "Nome's gravel roads cross the tundra and give close views of breeding waders. American Golden Plover and Bar-tailed Godwit call from low hummocks, and Grey Phalarope, the American Red Phalarope, nests near the coast. Hudsonian Godwit is much scarcer, and Rock Sandpiper feeds on rocks along the shore.",
+        "nl": "Nome's grindwegen kruisen de toendra en geven dichtbij zicht op broedende steltlopers. De Amerikaanse goudplevier en de rosse grutto roepen vanaf lage heuveltjes en de rosse franjepoot, in Amerika Red Phalarope, broedt dicht bij de kust. De rode grutto is veel schaarser en de Beringstrandloper foerageert op rotsen langs de kust."
+      }
+    },
+    "jaegers": {
+      "title": {
+        "en": "Skuas, the American jaegers",
+        "nl": "Jagers"
+      },
+      "intro": {
+        "en": "Three skuas breed on the northern tundra and chase terns and gulls over the pools. Arctic Skua, called Parasitic Jaeger in America, and Long-tailed Skua are the likely ones near Nome and Utqiagvik. Pomarine Skua is only common near Utqiagvik when lemmings are plentiful.",
+        "nl": "Drie jagers broeden op de noordelijke toendra en achtervolgen sterns en meeuwen boven de plassen. De kleine jager, in Amerika Parasitic Jaeger, en de kleinste jager zie je het meest bij Nome en Utqiagvik. De middelste jager is alleen talrijk bij Utqiagvik in jaren met veel lemmingen."
+      }
+    },
+    "cliff-auks": {
+      "title": {
+        "en": "Puffins and Brünnich's Guillemot",
+        "nl": "Papegaaiduikers en kortbekzeekoet"
+      },
+      "intro": {
+        "en": "Seabird cliffs hold Tufted and Horned Puffin and Brünnich's Guillemot, the American Thick-billed Murre. Boat trips from Seward and Homer reach the colonies in the Gulf of Alaska, and Gambell and the Pribilofs offer cliffs on land. Tufted Puffin has long pale head plumes, Horned Puffin a white face.",
+        "nl": "Op de vogelrotsen zitten de kuifpapegaaiduiker, de hoornpapegaaiduiker en de kortbekzeekoet, in Amerika Thick-billed Murre. Bootreizen vanuit Seward en Homer brengen je bij de kolonies in de Golf van Alaska, en Gambell en de Pribilofs hebben rotsen op het land. De kuifpapegaaiduiker heeft lange bleke pluimen op de kop, de hoornpapegaaiduiker een wit gezicht."
+      }
+    },
+    "small-auks": {
+      "title": {
+        "en": "Auklets of the Bering Sea",
+        "nl": "Alken van de Beringzee"
+      },
+      "intro": {
+        "en": "Least, Crested, Parakeet and Whiskered Auklet are small seabirds of the Bering Sea, in colonies of thousands. Gambell and St Paul in the Pribilofs are the places to see them, with Least and Crested Auklet at close range. Whiskered Auklet is the hard one, found mainly in Aleutian waters such as off Unalaska.",
+        "nl": "Dwergalk, kuifalk, papegaaialk en geoorde dwergalk zijn kleine zeevogels van de Beringzee, in kolonies van duizenden. Gambell en St Paul op de Pribilofs zijn de plekken om ze te zien, met dwergalk en kuifalk van dichtbij. De geoorde dwergalk is de lastige, vooral in de wateren van de Aleoeten, bijvoorbeeld bij Unalaska."
+      }
+    },
+    "murrelets": {
+      "title": {
+        "en": "Murrelets",
+        "nl": "Alken van de kustwateren"
+      },
+      "intro": {
+        "en": "Kittlitz's, Marbled and Ancient Murrelet are small, quick auks that fly low over inshore water. Kittlitz's likes fjords with glaciers, so Kenai Fjords and Prince William Sound are good. Marbled Murrelet is common in bays on the Gulf of Alaska, and Ancient Murrelet is mostly seen from ferries and boats.",
+        "nl": "Kittlitzalk, Amerikaanse marmeralk en zilveralk zijn kleine, snelle alken die laag over het kustwater vliegen. De Kittlitzalk houdt van fjorden met gletsjers, dus Kenai Fjords en Prince William Sound zijn goed. De Amerikaanse marmeralk is talrijk in baaien aan de Golf van Alaska en de zilveralk zie je vooral vanaf veerboten en boten."
+      }
+    },
+    "kittiwakes-and-terns": {
+      "title": {
+        "en": "Kittiwakes and terns",
+        "nl": "Drieteenmeeuwen en sterns"
+      },
+      "intro": {
+        "en": "Black-legged Kittiwake nests on every sea cliff, and Red-legged Kittiwake only on the Pribilofs, with St George the best island. Arctic Tern and Sabine's Gull breed on the coastal tundra. Aleutian Tern is a rare summer visitor around Nome, with a white forehead patch on a black cap.",
+        "nl": "De drieteenmeeuw broedt op elke zeerots en de roodpootdrieteenmeeuw alleen op de Pribilofs, met St George als beste eiland. De Noordse stern en vorkstaartmeeuw broeden op de kusttoendra. De Aleoetenstern is een schaarse zomergast bij Nome, met een wit voorhoofd op een zwarte kap."
+      }
+    },
+    "gulls": {
+      "title": {
+        "en": "Gulls of the north",
+        "nl": "Meeuwen van het noorden"
+      },
+      "intro": {
+        "en": "Short-billed Gull is the American Mew Gull and nests by lakes and rivers. Glaucous Gull is the big pale gull of the north coast. Slaty-backed Gull from Asia turns up at Nome, Gambell and Dutch Harbor, and Ross's Gull is a late-autumn prize at Utqiagvik.",
+        "nl": "De Amerikaanse stormmeeuw broedt bij meren en rivieren. De grote burgemeester is de grote bleke meeuw van de noordkust. De Kamtsjatkameeuw uit Azië komt voor bij Nome, Gambell en Dutch Harbor, en Ross' meeuw is een najaarsprijs bij Utqiagvik."
+      }
+    },
+    "divers-and-cormorants": {
+      "title": {
+        "en": "Divers and Red-faced Cormorant",
+        "nl": "Duikers en roodmaskeraalscholver"
+      },
+      "intro": {
+        "en": "Pacific Diver, called Pacific Loon in America, nests on tundra lakes from Nome to Utqiagvik. White-billed Diver, the American Yellow-billed Loon, is a rare prize on the north and west coast. Red-faced Cormorant lives only on the outer islands and the Gulf of Alaska.",
+        "nl": "De Pacifische parelduiker, in Amerika Pacific Loon, broedt op toendrameren van Nome tot Utqiagvik. De geelsnavelduiker, in Amerika Yellow-billed Loon, is een zeldzame prijs aan de noord- en westkust. De roodmaskeraalscholver leeft alleen op de buitenste eilanden en aan de Golf van Alaska."
+      }
+    },
+    "tubenoses": {
+      "title": {
+        "en": "Fulmars, shearwaters and storm-petrels",
+        "nl": "Stormvogels en stormvogeltjes"
+      },
+      "intro": {
+        "en": "These seabirds are best seen from boats. Northern Fulmar is common over the Gulf of Alaska, and huge flocks of Short-tailed Shearwater pass in summer. Fork-tailed Storm-Petrel is the likely storm-petrel from a boat, and Leach's Storm-Petrel is less common.",
+        "nl": "Deze zeevogels zie je het best vanaf boten. De Noordse stormvogel is algemeen boven de Golf van Alaska en in de zomer trekken enorme zwermen dunbekpijlstormvogels langs. Het parelgrijs stormvogeltje is het stormvogeltje dat je vanaf een boot het meest ziet, het vaal stormvogeltje is minder algemeen."
+      }
+    },
+    "owls-and-hawk": {
+      "title": {
+        "en": "Owls and the goshawk",
+        "nl": "Uilen en de havik"
+      },
+      "intro": {
+        "en": "Snowy Owl nests on open tundra near Utqiagvik and Nome, mostly in years with many lemmings. Tengmalm's Owl, the American Boreal Owl, lives in spruce forest and is found by voice at night. American Goshawk, the American form of the Northern Goshawk, hunts through the forest and is hard to find.",
+        "nl": "De sneeuwuil broedt op open toendra bij Utqiagvik en Nome, vooral in jaren met veel lemmingen. De ruigpootuil, in Amerika Boreal Owl, leeft in sparrenbos en vind je op de stem in de nacht. De Amerikaanse havik, de Amerikaanse vorm van de havik, jaagt door het bos en is moeilijk te vinden."
+      }
+    },
+    "boreal-forest-birds": {
+      "title": {
+        "en": "Birds of the boreal forest",
+        "nl": "Vogels van het boreale bos"
+      },
+      "intro": {
+        "en": "Spruce forest near Fairbanks and Denali holds American Three-toed Woodpecker, especially in dead or burnt trees. Canada Jay, the American Gray Jay, comes to campsites and picnic tables. Boreal Chickadee has a brown cap and a nasal call, and Alder Flycatcher sings from willow thickets.",
+        "nl": "Sparrenbos bij Fairbanks en Denali herbergt de Amerikaanse drieteenspecht, vooral in dode of verbrande bomen. De Canadese gaai, in Amerika Gray Jay, komt op campings en bij picknicktafels. De hudsonmees heeft een bruine kap en een nasale roep, en de elzenfeetiran zingt in wilgenstruweel."
+      }
+    },
+    "asian-migrants": {
+      "title": {
+        "en": "Asian migrants of western Alaska",
+        "nl": "Aziatische trekvogels van West-Alaska"
+      },
+      "intro": {
+        "en": "Arctic Warbler, Bluethroat, Eastern Yellow Wagtail, White Wagtail and Northern Wheatear breed in Alaska and winter in Asia or Africa. The Seward Peninsula around Nome is the best place, with its road system through willows and rocky hills. They sing in late May and June.",
+        "nl": "De noordse boszanger, blauwborst, oostelijke gele kwikstaart, witte kwikstaart en tapuit broeden in Alaska en overwinteren in Azië of Afrika. Het Seward-schiereiland rond Nome is de beste plek, met wegen door wilgen en rotsachtige heuvels. Ze zingen eind mei en in juni."
+      }
+    },
+    "finches-and-waxwing": {
+      "title": {
+        "en": "Finches and Bohemian Waxwing",
+        "nl": "Vinken en pestvogel"
+      },
+      "intro": {
+        "en": "Pine Grosbeak, Two-barred Crossbill and Redpoll feed in spruce, birch and willow in the interior and around Anchorage. Bohemian Waxwing comes to berry trees in town in winter. Grey-crowned Rosy-Finch lives above the tree line and on the outer islands, often on snow.",
+        "nl": "De haakbek, witbandkruisbek en barmsijs foerageren in spar, berk en wilg in het binnenland en rond Anchorage. De pestvogel komt in de winter naar bessenbomen in de stad. De grijskruinbergvink leeft boven de boomgrens en op de buitenste eilanden, vaak op sneeuw."
+      }
+    },
+    "buntings-and-longspurs": {
+      "title": {
+        "en": "Buntings and longspurs",
+        "nl": "Gorzen en ijsgorzen"
+      },
+      "intro": {
+        "en": "Lapland Bunting, the American Lapland Longspur, is the common tundra songbird around Nome and Utqiagvik. Snow Bunting nests in rocks at places like Gambell. McKay's Bunting is rare and best looked for on the western coast in winter, and Smith's Longspur breeds on the Brooks Range tundra.",
+        "nl": "De IJsgors, in Amerika Lapland Longspur, is de gewone zangvogel van de toendra rond Nome en Utqiagvik. De sneeuwgors broedt in rotsen op plekken als Gambell. De Beringsneeuwgors is zeldzaam en zoek je het best aan de westkust in de winter, en de bonte ijsgors broedt op de toendra van de Brooks Range."
+      }
+    }
+  }
+}

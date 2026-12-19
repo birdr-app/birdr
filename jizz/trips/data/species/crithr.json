@@ -1,0 +1,22 @@
+{
+  "code": "crithr",
+  "name": {
+    "en": "Crissal Thrasher",
+    "nl": "Roodbuikspotlijster"
+  },
+  "latin": "Toxostoma crissale",
+  "look_for": [
+    {
+      "en": "Long, deeply **curved bill**",
+      "nl": "Lange, sterk **gebogen snavel**"
+    },
+    {
+      "en": "Dark grey-brown, **rusty** under the tail",
+      "nl": "Donker grijsbruin, **roestbruin** onder de staart"
+    },
+    {
+      "en": "Keeps to **thickets**, runs and hides",
+      "nl": "Blijft in **struikgewas**, rent weg"
+    }
+  ]
+}

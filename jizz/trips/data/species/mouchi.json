@@ -1,0 +1,22 @@
+{
+  "code": "mouchi",
+  "name": {
+    "en": "Mountain Chickadee",
+    "nl": "Gambelmees"
+  },
+  "latin": "Poecile gambeli",
+  "look_for": [
+    {
+      "en": "**Black cap** with a white eyebrow",
+      "nl": "**Zwarte kap** met witte wenkbrauwstreep"
+    },
+    {
+      "en": "Black **bib**, grey back, pale flanks",
+      "nl": "Zwarte **keel**, grijze rug, lichte flanken"
+    },
+    {
+      "en": "Flocks in **conifers** with nuthatches",
+      "nl": "Trekt met boomklevers door **naaldbomen**"
+    }
+  ]
+}

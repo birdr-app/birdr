@@ -1,0 +1,22 @@
+{
+  "code": "fiespa",
+  "name": {
+    "en": "Field Sparrow",
+    "nl": "Veldgors"
+  },
+  "latin": "Spizella pusilla",
+  "look_for": [
+    {
+      "en": "Small, pale sparrow with a **pink** bill",
+      "nl": "Kleine, bleke gors met een **roze** snavel"
+    },
+    {
+      "en": "Rusty **cap**, plain grey face, white eye-ring",
+      "nl": "Roestbruine **kruin**, effen grijs gezicht, witte oogring"
+    },
+    {
+      "en": "Song of **accelerating** whistles, like a bouncing ball",
+      "nl": "Zang van **versnellende** fluitjes, als een stuiterende bal"
+    }
+  ]
+}

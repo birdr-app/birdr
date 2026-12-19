@@ -1,0 +1,22 @@
+{
+  "code": "asspet",
+  "name": {
+    "en": "Ashy Storm-Petrel",
+    "nl": "Californisch stormvogeltje"
+  },
+  "latin": "Hydrobates homochroa",
+  "look_for": [
+    {
+      "en": "Small, grey-brown, forked **tail**",
+      "nl": "Klein, grijsbruin, gevorkte **staart**"
+    },
+    {
+      "en": "Pale stripe on the **underwing**",
+      "nl": "Lichte streep op de **onderzijde** van de vleugel"
+    },
+    {
+      "en": "Flutters low over the waves",
+      "nl": "Fladdert laag over de golven"
+    }
+  ]
+}

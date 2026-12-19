@@ -1,0 +1,22 @@
+{
+  "code": "conwar",
+  "name": {
+    "en": "Connecticut Warbler",
+    "nl": "Connecticutzanger"
+  },
+  "latin": "Oporornis agilis",
+  "look_for": [
+    {
+      "en": "Grey **hood**, bold complete white **eye-ring**",
+      "nl": "Grijze **kap**, brede witte **oogring** helemaal rond"
+    },
+    {
+      "en": "Yellow underparts, long **undertail**, no wing bars",
+      "nl": "Gele onderkant, lange **onderstaartdekveren**, geen vleugelstrepen"
+    },
+    {
+      "en": "Walks on the ground instead of hopping",
+      "nl": "Loopt over de grond in plaats van te huppen"
+    }
+  ]
+}

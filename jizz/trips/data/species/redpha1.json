@@ -1,0 +1,22 @@
+{
+  "code": "redpha1",
+  "name": {
+    "en": "Grey Phalarope",
+    "nl": "Rosse franjepoot"
+  },
+  "latin": "Phalaropus fulicarius",
+  "look_for": [
+    {
+      "en": "Summer female brick-red **underparts**",
+      "nl": "Zomerkleed vrouwtje met baksteenrode **onderkant**"
+    },
+    {
+      "en": "White **face** patch, dark crown",
+      "nl": "Wit **gezichtsvlak**, donkere kruin"
+    },
+    {
+      "en": "Yellow **bill** with a dark tip, spins on water",
+      "nl": "Gele **snavel** met donkere punt, draait rond op water"
+    }
+  ]
+}

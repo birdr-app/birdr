@@ -1,0 +1,22 @@
+{
+  "code": "speeid",
+  "name": {
+    "en": "Spectacled Eider",
+    "nl": "Brileider"
+  },
+  "latin": "Somateria fischeri",
+  "look_for": [
+    {
+      "en": "Male has pale **goggles** on a green head",
+      "nl": "Mannetje met bleke **bril** op een groene kop"
+    },
+    {
+      "en": "Black **breast** and belly, white back",
+      "nl": "Zwarte **borst** en buik, witte rug"
+    },
+    {
+      "en": "Female brown, with faint pale **spectacles**",
+      "nl": "Vrouwtje bruin, met flauwe bleke **bril**"
+    }
+  ]
+}

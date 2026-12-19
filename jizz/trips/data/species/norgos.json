@@ -1,0 +1,22 @@
+{
+  "code": "norgos",
+  "name": {
+    "en": "American Goshawk",
+    "nl": "Amerikaanse havik"
+  },
+  "latin": "Astur atricapillus",
+  "look_for": [
+    {
+      "en": "Big **hawk**, blue-grey above, barred below",
+      "nl": "Grote **havik**, blauwgrijs boven, gebandeerd onder"
+    },
+    {
+      "en": "White **eyebrow** on a dark crown",
+      "nl": "Witte **wenkbrauwstreep** op een donkere kruin"
+    },
+    {
+      "en": "Long **tail**, flies fast through forest",
+      "nl": "Lange **staart**, vliegt snel door het bos"
+    }
+  ]
+}

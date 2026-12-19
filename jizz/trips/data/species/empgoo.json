@@ -1,0 +1,22 @@
+{
+  "code": "empgoo",
+  "name": {
+    "en": "Emperor Goose",
+    "nl": "Keizergans"
+  },
+  "latin": "Anser canagicus",
+  "look_for": [
+    {
+      "en": "Blue-grey **body** with fine black scaling",
+      "nl": "Blauwgrijs **lijf** met fijne zwarte schubben"
+    },
+    {
+      "en": "**White** head and hindneck, black throat",
+      "nl": "**Witte** kop en nek, zwarte keel"
+    },
+    {
+      "en": "Short pink **bill**, orange legs",
+      "nl": "Korte roze **snavel**, oranje poten"
+    }
+  ]
+}

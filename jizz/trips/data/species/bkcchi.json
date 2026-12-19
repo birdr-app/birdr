@@ -1,0 +1,22 @@
+{
+  "code": "bkcchi",
+  "name": {
+    "en": "Black-capped Chickadee",
+    "nl": "Amerikaanse matkop"
+  },
+  "latin": "Poecile atricapillus",
+  "look_for": [
+    {
+      "en": "Black **cap** and bib, white cheeks, buff flanks",
+      "nl": "Zwarte **kruin** en keelvlek, witte wangen, roomgele flanken"
+    },
+    {
+      "en": "Ragged **bib** edge, white edges on the wing",
+      "nl": "Rafelige **keelvlek**, witte randen op de vleugel"
+    },
+    {
+      "en": "Song **fee-bee**; calls chick-a-dee-dee",
+      "nl": "Zang **fee-bee**; roept chick-a-dee-dee"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "code": "rusbla",
+  "name": {
+    "en": "Rusty Blackbird",
+    "nl": "Zwarte troepiaal"
+  },
+  "latin": "Euphagus carolinus",
+  "look_for": [
+    {
+      "en": "Winter: **rusty** feather edges, pale eyebrow",
+      "nl": "Winter: **roestbruine** veerranden, bleke wenkbrauwstreep"
+    },
+    {
+      "en": "Pale yellow **eye**, slim dark bill",
+      "nl": "Bleekgeel **oog**, slanke donkere snavel"
+    },
+    {
+      "en": "Wet **woods** and swamps, in small flocks",
+      "nl": "Natte **bossen** en moerassen, in kleine groepen"
+    }
+  ]
+}

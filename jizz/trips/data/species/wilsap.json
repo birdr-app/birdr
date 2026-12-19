@@ -1,0 +1,22 @@
+{
+  "code": "wilsap",
+  "name": {
+    "en": "Williamson's Sapsucker",
+    "nl": "Bergsapspecht"
+  },
+  "latin": "Sphyrapicus thyroideus",
+  "look_for": [
+    {
+      "en": "Male **black**, white wing patch, yellow belly",
+      "nl": "Mannetje **zwart**, witte vleugelvlek, gele buik"
+    },
+    {
+      "en": "Female **barred brown** with a brown head",
+      "nl": "Vrouwtje **bruin gebandeerd**, bruine kop"
+    },
+    {
+      "en": "Male has a red **throat**, white face stripes",
+      "nl": "Mannetje met rode **keel**, witte gezichtsstrepen"
+    }
+  ]
+}

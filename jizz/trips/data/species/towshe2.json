@@ -1,0 +1,22 @@
+{
+  "code": "towshe2",
+  "name": {
+    "en": "Newell's Shearwater",
+    "nl": "Newellpijlstormvogel"
+  },
+  "latin": "Puffinus newelli",
+  "look_for": [
+    {
+      "en": "Black **upperparts**, white underparts",
+      "nl": "Zwarte **bovendelen**, witte onderdelen"
+    },
+    {
+      "en": "Dark **cap** meets white cheeks cleanly",
+      "nl": "Donkere **kap** grenst scherp aan witte wangen"
+    },
+    {
+      "en": "Fast, flap-and-glide flight over the sea",
+      "nl": "Snelle, klapperende en glijdende vlucht boven zee"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "code": "easowl1",
+  "name": {
+    "en": "Eastern Screech-Owl",
+    "nl": "Oostelijke schreeuwuil"
+  },
+  "latin": "Megascops asio",
+  "look_for": [
+    {
+      "en": "Small owl with **ear tufts**",
+      "nl": "Kleine uil met **oorpluimen**"
+    },
+    {
+      "en": "Grey or rusty-red **plumage**, same species",
+      "nl": "Grijs of roodbruin **verenkleed**, dezelfde soort"
+    },
+    {
+      "en": "Quavering **whinny** call, not a hoot",
+      "nl": "Trillende **hinnik** als roep, geen hoe-hoe"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "code": "recpar",
+  "name": {
+    "en": "Red-crowned Amazon",
+    "nl": "Groenwangamazone"
+  },
+  "latin": "Amazona viridigenalis",
+  "look_for": [
+    {
+      "en": "Green parrot with red **forehead**",
+      "nl": "Groene papegaai met rood **voorhoofd**"
+    },
+    {
+      "en": "Red **wing** patch shows in flight",
+      "nl": "Rode **vleugel**vlek zichtbaar in vlucht"
+    },
+    {
+      "en": "Loud flocks, roosting in city trees",
+      "nl": "Luide groepen, slapen in stadsbomen"
+    }
+  ]
+}

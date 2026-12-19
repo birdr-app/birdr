@@ -1,0 +1,22 @@
+{
+  "code": "aleter1",
+  "name": {
+    "en": "Aleutian Tern",
+    "nl": "Aleoetenstern"
+  },
+  "latin": "Onychoprion aleuticus",
+  "look_for": [
+    {
+      "en": "Black **cap** with a white forehead",
+      "nl": "Zwarte **kap** met wit voorhoofd"
+    },
+    {
+      "en": "Grey **back**, white rump and tail",
+      "nl": "Grijze **rug**, witte stuit en staart"
+    },
+    {
+      "en": "Short black **bill** and legs",
+      "nl": "Korte zwarte **snavel** en poten"
+    }
+  ]
+}

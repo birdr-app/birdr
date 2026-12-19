@@ -1,0 +1,22 @@
+{
+  "code": "towsol",
+  "name": {
+    "en": "Townsend's Solitaire",
+    "nl": "Bergsolitaire"
+  },
+  "latin": "Myadestes townsendi",
+  "look_for": [
+    {
+      "en": "Slim **grey** thrush with a long tail",
+      "nl": "Slanke **grijze** lijster met lange staart"
+    },
+    {
+      "en": "White **eye-ring**, buff wing patch",
+      "nl": "Witte **oogring**, bruingele vleugelvlek"
+    },
+    {
+      "en": "Sits upright on a **treetop**",
+      "nl": "Zit rechtop op een **boomtop**"
+    }
+  ]
+}

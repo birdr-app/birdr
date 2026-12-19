@@ -1,0 +1,22 @@
+{
+  "code": "boboli",
+  "name": {
+    "en": "Bobolink",
+    "nl": "Bobolink"
+  },
+  "latin": "Dolichonyx oryzivorus",
+  "look_for": [
+    {
+      "en": "Male black below, **white** shoulders and rump",
+      "nl": "Man zwart onder, **witte** schouders en stuit"
+    },
+    {
+      "en": "Female buff, **streaked** like a big sparrow",
+      "nl": "Vrouw roomgeel, **gestreept** als een grote gors"
+    },
+    {
+      "en": "Bubbling song in **flight** over hay meadows",
+      "nl": "Borrelende zang in de **vlucht** boven hooiland"
+    }
+  ]
+}

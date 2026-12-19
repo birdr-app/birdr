@@ -1,0 +1,22 @@
+{
+  "code": "elfowl",
+  "name": {
+    "en": "Elf Owl",
+    "nl": "Cactusuil"
+  },
+  "latin": "Micrathene whitneyi",
+  "look_for": [
+    {
+      "en": "Tiny, **sparrow-sized** owl",
+      "nl": "Piepkleine, **mussengrote** uil"
+    },
+    {
+      "en": "No ear tufts, pale **eyebrows**",
+      "nl": "Geen oorpluimen, lichte **wenkbrauwen**"
+    },
+    {
+      "en": "Leaves **saguaro** holes at dusk",
+      "nl": "Komt bij schemer uit **saguaro**-holen"
+    }
+  ]
+}

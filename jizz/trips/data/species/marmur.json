@@ -1,0 +1,22 @@
+{
+  "code": "marmur",
+  "name": {
+    "en": "Marbled Murrelet",
+    "nl": "Amerikaanse marmeralk"
+  },
+  "latin": "Brachyramphus marmoratus",
+  "look_for": [
+    {
+      "en": "Small, chunky **auk** with a thin bill",
+      "nl": "Kleine, gedrongen **alk** met een dunne snavel"
+    },
+    {
+      "en": "Summer: rich brown, **mottled** all over",
+      "nl": "Zomer: warmbruin, overal **gevlekt**"
+    },
+    {
+      "en": "Winter: black above, **white** below and on the neck",
+      "nl": "Winter: zwart boven, **wit** onder en in de nek"
+    }
+  ]
+}

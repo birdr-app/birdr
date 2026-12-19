@@ -1,0 +1,22 @@
+{
+  "code": "tribla",
+  "name": {
+    "en": "Tricoloured Blackbird",
+    "nl": "Driekleurentroepiaal"
+  },
+  "latin": "Agelaius tricolor",
+  "look_for": [
+    {
+      "en": "Male black with red **shoulder**",
+      "nl": "Mannetje zwart met rode **schouder**"
+    },
+    {
+      "en": "Shoulder edged white, not yellow",
+      "nl": "Schouder wit omrand, niet geel"
+    },
+    {
+      "en": "Nests in dense marsh colonies",
+      "nl": "Broedt in dichte kolonies in het moeras"
+    }
+  ]
+}

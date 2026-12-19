@@ -1,0 +1,22 @@
+{
+  "code": "fiscro",
+  "name": {
+    "en": "Fish Crow",
+    "nl": "Viskraai"
+  },
+  "latin": "Corvus ossifragus",
+  "look_for": [
+    {
+      "en": "Black **crow**, smaller and slimmer than American Crow",
+      "nl": "Zwarte **kraai**, kleiner en slanker dan de Amerikaanse kraai"
+    },
+    {
+      "en": "Voice a short, nasal **uh-uh**, not a caw",
+      "nl": "Stem een korte, nasale **uh-uh**, geen kraai-kaw"
+    },
+    {
+      "en": "Southern and eastern **coasts**, rivers and towns",
+      "nl": "Zuidelijke en oostelijke **kusten**, rivieren en steden"
+    }
+  ]
+}

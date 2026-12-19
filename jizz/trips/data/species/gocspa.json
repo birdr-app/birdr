@@ -1,0 +1,22 @@
+{
+  "code": "gocspa",
+  "name": {
+    "en": "Golden-crowned Sparrow",
+    "nl": "Goudkruingors"
+  },
+  "latin": "Zonotrichia atricapilla",
+  "look_for": [
+    {
+      "en": "Yellow **crown** with black edges",
+      "nl": "Gele **kruin** met zwarte randen"
+    },
+    {
+      "en": "Plain grey-brown **breast**",
+      "nl": "Effen grijsbruine **borst**"
+    },
+    {
+      "en": "Winter flocks under hedges and bushes",
+      "nl": "Wintergroepen onder heggen en struiken"
+    }
+  ]
+}

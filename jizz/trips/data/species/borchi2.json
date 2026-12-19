@@ -1,0 +1,22 @@
+{
+  "code": "borchi2",
+  "name": {
+    "en": "Boreal Chickadee",
+    "nl": "Hudsonmees"
+  },
+  "latin": "Poecile hudsonicus",
+  "look_for": [
+    {
+      "en": "Brown **cap** and grey-brown back",
+      "nl": "Bruine **kap** en grijsbruine rug"
+    },
+    {
+      "en": "Rusty **flanks**",
+      "nl": "Roestbruine **flanken**"
+    },
+    {
+      "en": "Nasal, buzzy **call**",
+      "nl": "Nasale, zoemende **roep**"
+    }
+  ]
+}

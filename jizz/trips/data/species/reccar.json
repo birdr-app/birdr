@@ -1,0 +1,22 @@
+{
+  "code": "reccar",
+  "name": {
+    "en": "Red-crested Cardinal",
+    "nl": "Roodkuifkardinaal"
+  },
+  "latin": "Paroaria coronata",
+  "look_for": [
+    {
+      "en": "Red **head**, **crest** and bib",
+      "nl": "Rode **kop**, **kuif** en bef"
+    },
+    {
+      "en": "Grey back, white belly",
+      "nl": "Grijze rug, witte buik"
+    },
+    {
+      "en": "Pale **bill**; hops on lawns",
+      "nl": "Bleke **snavel**; huppelt over gazons"
+    }
+  ]
+}

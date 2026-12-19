@@ -1,0 +1,22 @@
+{
+  "code": "ftspet",
+  "name": {
+    "en": "Fork-tailed Storm-Petrel",
+    "nl": "Parelgrijs stormvogeltje"
+  },
+  "latin": "Hydrobates furcatus",
+  "look_for": [
+    {
+      "en": "Pale pearl-grey **body**, darker wingtips",
+      "nl": "Bleek parelgrijs **lijf**, donkerder vleugelpunten"
+    },
+    {
+      "en": "Dark **patch** around the eye",
+      "nl": "Donkere **vlek** rond het oog"
+    },
+    {
+      "en": "Fast, low flight over the **waves**",
+      "nl": "Snelle, lage vlucht over de **golven**"
+    }
+  ]
+}

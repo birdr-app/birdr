@@ -1,0 +1,22 @@
+{
+  "code": "whocra",
+  "name": {
+    "en": "Whooping Crane",
+    "nl": "Trompetkraanvogel"
+  },
+  "latin": "Grus americana",
+  "look_for": [
+    {
+      "en": "Very tall, **white**, black wing tips",
+      "nl": "Zeer groot, **wit**, zwarte vleugelpunten"
+    },
+    {
+      "en": "Red **crown**, black face mask",
+      "nl": "Rode **kruin**, zwart gezichtsmasker"
+    },
+    {
+      "en": "Long black **legs**, neck stretched in flight",
+      "nl": "Lange zwarte **poten**, hals gestrekt in vlucht"
+    }
+  ]
+}

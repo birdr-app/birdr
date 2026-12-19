@@ -1,0 +1,22 @@
+{
+  "code": "hawcre",
+  "name": {
+    "en": "Hawaii Creeper",
+    "nl": "Hawaïkruiper"
+  },
+  "latin": "Loxops mana",
+  "look_for": [
+    {
+      "en": "Small olive-green bird, pale below",
+      "nl": "Kleine olijfgroene vogel, bleek onder"
+    },
+    {
+      "en": "Dark **mask** through the eye",
+      "nl": "Donker **masker** door het oog"
+    },
+    {
+      "en": "Creeps along trunks and branches",
+      "nl": "Klimt langs stammen en takken"
+    }
+  ]
+}

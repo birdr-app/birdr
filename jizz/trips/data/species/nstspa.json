@@ -1,0 +1,22 @@
+{
+  "code": "nstspa",
+  "name": {
+    "en": "Nelson's Sparrow",
+    "nl": "Nelsongors"
+  },
+  "latin": "Ammospiza nelsoni",
+  "look_for": [
+    {
+      "en": "Orange **face** with a grey cheek",
+      "nl": "Oranje **gezicht** met grijze wang"
+    },
+    {
+      "en": "Grey **nape**, fine streaks on the breast",
+      "nl": "Grijze **nek**, fijne strepen op de borst"
+    },
+    {
+      "en": "Small and dumpy, **short tail**",
+      "nl": "Klein en gedrongen, **korte staart**"
+    }
+  ]
+}

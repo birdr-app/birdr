@@ -1,0 +1,22 @@
+{
+  "code": "rebnut",
+  "name": {
+    "en": "Red-breasted Nuthatch",
+    "nl": "Canadese boomklever"
+  },
+  "latin": "Sitta canadensis",
+  "look_for": [
+    {
+      "en": "Black **eye-stripe** and white eyebrow",
+      "nl": "Zwarte **oogstreep** en witte wenkbrauwstreep"
+    },
+    {
+      "en": "Rusty-orange **underparts**, blue-grey back",
+      "nl": "Roestoranje **onderzijde**, blauwgrijze rug"
+    },
+    {
+      "en": "Nasal **yank-yank**, like a tiny tin horn",
+      "nl": "Nasale **yank-yank**, als een kleine blikken hoorn"
+    }
+  ]
+}

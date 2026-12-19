@@ -1,0 +1,22 @@
+{
+  "code": "rosgoo",
+  "name": {
+    "en": "Ross's Goose",
+    "nl": "Ross' gans"
+  },
+  "latin": "Anser rossii",
+  "look_for": [
+    {
+      "en": "Small white goose with black **wingtips**",
+      "nl": "Kleine witte gans met zwarte **vleugeltoppen**"
+    },
+    {
+      "en": "Short, stubby **bill** with a warty base",
+      "nl": "Korte, stompe **snavel** met een korrelige basis"
+    },
+    {
+      "en": "No black **grin patch** on the bill",
+      "nl": "Geen zwarte **grijns** op de snavel"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "code": "blujay",
+  "name": {
+    "en": "Blue Jay",
+    "nl": "Blauwe gaai"
+  },
+  "latin": "Cyanocitta cristata",
+  "look_for": [
+    {
+      "en": "Bright blue **back**, white-spotted wings and tail",
+      "nl": "Felblauwe **rug**, wit gevlekte vleugels en staart"
+    },
+    {
+      "en": "Blue **crest** and black necklace",
+      "nl": "Blauwe **kuif** en zwart halsbandje"
+    },
+    {
+      "en": "Loud, jeering **call**; mimics hawks",
+      "nl": "Luide, schreeuwende **roep**; imiteert haviken"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "code": "spoowl",
+  "name": {
+    "en": "Spotted Owl",
+    "nl": "Gevlekte bosuil"
+  },
+  "latin": "Strix occidentalis",
+  "look_for": [
+    {
+      "en": "Dark brown, spotted white **head** and chest",
+      "nl": "Donkerbruin, wit gevlekte **kop** en borst"
+    },
+    {
+      "en": "Dark **eyes** in a round, pale face",
+      "nl": "Donkere **ogen** in een rond, bleek gezicht"
+    },
+    {
+      "en": "Old forest, calls at night",
+      "nl": "Oud bos, roept 's nachts"
+    }
+  ]
+}

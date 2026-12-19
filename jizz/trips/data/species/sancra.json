@@ -1,0 +1,22 @@
+{
+  "code": "sancra",
+  "name": {
+    "en": "Sandhill Crane",
+    "nl": "Canadese kraanvogel"
+  },
+  "latin": "Antigone canadensis",
+  "look_for": [
+    {
+      "en": "Tall grey crane with a red **forehead**",
+      "nl": "Hoge grijze kraanvogel met een rood **voorhoofd**"
+    },
+    {
+      "en": "Flies with **neck** stretched out, not folded",
+      "nl": "Vliegt met gestrekte **hals**, niet ingetrokken"
+    },
+    {
+      "en": "Rolling, rattling **call** carries far",
+      "nl": "Rollende, ratelende **roep** die ver draagt"
+    }
+  ]
+}

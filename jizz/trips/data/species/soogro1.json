@@ -1,0 +1,22 @@
+{
+  "code": "soogro1",
+  "name": {
+    "en": "Sooty Grouse",
+    "nl": "Grauw sneeuwhoen"
+  },
+  "latin": "Dendragapus fuliginosus",
+  "look_for": [
+    {
+      "en": "Dark slate-grey **grouse** of conifer slopes",
+      "nl": "Donkergrijs **hoen** van naaldbos op berghellingen"
+    },
+    {
+      "en": "Male shows a yellow **eye comb** when displaying",
+      "nl": "Mannetje toont een gele **oogwrat** bij de balts"
+    },
+    {
+      "en": "Hoots low from a **tree**; female mottled brown",
+      "nl": "Roept laag vanuit een **boom**; vrouwtje gevlekt bruin"
+    }
+  ]
+}

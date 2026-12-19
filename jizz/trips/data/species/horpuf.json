@@ -1,0 +1,22 @@
+{
+  "code": "horpuf",
+  "name": {
+    "en": "Horned Puffin",
+    "nl": "Hoornpapegaaiduiker"
+  },
+  "latin": "Fratercula corniculata",
+  "look_for": [
+    {
+      "en": "Big **bill**, yellow with a red tip",
+      "nl": "Grote **snavel**, geel met rode punt"
+    },
+    {
+      "en": "Black above, white **face** and underparts",
+      "nl": "Zwart boven, wit **gezicht** en onderkant"
+    },
+    {
+      "en": "Small black **horn** above the eye",
+      "nl": "Klein zwart **hoorntje** boven het oog"
+    }
+  ]
+}

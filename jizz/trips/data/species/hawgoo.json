@@ -1,0 +1,22 @@
+{
+  "code": "hawgoo",
+  "name": {
+    "en": "Hawaiian Goose",
+    "nl": "Hawaïgans"
+  },
+  "latin": "Branta sandvicensis",
+  "look_for": [
+    {
+      "en": "Black **crown** and face, buff cheeks",
+      "nl": "Zwarte **kruin** en gezicht, bruingele wangen"
+    },
+    {
+      "en": "Deeply furrowed buff **neck**, barred",
+      "nl": "Diep gegroefde bruingele **hals**, gebandeerd"
+    },
+    {
+      "en": "Walks on lava and short grass",
+      "nl": "Loopt over lava en kort gras"
+    }
+  ]
+}

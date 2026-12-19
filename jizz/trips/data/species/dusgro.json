@@ -1,0 +1,22 @@
+{
+  "code": "dusgro",
+  "name": {
+    "en": "Dusky Grouse",
+    "nl": "Blauw sneeuwhoen"
+  },
+  "latin": "Dendragapus obscurus",
+  "look_for": [
+    {
+      "en": "Large, dark **slate-grey** grouse",
+      "nl": "Groot, donker **leigrijs** hoen"
+    },
+    {
+      "en": "Male has yellow **eye comb**, reddish neck sacs",
+      "nl": "Mannetje met gele **oogwrat**, rode halszakken"
+    },
+    {
+      "en": "Quiet bird of **conifer** forest, flies into trees",
+      "nl": "Stil in **naaldbos**, vliegt de bomen in"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "code": "sstspa",
+  "name": {
+    "en": "Saltmarsh Sparrow",
+    "nl": "Spitsstaartgors"
+  },
+  "latin": "Ammospiza caudacuta",
+  "look_for": [
+    {
+      "en": "Orange **face** around a grey cheek patch",
+      "nl": "Oranje **gezicht** rond een grijze wangvlek"
+    },
+    {
+      "en": "Buff **breast** with fine, blurry streaks",
+      "nl": "Okergele **borst** met fijne, vage strepen"
+    },
+    {
+      "en": "Creeps low in **cordgrass** of salt marsh",
+      "nl": "Sluipt laag door **slijkgras** in de kwelder"
+    }
+  ]
+}

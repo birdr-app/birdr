@@ -1,0 +1,22 @@
+{
+  "code": "saggro",
+  "name": {
+    "en": "Greater Sage-Grouse",
+    "nl": "Waaierhoen"
+  },
+  "latin": "Centrocercus urophasianus",
+  "look_for": [
+    {
+      "en": "Big grouse with a **black belly**, long pointed tail",
+      "nl": "Groot hoen met **zwarte buik**, lange spitse staart"
+    },
+    {
+      "en": "Displaying male puffs a white **chest**",
+      "nl": "Baltsend mannetje zet de witte **borst** op"
+    },
+    {
+      "en": "Never far from **sagebrush**",
+      "nl": "Nooit ver van **sagebrush**"
+    }
+  ]
+}

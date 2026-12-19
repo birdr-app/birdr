@@ -1,0 +1,22 @@
+{
+  "code": "benthr",
+  "name": {
+    "en": "Bendire's Thrasher",
+    "nl": "Cactusspotlijster"
+  },
+  "latin": "Toxostoma bendirei",
+  "look_for": [
+    {
+      "en": "**Short**, nearly straight bill",
+      "nl": "**Korte**, bijna rechte snavel"
+    },
+    {
+      "en": "Faint **spots** on pale breast",
+      "nl": "Vage **vlekjes** op de lichte borst"
+    },
+    {
+      "en": "Pale yellow **eye**, sandy brown above",
+      "nl": "Lichtgele **oog**, zandbruin boven"
+    }
+  ]
+}
