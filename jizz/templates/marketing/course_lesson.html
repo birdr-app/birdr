@@ -1,5 +1,6 @@
 {% extends "marketing/base.html" %}
 {% block extra_head %}
+{% include "marketing/_course_beta_css.html" %}
 <style>
   .lesson-kicker { font-size: .8rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--canopy); margin: 0 0 6px; }
   .lesson-intro p { max-width: 42rem; font-size: 1.08rem; }
@@ -49,6 +50,7 @@
 </style>
 {% endblock %}
 {% block content %}
+{% include "marketing/_course_beta.html" %}
 <section class="hero lesson-intro">
   <p class="lesson-kicker">{{ kicker }}</p>
   <h1>{{ lesson.title }}</h1>

@@ -114,6 +114,19 @@ class AdvancedCoursePagesTestCase(TestCase):
         self.assertIn('noindex', text)
         self.assertIn('course:nw-europe-advanced:srs', text)
 
+    def test_lesson_pages_carry_the_beta_banner(self):
+        from jizz.courses.content import course_lessons
+        from jizz.marketing.course import ADVANCED_COURSE, lesson_path
+
+        for course, expected in ((ADVANCED_COURSE, True), ('uk-beginners', False)):
+            week = course_lessons(course)[0]['week']
+            response = self.client.get(lesson_path(week, course), follow=True)
+            self.assertEqual(response.status_code, 200)
+            page = response.content.decode()
+            self.assertEqual('Early Beta Preview' in page, expected, course)
+            if expected:
+                self.assertIn('name="topic" value="Advanced birding course (early beta preview)"', page)
+
     def test_other_languages_go_to_the_english_page_and_unknown_lessons_are_404(self):
         self.assertEqual(self.client.get('/nl/site/advanced-bird-course/').status_code, 302)
         self.assertEqual(self.client.get('/site/advanced-bird-course/lesson-99-nothing/').status_code, 404)

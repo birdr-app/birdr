@@ -1,0 +1,38 @@
+{% if ui.beta %}{% with b=ui.beta %}
+<aside class="beta-banner" id="beta-feedback" role="note">
+  <span class="beta-badge">{{ b.badge }}</span>
+  <h2>{{ b.title }}</h2>
+  <p>{{ b.body }}</p>
+  {% if request.GET.sent == '1' %}
+  <p class="form-note">{{ b.thanks }}</p>
+  {% else %}
+  <details{% if request.GET.sent == 'missing' or request.GET.sent == 'email' %} open{% endif %}>
+    <summary>{{ b.cta }}</summary>
+    <p>{{ b.intro }}</p>
+    {% if request.GET.sent == 'missing' %}<p class="form-error">{{ b.missing }}</p>
+    {% elif request.GET.sent == 'email' %}<p class="form-error">{{ b.email_error }}</p>{% endif %}
+    <form class="feedback-form" method="post" action="{{ '/site/feedback/'|mpath }}">
+      {% csrf_token %}
+      <input type="hidden" name="next" value="{{ request.path }}">
+      <input type="hidden" name="anchor" value="beta-feedback">
+      <input type="hidden" name="topic" value="{{ b.topic }}">
+      <input type="hidden" name="started" value="{{ feedback_started }}">
+      <p class="hp-field">
+        <label for="beta-website">Website</label>
+        <input id="beta-website" type="text" name="website" tabindex="-1" autocomplete="off">
+      </p>
+      <p><textarea name="comment" rows="5" required maxlength="5000" placeholder="{{ b.placeholder }}" aria-label="{{ b.placeholder }}"></textarea></p>
+      <p>
+        <label for="beta-name">{{ b.name }} <span>({{ b.optional }})</span></label>
+        <input id="beta-name" type="text" name="name" maxlength="120" autocomplete="name">
+      </p>
+      <p>
+        <label for="beta-email">{{ b.email }} <span>({{ b.optional }})</span></label>
+        <input id="beta-email" type="email" name="email" maxlength="254" autocomplete="email">
+      </p>
+      <p><button class="btn" type="submit">{{ b.send }}</button></p>
+    </form>
+  </details>
+  {% endif %}
+</aside>
+{% endwith %}{% endif %}
