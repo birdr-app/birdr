@@ -134,6 +134,27 @@ const createGame = async (myPlayer?: Player) => {
 
 ## Question Generation
 
+### One-question-ahead media warming (web)
+
+The web quiz calls `POST /api/questions/<id>/prefetch-media/` with its
+`player_token` while the current question is displayed. The response is
+`{"media": {"url": "...", "kind": "images"}}` (also `audio` or `video`),
+or `{"media": null}` when there is no upcoming round or the request is stale.
+Only game participants can reserve media.
+
+For on-demand quizzes, `Game.prefetched_media` reserves one eligible asset.
+The next `Game.add_question()` consumes it and creates the question and its
+options normally. No future Question row is created during prefetch, so
+progress and scoring timestamps do not advance. Reservation and advancement
+share the game-row lock; repeated requests reuse the reservation. Media
+eligibility is checked again before use in case it was rejected or hidden.
+Pregenerated games reuse the next existing question's media instead.
+
+The browser uses the existing `Image` / audio / video preload helper, not a
+cross-origin `fetch`, and warms the same image size used during play.
+Prefetch errors are logged without blocking play. Mobile clients do not yet
+request look-ahead media.
+
 ### Backend
 
 #### Method: `Game.add_question()` (`jizz/models.py`)
