@@ -194,6 +194,26 @@ SITES = {
         'srs': True,
         'ui': {
             'level': 'Advanced',
+            'beta': {
+                'topic': 'Advanced birding course (early beta preview)',
+                'badge': 'Early Beta Preview',
+                'title': 'This course is still in development',
+                'body': (
+                    'You are looking at an early preview. The lessons and quizzes work, but the course is not finished: '
+                    'the photos still have to be selected and checked, so some pictures may be missing, weak or show the wrong bird. '
+                    'Texts and lessons will change.'
+                ),
+                'cta': 'What do you think?',
+                'intro': 'Nice that you are trying this out! Tell us what you like, what is missing or what goes wrong.',
+                'placeholder': 'Your feedback…',
+                'send': 'Send feedback',
+                'thanks': 'Thank you. We read every message.',
+                'missing': 'Please write a short message.',
+                'email_error': 'That email address does not look valid.',
+                'name': 'Name',
+                'email': 'Email',
+                'optional': 'optional',
+            },
             'index_title': 'Advanced birding course for North-West Europe: gulls, warblers, waders and strays | Motmot',
             'index_description': (
                 'Free advanced bird identification course for the UK, Ireland, the Netherlands, Germany, France and Scandinavia: '

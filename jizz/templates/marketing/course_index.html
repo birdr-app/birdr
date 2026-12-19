@@ -15,9 +15,54 @@
   .course-steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: 12px; margin: 18px 0 0; padding: 0; list-style: none; }
   .course-steps li { background: var(--canopy-soft); border-radius: var(--radius-md); padding: 12px 14px; }
   .course-steps b { display: block; margin-bottom: 2px; }
+  .beta-banner { margin: 0 0 24px; padding: 18px 20px; border: 2px solid #CA8A04; border-left-width: 8px; border-radius: var(--radius-md); background: #FEF9C3; color: #422006; }
+  .beta-badge { display: inline-block; margin: 0 0 8px; padding: 3px 12px; border-radius: 999px; background: #CA8A04; color: #fff; font-weight: 800; font-size: .85rem; letter-spacing: .06em; text-transform: uppercase; }
+  .beta-banner h2 { margin: 0 0 6px; font-size: 1.35rem; color: inherit; }
+  .beta-banner p { margin: 0 0 10px; }
+  .beta-banner details { margin: 4px 0 0; padding: 0; background: transparent; border: 0; }
+  .beta-banner summary { display: inline-block; cursor: pointer; font-weight: 700; text-decoration: underline; }
+  .beta-banner .feedback-form { margin-top: 12px; max-width: 34rem; }
 </style>
 {% endblock %}
 {% block content %}
+{% if ui.beta %}{% with b=ui.beta %}
+<aside class="beta-banner" id="beta-feedback" role="note">
+  <span class="beta-badge">{{ b.badge }}</span>
+  <h2>{{ b.title }}</h2>
+  <p>{{ b.body }}</p>
+  {% if request.GET.sent == '1' %}
+  <p class="form-note">{{ b.thanks }}</p>
+  {% else %}
+  <details{% if request.GET.sent == 'missing' or request.GET.sent == 'email' %} open{% endif %}>
+    <summary>{{ b.cta }}</summary>
+    <p>{{ b.intro }}</p>
+    {% if request.GET.sent == 'missing' %}<p class="form-error">{{ b.missing }}</p>
+    {% elif request.GET.sent == 'email' %}<p class="form-error">{{ b.email_error }}</p>{% endif %}
+    <form class="feedback-form" method="post" action="{{ '/site/feedback/'|mpath }}">
+      {% csrf_token %}
+      <input type="hidden" name="next" value="{{ request.path }}">
+      <input type="hidden" name="anchor" value="beta-feedback">
+      <input type="hidden" name="topic" value="{{ b.topic }}">
+      <input type="hidden" name="started" value="{{ feedback_started }}">
+      <p class="hp-field">
+        <label for="beta-website">Website</label>
+        <input id="beta-website" type="text" name="website" tabindex="-1" autocomplete="off">
+      </p>
+      <p><textarea name="comment" rows="5" required maxlength="5000" placeholder="{{ b.placeholder }}" aria-label="{{ b.placeholder }}"></textarea></p>
+      <p>
+        <label for="beta-name">{{ b.name }} <span>({{ b.optional }})</span></label>
+        <input id="beta-name" type="text" name="name" maxlength="120" autocomplete="name">
+      </p>
+      <p>
+        <label for="beta-email">{{ b.email }} <span>({{ b.optional }})</span></label>
+        <input id="beta-email" type="email" name="email" maxlength="254" autocomplete="email">
+      </p>
+      <p><button class="btn" type="submit">{{ b.send }}</button></p>
+    </form>
+  </details>
+  {% endif %}
+</aside>
+{% endwith %}{% endif %}
 <section class="hero has-mascot">
   <img class="tody hero-mascot" src="/images/motmot/tody-studying.webp" width="600" height="565" alt="">
   <h1>{{ ui.h1 }}</h1>

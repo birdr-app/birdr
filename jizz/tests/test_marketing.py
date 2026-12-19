@@ -1999,6 +1999,27 @@ class MarketingFeedbackFormTests(TestCase):
         self.assertEqual(len(mail.outbox), 1)
         self.assertEqual(mail.outbox[0].reply_to, ['Ada <ada@example.com>'])
 
+    def test_topic_is_added_to_the_comment(self):
+        from jizz.models import Feedback
+
+        with self.settings(EMAIL_BACKEND='django.core.mail.backends.locmem.EmailBackend'):
+            response = self.client.post(
+                '/site/feedback/',
+                {
+                    'comment': 'More gulls please',
+                    'topic': 'Advanced birding course (early beta preview)',
+                    'started': _started_token(),
+                    'next': '/site/advanced-bird-course/',
+                    'anchor': 'beta-feedback',
+                    'website': '',
+                },
+            )
+        self.assertEqual(response['Location'], '/site/advanced-bird-course/?sent=1#beta-feedback')
+        self.assertEqual(
+            Feedback.objects.get().comment,
+            'Feedback on Advanced birding course (early beta preview)\n\nMore gulls please',
+        )
+
     def test_suggest_game_anchor_redirect(self):
         response = self.client.post(
             '/site/feedback/',

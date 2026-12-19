@@ -991,6 +991,10 @@ def site_feedback(request):
     except ValidationError:
         return done('email')
 
+    # A form can say which feature the feedback is about (e.g. an early preview).
+    topic = (request.POST.get('topic') or '').strip()[:80]
+    if topic:
+        comment = f'Feedback on {topic}\n\n{comment}'
     feedback = Feedback.objects.create(
         comment=comment[:5000],
         contact_name=name,

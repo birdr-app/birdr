@@ -102,6 +102,11 @@ class AdvancedCoursePagesTestCase(TestCase):
         self.assertIn('Advanced birding', page)
         self.assertIn('/site/advanced-bird-course/practice/', page)
         self.assertIn('"educationalLevel": "Advanced"', page)
+        self.assertIn('Early Beta Preview', page)
+        self.assertIn('action="/site/feedback/"', page)
+        self.assertIn('name="topic" value="Advanced birding course (early beta preview)"', page)
+        # The finished beginners courses carry no such banner.
+        self.assertNotIn('Early Beta Preview', self.client.get('/site/bird-course/').content.decode())
         practice = self.client.get('/site/advanced-bird-course/practice/')
         self.assertEqual(practice.status_code, 200)
         text = practice.content.decode()
