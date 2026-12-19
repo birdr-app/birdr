@@ -47,6 +47,7 @@ from jizz.views import CountryDetailView, CountryViewSet, SpeciesListView, Speci
 from jizz.data_views import (
     data_country_challenge_leaderboard_api_view,
     data_country_challenge_leaderboard_view,
+    data_courses_view,
     data_games_played_api_view,
     data_games_played_view,
     data_index_view,
@@ -490,6 +491,7 @@ urlpatterns = [
     path('data/taxons/orders/', data_taxon_orders_view, name='data-taxon-orders'),
     path('data/taxons/families/', data_taxon_families_view, name='data-taxon-families'),
     path('data/taxons/groups/', data_taxon_groups_view, name='data-taxon-groups'),
+    path('data/courses/', data_courses_view, name='data-courses'),
     path('data/games-played/', data_games_played_view, name='data-games-played'),
     path('data/games-played/api/', data_games_played_api_view, name='data-games-played-api'),
     path('data/most-games/', data_most_games_view, name='data-most-games'),

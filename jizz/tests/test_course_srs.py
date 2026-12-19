@@ -223,3 +223,56 @@ class CoursesOverviewTestCase(TestCase):
         self.assertEqual(advanced['locale'], 'en')
         self.assertTrue(advanced['srs'])
         self.assertEqual(self.client.get('/api/courses/nope/texts/').status_code, 404)
+
+
+class CourseStatsPageTestCase(TestCase):
+    def setUp(self):
+        from datetime import timedelta
+
+        from django.contrib.auth.models import User
+        from django.utils import timezone
+
+        from jizz.models import CourseBirdResult, CourseLessonResult, Species
+
+        now = timezone.now()
+        self.a = User.objects.create_user('a', 'a@example.com', 'x')
+        self.b = User.objects.create_user('b', 'b@example.com', 'x')
+        for user, weeks in ((self.a, (1, 2, 3)), (self.b, (1,))):
+            for week in weeks:
+                CourseLessonResult.objects.create(
+                    user=user, course='uk-beginners', week=week, score=8, total=10, completed_at=now - timedelta(days=1),
+                )
+        self.species = Species.objects.create(name='Common Gull', name_latin='Larus canus')
+        for user, right, wrong in ((self.a, 3, 9), (self.b, 2, 1)):
+            CourseBirdResult.objects.create(
+                user=user, course='nw-europe-advanced', species=self.species, plumage='adult',
+                box=1, due_at=now, last_seen=now, right=right, wrong=wrong,
+            )
+
+    def test_page_counts_players_lessons_and_hardest_birds_without_naming_anyone(self):
+        response = self.client.get('/data/courses/')
+        self.assertEqual(response.status_code, 200)
+        page = response.content.decode()
+        self.assertIn('Courses', page)
+        self.assertIn('Common Gull', page)
+        self.assertNotIn('a@example.com', page)
+        courses = {c['course']: c for c in response.context['stats']['courses']}
+        uk = courses['uk-beginners']
+        self.assertEqual((uk['players'], uk['lessons_completed'], uk['active_7d']), (2, 4, 2))
+        self.assertEqual([(s['week'], s['players']) for s in uk['funnel']], [(1, 2), (2, 1), (3, 1)])
+        self.assertEqual(uk['funnel'][1]['share'], 50.0)
+        self.assertEqual(uk['average_score'], 80.0)
+        advanced = courses['nw-europe-advanced']['srs']
+        self.assertEqual((advanced['players'], advanced['answers']), (2, 15))
+        self.assertEqual(advanced['hardest'][0]['wrong_percent'], 66.7)
+        self.assertEqual(sum(response.context['stats']['series'][1]['data']), 4)
+        self.assertEqual(response.context['stats']['total_players'], 2)
+
+    def test_page_is_fine_with_no_data(self):
+        from jizz.models import CourseBirdResult, CourseLessonResult
+
+        CourseLessonResult.objects.all().delete()
+        CourseBirdResult.objects.all().delete()
+        response = self.client.get('/data/courses/?granularity=week')
+        self.assertEqual(response.status_code, 200)
+        self.assertIn('No signed-in player has completed a lesson yet.', response.content.decode())
