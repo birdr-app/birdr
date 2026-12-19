@@ -1,25 +1,39 @@
-import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { ActivityIndicator, Image, ScrollView, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import { useNavigation, useRoute, type RouteProp } from '@react-navigation/native';
 import type { NativeStackNavigationProp } from '@react-navigation/native-stack';
-import { fetchLesson, saveLessonResult, type CourseBird, type CourseLesson, type CourseMedia } from '../api/course';
-import { buildCourseQuiz, boldParts, type CourseQuizQuestion } from '../lib/courseQuiz';
+import {
+  COURSE_SLUG,
+  fetchLesson,
+  fillText,
+  saveLessonResult,
+  syncSrs,
+  type CourseBird,
+  type CourseLesson,
+  type CourseMedia,
+  type CourseTexts,
+} from '../api/course';
+import { boldParts, type CourseQuizQuestion } from '../lib/courseQuiz';
+import { prepareCourseQuiz } from '../lib/courseQuizRun';
 import { BoldText, CourseSoundButton, StepBar } from '../components/CourseParts';
+import { CourseQuizView } from '../components/CourseQuizView';
 import { GameArtImage } from '../components/GameArtImage';
 import { getMoodImage } from '../constants/birdrMoodImages';
 import { useVisualStyle } from '../context/VisualStyleContext';
+import { useCourseTexts } from '../hooks/useCourseTexts';
 import { useReviewPrompt } from '../hooks/useReviewPrompt';
 import { isGoodAccuracy } from '../game/reviewPrompt';
+import { useTranslation } from '../i18n/TranslationContext';
 import { colors } from '../theme';
 
-type Params = { CourseLesson: { week: number } };
+type Params = { CourseLesson: { course?: string; week: number } };
+type Texts = CourseTexts['texts'];
+type T = (key: string, values?: Record<string, string | number>) => string;
 
-const SOUND_LABEL: Record<string, string> = { song: 'Zang', call: 'Roep' };
-
-function credit(media: CourseMedia | undefined): string {
+function credit(media: CourseMedia | undefined, texts: Texts): string {
   if (!media) return '';
-  const who = media.contributor?.replace(/<[^>]+>/g, '').trim();
-  return [who && `Foto: ${who}`, media.license].filter(Boolean).join(' · ');
+  const who = media.contributor?.replace(/<[^>]+>/g, '').trim() || texts.unknown;
+  return [`${texts.photo_by} ${who}`, media.license].filter(Boolean).join(' · ');
 }
 
 /** The words of the lesson that this card shows in bold, with their meaning. */
@@ -32,15 +46,19 @@ function cardWords(bird: CourseBird, lesson: CourseLesson) {
   });
 }
 
-/** One lesson: introduction, one screen per bird, the quiz, and the done screen. */
+/** One lesson: introduction, one screen per bird, the quiz, and the done screen. Any course. */
 export function CourseLessonScreen() {
   const route = useRoute<RouteProp<Params, 'CourseLesson'>>();
   const navigation = useNavigation<NativeStackNavigationProp<any>>();
   const { visualStyle } = useVisualStyle();
+  const { t: appT } = useTranslation();
+  const course = route.params.course ?? COURSE_SLUG;
   const week = route.params.week;
+  const { data: courseTexts, error: textsError, reload: reloadTexts, t } = useCourseTexts(course);
   const [lesson, setLesson] = useState<CourseLesson | null>(null);
   const [error, setError] = useState(false);
   const [step, setStep] = useState(0);
+  const [quizRun, setQuizRun] = useState(0);
   const [result, setResult] = useState<{ score: number; total: number } | null>(null);
   const scrollRef = useRef<ScrollView>(null);
 
@@ -49,32 +67,38 @@ export function CourseLessonScreen() {
 
   const load = useCallback(() => {
     setError(false);
-    fetchLesson(week)
+    fetchLesson(course, week)
       .then(setLesson)
       .catch(() => setError(true));
-  }, [week]);
+  }, [course, week]);
   useEffect(load, [load]);
 
   useEffect(() => {
-    if (lesson) navigation.setOptions({ title: `Les ${lesson.week}: ${lesson.title}` });
-  }, [lesson, navigation]);
+    if (lesson && courseTexts) navigation.setOptions({ title: fillText(courseTexts.texts.syllabus_name, { week: lesson.week, title: lesson.title }) });
+  }, [lesson, courseTexts, navigation]);
 
   const go = (next: number) => {
     setStep(next);
     scrollRef.current?.scrollTo({ y: 0, animated: false });
   };
 
-  if (error) {
+  if (error || textsError) {
     return (
       <View style={styles.centered}>
-        <Text style={styles.body}>De les kon niet worden geladen.</Text>
-        <TouchableOpacity style={styles.primaryButton} onPress={load}>
-          <Text style={styles.primaryButtonText}>Opnieuw proberen</Text>
+        <Text style={styles.body}>{t('lesson_load_error') || appT('courses_load_error')}</Text>
+        <TouchableOpacity
+          style={styles.primaryButton}
+          onPress={() => {
+            load();
+            reloadTexts();
+          }}
+        >
+          <Text style={styles.primaryButtonText}>{t('retry') || appT('courses_retry')}</Text>
         </TouchableOpacity>
       </View>
     );
   }
-  if (!lesson) {
+  if (!lesson || !courseTexts) {
     return (
       <View style={styles.centered}>
         <ActivityIndicator color={colors.primary[500]} />
@@ -82,30 +106,37 @@ export function CourseLessonScreen() {
     );
   }
 
+  const texts = courseTexts.texts;
   const birds = lesson.birds;
   const quizStep = birds.length + 1;
   const doneStep = birds.length + 2;
 
   return (
     <View style={styles.container}>
-      {step < doneStep && <StepBar total={birds.length + 2} current={step} />}
+      {step < doneStep && <StepBar total={birds.length + 2} current={step} label={t('step_n_of', { n: step + 1, total: birds.length + 2 })} />}
       <ScrollView ref={scrollRef} contentContainerStyle={styles.content}>
-        {step === 0 && <Intro lesson={lesson} onStart={() => go(birds.length ? 1 : quizStep)} />}
+        {step === 0 && <Intro lesson={lesson} t={t} onStart={() => go(birds.length ? 1 : quizStep)} />}
         {step > 0 && step < quizStep && (
           <BirdCard
             key={step}
             lesson={lesson}
             bird={birds[step - 1]}
             index={step - 1}
+            texts={texts}
+            t={t}
             onBack={() => go(step - 1)}
             onNext={() => go(step + 1)}
           />
         )}
         {step === quizStep && (
-          <Quiz
+          <QuizStep
+            key={quizRun}
             lesson={lesson}
+            courseTexts={courseTexts}
+            t={t}
             onDone={async (score, total) => {
-              await saveLessonResult(lesson.week, score, total);
+              await saveLessonResult(course, lesson.week, score, total);
+              if (courseTexts.srs) void syncSrs(course);
               setResult({ score, total });
               go(doneStep);
             }}
@@ -116,10 +147,14 @@ export function CourseLessonScreen() {
             lesson={lesson}
             score={result.score}
             total={result.total}
+            t={t}
             mood={result.total === 0 || result.score / result.total >= 0.6 ? 'success' : 'failed'}
             visualStyle={visualStyle}
             onBack={() => navigation.goBack()}
-            onRetry={() => go(quizStep)}
+            onRetry={() => {
+              setQuizRun((n) => n + 1);
+              go(quizStep);
+            }}
           />
         )}
       </ScrollView>
@@ -127,11 +162,42 @@ export function CourseLessonScreen() {
   );
 }
 
-function Intro({ lesson, onStart }: { lesson: CourseLesson; onStart: () => void }) {
+/** Builds the questions (mixing in the birds to repeat, for courses with spaced repetition), then asks them. */
+function QuizStep({
+  lesson,
+  courseTexts,
+  t,
+  onDone,
+}: {
+  lesson: CourseLesson;
+  courseTexts: CourseTexts;
+  t: T;
+  onDone: (score: number, total: number) => void;
+}) {
+  const [questions, setQuestions] = useState<CourseQuizQuestion[] | null>(null);
+  useEffect(() => {
+    let alive = true;
+    prepareCourseQuiz(lesson, { srs: courseTexts.srs }).then((q) => alive && setQuestions(q ?? []));
+    return () => {
+      alive = false;
+    };
+  }, [lesson, courseTexts.srs]);
+  if (!questions) {
+    return (
+      <View style={styles.centered}>
+        <ActivityIndicator color={colors.primary[500]} />
+        <Text style={styles.body}>{t('loading')}</Text>
+      </View>
+    );
+  }
+  return <CourseQuizView questions={questions} texts={courseTexts.texts} srsCourse={courseTexts.srs ? lesson.course : null} onDone={onDone} />;
+}
+
+function Intro({ lesson, t, onStart }: { lesson: CourseLesson; t: T; onStart: () => void }) {
   const paragraphs = lesson.intro.split(/\n\n+/);
   return (
     <View style={styles.section}>
-      <Text style={styles.kicker}>Les {lesson.week} · Introductie</Text>
+      <Text style={styles.kicker}>{t('kicker', { week: lesson.week, minutes: lesson.minutes })}</Text>
       <Text style={styles.title}>{lesson.title}</Text>
       {!!lesson.subtitle && <Text style={styles.subtitle}>{lesson.subtitle}</Text>}
       {paragraphs.map((p, i) => (
@@ -139,7 +205,7 @@ function Intro({ lesson, onStart }: { lesson: CourseLesson; onStart: () => void 
       ))}
       {lesson.birds.length > 0 && (
         <>
-          <Text style={styles.kicker}>Vandaag: {lesson.birds.length} vogels</Text>
+          <Text style={styles.kicker}>{t('today', { n: lesson.birds.length })}</Text>
           <View style={styles.thumbs}>
             {lesson.birds.map((b, i) =>
               b.images[0] ? (
@@ -150,7 +216,7 @@ function Intro({ lesson, onStart }: { lesson: CourseLesson; onStart: () => void 
         </>
       )}
       <TouchableOpacity style={styles.primaryButton} onPress={onStart} testID="course.start">
-        <Text style={styles.primaryButtonText}>{lesson.birds.length ? 'Begin met vogel 1' : 'Begin de quiz'}</Text>
+        <Text style={styles.primaryButtonText}>{lesson.birds.length ? t('start_birds') : t('quiz_start')}</Text>
       </TouchableOpacity>
     </View>
   );
@@ -160,12 +226,16 @@ function BirdCard({
   lesson,
   bird,
   index,
+  texts,
+  t,
   onBack,
   onNext,
 }: {
   lesson: CourseLesson;
   bird: CourseBird;
   index: number;
+  texts: Texts;
+  t: T;
   onBack: () => void;
   onNext: () => void;
 }) {
@@ -178,9 +248,7 @@ function BirdCard({
   const last = index === lesson.birds.length - 1;
   return (
     <View style={styles.section}>
-      <Text style={styles.kicker}>
-        Vogel {index + 1} van {lesson.birds.length}
-      </Text>
+      <Text style={styles.kicker}>{t('bird_n_of', { n: index + 1, total: lesson.birds.length })}</Text>
       {photo && (
         <View style={styles.photoFrame}>
           <Image source={{ uri: photo.url }} style={styles.photo} resizeMode="cover" accessibilityLabel={bird.name} />
@@ -191,11 +259,11 @@ function BirdCard({
           )}
         </View>
       )}
-      {!!photo && <Text style={styles.credit}>{credit(photo)}</Text>}
+      {!!photo && <Text style={styles.credit}>{credit(photo, texts)}</Text>}
       <Text style={styles.name}>{bird.name}</Text>
       <Text style={styles.latin}>{bird.latin}</Text>
 
-      <Text style={styles.kicker}>Zo herken je hem</Text>
+      <Text style={styles.kicker}>{t('look_for')}</Text>
       {bird.look_for.map((line, i) => (
         <View key={i} style={styles.lookRow}>
           <Text style={styles.lookDot}>•</Text>
@@ -214,15 +282,15 @@ function BirdCard({
 
       {!!bird.where_when && (
         <>
-          <Text style={styles.kicker}>Waar en wanneer</Text>
+          <Text style={styles.kicker}>{t('where_when')}</Text>
           <Text style={styles.body}>{bird.where_when}</Text>
         </>
       )}
 
       <View style={styles.soundRow}>
-        <CourseSoundButton uri={bird.sounds[0]?.url ?? null} label={`Luister naar de ${bird.name}`} testID="course.sound" />
+        <CourseSoundButton uri={bird.sounds[0]?.url ?? null} label={t('listen_to', { name: bird.name })} testID="course.sound" />
         <Text style={styles.soundText}>
-          <Text style={styles.soundLabel}>{SOUND_LABEL[bird.sound.type] ?? 'Geluid'} </Text>
+          <Text style={styles.soundLabel}>{(texts.sound_label ?? {})[bird.sound.type] ?? (texts.sound_label ?? {}).other ?? ''} </Text>
           {bird.sound.describe}
         </Text>
       </View>
@@ -249,7 +317,7 @@ function BirdCard({
       {!!bird.dont_confuse && (
         <View style={styles.note}>
           <Text style={styles.noteText}>
-            <Text style={styles.noteLabel}>Niet verwarren met: </Text>
+            <Text style={styles.noteLabel}>{t('dont_confuse')} </Text>
             {bird.dont_confuse}
           </Text>
         </View>
@@ -257,100 +325,12 @@ function BirdCard({
 
       <View style={styles.navRow}>
         <TouchableOpacity style={styles.secondaryButton} onPress={onBack}>
-          <Text style={styles.secondaryButtonText}>Terug</Text>
+          <Text style={styles.secondaryButtonText}>{t('back')}</Text>
         </TouchableOpacity>
         <TouchableOpacity style={[styles.primaryButton, styles.flex]} onPress={onNext} testID="course.next">
-          <Text style={styles.primaryButtonText}>{last ? 'Naar de quiz' : 'Volgende vogel'}</Text>
+          <Text style={styles.primaryButtonText}>{last ? t('to_quiz') : t('next_bird')}</Text>
         </TouchableOpacity>
       </View>
-    </View>
-  );
-}
-
-function Quiz({ lesson, onDone }: { lesson: CourseLesson; onDone: (score: number, total: number) => void }) {
-  const questions = useMemo<CourseQuizQuestion[]>(() => buildCourseQuiz(lesson), [lesson]);
-  const [index, setIndex] = useState(0);
-  const [picked, setPicked] = useState<string | null>(null);
-  const [score, setScore] = useState(0);
-
-  if (!questions.length) {
-    return (
-      <View style={styles.section}>
-        <Text style={styles.body}>Voor deze les zijn nog geen quizvragen.</Text>
-        <TouchableOpacity style={styles.primaryButton} onPress={() => onDone(0, 0)}>
-          <Text style={styles.primaryButtonText}>Les afronden</Text>
-        </TouchableOpacity>
-      </View>
-    );
-  }
-
-  const q = questions[index];
-  const answered = picked !== null;
-  const right = picked === q.answer;
-  const choose = (option: string) => {
-    if (answered) return;
-    setPicked(option);
-    if (option === q.answer) setScore((s) => s + 1);
-  };
-  const next = () => {
-    if (index + 1 < questions.length) {
-      setIndex(index + 1);
-      setPicked(null);
-    } else {
-      onDone(score, questions.length);
-    }
-  };
-
-  return (
-    <View style={styles.section}>
-      <Text style={styles.kicker}>
-        Quiz · vraag {index + 1} van {questions.length}
-        {q.review ? ' · herhaling' : ''}
-      </Text>
-      {q.image && (
-        <View style={styles.photoFrame}>
-          <Image key={q.image.id} source={{ uri: q.image.url }} style={styles.photo} resizeMode="cover" />
-        </View>
-      )}
-      {q.sound && (
-        <View style={styles.soundQuestion}>
-          <CourseSoundButton key={q.sound.id} uri={q.sound.url} label="Luister" size={84} testID="course.quizSound" />
-          <Text style={styles.body}>Welke vogel hoor je?</Text>
-        </View>
-      )}
-      {!q.sound && <Text style={styles.question}>Welke vogel is dit?</Text>}
-      {q.options.map((option) => {
-        const isAnswer = option === q.answer;
-        const isPicked = option === picked;
-        return (
-          <TouchableOpacity
-            key={option}
-            style={[
-              styles.option,
-              answered && isAnswer && styles.optionRight,
-              answered && isPicked && !isAnswer && styles.optionWrong,
-            ]}
-            onPress={() => choose(option)}
-            disabled={answered}
-            accessibilityRole="button"
-          >
-            <Text style={styles.optionText}>
-              {answered && isAnswer ? '✓ ' : answered && isPicked ? '✗ ' : ''}
-              {option}
-            </Text>
-          </TouchableOpacity>
-        );
-      })}
-      {answered && (
-        <>
-          <Text style={[styles.feedback, right ? styles.feedbackRight : styles.feedbackWrong]}>
-            {right ? `Ja, ${q.answer}.` : `Dat was een ${q.answer}.`}
-          </Text>
-          <TouchableOpacity style={styles.primaryButton} onPress={next} testID="course.quizNext">
-            <Text style={styles.primaryButtonText}>{index + 1 < questions.length ? 'Volgende vraag' : 'Bekijk je score'}</Text>
-          </TouchableOpacity>
-        </>
-      )}
     </View>
   );
 }
@@ -359,6 +339,7 @@ function Done({
   lesson,
   score,
   total,
+  t,
   mood,
   visualStyle,
   onBack,
@@ -367,6 +348,7 @@ function Done({
   lesson: CourseLesson;
   score: number;
   total: number;
+  t: T;
   mood: 'success' | 'failed';
   visualStyle: ReturnType<typeof useVisualStyle>['visualStyle'];
   onBack: () => void;
@@ -380,21 +362,22 @@ function Done({
           <Text style={styles.score}>
             {score}/{total}
           </Text>
-          <Text style={styles.title}>Les {lesson.week} klaar</Text>
+          <Text style={styles.title}>{t('lesson_done', { week: lesson.week })}</Text>
         </View>
       </View>
+      <Text style={styles.body}>{t(total === 0 || score / total >= 0.6 ? 'good' : 'try_again', { week: lesson.week })}</Text>
       {!!lesson.outside && (
         <View style={styles.outside}>
-          <Text style={styles.kicker}>Deze week buiten</Text>
+          <Text style={styles.kicker}>{t('outside')}</Text>
           <Text style={styles.body}>{lesson.outside}</Text>
         </View>
       )}
       {!!lesson.next && <Text style={styles.body}>{lesson.next}</Text>}
       <TouchableOpacity style={styles.primaryButton} onPress={onBack} testID="course.backToCourse">
-        <Text style={styles.primaryButtonText}>Terug naar de cursus</Text>
+        <Text style={styles.primaryButtonText}>{t('back_to_course')}</Text>
       </TouchableOpacity>
       <TouchableOpacity style={styles.secondaryButton} onPress={onRetry}>
-        <Text style={styles.secondaryButtonText}>Quiz nog een keer</Text>
+        <Text style={styles.secondaryButtonText}>{t('again')}</Text>
       </TouchableOpacity>
     </View>
   );

@@ -1,12 +1,14 @@
-import React, { useCallback, useState } from 'react';
+import React, { useCallback, useEffect, useState } from 'react';
 import { ActivityIndicator, Image, ScrollView, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
-import { useFocusEffect, useNavigation } from '@react-navigation/native';
+import { useFocusEffect, useNavigation, useRoute, type RouteProp } from '@react-navigation/native';
 import type { NativeStackNavigationProp } from '@react-navigation/native-stack';
 import {
+  COURSE_SLUG,
   currentWeek,
   fetchCourse,
   isLessonOpen,
   loadProgress,
+  loadSrs,
   syncProgress,
   type Course,
   type CourseProgress,
@@ -15,109 +17,142 @@ import { GameArtImage } from '../components/GameArtImage';
 import { UnderConstruction } from '../components/UnderConstruction';
 import { getMoodImage } from '../constants/birdrMoodImages';
 import { useVisualStyle } from '../context/VisualStyleContext';
+import { useCourseTexts } from '../hooks/useCourseTexts';
+import { dueKeys } from '../lib/courseSrs';
+import { useTranslation } from '../i18n/TranslationContext';
 import { colors } from '../theme';
 
-type Nav = NativeStackNavigationProp<{ CourseLesson: { week: number } }>;
+type Params = { Course: { course?: string } | undefined };
+type Nav = NativeStackNavigationProp<any>;
 
-/** The beginners course: all lessons as a path, the next one open. Dutch only. */
+/**
+ * One course: all lessons as a path, the next one open. Any course: the texts come from the
+ * backend in the course's own language. Courses with spaced repetition also offer practice, and
+ * leave every lesson open; the others open a lesson when the one before is done.
+ */
 export function CourseScreen() {
   const navigation = useNavigation<Nav>();
+  const route = useRoute<RouteProp<Params, 'Course'>>();
+  const course = route.params?.course ?? COURSE_SLUG;
   const { visualStyle } = useVisualStyle();
-  const [course, setCourse] = useState<Course | null>(null);
+  const { t: appT } = useTranslation();
+  const { data: courseTexts, error: textsError, reload: reloadTexts, t } = useCourseTexts(course);
+  const [content, setContent] = useState<Course | null>(null);
   const [progress, setProgress] = useState<CourseProgress>({ completed: {} });
+  const [dueCount, setDueCount] = useState(0);
   const [error, setError] = useState(false);
 
   const load = useCallback(() => {
     setError(false);
-    Promise.all([fetchCourse(), loadProgress()])
+    Promise.all([fetchCourse(course), loadProgress(course)])
       .then(([c, p]) => {
-        setCourse(c);
+        setContent(c);
         setProgress(p);
       })
       .catch(() => setError(true));
     // Pull in results from other devices; the screen updates when they arrive.
-    void syncProgress().then(setProgress);
-  }, []);
+    void syncProgress(course).then(setProgress);
+    void loadSrs(course).then((store) => setDueCount(dueKeys(store, Date.now(), 1000).length));
+  }, [course]);
 
   useFocusEffect(load);
+  useEffect(() => {
+    if (content) navigation.setOptions({ title: content.title });
+  }, [content, navigation]);
 
-  if (error) {
+  if (error || textsError) {
     return (
       <View style={styles.centered}>
-        <Text style={styles.body}>De cursus kon niet worden geladen.</Text>
-        <TouchableOpacity style={styles.primaryButton} onPress={load}>
-          <Text style={styles.primaryButtonText}>Opnieuw proberen</Text>
+        <Text style={styles.body}>{t('course_load_error') || appT('courses_load_error')}</Text>
+        <TouchableOpacity
+          style={styles.primaryButton}
+          onPress={() => {
+            load();
+            reloadTexts();
+          }}
+        >
+          <Text style={styles.primaryButtonText}>{t('retry') || appT('courses_retry')}</Text>
         </TouchableOpacity>
       </View>
     );
   }
-  if (!course) {
+  if (!content || !courseTexts) {
     return (
       <View style={styles.centered}>
         <ActivityIndicator color={colors.primary[500]} />
       </View>
     );
   }
+  const srs = courseTexts.srs;
+  const texts = courseTexts.texts;
 
-  const done = course.lessons.filter((l) => progress.completed[String(l.week)]).length;
-  const week = currentWeek(course.lessons, progress);
-  const next = course.lessons.find((l) => l.week === week);
-  const allDone = done === course.lessons.length;
+  const done = content.lessons.filter((l) => progress.completed[String(l.week)]).length;
+  const week = currentWeek(content.lessons, progress);
+  const next = content.lessons.find((l) => l.week === week);
+  const allDone = done === content.lessons.length;
 
   return (
     <ScrollView style={styles.container} contentContainerStyle={styles.content}>
       <View style={styles.hero}>
         <GameArtImage source={getMoodImage('success', visualStyle)} style={styles.heroImage} resizeMode="contain" />
         <View style={styles.heroText}>
-          <Text style={styles.heroTitle}>{course.title}</Text>
-          <Text style={styles.heroSubtitle}>{course.subtitle}</Text>
+          <Text style={styles.heroTitle}>{content.title}</Text>
+          <Text style={styles.heroSubtitle}>{content.subtitle}</Text>
           <View style={styles.meter}>
-            <View style={[styles.meterFill, { width: `${Math.max(3, (done / course.lessons.length) * 100)}%` }]} />
+            <View style={[styles.meterFill, { width: `${Math.max(3, (done / content.lessons.length) * 100)}%` }]} />
           </View>
-          <Text style={styles.heroCount}>
-            {done} van {course.lessons.length} lessen klaar
-          </Text>
+          <Text style={styles.heroCount}>{t('lessons_done', { done, total: content.lessons.length })}</Text>
         </View>
       </View>
-      <UnderConstruction feature="Beginners course" lang="nl" />
+      <UnderConstruction feature={`Course ${course}`} lang={courseTexts.locale} />
 
       {next && !allDone && (
         <TouchableOpacity
           style={styles.nextCard}
-          onPress={() => navigation.navigate('CourseLesson', { week: next.week })}
+          onPress={() => navigation.navigate('CourseLesson', { course, week: next.week })}
           testID="course.next"
         >
-          <Text style={styles.nextKicker}>{done === 0 ? 'Begin hier' : 'Volgende les'}</Text>
-          <Text style={styles.nextTitle}>
-            Les {next.week}: {next.title}
-          </Text>
-          <Text style={styles.nextHint}>
-            {next.bird_count > 0 ? `${next.bird_count} vogels · ` : ''}
-            {next.minutes} minuten
-          </Text>
+          <Text style={styles.nextKicker}>{done === 0 ? t('here_start') : t('next_lesson_button')}</Text>
+          <Text style={styles.nextTitle}>{t('syllabus_name', { week: next.week, title: next.title })}</Text>
+          <Text style={styles.nextHint}>{lessonMeta(next, t)}</Text>
           <View style={styles.primaryButton}>
-            <Text style={styles.primaryButtonText}>{done === 0 ? 'Start de eerste les' : 'Start les'}</Text>
+            <Text style={styles.primaryButtonText}>{done === 0 ? t('start') : t('start_lesson')}</Text>
           </View>
         </TouchableOpacity>
       )}
       {allDone && (
         <View style={styles.nextCard}>
-          <Text style={styles.nextTitle}>Je hebt de hele cursus gedaan!</Text>
-          <Text style={styles.nextHint}>Herhaal een les wanneer je wilt.</Text>
+          <Text style={styles.nextTitle}>{t('course_complete')}</Text>
+          <Text style={styles.nextHint}>{t('repeat_hint')}</Text>
         </View>
       )}
 
-      <Text style={styles.sectionTitle}>Alle lessen</Text>
-      <Text style={styles.sectionHint}>Doe elke week één les. Een les gaat open als je de vorige hebt gedaan.</Text>
-      {course.lessons.map((lesson) => {
+      {srs && (
+        <TouchableOpacity
+          style={styles.practiceCard}
+          onPress={() => navigation.navigate('CoursePractice', { course })}
+          accessibilityRole="button"
+          testID="course.practice"
+        >
+          <View style={styles.rowText}>
+            <Text style={styles.nextTitle}>{t('practice_title')}</Text>
+            <Text style={styles.nextHint}>{dueCount ? t('due_count', { n: dueCount }) : t('none_due')}</Text>
+          </View>
+          <Text style={styles.chevron}>›</Text>
+        </TouchableOpacity>
+      )}
+
+      <Text style={styles.sectionTitle}>{t('all_title')}</Text>
+      {!srs && <Text style={styles.sectionHint}>{t('unlock_hint')}</Text>}
+      {content.lessons.map((lesson) => {
         const result = progress.completed[String(lesson.week)];
-        const open = isLessonOpen(lesson.week, progress);
+        const open = srs || isLessonOpen(lesson.week, progress);
         return (
           <TouchableOpacity
             key={lesson.week}
             style={[styles.row, lesson.week === week && !allDone && styles.rowCurrent, !open && styles.rowLocked]}
             disabled={!open}
-            onPress={() => navigation.navigate('CourseLesson', { week: lesson.week })}
+            onPress={() => navigation.navigate('CourseLesson', { course, week: lesson.week })}
             accessibilityState={{ disabled: !open }}
             testID={`course.lesson.${lesson.week}`}
           >
@@ -131,10 +166,10 @@ export function CourseScreen() {
               </Text>
               <Text style={styles.rowHint} numberOfLines={1}>
                 {result
-                  ? `Klaar · ${result.score} van ${result.total} goed`
+                  ? t('done_line', { score: result.score, total: result.total })
                   : open
                     ? lesson.subtitle
-                    : `Gaat open na les ${lesson.week - 1}`}
+                    : t('opens_after', { n: lesson.week - 1 })}
               </Text>
             </View>
           </TouchableOpacity>
@@ -142,6 +177,15 @@ export function CourseScreen() {
       })}
     </ScrollView>
   );
+}
+
+/** "6 birds · 10 min": what a lesson holds. */
+function lessonMeta(
+  lesson: { bird_count: number; minutes: number },
+  t: (key: string, values?: Record<string, string | number>) => string
+): string {
+  const parts = [lesson.bird_count > 0 ? t('birds_count', { n: lesson.bird_count }) : '', t('minutes_short', { n: lesson.minutes })];
+  return parts.filter(Boolean).join(' · ');
 }
 
 const styles = StyleSheet.create({
@@ -198,6 +242,17 @@ const styles = StyleSheet.create({
   thumb: { width: 46, height: 46, borderRadius: 8 },
   thumbEmpty: { backgroundColor: colors.primary[100] },
   rowText: { flex: 1, minWidth: 0 },
+  practiceCard: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 12,
+    backgroundColor: '#fff',
+    borderRadius: 16,
+    padding: 16,
+    borderWidth: 2,
+    borderColor: colors.secondary[300],
+  },
+  chevron: { fontSize: 24, color: colors.primary[400] },
   rowTitle: { fontSize: 16, fontWeight: '600', color: colors.primary[800] },
   rowHint: { fontSize: 13, color: colors.primary[700], marginTop: 2 },
 });
