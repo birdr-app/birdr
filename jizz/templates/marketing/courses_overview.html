@@ -1,0 +1,94 @@
+{% extends "marketing/base.html" %}
+{% block extra_head %}
+<style>
+  .courses-list { list-style: none; padding: 0; margin: 14px 0 0; display: grid; gap: 10px; }
+  .course-card { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-md); padding: 14px 16px; text-decoration: none; color: var(--ink); }
+  .course-card:hover { border-color: var(--canopy); }
+  .course-card strong { display: block; font-size: 1.08rem; }
+  .course-card .course-meta { color: var(--ink-muted); font-size: .92rem; }
+  .course-tag { display: inline-block; margin-left: 8px; padding: 1px 8px; border-radius: 999px; background: #FEF9C3; border: 1px solid #CA8A04; color: #422006; font-size: .72rem; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; vertical-align: middle; }
+  .course-go { font-weight: 700; color: var(--canopy); white-space: nowrap; }
+  .request-card { margin-top: 12px; padding: 18px 20px; background: var(--canopy-soft); border-radius: var(--radius-lg); }
+  .request-card .feedback-form { max-width: 34rem; }
+  .request-card select { width: 100%; font: inherit; padding: 10px 12px; border: 1px solid var(--birdr-200); border-radius: 10px; background: #fff; color: var(--ink); }
+</style>
+{% endblock %}
+{% block content %}
+<section class="hero">
+  <h1>Bird courses</h1>
+  <p class="lead">
+    Free courses that teach you to recognise birds, with photos, sounds and quizzes. Each course is written in one
+    language for the birds of one region. Pick yours below, or ask for a course in another country or language.
+  </p>
+</section>
+
+{% for level, courses in groups.items %}
+<section>
+  <h2>{{ level }} courses</h2>
+  <ul class="courses-list">
+    {% for course in courses %}
+    <li>
+      <a class="course-card" href="{{ course.href }}">
+        <span>
+          <strong>{{ course.title }}{% if course.beta %}<span class="course-tag">Early beta</span>{% endif %}</strong>
+          <span class="course-meta">{{ course.region }} · {{ course.language }} · {{ course.lessons }} lessons</span>
+        </span>
+        <span class="course-go">Open the course →</span>
+      </a>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endfor %}
+
+<section id="request-course">
+  <h2>Not your country or language?</h2>
+  <div class="request-card">
+    {% if sent == '1' %}
+    <p class="form-note">Thank you, we have noted it. The countries and languages asked for most come first.</p>
+    {% else %}
+    <p>
+      Tell us which country or region, and which language, you would like a course for. The ones asked for most
+      come first. Leave your email if you want to hear when it is ready.
+    </p>
+    {% if sent == 'missing' %}<p class="form-error">Please fill in a country or region.</p>
+    {% elif sent == 'email' %}<p class="form-error">That email address does not look valid.</p>{% endif %}
+    <form class="feedback-form" method="post" action="{{ '/site/feedback/'|mpath }}">
+      {% csrf_token %}
+      <input type="hidden" name="next" value="{{ request.path }}">
+      <input type="hidden" name="anchor" value="request-course">
+      <input type="hidden" name="started" value="{{ feedback_started }}">
+      <p class="hp-field">
+        <label for="course-website">Website</label>
+        <input id="course-website" type="text" name="website" tabindex="-1" autocomplete="off">
+      </p>
+      <p>
+        <label for="request-country">Country or region</label>
+        <input id="request-country" type="text" name="request_country" required maxlength="100" placeholder="For example Spain, or Scandinavia">
+      </p>
+      <p>
+        <label for="request-language">Language <span>(optional)</span></label>
+        <input id="request-language" type="text" name="request_language" maxlength="100" placeholder="For example Spanish">
+      </p>
+      <p>
+        <label for="request-level">Level</label>
+        <select id="request-level" name="request_level">
+          <option value="beginners">Beginners</option>
+          <option value="advanced">Advanced</option>
+          <option value="any">Either</option>
+        </select>
+      </p>
+      <p>
+        <label for="request-comment">Anything else? <span>(optional)</span></label>
+        <textarea id="request-comment" name="comment" rows="3" maxlength="2000"></textarea>
+      </p>
+      <p>
+        <label for="request-email">Email <span>(optional)</span></label>
+        <input id="request-email" type="email" name="email" maxlength="254" autocomplete="email">
+      </p>
+      <p><button class="btn" type="submit">Send request</button></p>
+    </form>
+    {% endif %}
+  </div>
+</section>
+{% endblock %}

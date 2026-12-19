@@ -377,6 +377,7 @@ urlpatterns = [
     path('site/my-tricky-birds/', intent_page, {'slug': 'my-tricky-birds'}, name='marketing-my-tricky-birds'),
     path('site/national-league/', national_league_page, name='marketing-national-league'),
     path('site/survival/', survival_page, name='marketing-survival'),
+    path('site/courses/', marketing_course.courses_overview, name='marketing-courses'),
     path('site/vogelcursus/', marketing_course.course_index, name='marketing-course'),
     path('site/vogelcursus/les-<int:week>-<slug:slug>/', marketing_course.course_lesson, name='marketing-course-lesson'),
     path('site/bird-course/', marketing_course.course_index_uk, name='marketing-course-uk'),
@@ -587,6 +588,7 @@ urlpatterns = [
 
     re_path(r"^api/feedback/$", FeedbackListView.as_view(), name="feedback"),
     path('api/app-version/', AppVersionView.as_view(), name='app-version'),
+    path('api/courses/', marketing_course.courses_overview_api, name='courses-overview'),
     path('api/courses/<slug:slug>/', CourseDetailView.as_view(), name='course-detail'),
     path('api/courses/<slug:slug>/progress/', CourseProgressView.as_view(), name='course-progress'),
     path('api/courses/<slug:slug>/srs/', CourseSrsView.as_view(), name='course-srs'),

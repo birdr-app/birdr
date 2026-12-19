@@ -11,7 +11,7 @@ import html
 import json
 import re
 
-from django.http import Http404
+from django.http import Http404, JsonResponse
 from django.shortcuts import redirect, render
 from django.urls import reverse
 from django.utils.safestring import mark_safe
@@ -699,3 +699,60 @@ def course_lesson_advanced_nl(request, week: int, slug: str):
 @require_GET
 def course_practice_advanced_nl(request):
     return _course_practice(request, ADVANCED_COURSE_NL)
+
+
+# The courses on offer, for the overview page: (course, level, region, language).
+COURSE_OVERVIEW = [
+    (COURSE, 'Beginners', 'Netherlands', 'Dutch'),
+    (UK_COURSE, 'Beginners', 'United Kingdom', 'English'),
+    (ADVANCED_COURSE, 'Advanced', 'North-West Europe', 'English'),
+    (ADVANCED_COURSE_NL, 'Advanced', 'North-West Europe', 'Dutch'),
+]
+COURSES_PATH = '/site/courses/'
+
+
+def course_overview() -> list[dict]:
+    """Every course on offer, for the overview page and the app."""
+    rows = []
+    for course, level, region, language in COURSE_OVERVIEW:
+        site = SITES[course]
+        rows.append({
+            'course': course,
+            'level': level,
+            'title': site['ui']['h1'],
+            'href': localize_path(reverse(site['index_name']), site['locale']),
+            'region': region,
+            'language': language,
+            'lessons': len(course_lessons(course)),
+            'beta': bool(site['ui'].get('beta')),
+        })
+    return rows
+
+
+@require_GET
+def courses_overview_api(request):
+    """The same list as JSON, for the mobile app."""
+    return JsonResponse({'courses': course_overview()})
+
+
+@require_GET
+def courses_overview(request):
+    """Which countries and languages have a beginners or advanced course, and a form to ask for another."""
+    if response := _own_language_only(request, COURSES_PATH, 'en'):
+        return response
+    groups: dict[str, list[dict]] = {}
+    for row in course_overview():
+        groups.setdefault(row['level'], []).append(row)
+    context = _context(
+        request,
+        title='Bird courses by country and language | Motmot',
+        description=(
+            'Free bird identification courses from Motmot: beginners and advanced courses for the Netherlands, '
+            'the United Kingdom and North-West Europe, in English and Dutch. Ask for a course in your country or language.'
+        ),
+        path=COURSES_PATH,
+        breadcrumbs=[('Home', SITE_HOME), ('Courses', COURSES_PATH)],
+        groups=groups,
+        sent=request.GET.get('sent', ''),
+    )
+    return render(request, 'marketing/courses_overview.html', context)

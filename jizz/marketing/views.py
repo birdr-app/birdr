@@ -982,6 +982,17 @@ def site_feedback(request):
     website = request.POST.get('website') or ''
     token = request.POST.get('started') or ''
 
+    # The course overview asks for a country (and language) to build a course for.
+    course_country = (request.POST.get('request_country') or '').strip()[:100]
+    if course_country:
+        level = (request.POST.get('request_level') or '').strip().lower()
+        level = level if level in ('beginners', 'advanced') else 'any'
+        course_language = (request.POST.get('request_language') or '').strip()[:100]
+        subject = f'Course request: {level} course for {course_country}'
+        if course_language:
+            subject += f' in {course_language}'
+        comment = f'{subject}\n\n{comment}' if comment else subject
+
     if looks_like_spam(website=website, token=token, request=request):
         return done()
     if not comment:

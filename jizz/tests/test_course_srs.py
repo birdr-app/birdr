@@ -130,3 +130,60 @@ class AdvancedCoursePagesTestCase(TestCase):
     def test_other_languages_go_to_the_english_page_and_unknown_lessons_are_404(self):
         self.assertEqual(self.client.get('/nl/site/advanced-bird-course/').status_code, 302)
         self.assertEqual(self.client.get('/site/advanced-bird-course/lesson-99-nothing/').status_code, 404)
+
+
+class CoursesOverviewTestCase(TestCase):
+    def test_overview_lists_every_course_by_level(self):
+        from jizz.marketing.course import COURSE_OVERVIEW, SITES
+
+        response = self.client.get('/site/courses/')
+        self.assertEqual(response.status_code, 200)
+        page = response.content.decode()
+        self.assertIn('Beginners courses', page)
+        self.assertIn('Advanced courses', page)
+        for course, _level, region, language in COURSE_OVERVIEW:
+            self.assertIn(SITES[course]['ui']['h1'], page)
+            self.assertIn(f'{region} · {language}', page)
+        self.assertIn('name="request_country"', page)
+        self.assertIn('action="/site/feedback/"', page)
+
+    def test_other_languages_go_to_the_english_overview(self):
+        response = self.client.get('/nl/site/courses/')
+        self.assertEqual(response.status_code, 302)
+        self.assertEqual(response['Location'], '/site/courses/')
+
+    def test_course_request_is_stored_as_feedback(self):
+        from django.core import mail
+        import time
+
+        from django.core.signing import Signer
+        from jizz.models import Feedback
+
+        with self.settings(EMAIL_BACKEND='django.core.mail.backends.locmem.EmailBackend'):
+            response = self.client.post('/site/feedback/', {
+                'request_country': 'Spain',
+                'request_language': 'Spanish',
+                'request_level': 'beginners',
+                'comment': '',
+                # The form must have been open for a few seconds, or it is taken for a bot.
+                'started': Signer(salt='marketing-feedback').sign(str(int(time.time()) - 3)),
+                'next': '/site/courses/',
+                'anchor': 'request-course',
+                'website': '',
+            })
+        self.assertEqual(response['Location'], '/site/courses/?sent=1#request-course')
+        self.assertEqual(Feedback.objects.get().comment, 'Course request: beginners course for Spain in Spanish')
+        self.assertEqual(len(mail.outbox), 1)
+
+    def test_overview_api_lists_the_same_courses(self):
+        from jizz.marketing.course import COURSE_OVERVIEW
+
+        response = self.client.get('/api/courses/')
+        self.assertEqual(response.status_code, 200)
+        rows = response.json()['courses']
+        self.assertEqual([r['course'] for r in rows], [c[0] for c in COURSE_OVERVIEW])
+        first = rows[0]
+        self.assertEqual(
+            sorted(first), ['beta', 'course', 'href', 'language', 'lessons', 'level', 'region', 'title'],
+        )
+        self.assertTrue(first['href'].startswith('/'))
