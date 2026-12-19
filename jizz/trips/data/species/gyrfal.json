@@ -1,0 +1,22 @@
+{
+  "code": "gyrfal",
+  "name": {
+    "en": "Gyr Falcon",
+    "nl": "Giervalk"
+  },
+  "latin": "Falco rusticolus",
+  "look_for": [
+    {
+      "en": "Largest falcon: bulky body, broad **wings**",
+      "nl": "Grootste valk: zware bouw, brede **vleugels**"
+    },
+    {
+      "en": "Mostly grey and barred; some dark, a few white",
+      "nl": "Meestal grijs gebandeerd; sommige donker, enkele wit"
+    },
+    {
+      "en": "Faint **moustache** mark and a long tail",
+      "nl": "Vage **snor** en een lange staart"
+    }
+  ]
+}

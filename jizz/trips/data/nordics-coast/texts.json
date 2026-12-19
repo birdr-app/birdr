@@ -1,0 +1,163 @@
+{
+  "country": "NORDICS-COAST",
+  "intro": {
+    "en": "Seabird cliffs and the open sea along the Norwegian coast and its islands, the Arctic fjords of the far north, and Stora Karlsö and Åland in the Baltic. Auks, Gannets and Kittiwakes crowd the cliffs in summer, and eiders, divers and pale gulls use the coast through winter. Several birds show only at a few places or in winter, and the best sites need a boat. This pack adds 25 species.",
+    "nl": "Vogelkliffen en open zee langs de Noorse kust en de eilanden, de arctische fjorden van het hoge noorden, en Stora Karlsö en Åland in de Oostzee. Alken, jan-van-genten en drieteenmeeuwen bevolken de kliffen in de zomer, en eiders, duikers en lichte meeuwen gebruiken de kust in de winter. Een aantal vogels laat zich maar op enkele plekken of in de winter zien, en de beste plekken vragen een boot. Dit pakket voegt 25 soorten toe."
+  },
+  "units": {
+    "auks": {
+      "title": {
+        "en": "Auks of the sea cliffs",
+        "nl": "Alken en zeekoeten van de kliffen"
+      },
+      "intro": {
+        "en": "Puffin, Razorbill, Common and Brünnich's Guillemot and Black Guillemot nest on cliffs and boulder slopes from spring to August and spend the rest of the year at sea. Brünnich's Guillemot is regular at only a few places in the far north, such as Hornøya at Vardø. Little Auk breeds on Svalbard and is seen from the Norwegian coast mainly in winter.",
+        "nl": "Papegaaiduiker, alk, zeekoet, kortbekzeekoet en zwarte zeekoet broeden van het voorjaar tot augustus op kliffen en rotsblokhellingen en brengen de rest van het jaar op zee door. De kortbekzeekoet is maar op enkele plekken in het hoge noorden regelmatig, zoals Hornøya bij Vardø. De kleine alk broedt op Spitsbergen en is vanaf de Noorse kust vooral in de winter te zien."
+      }
+    },
+    "cliff-seabirds": {
+      "title": {
+        "en": "Birds of the seabird cliffs",
+        "nl": "Vogels van de vogelkliffen"
+      },
+      "intro": {
+        "en": "Gannet, Fulmar, Shag and Kittiwake use the same big colonies as the auks. Kittiwakes fill the ledges, Shags sit on rocks near the waterline, Fulmars glide on stiff wings along the cliff face, and Gannets dive at sea. Runde is the best-known Gannet colony in Norway.",
+        "nl": "Jan-van-gent, noordse stormvogel, kuifaalscholver en drieteenmeeuw gebruiken dezelfde grote kolonies als de alken. Drieteenmeeuwen vullen de richels, kuifaalscholvers zitten op rotsen bij de waterlijn, noordse stormvogels glijden op stijve vleugels langs de rotswand en jan-van-genten duiken op zee. Runde is de bekendste kolonie van de jan-van-gent in Noorwegen."
+      }
+    },
+    "storm-petrels-and-skuas": {
+      "title": {
+        "en": "Storm-petrels and skuas",
+        "nl": "Stormvogeltjes en jagers"
+      },
+      "intro": {
+        "en": "Leach's and European Storm-Petrel come to land only to nest, in burrows and crevices and mostly at night, so a night visit or a boat trip at dusk is the usual way to see one. Great and Arctic Skua nest on coastal islands and moors and chase gulls over the sea, and Pomarine Skua passes the northern coast in spring and autumn.",
+        "nl": "Vaal stormvogeltje en stormvogeltje komen alleen aan land om te broeden, in holen en spleten en meestal 's nachts, dus een nachtelijk bezoek of een boottocht in de schemering is de gewone manier om er een te zien. Grote en kleine jager broeden op eilanden en heiden aan de kust en jagen boven zee achter meeuwen aan, en de middelste jager trekt in het voorjaar en de herfst langs de noordkust."
+      }
+    },
+    "gulls-and-shore-birds": {
+      "title": {
+        "en": "Gulls, waders and Rock Pipit",
+        "nl": "Meeuwen, steltlopers en oeverpieper"
+      },
+      "intro": {
+        "en": "Glaucous Gull is a common winter bird in the fishing harbours of northern Norway, and Iceland Gull is a scarce visitor there. Purple Sandpiper, Ruddy Turnstone and Rock Pipit feed on weedy rocks, and Caspian Tern nests on the Baltic coast and Åland.",
+        "nl": "De grote burgemeester is 's winters een algemene vogel in de vissershavens van Noord-Noorwegen, en de kleine burgemeester is er een schaarse gast. Paarse strandloper, steenloper en oeverpieper foerageren op rotsen met wier, en de reuzenstern broedt aan de Oostzeekust en op Åland."
+      }
+    },
+    "arctic-eiders-and-divers": {
+      "title": {
+        "en": "Eiders and divers of the far north",
+        "nl": "Eiders en duikers van het hoge noorden"
+      },
+      "intro": {
+        "en": "King and Steller's Eider winter in flocks with Common Eiders off Varanger, Vardø and Båtsfjord, best from November to March. Great Northern Diver is a regular winter bird along the coast, and White-billed Diver is a rare one that needs luck and a good scope.",
+        "nl": "Koningseider en Stellers eider overwinteren in groepen tussen eiders voor Varanger, Vardø en Båtsfjord, het best van november tot maart. De ijsduiker is een vaste wintergast langs de kust, en de geelsnavelduiker is een zeldzame gast waarvoor je geluk en een goede telescoop nodig hebt."
+      }
+    }
+  },
+  "species": {
+    "steeid": {
+      "here": {
+        "en": "The main winter flocks are in the Varanger area, around Vardø, Vadsø and Båtsfjord.",
+        "nl": "De belangrijkste wintergroepen zitten in het Varangergebied, rond Vardø, Vadsø en Båtsfjord."
+      }
+    },
+    "kineid": {
+      "here": {
+        "en": "A winter bird of the far northern coast: scan the Common Eider flocks around Varanger.",
+        "nl": "Een wintervogel van de noordelijkste kust: scan de groepen eiders rond Varanger."
+      }
+    },
+    "thbmur": {
+      "here": {
+        "en": "Nests in small numbers at only a few colonies in the north, among far more Common Guillemots; Hornøya is the easiest.",
+        "nl": "Broedt in kleine aantallen op slechts enkele kolonies in het noorden, tussen veel meer zeekoeten; Hornøya is het makkelijkst."
+      }
+    },
+    "atlpuf": {
+      "here": {
+        "en": "Nests in burrows on grassy cliff tops at Røst, Runde, Lofoten and Hornøya, from spring to August.",
+        "nl": "Broedt in holen op grazige kliftoppen bij Røst, Runde, Lofoten en Hornøya, van het voorjaar tot augustus."
+      }
+    },
+    "doveki": {
+      "here": {
+        "en": "Breeds on Svalbard, so you meet it from the mainland coast mainly in winter, often after storms; scan the auk flocks offshore.",
+        "nl": "Broedt op Spitsbergen, dus aan de kust van het vasteland zie je hem vooral in de winter, vaak na stormen; scan de groepen alken op zee."
+      }
+    },
+    "y00478": {
+      "here": {
+        "en": "A scarce winter visitor to Norway's coast, mostly from Greenland; check every pale gull at the fish quays.",
+        "nl": "Een schaarse wintergast aan de Noorse kust, vooral uit Groenland; controleer elke lichte meeuw bij de visserskades."
+      }
+    },
+    "glagul": {
+      "here": {
+        "en": "Common in winter at fishing harbours in northern Norway; check each one for the smaller Iceland Gull.",
+        "nl": "'s Winters algemeen in vissershavens in Noord-Noorwegen; kijk of er een kleinere kleine burgemeester tussen zit."
+      }
+    },
+    "yebloo": {
+      "here": {
+        "en": "A rare winter and spring bird off northern Norway, with Varanger and the Finnmark coast the best places; it needs luck and a good scope.",
+        "nl": "Een zeldzame winter- en voorjaarsvogel voor Noord-Noorwegen, met Varanger en de kust van Finnmark als beste plekken; je hebt geluk en een goede telescoop nodig."
+      }
+    },
+    "comloo": {
+      "here": {
+        "en": "Seen mainly in winter along the Norwegian coast, often in sheltered fjords and bays.",
+        "nl": "Vooral 's winters te zien langs de Noorse kust, vaak in beschutte fjorden en baaien."
+      }
+    },
+    "lcspet": {
+      "here": {
+        "en": "Visits its colonies only at night; the usual chance is a night visit or a boat trip at dusk to one of the few known colonies.",
+        "nl": "Bezoekt zijn kolonies alleen 's nachts; de gebruikelijke kans is een nachtelijk bezoek of een boottocht in de schemering naar een van de weinige bekende kolonies."
+      }
+    },
+    "pomjae": {
+      "here": {
+        "en": "Mostly a passage bird: it passes the northern coast in spring and autumn.",
+        "nl": "Vooral een doortrekker: hij trekt in het voorjaar en de herfst langs de noordkust."
+      }
+    },
+    "parjae": {
+      "here": {
+        "en": "Nests on coastal moors and islands and chases gulls and terns to steal their food.",
+        "nl": "Broedt op heiden en eilanden aan de kust en jaagt meeuwen en sterns na om hun voedsel af te pakken."
+      }
+    },
+    "gresku1": {
+      "here": {
+        "en": "Nests on coastal islands and moors in small numbers and dives at anyone near the nest.",
+        "nl": "Broedt in kleine aantallen op eilanden en heiden aan de kust en duikt op iedereen die dicht bij het nest komt."
+      }
+    },
+    "norgan": {
+      "here": {
+        "en": "Runde is the best-known colony in Norway; birds are easy to see from the cliff paths or on a boat trip.",
+        "nl": "Runde is de bekendste kolonie in Noorwegen; je ziet de vogels makkelijk vanaf de klifpaden of op een boottocht."
+      }
+    },
+    "caster1": {
+      "here": {
+        "en": "A Baltic breeder: look on coastal islets around Åland and along the Finnish and Swedish coasts in summer; it is rare on Norway's coast.",
+        "nl": "Een broedvogel van de Oostzee: kijk in de zomer bij kustrotsjes rond Åland en langs de Finse en Zweedse kust; aan de Noorse kust is hij zeldzaam."
+      }
+    },
+    "pursan": {
+      "here": {
+        "en": "Winters on weedy rocks along the Norwegian coast and breeds on the high fjell.",
+        "nl": "Overwintert op rotsen met wier langs de Noorse kust en broedt op de hoge fjell."
+      }
+    },
+    "rocpip1": {
+      "here": {
+        "en": "Found on rocky shores all along the coast and often around the seabird cliffs.",
+        "nl": "Te vinden op rotskusten langs de hele kust en vaak rond de vogelkliffen."
+      }
+    }
+  }
+}

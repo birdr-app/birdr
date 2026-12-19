@@ -1,0 +1,22 @@
+{
+  "code": "snoowl1",
+  "name": {
+    "en": "Snowy Owl",
+    "nl": "Sneeuwuil"
+  },
+  "latin": "Bubo scandiacus",
+  "look_for": [
+    {
+      "en": "Large white owl, rounded **head**, yellow eyes",
+      "nl": "Grote witte uil, ronde **kop**, gele ogen"
+    },
+    {
+      "en": "Male almost pure white; female heavily barred",
+      "nl": "Mannetje vrijwel helderwit; vrouwtje zwaar gebandeerd"
+    },
+    {
+      "en": "Perches on rocks and mounds, hunts by day",
+      "nl": "Zit op rotsen en heuveltjes, jaagt overdag"
+    }
+  ]
+}

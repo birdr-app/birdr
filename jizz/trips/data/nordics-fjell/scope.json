@@ -1,0 +1,30 @@
+{
+  "country": "NORDICS-FJELL",
+  "notes": "Fjell and tundra: Dovrefjell, Hardangervidda, Jotunheimen, Abisko, Kebnekaise, Sylan, Kilpisjärvi, Utsjoki and Kevo, the Finnmark plateau. Hand-picked: the ptarmigans, Dotterel, Rough-legged Buzzard, Gyr Falcon, Snowy Owl (irregular, a lemming-year bird), Snow, Lapland and Shore Lark, Ring Ouzel, Bluethroat, Temminck's Stint, Red-necked Phalarope, Long-tailed Skua and Red-throated Pipit. Gyr Falcon and Snowy Owl are rarities for a normal trip: say so.",
+  "manual": true,
+  "add": [
+    "wilpta",
+    "rocpta1",
+    "eurdot",
+    "rolhaw",
+    "gyrfal",
+    "snoowl1",
+    "snobun",
+    "laplon",
+    "horlar",
+    "rinouz1",
+    "blueth",
+    "temsti",
+    "renpha",
+    "lotjae",
+    "retpip"
+  ],
+  "drop": [],
+  "first_day": [],
+  "lookalikes": [
+    {
+      "here": "rolhaw",
+      "home": "combuz1"
+    }
+  ]
+}

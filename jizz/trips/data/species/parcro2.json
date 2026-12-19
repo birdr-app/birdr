@@ -1,0 +1,22 @@
+{
+  "code": "parcro2",
+  "name": {
+    "en": "Parrot Crossbill",
+    "nl": "Grote kruisbek"
+  },
+  "latin": "Loxia pytyopsittacus",
+  "look_for": [
+    {
+      "en": "Very thick, deep **bill** with crossed tips",
+      "nl": "Zeer dikke, hoge **snavel** met gekruiste punten"
+    },
+    {
+      "en": "Bigger than Common Crossbill, thick **neck**",
+      "nl": "Groter dan kruisbek, dikke **nek**"
+    },
+    {
+      "en": "Male brick red, female olive-yellow; feeds in pines",
+      "nl": "Mannetje baksteenrood, vrouwtje olijfgeel; in dennen"
+    }
+  ]
+}

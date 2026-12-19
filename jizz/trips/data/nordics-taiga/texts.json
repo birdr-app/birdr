@@ -1,0 +1,233 @@
+{
+  "country": "NORDICS-TAIGA",
+  "intro": {
+    "en": "The boreal forests and bogs of Finland, Sweden and eastern Norway: Oulanka, Kuusamo, Kuhmo, Pasvik, Muddus, Idre and Femundsmarka. Old spruce and pine hold grouse, owls, woodpeckers and the rarer finches, and the bogs hold the waders. Many are hard to find and some need a hide or a local guide. This pack adds 27 species.",
+    "nl": "De boreale bossen en venen van Finland, Zweden en Oost-Noorwegen: Oulanka, Kuusamo, Kuhmo, Pasvik, Muddus, Idre en Femundsmarka. Oud sparren- en dennenbos herbergt hoenders, uilen, spechten en de zeldzamere vinken, en in de venen zitten de steltlopers. Veel soorten zijn moeilijk te vinden en sommige vragen een schuilhut of een lokale gids. Dit pakket voegt 27 soorten toe."
+  },
+  "units": {
+    "grouse-and-bog-birds": {
+      "title": {
+        "en": "Grouse and bog waders",
+        "nl": "Hoenders en steltlopers van het veen"
+      },
+      "intro": {
+        "en": "Capercaillie, Black Grouse and Hazel Grouse live in old forest and on bog edges, and Great Snipe and Jack Snipe on wet ground. All are shy: go at dawn or dusk, or book a hide.",
+        "nl": "Auerhoen, korhoen en hazelhoen leven in oud bos en langs de randen van venen, poelsnip en bokje op natte grond. Allemaal schuw: ga bij zonsopgang of in de schemering, of boek een schuilhut."
+      }
+    },
+    "taiga-owls": {
+      "title": {
+        "en": "Owls of the taiga",
+        "nl": "Uilen van de taiga"
+      },
+      "intro": {
+        "en": "Six owls of the northern forest, from the tiny Pygmy-Owl to the huge Great Grey Owl and Eagle Owl. Hawk Owl hunts by day; the others are found by voice at dusk and in the small hours, or by a guide who knows the roosts. Numbers swing with the vole cycle, so a place that is empty one year can hold several the next.",
+        "nl": "Zes uilen van het noordelijke bos, van de kleine dwerguil tot de enorme laplanduil en oehoe. De sperweruil jaagt overdag; de andere vind je op de roep in de schemering en in de kleine uurtjes, of met een gids die de slaapplaatsen kent. Aantallen volgen de muizencyclus, dus een plek die het ene jaar leeg is, kan het volgende jaar meerdere uilen hebben."
+      }
+    },
+    "woodpeckers-jays-and-tits": {
+      "title": {
+        "en": "Woodpeckers, jays and Siberian Tit",
+        "nl": "Spechten, gaaien en bruinkopmees"
+      },
+      "intro": {
+        "en": "Three-toed Woodpecker likes old spruce with dead trees. White-backed Woodpecker needs old birch and aspen woods and is rare. Siberian Jay, Siberian Tit and Spotted Nutcracker live in the conifers, and the jay and the tit often come close to huts and feeders.",
+        "nl": "Drieteenspecht houdt van oud sparrenbos met dood hout. Witrugspecht heeft oude berken- en espenbossen nodig en is zeldzaam. Taigagaai, bruinkopmees en notenkraker leven in naaldbos, en de gaai en de mees komen vaak dichtbij hutten en voerplekken."
+      }
+    },
+    "taiga-finches": {
+      "title": {
+        "en": "Grosbeak, crossbills and waxwing",
+        "nl": "Haakbek, kruisbekken en pestvogel"
+      },
+      "intro": {
+        "en": "Pine Grosbeak and Bohemian Waxwing live in northern spruce forest and are easiest to find where rowan berries ripen. Parrot and Two-barred Crossbill follow the cone crop, so numbers change a lot between years. Listen for flight calls, then check the treetops.",
+        "nl": "Haakbek en pestvogel leven in noordelijk sparrenbos en zijn het makkelijkst te vinden waar de lijsterbessen rijpen. Grote kruisbek en witbandkruisbek volgen de kegeloogst, dus aantallen verschillen sterk van jaar tot jaar. Luister naar vluchtroepen en kijk dan in de toppen."
+      }
+    },
+    "eastern-forest-songbirds": {
+      "title": {
+        "en": "Bluetail, Arctic Warbler, buntings",
+        "nl": "Blauwstaart, boszanger en gorzen"
+      },
+      "intro": {
+        "en": "Four birds that reach Fennoscandia from the east, mostly in northern and eastern Finland. Red-flanked Bluetail sings from old spruce forest, Arctic Warbler from willow and birch scrub along streams, and Rustic and Little Bunting from damp forest edges and bog fringes. All are scarce and patchy: ask locals where this year's birds are.",
+        "nl": "Vier vogels die Fennoscandinavië vanuit het oosten bereiken, vooral in noordelijk en oostelijk Finland. De blauwstaart zingt in oud sparrenbos, de Noordse boszanger in wilgen- en berkenstruweel langs beken, en bosgors en dwerggors langs vochtige bosranden en venen. Allemaal schaars en grillig verspreid: vraag plaatselijk waar de vogels dit jaar zitten."
+      }
+    },
+    "bog-and-lake-birds": {
+      "title": {
+        "en": "Bean Goose, Smew, Spotted Redshank",
+        "nl": "Taigarietgans, nonnetje, zwarte ruiter"
+      },
+      "intro": {
+        "en": "Taiga Bean Goose nests on quiet forest bogs and Smew in tree holes by forest lakes and rivers. Spotted Redshank breeds on open bogs and clearings. All three show best from May to July, when they are on territory.",
+        "nl": "De taigarietgans broedt op rustige veenmoerassen in het bos en het nonnetje in boomholtes bij bosmeren en rivieren. De zwarte ruiter broedt op open venen en kapvlakten. Alle drie zie je het best van mei tot juli, als ze op hun territorium zitten."
+      }
+    }
+  },
+  "species": {
+    "hazgro1": {
+      "here": {
+        "en": "Lives in dense spruce forest with alder and birch by streams, and most people see one when it flushes from a forest track.",
+        "nl": "Leeft in dicht sparrenbos met els en berk langs beken, en de meeste mensen zien er een als hij opvliegt van een bospad."
+      }
+    },
+    "wescap1": {
+      "here": {
+        "en": "Males display at leks in old pine forest in April and May; a hide or a local guide is the reliable way to see one.",
+        "nl": "Hanen baltsen in april en mei op leks in oud dennenbos; een schuilhut of een lokale gids is de betrouwbare manier om er een te zien."
+      }
+    },
+    "blagro1": {
+      "here": {
+        "en": "Males display at dawn on bogs and open ground from April into May.",
+        "nl": "Hanen baltsen bij zonsopgang op venen en open terrein, van april tot in mei."
+      }
+    },
+    "jacsni": {
+      "here": {
+        "en": "Breeds on wet bogs in the north, where the male's display song sounds like a distant galloping horse; it rarely shows itself.",
+        "nl": "Broedt op natte venen in het noorden, waar het baltslied van het mannetje klinkt als een paard dat in de verte galoppeert; hij laat zich zelden zien."
+      }
+    },
+    "gresni1": {
+      "here": {
+        "en": "Males display at night in late spring on wet meadows and birch scrub, mostly in the Norwegian and Swedish mountains.",
+        "nl": "Mannetjes baltsen 's nachts in het late voorjaar op natte weiden en in berkenstruweel, vooral in de Noorse en Zweedse bergen."
+      }
+    },
+    "spored": {
+      "here": {
+        "en": "A bird of northern bogs and forest clearings; in summer it is almost black, quite unlike the grey winter bird.",
+        "nl": "Een vogel van noordelijke venen en kapvlakten; in de zomer is hij bijna zwart, heel anders dan de grijze wintervogel."
+      }
+    },
+    "eueowl1": {
+      "here": {
+        "en": "Found at night by its deep hoot, from forested crags and cliffs; by day it hides.",
+        "nl": "Je vindt hem 's nachts op zijn diepe roep, vanaf beboste rotsen en kliffen; overdag houdt hij zich schuil."
+      }
+    },
+    "nohowl": {
+      "here": {
+        "en": "Hunts by day from treetops over open forest and bogs; numbers follow the vole cycle, so ask locally where one is this year.",
+        "nl": "Jaagt overdag vanaf boomtoppen boven open bos en venen; de aantallen volgen de muizencyclus, dus vraag ter plaatse waar er dit jaar een zit."
+      }
+    },
+    "eupowl1": {
+      "here": {
+        "en": "Calls at dusk and dawn in old spruce forest, mostly in late winter and early spring; whistle back and it may come to a treetop.",
+        "nl": "Roept in de schemering en bij zonsopgang in oud sparrenbos, vooral in late winter en vroeg voorjaar; fluit terug en hij komt misschien in een boomtop zitten."
+      }
+    },
+    "uraowl1": {
+      "here": {
+        "en": "Roosts by day against a spruce trunk and nests in big boxes and broken stumps; a guide will know the territories.",
+        "nl": "Zit overdag tegen een sparrenstam en nestelt in grote kasten en afgebroken stronken; een gids kent de territoria."
+      }
+    },
+    "grgowl": {
+      "here": {
+        "en": "A scarce owl of big, quiet bogs and old forest that often hunts at dusk or by day; it needs luck or a guide.",
+        "nl": "Een schaarse uil van grote, rustige venen en oud bos die vaak in de schemering of overdag jaagt; je hebt geluk of een gids nodig."
+      }
+    },
+    "borowl": {
+      "here": {
+        "en": "Sings on still nights in late winter and spring, so you hear far more than you see.",
+        "nl": "Zingt op windstille nachten in late winter en voorjaar, dus je hoort er veel meer dan je ziet."
+      }
+    },
+    "ettwoo1": {
+      "here": {
+        "en": "Look for rings of small holes drilled round old spruce trunks.",
+        "nl": "Zoek naar ringen van kleine gaatjes rond oude sparrenstammen."
+      }
+    },
+    "whbwoo1": {
+      "here": {
+        "en": "A rare woodpecker of old broadleaf woods with plenty of dead birch and aspen.",
+        "nl": "Een zeldzame specht van oud loofbos met veel dode berken en espen."
+      }
+    },
+    "sibjay1": {
+      "here": {
+        "en": "Quiet and easy to miss until it appears at a hut or picnic spot; stop and wait and it will often come close.",
+        "nl": "Stil en makkelijk te missen tot hij bij een hut of picknickplek opduikt; blijf staan en wacht, dan komt hij vaak dichtbij."
+      }
+    },
+    "gyhchi": {
+      "here": {
+        "en": "Scarce: found in old northern spruce forest, mostly in Finland and the far north of Sweden and Norway, and often at forest feeders.",
+        "nl": "Schaars: te vinden in oud noordelijk sparrenbos, vooral in Finland en het uiterste noorden van Zweden en Noorwegen, en vaak bij voerplekken in het bos."
+      }
+    },
+    "eurnut3": {
+      "here": {
+        "en": "A local bird of conifer forest; listen for its harsh croaking call from a treetop.",
+        "nl": "Een lokale vogel van naaldbos; luister naar zijn rauwe, krassende roep vanuit een boomtop."
+      }
+    },
+    "pingro": {
+      "here": {
+        "en": "Easy to overlook in the treetops, where it feeds quietly on buds and berries.",
+        "nl": "Makkelijk te missen in de toppen, waar hij rustig knoppen en bessen eet."
+      }
+    },
+    "parcro2": {
+      "here": {
+        "en": "The heaviest-billed crossbill of the north, found in pine forest; telling it from Common Crossbill takes a good view or the call.",
+        "nl": "De kruisbek met de zwaarste snavel van het noorden, te vinden in dennenbos; hem onderscheiden van de kruisbek vraagt een goed zicht of de roep."
+      }
+    },
+    "whwcro": {
+      "here": {
+        "en": "Irruptive and unpredictable: a flock may appear in larch or spruce one year and be absent the next.",
+        "nl": "Onvoorspelbaar: de ene winter kan er een groep in lariks of spar zitten en de volgende geen enkele."
+      }
+    },
+    "bohwax": {
+      "here": {
+        "en": "Flocks come to rowan and other berry bushes in autumn and winter; in summer it is a scarce bird of northern forest and bogs.",
+        "nl": "Groepen komen in herfst en winter naar lijsterbes en andere bessenstruiken; in de zomer is het een schaarse vogel van noordelijk bos en venen."
+      }
+    },
+    "refblu1": {
+      "here": {
+        "en": "Scarce and local, mostly in Finland, where it sings from old spruce forest in late spring and early summer.",
+        "nl": "Schaars en lokaal, vooral in Finland, waar hij in het late voorjaar en de vroege zomer zingt in oud sparrenbos."
+      }
+    },
+    "arcwar1": {
+      "here": {
+        "en": "Arrives late, from the end of May; it sings from willow and birch scrub along streams and bogs.",
+        "nl": "Komt laat aan, vanaf eind mei; hij zingt in wilgen- en berkenstruweel langs beken en venen."
+      }
+    },
+    "rusbun": {
+      "here": {
+        "en": "Breeds in damp spruce and birch forest with bog patches in northern Finland and Sweden; the male sings from a treetop.",
+        "nl": "Broedt in vochtig sparren- en berkenbos met veenvlekken in noordelijk Finland en Zweden; het mannetje zingt vanuit een boomtop."
+      }
+    },
+    "litbun": {
+      "here": {
+        "en": "A scarce breeder on bog edges and willow scrub in northern Finland, much rarer in Sweden and Norway.",
+        "nl": "Een schaarse broedvogel op veenranden en in wilgenstruweel in noordelijk Finland, veel zeldzamer in Zweden en Noorwegen."
+      }
+    },
+    "taibeg1": {
+      "here": {
+        "en": "Nests on quiet forest bogs and lake shores in the north and is shy: look from a distance.",
+        "nl": "Broedt op rustige veenmoerassen en meeroevers in het noorden en is schuw: kijk van een afstand."
+      }
+    },
+    "smew": {
+      "here": {
+        "en": "Nests in old woodpecker holes by forest lakes and slow rivers in the north; the white drake is the one to look for in spring.",
+        "nl": "Broedt in oude spechtenholen bij bosmeren en trage rivieren in het noorden; zoek in het voorjaar naar de witte woerd."
+      }
+    }
+  }
+}

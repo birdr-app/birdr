@@ -1,0 +1,22 @@
+{
+  "code": "kineid",
+  "name": {
+    "en": "King Eider",
+    "nl": "Koningseider"
+  },
+  "latin": "Somateria spectabilis",
+  "look_for": [
+    {
+      "en": "Male: orange **bill** with a swollen shield",
+      "nl": "Mannetje: oranje **snavel** met opgezwollen schild"
+    },
+    {
+      "en": "Pale blue-grey **crown**, white breast, black body",
+      "nl": "Lichtblauwgrijze **kruin**, witte borst, zwart lijf"
+    },
+    {
+      "en": "Female warm brown with a curved, upturned **gape**",
+      "nl": "Vrouwtje warmbruin met een opgekrulde **mondhoek**"
+    }
+  ]
+}

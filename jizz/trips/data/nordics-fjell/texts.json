@@ -1,0 +1,131 @@
+{
+  "country": "NORDICS-FJELL",
+  "intro": {
+    "en": "The treeless high ground above the birch belt: Dovrefjell, Hardangervidda, Abisko, Kilpisjärvi and the Finnmark plateau. Ptarmigans, Dotterel and the buntings nest on the bare tops, and raptors and skuas hunt the same ground. Gyr Falcon and Snowy Owl are rarities on a normal trip, and Dotterel and Rock Ptarmigan mean a walk up high. This pack adds 15 species.",
+    "nl": "Het boomloze hoogland boven de berkengordel: Dovrefjell, Hardangervidda, Abisko, Kilpisjärvi en het Finnmarkplateau. Sneeuwhoenders, morinelplevier en gorzen broeden op de kale toppen, en roofvogels en jagers jagen op hetzelfde terrein. Giervalk en sneeuwuil zijn zeldzaamheden op een gewone reis, en voor morinelplevier en alpensneeuwhoen moet je omhoog lopen. Dit pakket voegt 15 soorten toe."
+  },
+  "units": {
+    "ptarmigans-and-waders": {
+      "title": {
+        "en": "Ptarmigans and fjell waders",
+        "nl": "Sneeuwhoenders en steltlopers"
+      },
+      "intro": {
+        "en": "Willow Ptarmigan lives in birch and dwarf scrub and Rock Ptarmigan higher, on bare stony ground. Dotterel nests on the high bare tops, and Temminck's Stint and Red-necked Phalarope nest by the pools and streams lower down. Ptarmigan sit tight, so you can easily walk past one.",
+        "nl": "Moerassneeuwhoen leeft in berkenbos en tussen dwergstruiken, alpensneeuwhoen hoger op kale, stenige grond. De morinelplevier broedt op de hoge kale toppen, en temmincks strandloper en grauwe franjepoot broeden lager bij poelen en beken. Sneeuwhoenders blijven stil zitten, dus je loopt er makkelijk langs."
+      }
+    },
+    "fjell-hunters": {
+      "title": {
+        "en": "Fjell raptors, owl and skua",
+        "nl": "Roofvogels, uil en jager van de fjell"
+      },
+      "intro": {
+        "en": "Rough-legged Buzzard is the common raptor of the open fjell and hovers over the slopes. Gyr Falcon and Snowy Owl are rarities: you need luck or a guide, and Snowy Owl mostly shows in years with many lemmings. Long-tailed Skua nests on the tundra and follows lemming numbers too.",
+        "nl": "De ruigpootbuizerd is de gewone roofvogel van de open fjell en hangt biddend boven de hellingen. Giervalk en sneeuwuil zijn zeldzaamheden: je hebt geluk of een gids nodig, en de sneeuwuil laat zich vooral zien in jaren met veel lemmingen. De kleinste jager broedt op de toendra en volgt ook de lemmingaantallen."
+      }
+    },
+    "fjell-songbirds": {
+      "title": {
+        "en": "Songbirds of the fjell",
+        "nl": "Zangvogels van de fjell"
+      },
+      "intro": {
+        "en": "Snow Bunting nests in boulder fields, Lapland Bunting in damp dwarf scrub, and Shore Lark on bare windswept ground. Bluethroat sings from willow thickets and Red-throated Pipit from damp tundra. Ring Ouzel lives on stony slopes near the tree line.",
+        "nl": "De sneeuwgors broedt in rotsblokvelden, de ijsgors in vochtig dwergstruweel en de strandleeuwerik op kale, winderige grond. De blauwborst zingt in wilgenstruweel en de roodkeelpieper op vochtige toendra. De beflijster leeft op stenige hellingen bij de boomgrens."
+      }
+    }
+  },
+  "species": {
+    "wilpta": {
+      "here": {
+        "en": "Common on the birch and willow fjell; in summer the male has a reddish head and neck.",
+        "nl": "Algemeen op de fjell met berk en wilg; in de zomer heeft het mannetje een roodbruine kop en hals."
+      }
+    },
+    "rocpta1": {
+      "here": {
+        "en": "Lives higher than Willow Ptarmigan, on bare scree and rocks, so you usually need to climb above the tree line.",
+        "nl": "Leeft hoger dan het moerassneeuwhoen, op kale steenhopen en rotsen, dus meestal moet je boven de boomgrens klimmen."
+      }
+    },
+    "eurdot": {
+      "here": {
+        "en": "Nests on high bare plateaus above the tree line, such as Dovrefjell; it needs a climb, and it is tame once found.",
+        "nl": "Broedt op hoge, kale plateaus boven de boomgrens, zoals Dovrefjell; je moet omhoog, en hij is tam als je hem eenmaal vindt."
+      }
+    },
+    "rolhaw": {
+      "here": {
+        "en": "A bird of the open fjell above the tree line that hunts lemmings and voles, and breeds well in peak years.",
+        "nl": "Een vogel van de open fjell boven de boomgrens die op lemmingen en woelmuizen jaagt en in piekjaren goed broedt."
+      }
+    },
+    "gyrfal": {
+      "here": {
+        "en": "A rarity: a few pairs nest on mountain cliffs, and most trips do not see one; it needs luck and a local guide who knows a site.",
+        "nl": "Een zeldzaamheid: enkele paren broeden op bergrotsen en de meeste reizen zien er geen; je hebt geluk en een lokale gids met een bekende plek nodig."
+      }
+    },
+    "snoowl1": {
+      "here": {
+        "en": "Irregular: it breeds only in years with many lemmings, and in other years you can walk the fjell and find none.",
+        "nl": "Onregelmatig: hij broedt alleen in jaren met veel lemmingen, en in andere jaren kun je de fjell afstruinen zonder er een te vinden."
+      }
+    },
+    "lotjae": {
+      "here": {
+        "en": "Nests on open tundra and follows lemming numbers, so it is common in some years and scarce in others.",
+        "nl": "Broedt op open toendra en volgt de lemmingaantallen, dus het ene jaar is hij vrij talrijk en het andere schaars."
+      }
+    },
+    "horlar": {
+      "here": {
+        "en": "Look on bare, windswept ground above the tree line; the black and yellow face stands out.",
+        "nl": "Zoek op kale, winderige grond boven de boomgrens; het zwart-gele gezicht valt op."
+      }
+    },
+    "rinouz1": {
+      "here": {
+        "en": "Sings from boulders and stones on slopes near the tree line, from May.",
+        "nl": "Zingt vanaf rotsblokken en stenen op hellingen bij de boomgrens, vanaf mei."
+      }
+    },
+    "blueth": {
+      "here": {
+        "en": "Nordic birds have a red spot in the blue throat.",
+        "nl": "Vogels uit het noorden hebben een rode vlek in de blauwe keel."
+      }
+    },
+    "retpip": {
+      "here": {
+        "en": "A scarce nester on damp tundra and willow scrub in the far north; the male has a red throat and breast in summer.",
+        "nl": "Een schaarse broedvogel van vochtige toendra en wilgenstruweel in het hoge noorden; het mannetje heeft in de zomer een rode keel en borst."
+      }
+    },
+    "snobun": {
+      "here": {
+        "en": "Nests in boulder fields and scree on high ground; in winter flocks come down to coasts and fields.",
+        "nl": "Broedt in rotsblokvelden en op steenhopen in hoge streken; in de winter komen groepen naar kusten en akkers."
+      }
+    },
+    "laplon": {
+      "here": {
+        "en": "Common on the northern tundra and more local on the southern fjell.",
+        "nl": "Algemeen op de noordelijke toendra en meer plaatselijk op de zuidelijke fjell."
+      }
+    },
+    "temsti": {
+      "here": {
+        "en": "Nests by tundra pools and streams; males display in the air over the water with a trilling song.",
+        "nl": "Broedt bij toendrapoelen en beken; mannetjes baltsen in de lucht boven het water met een trillend lied."
+      }
+    },
+    "renpha": {
+      "here": {
+        "en": "Nests on small pools on the fjell and in the north; the female is the brighter bird.",
+        "nl": "Broedt op kleine poelen op de fjell en in het noorden; het vrouwtje is de felst gekleurde vogel."
+      }
+    }
+  }
+}

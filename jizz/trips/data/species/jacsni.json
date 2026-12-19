@@ -1,0 +1,22 @@
+{
+  "code": "jacsni",
+  "name": {
+    "en": "Jack Snipe",
+    "nl": "Bokje"
+  },
+  "latin": "Lymnocryptes minimus",
+  "look_for": [
+    {
+      "en": "Very small snipe with a short **bill**",
+      "nl": "Zeer kleine snip met een korte **snavel**"
+    },
+    {
+      "en": "Dark **crown** without a pale central stripe",
+      "nl": "Donkere **kruin** zonder lichte middenstreep"
+    },
+    {
+      "en": "Sits tight, then flushes late and silent",
+      "nl": "Blijft zitten en vliegt laat en stil op"
+    }
+  ]
+}

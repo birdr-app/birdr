@@ -1,0 +1,22 @@
+{
+  "code": "lcspet",
+  "name": {
+    "en": "Leach's Storm-Petrel",
+    "nl": "Vaal stormvogeltje"
+  },
+  "latin": "Hydrobates leucorhous",
+  "look_for": [
+    {
+      "en": "Sooty-brown, longer-winged than European Storm-Petrel",
+      "nl": "Zwartbruin, langere vleugels dan stormvogeltje"
+    },
+    {
+      "en": "White **rump** patch, often split by a dark line",
+      "nl": "Witte **stuit**, vaak gedeeld door een donkere streep"
+    },
+    {
+      "en": "Bounding, erratic flight with a pale **wing** bar",
+      "nl": "Springerige, grillige vlucht met een bleke **vleugel**streep"
+    }
+  ]
+}

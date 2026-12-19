@@ -1,0 +1,22 @@
+{
+  "code": "laplon",
+  "name": {
+    "en": "Lapland Bunting",
+    "nl": "IJsgors"
+  },
+  "latin": "Calcarius lapponicus",
+  "look_for": [
+    {
+      "en": "Male: black **head** and bib, chestnut nape",
+      "nl": "Mannetje: zwarte **kop** en bef, kastanjebruine nek"
+    },
+    {
+      "en": "Chestnut **wing** panel, streaked flanks",
+      "nl": "Kastanjebruin **vleugel**vlak, gestreepte flanken"
+    },
+    {
+      "en": "Shuffling walk on open ground, sings in flight",
+      "nl": "Loopt over open grond, zingt in de vlucht"
+    }
+  ]
+}

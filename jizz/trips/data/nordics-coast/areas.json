@@ -1,0 +1,77 @@
+{
+  "note": "Seabird cliffs and the Arctic coast: Runde, Utsira, Lofoten and Røst, Andøya, Nordkapp, the Varanger fjord, Hornøya and Vardø, Båtsfjord, Stora Karlsö, Kullaberg, Åland, the Kvarken. Coordinates typed by hand; edit by hand.",
+  "areas": [
+    {
+      "name": "Runde (NO)",
+      "lat": 62.4,
+      "lon": 5.63,
+      "weight": 1
+    },
+    {
+      "name": "Utsira (NO)",
+      "lat": 59.3,
+      "lon": 4.9,
+      "weight": 1
+    },
+    {
+      "name": "Røst and Lofoten (NO)",
+      "lat": 67.5,
+      "lon": 12.1,
+      "weight": 1
+    },
+    {
+      "name": "Andøya (NO)",
+      "lat": 69.15,
+      "lon": 16.0,
+      "weight": 1
+    },
+    {
+      "name": "Nordkapp (NO)",
+      "lat": 71.1,
+      "lon": 25.8,
+      "weight": 1
+    },
+    {
+      "name": "Varanger fjord, Ekkerøy (NO)",
+      "lat": 70.07,
+      "lon": 30.2,
+      "weight": 1
+    },
+    {
+      "name": "Hornøya and Vardø (NO)",
+      "lat": 70.37,
+      "lon": 31.1,
+      "weight": 1
+    },
+    {
+      "name": "Båtsfjord (NO)",
+      "lat": 70.63,
+      "lon": 29.7,
+      "weight": 1
+    },
+    {
+      "name": "Stora Karlsö (SE)",
+      "lat": 57.28,
+      "lon": 17.97,
+      "weight": 1
+    },
+    {
+      "name": "Kullaberg (SE)",
+      "lat": 56.3,
+      "lon": 12.45,
+      "weight": 1
+    },
+    {
+      "name": "Åland (FI)",
+      "lat": 60.2,
+      "lon": 20.0,
+      "weight": 1
+    },
+    {
+      "name": "Kvarken, Vaasa (FI)",
+      "lat": 63.3,
+      "lon": 21.2,
+      "weight": 1
+    }
+  ]
+}

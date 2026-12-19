@@ -1,0 +1,40 @@
+{
+  "country": "NORDICS-COAST",
+  "notes": "Seabird cliffs and the Arctic coast: Runde, Utsira, Røst and Lofoten, Andøya, Nordkapp, the Varanger fjord, Hornøya and Vardø, Båtsfjord, Stora Karlsö, Kullaberg, Åland and the Kvarken. Hand-picked: the auks (Puffin, Razorbill, Common and Brünnich's Guillemot, Black Guillemot, Little Auk), Gannet, Fulmar, Shag, Kittiwake, the skuas, Glaucous and Iceland Gull, the storm-petrels, King and Steller's Eider, Great Northern and White-billed Diver, Purple Sandpiper, Ruddy Turnstone, Rock Pipit and Caspian Tern. Several only show at a few places or in winter (Little Auk, White-billed Diver, Iceland Gull, Steller's Eider): the writer should say where.",
+  "manual": true,
+  "add": [
+    "atlpuf",
+    "razorb",
+    "commur",
+    "thbmur",
+    "blkgui",
+    "doveki",
+    "norgan",
+    "norful",
+    "eursha1",
+    "bklkit",
+    "glagul",
+    "y00478",
+    "gresku1",
+    "parjae",
+    "pomjae",
+    "lcspet",
+    "bripet",
+    "kineid",
+    "steeid",
+    "comloo",
+    "yebloo",
+    "pursan",
+    "rudtur",
+    "rocpip1",
+    "caster1"
+  ],
+  "drop": [],
+  "first_day": [],
+  "lookalikes": [
+    {
+      "here": "y00478",
+      "home": "euhgul1"
+    }
+  ]
+}

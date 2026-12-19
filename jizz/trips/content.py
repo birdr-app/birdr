@@ -298,6 +298,35 @@ TRIPS: dict[str, dict] = {
         'parent': 'SEEUROPE',
         'countries': ['SI', 'HR', 'BA', 'ME', 'BG', 'RO', 'RS'],
     },
+    # The Nordics: Norway, Sweden and Finland as one trip (a row per country in the trip list), with three packs.
+    # Draft: the photos are unreviewed picks, see each scope.json and approve them on /trip-photos.
+    'NORDICS': {
+        'name': {'en': 'Norway, Sweden and Finland: the Nordics', 'nl': 'Noorwegen, Zweden en Finland: de Noordse landen'},
+        'languages': ('en', 'nl'),
+        'countries': ['NO', 'SE', 'FI'],
+        'draft': True,
+    },
+    'NORDICS-TAIGA': {
+        'name': {'en': 'Taiga forests and bogs', 'nl': 'Taigabossen en venen'},
+        'languages': ('en', 'nl'),
+        'parent': 'NORDICS',
+        'countries': ['FI', 'SE', 'NO'],
+        'draft': True,
+    },
+    'NORDICS-FJELL': {
+        'name': {'en': 'Fjell and tundra', 'nl': 'Fjell en toendra'},
+        'languages': ('en', 'nl'),
+        'parent': 'NORDICS',
+        'countries': ['NO', 'SE', 'FI'],
+        'draft': True,
+    },
+    'NORDICS-COAST': {
+        'name': {'en': 'Seabird cliffs and the Arctic coast', 'nl': 'Vogelrotsen en de Arctische kust'},
+        'languages': ('en', 'nl'),
+        'parent': 'NORDICS',
+        'countries': ['NO', 'SE', 'FI'],
+        'draft': True,
+    },
     # Madagascar: country trip over the classic route plus three packs. Photos not yet approved on /trip-photos.
     'MG': {'name': {'en': 'Madagascar', 'nl': 'Madagaskar'}, 'languages': ('en', 'nl'), 'draft': True},
     'MG-NORTH': {
