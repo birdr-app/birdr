@@ -756,3 +756,96 @@ def courses_overview(request):
         sent=request.GET.get('sent', ''),
     )
     return render(request, 'marketing/courses_overview.html', context)
+
+
+# Texts the apps need that the website pages do not have, per course language. The apps fetch these
+# together with the website texts of a course (see ``course_texts``), so a course is written once.
+APP_COURSE_TEXTS = {
+    'nl': {
+        'bird_n_of': 'Vogel {n} van {total}',
+        'start_birds': 'Begin met vogel 1',
+        'back': 'Terug',
+        'next_bird': 'Volgende vogel',
+        'listen': 'Luister',
+        'listen_to': 'Luister naar de {name}',
+        'lesson_done': 'Les {week} klaar',
+        'back_to_course': 'Terug naar de cursus',
+        'finish_lesson': 'Les afronden',
+        'lesson_load_error': 'De les kon niet worden geladen.',
+        'course_load_error': 'De cursus kon niet worden geladen.',
+        'retry': 'Opnieuw proberen',
+        'lessons_done': '{done} van {total} lessen klaar',
+        'practice_button': 'Oefenen',
+        'loading': 'Laden…',
+        'none_due': 'Er is nu niets aan de beurt. Kom later terug, of bekijk een les nog eens.',
+        'due_count': '{n} vogels om te herhalen',
+        'which_both': 'Welke vogel is dit?',
+        'next_lesson_button': 'Volgende les',
+        'here_start': 'Begin hier',
+        'start_lesson': 'Start les',
+        'course_complete': 'Je hebt de hele cursus gedaan!',
+        'repeat_hint': 'Herhaal een les wanneer je wilt.',
+        'opens_after': 'Gaat open na les {n}',
+        'step_n_of': 'Stap {n} van {total}',
+        'unlock_hint': 'Een les gaat open als je de vorige hebt gedaan.',
+    },
+    'en': {
+        'bird_n_of': 'Bird {n} of {total}',
+        'start_birds': 'Start with bird 1',
+        'back': 'Back',
+        'next_bird': 'Next bird',
+        'listen': 'Listen',
+        'listen_to': 'Listen to the {name}',
+        'lesson_done': 'Lesson {week} done',
+        'back_to_course': 'Back to the course',
+        'finish_lesson': 'Finish lesson',
+        'lesson_load_error': 'The lesson could not be loaded.',
+        'course_load_error': 'The course could not be loaded.',
+        'retry': 'Try again',
+        'lessons_done': '{done} of {total} lessons done',
+        'practice_button': 'Practice',
+        'loading': 'Loading…',
+        'none_due': 'Nothing is due right now. Come back later, or have another look at a lesson.',
+        'due_count': '{n} birds to repeat',
+        'which_both': 'Which bird is this?',
+        'next_lesson_button': 'Next lesson',
+        'here_start': 'Start here',
+        'start_lesson': 'Start lesson',
+        'course_complete': 'You have done the whole course!',
+        'repeat_hint': 'Repeat a lesson whenever you like.',
+        'opens_after': 'Opens after lesson {n}',
+        'step_n_of': 'Step {n} of {total}',
+        'unlock_hint': 'A lesson opens when you have done the one before.',
+    },
+}
+# What the apps take from a course's website texts (``ui`` entries; the quiz texts in ``js`` come whole).
+APP_UI_KEYS = (
+    'h1', 'start', 'all_title', 'kicker', 'today', 'to_quiz', 'quiz_start', 'quiz', 'photo_by', 'unknown', 'look_for', 'where_when',
+    'recording', 'dont_confuse', 'outside', 'birds_count', 'minutes_short', 'sound_label', 'syllabus_name',
+    'practice', 'practice_title', 'practice_lead', 'practice_start', 'practice_back', 'quiz_questions',
+    'quiz_sound_only', 'quiz_with_review',
+)
+
+
+def course_texts(course: str) -> dict:
+    """Everything an app needs to write the pages of one course in the course's own language."""
+    site = SITES[course]
+    texts = dict(APP_COURSE_TEXTS[site['locale']])
+    texts.update({k: site['ui'][k] for k in APP_UI_KEYS if k in site['ui']})
+    texts.update({k: v for k, v in site['js'].items() if k not in ('storage_key', 'srs_key', 'api_base')})
+    return {
+        'course': course,
+        'locale': site['locale'],
+        'srs': bool(site.get('srs')),
+        'texts': texts,
+        # What the practice page says differently from a lesson quiz.
+        'practice_texts': dict(site.get('practice_js', {})),
+    }
+
+
+@require_GET
+def courses_texts_api(request, slug: str):
+    """The texts of one course, for the mobile app."""
+    if slug not in SITES:
+        raise Http404
+    return JsonResponse(course_texts(slug))

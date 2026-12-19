@@ -590,6 +590,7 @@ urlpatterns = [
     path('api/app-version/', AppVersionView.as_view(), name='app-version'),
     path('api/courses/', marketing_course.courses_overview_api, name='courses-overview'),
     path('api/courses/<slug:slug>/', CourseDetailView.as_view(), name='course-detail'),
+    path('api/courses/<slug:slug>/texts/', marketing_course.courses_texts_api, name='course-texts'),
     path('api/courses/<slug:slug>/progress/', CourseProgressView.as_view(), name='course-progress'),
     path('api/courses/<slug:slug>/srs/', CourseSrsView.as_view(), name='course-srs'),
     path('api/courses/<slug:slug>/practice-birds/', CoursePracticeBirdsView.as_view(), name='course-practice-birds'),

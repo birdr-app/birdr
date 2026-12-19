@@ -187,3 +187,21 @@ class CoursesOverviewTestCase(TestCase):
             sorted(first), ['beta', 'course', 'href', 'language', 'lessons', 'level', 'region', 'title'],
         )
         self.assertTrue(first['href'].startswith('/'))
+
+    def test_texts_api_gives_each_course_its_own_language(self):
+        from jizz.marketing.course import COURSE_OVERVIEW
+
+        for course, *_ in COURSE_OVERVIEW:
+            response = self.client.get(f'/api/courses/{course}/texts/')
+            self.assertEqual(response.status_code, 200, course)
+            data = response.json()
+            self.assertIn(data['locale'], ('nl', 'en'))
+            for key in ('right', 'wrong', 'next_question', 'bird_n_of', 'back_to_course', 'look_for', 'kicker'):
+                self.assertTrue(data['texts'].get(key), (course, key))
+        nl = self.client.get('/api/courses/nl-beginners/texts/').json()
+        self.assertEqual(nl['locale'], 'nl')
+        self.assertFalse(nl['srs'])
+        advanced = self.client.get('/api/courses/nw-europe-advanced/texts/').json()
+        self.assertEqual(advanced['locale'], 'en')
+        self.assertTrue(advanced['srs'])
+        self.assertEqual(self.client.get('/api/courses/nope/texts/').status_code, 404)
