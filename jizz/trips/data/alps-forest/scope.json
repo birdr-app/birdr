@@ -1,0 +1,45 @@
+{
+  "country": "ALPS-FOREST",
+  "notes": "Mountain forests and alpine valleys: spruce, larch and beech forest of the Bernese Oberland, Prattigau, Flims, the Bregenzerwald, Kalkalpen and Gesause national parks, Mallnitz and the Karwendel. The woodpeckers, grouse and owls of the old forests (Black, Grey-headed, Middle Spotted and Three-toed Woodpecker; Capercaillie and Hazel Grouse; Pygmy, Tengmalm's, Ural and Eagle Owl), Crested and Willow Tit, Common Crossbill, Spotted Nutcracker, White-throated Dipper, Red-breasted Flycatcher, Wood and Bonelli's Warbler. Hand-picked: the model scores Capercaillie, Hazel Grouse and Ural Owl low or not at all. Most of the grouse and owls are hard to find in a short visit: the writer should say so on the cards. Photos: Spotted Nutcracker reuses the unreviewed picks of the South-eastern Europe mountains pack (some may be at human-fed spots); everything else uses approved photos.",
+  "manual": true,
+  "add": [
+    "blawoo1",
+    "cretit2",
+    "eurnut3",
+    "whtdip1",
+    "redcro",
+    "gyfwoo1",
+    "wiltit1",
+    "webwar1",
+    "ettwoo1",
+    "eupowl1",
+    "borowl",
+    "uraowl1",
+    "wescap1",
+    "hazgro1",
+    "eueowl1",
+    "rebfly",
+    "woowar",
+    "miswoo1"
+  ],
+  "drop": [],
+  "first_day": [],
+  "lookalikes": [
+    {
+      "here": "wiltit1",
+      "home": "martit2"
+    },
+    {
+      "here": "cretit2",
+      "home": "coatit2"
+    },
+    {
+      "here": "eurnut3",
+      "home": "eurjay1"
+    },
+    {
+      "here": "ettwoo1",
+      "home": "grswoo"
+    }
+  ]
+}

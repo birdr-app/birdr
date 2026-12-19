@@ -1,0 +1,40 @@
+{
+  "country": "ALPS-HIGH",
+  "intro": {
+    "en": "Above the tree line the Alps are rock, scree and pasture, and most visitors reach them by cable car, pass road or high hut: the Jungfrau region, Zermatt, the Engadin, the Grossglockner road, Hohe Tauern and Dachstein. This pack adds 16 birds on top of the Alps trip. June to September is the easiest time, with the grouse and ptarmigan hardest to find. Alpine Chough, Wallcreeper and Alpine Accentor are the ones to hope for.",
+    "nl": "Boven de boomgrens bestaan de Alpen uit rots, puin en alpenweiden, en de meeste bezoekers komen er met een kabelbaan, pasweg of hut: de Jungfrau-regio, Zermatt, de Engadin, de Grossglockner-weg, de Hohe Tauern en de Dachstein. Dit pakket voegt 16 vogels toe bovenop de reis naar de Alpen. Juni tot september is de makkelijkste tijd; de hoenders en het sneeuwhoen zijn het moeilijkst te vinden. Alpenkauw, rotskruiper en alpenheggenmus zijn de soorten om op te hopen."
+  },
+  "units": {
+    "cliffs-and-big-sky": {
+      "title": {
+        "en": "Cliffs and big sky",
+        "nl": "Rotswanden en wijde luchten"
+      },
+      "intro": {
+        "en": "Five birds you see against rock and sky. Bearded Vulture and Griffon Vulture are huge and soar with flat wings, Golden Eagle is a dark eagle with long wings, Alpine Chough is a glossy black crow with a yellow bill, and the Wallcreeper is a small grey bird with red wings that flutters up cliff faces. Wallcreeper is a hard bird to find.",
+        "nl": "Vijf vogels die je tegen rots en lucht ziet. Lammergier en vale gier zijn enorm en zweven met vlakke vleugels, de steenarend is een donkere arend met lange vleugels, de alpenkauw is een glanzend zwarte kraai met een gele snavel, en de rotskruiper is een klein grijs vogeltje met rode vleugels dat langs rotswanden fladdert. De rotskruiper is moeilijk te vinden."
+      }
+    },
+    "rocks-and-screes": {
+      "title": {
+        "en": "Rocks, screes and pastures",
+        "nl": "Rotsen, puinhellingen en alpenweiden"
+      },
+      "intro": {
+        "en": "Five small birds of open mountain ground. Alpine Accentor creeps over rocks and car parks, Snowfinch has white wings that flash in flight, Water Pipit walks in short grass, Northern Wheatear flashes a white rump and Rock Thrush perches on boulders. Snowfinch and Rock Thrush are hard to find.",
+        "nl": "Vijf kleine vogels van open berggrond. De alpenheggenmus sluipt over rotsen en parkeerplaatsen, de sneeuwvink heeft witte vleugels die oplichten in de vlucht, de waterpieper loopt in kort gras, de tapuit toont een witte stuit en de rode rotslijster zit op rotsblokken. Sneeuwvink en rode rotslijster zijn moeilijk te vinden."
+      }
+    },
+    "tree-line-and-ptarmigan": {
+      "title": {
+        "en": "The tree line and the grouse",
+        "nl": "De boomgrens en de hoenders"
+      },
+      "intro": {
+        "en": "Six birds of the last trees and the stony slopes above them. Black Grouse, Rock Ptarmigan and Rock Partridge are shy ground birds that you find by luck or with a local guide. Ring Ouzel and Citril Finch sit in the last larches and mountain pines, and Rock Bunting on warm, stony slopes.",
+        "nl": "Zes vogels van de laatste bomen en de stenige hellingen daarboven. Korhoen, alpensneeuwhoen en steenpatrijs zijn schuwe grondvogels die je met geluk of met een lokale gids vindt. Beflijster en citroensijs zitten in de laatste lariksen en bergdennen, en de grijze gors op warme, stenige hellingen."
+      }
+    }
+  },
+  "species": {}
+}

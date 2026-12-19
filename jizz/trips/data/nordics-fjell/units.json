@@ -1,0 +1,193 @@
+{
+  "country": "NORDICS-FJELL",
+  "groups": [
+    {
+      "slug": "grouse-quail-and-allies",
+      "name": {
+        "en": "Grouse, Quail, and Allies",
+        "nl": "Hoenders, Kwartels en aanverwanten"
+      },
+      "species": [
+        "wilpta",
+        "rocpta1"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "shorebirds",
+      "name": {
+        "en": "Shorebirds",
+        "nl": "Steltlopers"
+      },
+      "species": [
+        "eurdot",
+        "renpha",
+        "temsti"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "skuas-and-jaegers",
+      "name": {
+        "en": "Skuas and Jaegers",
+        "nl": "Jagers"
+      },
+      "species": [
+        "lotjae"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "vultures-hawks-and-allies",
+      "name": {
+        "en": "Vultures, Hawks, and Allies",
+        "nl": "Gieren, Arenden, Buizerds, Haviken en aanverwanten"
+      },
+      "species": [
+        "rolhaw"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "owls",
+      "name": {
+        "en": "Owls",
+        "nl": "Uilen"
+      },
+      "species": [
+        "snoowl1"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "falcons-and-caracaras",
+      "name": {
+        "en": "Falcons and Caracaras",
+        "nl": "Valken en Caracaras"
+      },
+      "species": [
+        "gyrfal"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "larks",
+      "name": {
+        "en": "Larks",
+        "nl": "Leeuweriken"
+      },
+      "species": [
+        "horlar"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "thrushes",
+      "name": {
+        "en": "Thrushes",
+        "nl": "Lijsters"
+      },
+      "species": [
+        "rinouz1"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "old-world-flycatchers",
+      "name": {
+        "en": "Old World Flycatchers",
+        "nl": "Vliegenvangers van de Oude Wereld"
+      },
+      "species": [
+        "blueth"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "wagtails-and-pipits",
+      "name": {
+        "en": "Wagtails and Pipits",
+        "nl": "Kwikstaarten en Piepers"
+      },
+      "species": [
+        "retpip"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "longspurs-and-snow-buntings",
+      "name": {
+        "en": "Longspurs and Snow Buntings",
+        "nl": "IJs- en Sneeuwgorzen"
+      },
+      "species": [
+        "laplon",
+        "snobun"
+      ],
+      "endemics": []
+    }
+  ],
+  "first_day": [],
+  "units": [
+    {
+      "slug": "ptarmigans-and-waders",
+      "title": {
+        "en": "Ptarmigans and waders",
+        "nl": "Ptarmigans and waders"
+      },
+      "groups": [
+        "grouse-quail-and-allies",
+        "shorebirds"
+      ],
+      "species": [
+        "wilpta",
+        "rocpta1",
+        "eurdot",
+        "temsti",
+        "renpha"
+      ]
+    },
+    {
+      "slug": "fjell-hunters",
+      "title": {
+        "en": "Fjell hunters",
+        "nl": "Fjell hunters"
+      },
+      "groups": [
+        "vultures-hawks-and-allies",
+        "falcons-and-caracaras",
+        "owls",
+        "skuas-and-jaegers"
+      ],
+      "species": [
+        "rolhaw",
+        "gyrfal",
+        "snoowl1",
+        "lotjae"
+      ]
+    },
+    {
+      "slug": "fjell-songbirds",
+      "title": {
+        "en": "Fjell songbirds",
+        "nl": "Fjell songbirds"
+      },
+      "groups": [
+        "longspurs-and-snow-buntings",
+        "larks",
+        "thrushes",
+        "old-world-flycatchers",
+        "wagtails-and-pipits"
+      ],
+      "species": [
+        "snobun",
+        "laplon",
+        "horlar",
+        "rinouz1",
+        "blueth",
+        "retpip"
+      ]
+    }
+  ],
+  "endemic_units": []
+}

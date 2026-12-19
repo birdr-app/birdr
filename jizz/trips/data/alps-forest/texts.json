@@ -1,0 +1,50 @@
+{
+  "country": "ALPS-FOREST",
+  "intro": {
+    "en": "Between the valley floor and the tree line, spruce, larch and beech cover the mountain slopes: the Bernese Oberland, Prättigau, the Bregenzerwald, the Kalkalpen and Gesäuse national parks and the Hohe Tauern. This pack adds 18 birds on top of the Alps trip. Spring, from April to early June, is the best time, when woodpeckers drum and owls call. The owls and grouse are rare and shy, so treat them as a bonus.",
+    "nl": "Tussen de dalbodem en de boomgrens bedekken sparren, lariksen en beuken de berghellingen: het Berner Oberland, het Prättigau, het Bregenzerwald, de nationale parken Kalkalpen en Gesäuse en de Hohe Tauern. Dit pakket voegt 18 vogels toe bovenop de reis naar de Alpen. Het voorjaar, van april tot begin juni, is de beste tijd, als de spechten trommelen en de uilen roepen. De uilen en boshoenders zijn zeldzaam en schuw, dus beschouw ze als een bonus."
+  },
+  "units": {
+    "forest-woodpeckers": {
+      "title": {
+        "en": "Woodpeckers of the mountain forest",
+        "nl": "Spechten van het bergbos"
+      },
+      "intro": {
+        "en": "Four woodpeckers of old forest. Black Woodpecker is crow-sized with a red crown, Grey-headed Woodpecker looks like a small Green Woodpecker, Three-toed Woodpecker is black and white with a yellow cap and lives in spruce, and Middle Spotted Woodpecker has a full red cap and prefers old oaks.",
+        "nl": "Vier spechten van oud bos. De zwarte specht is zo groot als een kraai met een rode kruin, de grijskopspecht lijkt op een kleine groene specht, de drieteenspecht is zwart-wit met een gele kruin en leeft in sparrenbos, en de middelste bonte specht heeft een volledig rode kruin en geeft de voorkeur aan oude eiken."
+      }
+    },
+    "owls-and-grouse": {
+      "title": {
+        "en": "Owls and forest grouse",
+        "nl": "Uilen en boshoenders"
+      },
+      "intro": {
+        "en": "Six shy birds of the big forests. Pygmy Owl and Tengmalm's Owl are small owls, Ural Owl and Eagle Owl are large, and Capercaillie and Hazel Grouse are forest grouse. You hear them more often than you see them, and the first day will probably give you none.",
+        "nl": "Zes schuwe vogels van de grote bossen. De dwerguil en de ruigpootuil zijn kleine uilen, de oeraluil en de oehoe zijn groot, en het auerhoen en het hazelhoen zijn boshoenders. Je hoort ze vaker dan je ze ziet, en de eerste dag geeft je er waarschijnlijk geen."
+      }
+    },
+    "conifer-birds": {
+      "title": {
+        "en": "Conifer birds",
+        "nl": "Vogels van het naaldbos"
+      },
+      "intro": {
+        "en": "Four birds of spruce and pine forest. Crested Tit has a pointed crest, Willow Tit is a dull black-capped tit with a pale wing panel, Crossbill has a crossed bill and clings to cones, and the Nutcracker is a dark brown crow with white spots.",
+        "nl": "Vier vogels van sparren- en dennenbos. De kuifmees heeft een puntige kuif, de matkop is een doffe zwartkopmees met een lichte vleugelvlek, de kruisbek heeft een gekruiste snavel en hangt aan dennenappels, en de notenkraker is een donkerbruine kraai met witte vlekken."
+      }
+    },
+    "streams-and-leaf-litter": {
+      "title": {
+        "en": "Streams and forest floor",
+        "nl": "Beken en bosbodem"
+      },
+      "intro": {
+        "en": "Four small birds of shady forest and streams. The Dipper bobs on stones in fast water, Wood Warbler and Bonelli's Warbler sing in the canopy, and the Red-breasted Flycatcher is small and hard to find in old beech woods.",
+        "nl": "Vier kleine vogels van schaduwrijk bos en beken. De waterspreeuw wipt op stenen in snel water, fluiter en bergfluiter zingen in het bladerdak, en de kleine vliegenvanger is klein en moeilijk te vinden in oud beukenbos."
+      }
+    }
+  },
+  "species": {}
+}

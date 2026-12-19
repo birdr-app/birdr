@@ -1,0 +1,65 @@
+{
+  "note": "Fjell and tundra: Dovrefjell, Hardangervidda and Finse, Jotunheimen, Abisko, Kebnekaise, Kilpisjärvi, Utsjoki and Kevo, Sylan, the Finnmark plateau. Coordinates typed by hand; edit by hand.",
+  "areas": [
+    {
+      "name": "Dovrefjell (NO)",
+      "lat": 62.3,
+      "lon": 9.6,
+      "weight": 1
+    },
+    {
+      "name": "Hardangervidda and Finse (NO)",
+      "lat": 60.6,
+      "lon": 7.5,
+      "weight": 1
+    },
+    {
+      "name": "Jotunheimen (NO)",
+      "lat": 61.55,
+      "lon": 8.3,
+      "weight": 1
+    },
+    {
+      "name": "Abisko (SE)",
+      "lat": 68.35,
+      "lon": 18.8,
+      "weight": 1
+    },
+    {
+      "name": "Kebnekaise and Nikkaluokta (SE)",
+      "lat": 67.85,
+      "lon": 18.5,
+      "weight": 1
+    },
+    {
+      "name": "Sylan (SE)",
+      "lat": 63.4,
+      "lon": 12.3,
+      "weight": 1
+    },
+    {
+      "name": "Kilpisjärvi (FI)",
+      "lat": 69.05,
+      "lon": 20.8,
+      "weight": 1
+    },
+    {
+      "name": "Utsjoki and Kevo (FI)",
+      "lat": 69.75,
+      "lon": 27.0,
+      "weight": 1
+    },
+    {
+      "name": "Finnmark plateau, Karasjok (NO)",
+      "lat": 69.45,
+      "lon": 25.5,
+      "weight": 1
+    },
+    {
+      "name": "Valdresflye (NO)",
+      "lat": 61.35,
+      "lon": 9.1,
+      "weight": 1
+    }
+  ]
+}

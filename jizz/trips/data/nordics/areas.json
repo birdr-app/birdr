@@ -1,0 +1,106 @@
+{
+  "note": "Where a visitor on a normal summer trip through Norway, Sweden and Finland goes (a few places per country, mostly lowland, south to the Arctic coast at Tromsø), for GeoModel scores (trip_prep_geoscore). `packs` is the route mix of the region packs (taiga, fjell, coast): each pack's areas share the weight given, so the first day stays a mixed lowland day. The country cut uses these own areas only. Coordinates typed by hand; edit by hand.",
+  "packs": {
+    "NORDICS-TAIGA": 4,
+    "NORDICS-FJELL": 3,
+    "NORDICS-COAST": 3
+  },
+  "areas": [
+    {
+      "name": "Oslo and Oslofjord (NO)",
+      "lat": 59.9,
+      "lon": 10.75,
+      "weight": 1
+    },
+    {
+      "name": "Jæren coast (NO)",
+      "lat": 58.75,
+      "lon": 5.6,
+      "weight": 1
+    },
+    {
+      "name": "Bergen (NO)",
+      "lat": 60.4,
+      "lon": 5.3,
+      "weight": 1
+    },
+    {
+      "name": "Trondheim (NO)",
+      "lat": 63.43,
+      "lon": 10.4,
+      "weight": 1
+    },
+    {
+      "name": "Tromsø (NO)",
+      "lat": 69.65,
+      "lon": 18.95,
+      "weight": 1
+    },
+    {
+      "name": "Stockholm and Uppsala (SE)",
+      "lat": 59.6,
+      "lon": 17.9,
+      "weight": 1
+    },
+    {
+      "name": "Gothenburg (SE)",
+      "lat": 57.7,
+      "lon": 11.97,
+      "weight": 1
+    },
+    {
+      "name": "Hornborgasjön (SE)",
+      "lat": 58.33,
+      "lon": 13.53,
+      "weight": 1
+    },
+    {
+      "name": "Öland (SE)",
+      "lat": 56.7,
+      "lon": 16.6,
+      "weight": 1
+    },
+    {
+      "name": "Falsterbo and Skåne (SE)",
+      "lat": 55.45,
+      "lon": 13.0,
+      "weight": 1
+    },
+    {
+      "name": "Luleå and Gammelstad (SE)",
+      "lat": 65.6,
+      "lon": 22.1,
+      "weight": 1
+    },
+    {
+      "name": "Helsinki (FI)",
+      "lat": 60.2,
+      "lon": 24.9,
+      "weight": 1
+    },
+    {
+      "name": "Hanko and the south coast (FI)",
+      "lat": 59.85,
+      "lon": 23.0,
+      "weight": 1
+    },
+    {
+      "name": "Tampere and Lake Pyhäjärvi (FI)",
+      "lat": 61.5,
+      "lon": 23.8,
+      "weight": 1
+    },
+    {
+      "name": "Liminka Bay near Oulu (FI)",
+      "lat": 64.85,
+      "lon": 25.3,
+      "weight": 1
+    },
+    {
+      "name": "Rovaniemi (FI)",
+      "lat": 66.5,
+      "lon": 25.7,
+      "weight": 1
+    }
+  ]
+}

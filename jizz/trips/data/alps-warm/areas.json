@@ -1,0 +1,53 @@
+{
+  "note": "Where a visitor goes for the warm, dry valleys and the steppe: the Parndorf Plateau and Hundsheim hills in Burgenland and Lower Austria, the Wachau and Weinviertel vineyards, the March floodplain, the Valais around Sion and Leuk, the Domleschg near Chur and Monte San Giorgio above Lake Lugano. Coordinates are place centres typed by hand; edit by hand.",
+  "areas": [
+    {
+      "name": "Parndorf Plateau (AT)",
+      "lat": 47.98,
+      "lon": 16.85,
+      "weight": 1
+    },
+    {
+      "name": "Hundsheim hills (AT)",
+      "lat": 48.13,
+      "lon": 16.93,
+      "weight": 1
+    },
+    {
+      "name": "Wachau at Krems (AT)",
+      "lat": 48.4,
+      "lon": 15.6,
+      "weight": 1
+    },
+    {
+      "name": "Weinviertel (AT)",
+      "lat": 48.5,
+      "lon": 16.4,
+      "weight": 1
+    },
+    {
+      "name": "March floodplain at Marchegg (AT)",
+      "lat": 48.27,
+      "lon": 16.9,
+      "weight": 1
+    },
+    {
+      "name": "Valais at Sion and Leuk (CH)",
+      "lat": 46.25,
+      "lon": 7.5,
+      "weight": 1
+    },
+    {
+      "name": "Domleschg (CH)",
+      "lat": 46.75,
+      "lon": 9.45,
+      "weight": 1
+    },
+    {
+      "name": "Monte San Giorgio (CH)",
+      "lat": 45.9,
+      "lon": 8.95,
+      "weight": 1
+    }
+  ]
+}

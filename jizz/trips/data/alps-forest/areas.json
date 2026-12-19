@@ -1,0 +1,71 @@
+{
+  "note": "Where a visitor to the montane forests and alpine valleys goes: the Bernese Oberland, Lotschental, Jura, Prattigau and Flims in Switzerland; Kalkalpen and Gesause national parks, Hohe Tauern at Mallnitz, the Otztal, Karwendel and the Bregenzerwald in Austria. Coordinates are place centres typed by hand; edit by hand.",
+  "areas": [
+    {
+      "name": "Kandersteg and Gasterntal (CH)",
+      "lat": 46.5,
+      "lon": 7.7,
+      "weight": 1
+    },
+    {
+      "name": "Lotschental (CH)",
+      "lat": 46.4,
+      "lon": 7.77,
+      "weight": 1
+    },
+    {
+      "name": "Jura, Vallee de Joux (CH)",
+      "lat": 46.65,
+      "lon": 6.3,
+      "weight": 1
+    },
+    {
+      "name": "Prattigau (CH)",
+      "lat": 46.95,
+      "lon": 9.8,
+      "weight": 1
+    },
+    {
+      "name": "Flims and the Laax forests (CH)",
+      "lat": 46.85,
+      "lon": 9.28,
+      "weight": 1
+    },
+    {
+      "name": "Bregenzerwald (AT)",
+      "lat": 47.35,
+      "lon": 9.9,
+      "weight": 1
+    },
+    {
+      "name": "Kalkalpen National Park (AT)",
+      "lat": 47.8,
+      "lon": 14.35,
+      "weight": 1
+    },
+    {
+      "name": "Gesause National Park (AT)",
+      "lat": 47.57,
+      "lon": 14.6,
+      "weight": 1
+    },
+    {
+      "name": "Mallnitz and Hohe Tauern (AT)",
+      "lat": 46.98,
+      "lon": 13.17,
+      "weight": 1
+    },
+    {
+      "name": "Otztal (AT)",
+      "lat": 46.95,
+      "lon": 10.9,
+      "weight": 1
+    },
+    {
+      "name": "Karwendel (AT)",
+      "lat": 47.45,
+      "lon": 11.4,
+      "weight": 1
+    }
+  ]
+}

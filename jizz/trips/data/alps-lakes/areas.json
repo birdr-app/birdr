@@ -1,0 +1,53 @@
+{
+  "note": "Where a visitor goes for the lakes and wetlands: Neusiedler See and the Seewinkel (the great reedbed lake of the east), the Rheindelta on Lake Constance, the Fanel and Cudrefin shore of Lake Neuchatel, Klingnauer Stausee, the Bolle di Magadino on Lake Maggiore, Lake Geneva, Untersee near Stein am Rhein and the Danube floodplain east of Vienna. Coordinates are place centres typed by hand; edit by hand.",
+  "areas": [
+    {
+      "name": "Neusiedler See at Illmitz (AT)",
+      "lat": 47.77,
+      "lon": 16.77,
+      "weight": 1
+    },
+    {
+      "name": "Rheindelta on Lake Constance (AT)",
+      "lat": 47.5,
+      "lon": 9.62,
+      "weight": 1
+    },
+    {
+      "name": "Fanel and Cudrefin on Lake Neuchatel (CH)",
+      "lat": 46.97,
+      "lon": 7.05,
+      "weight": 1
+    },
+    {
+      "name": "Klingnauer Stausee (CH)",
+      "lat": 47.58,
+      "lon": 8.25,
+      "weight": 1
+    },
+    {
+      "name": "Bolle di Magadino (CH)",
+      "lat": 46.15,
+      "lon": 8.88,
+      "weight": 1
+    },
+    {
+      "name": "Lake Geneva, Geneva and Rolle (CH)",
+      "lat": 46.3,
+      "lon": 6.3,
+      "weight": 1
+    },
+    {
+      "name": "Untersee and Stein am Rhein (CH)",
+      "lat": 47.67,
+      "lon": 9.0,
+      "weight": 1
+    },
+    {
+      "name": "Donau-Auen at Hainburg (AT)",
+      "lat": 48.13,
+      "lon": 16.95,
+      "weight": 1
+    }
+  ]
+}

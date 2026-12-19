@@ -1,0 +1,22 @@
+{
+  "code": "nohowl",
+  "name": {
+    "en": "Northern Hawk Owl",
+    "nl": "Sperweruil"
+  },
+  "latin": "Surnia ulula",
+  "look_for": [
+    {
+      "en": "Hawk-shaped owl with a long **tail**",
+      "nl": "Havikachtige uil met een lange **staart**"
+    },
+    {
+      "en": "Finely barred **underparts**, pale face framed in black",
+      "nl": "Fijn gebandeerde **onderzijde**, bleek gezicht met zwarte rand"
+    },
+    {
+      "en": "Hunts by day from an exposed treetop",
+      "nl": "Jaagt overdag vanaf een zichtbare boomtop"
+    }
+  ]
+}

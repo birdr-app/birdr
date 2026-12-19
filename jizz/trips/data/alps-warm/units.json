@@ -1,0 +1,248 @@
+{
+  "country": "ALPS-WARM",
+  "groups": [
+    {
+      "slug": "grouse-quail-and-allies",
+      "name": {
+        "en": "Grouse, Quail, and Allies",
+        "nl": "Hoenders, Kwartels en aanverwanten"
+      },
+      "species": [
+        "comqua1"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "bustards",
+      "name": {
+        "en": "Bustards",
+        "nl": "Trappen"
+      },
+      "species": [
+        "grebus1"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "vultures-hawks-and-allies",
+      "name": {
+        "en": "Vultures, Hawks, and Allies",
+        "nl": "Gieren, Arenden, Buizerds, Haviken en aanverwanten"
+      },
+      "species": [
+        "impeag1"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "owls",
+      "name": {
+        "en": "Owls",
+        "nl": "Uilen"
+      },
+      "species": [
+        "eursco1",
+        "litowl1"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "hoopoes",
+      "name": {
+        "en": "Hoopoes",
+        "nl": "Hoppen"
+      },
+      "species": [
+        "hoopoe"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "bee-eaters",
+      "name": {
+        "en": "Bee-eaters",
+        "nl": "Bijeneters"
+      },
+      "species": [
+        "eubeat1"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "woodpeckers",
+      "name": {
+        "en": "Woodpeckers",
+        "nl": "Spechten"
+      },
+      "species": [
+        "eurwry",
+        "syrwoo1"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "falcons-and-caracaras",
+      "name": {
+        "en": "Falcons and Caracaras",
+        "nl": "Valken en Caracaras"
+      },
+      "species": [
+        "sakfal1"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "shrikes",
+      "name": {
+        "en": "Shrikes",
+        "nl": "Klauwieren"
+      },
+      "species": [
+        "legshr2",
+        "wooshr1"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "larks",
+      "name": {
+        "en": "Larks",
+        "nl": "Leeuweriken"
+      },
+      "species": [
+        "woolar1",
+        "crelar1"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "martins-and-swallows",
+      "name": {
+        "en": "Martins and Swallows",
+        "nl": "Zwaluwen"
+      },
+      "species": [
+        "eurcrm1"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "sylviid-warblers",
+      "name": {
+        "en": "Sylviid Warblers",
+        "nl": "Grasmussen"
+      },
+      "species": [
+        "subwar6"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "wagtails-and-pipits",
+      "name": {
+        "en": "Wagtails and Pipits",
+        "nl": "Kwikstaarten en Piepers"
+      },
+      "species": [
+        "tawpip1"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "old-world-buntings",
+      "name": {
+        "en": "Old World Buntings",
+        "nl": "Gorzen van de Oude Wereld"
+      },
+      "species": [
+        "corbun1",
+        "cirbun1",
+        "ortbun1"
+      ],
+      "endemics": []
+    }
+  ],
+  "first_day": [],
+  "units": [
+    {
+      "slug": "steppe-birds",
+      "title": {
+        "en": "Steppe and open farmland",
+        "nl": "Steppe en open akkerland"
+      },
+      "groups": [
+        "bustards",
+        "falcons-and-caracaras",
+        "vultures-hawks-and-allies",
+        "grouse-quail-and-allies",
+        "owls"
+      ],
+      "species": [
+        "grebus1",
+        "sakfal1",
+        "impeag1",
+        "comqua1",
+        "litowl1"
+      ]
+    },
+    {
+      "slug": "hoopoe-bee-eater-wryneck",
+      "title": {
+        "en": "Hoopoe, bee-eater and woodpeckers of the orchards",
+        "nl": "Hop, bijeneter en spechten van de boomgaard"
+      },
+      "groups": [
+        "hoopoes",
+        "bee-eaters",
+        "woodpeckers",
+        "owls"
+      ],
+      "species": [
+        "hoopoe",
+        "eubeat1",
+        "eurwry",
+        "syrwoo1",
+        "eursco1"
+      ]
+    },
+    {
+      "slug": "larks-pipit-martin",
+      "title": {
+        "en": "Larks, pipits and the crag martin",
+        "nl": "Leeuweriken, piepers en de rotszwaluw"
+      },
+      "groups": [
+        "larks",
+        "wagtails-and-pipits",
+        "martins-and-swallows",
+        "sylviid-warblers"
+      ],
+      "species": [
+        "woolar1",
+        "crelar1",
+        "tawpip1",
+        "eurcrm1",
+        "subwar6"
+      ]
+    },
+    {
+      "slug": "shrikes-and-buntings",
+      "title": {
+        "en": "Shrikes and buntings",
+        "nl": "Klauwieren en gorzen"
+      },
+      "groups": [
+        "shrikes",
+        "old-world-buntings"
+      ],
+      "species": [
+        "legshr2",
+        "wooshr1",
+        "ortbun1",
+        "corbun1",
+        "cirbun1"
+      ]
+    }
+  ],
+  "endemic_units": []
+}

@@ -1,0 +1,343 @@
+{
+  "country": "ALPS-LAKES",
+  "groups": [
+    {
+      "slug": "waterfowl",
+      "name": {
+        "en": "Waterfowl",
+        "nl": "Watervogels"
+      },
+      "species": [
+        "comshe",
+        "gargan",
+        "norsho",
+        "gadwal",
+        "eurwig",
+        "norpin",
+        "gnwtea",
+        "recpoc",
+        "ferduc",
+        "comgol"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "rails-gallinules-and-allies",
+      "name": {
+        "en": "Rails, Gallinules, and Allies",
+        "nl": "Rallen, Koeten en aanverwanten"
+      },
+      "species": [
+        "watrai1",
+        "spocra1"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "shorebirds",
+      "name": {
+        "en": "Shorebirds",
+        "nl": "Steltlopers"
+      },
+      "species": [
+        "bkwsti",
+        "pieavo1",
+        "eurcur",
+        "woosan",
+        "comred1",
+        "comgre",
+        "ruff"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "gulls-terns-and-skimmers",
+      "name": {
+        "en": "Gulls, Terns, and Skimmers",
+        "nl": "Meeuwen, Sterns en Schaarbekken"
+      },
+      "species": [
+        "comter",
+        "litgul",
+        "medgul1",
+        "whiter2",
+        "blkter"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "grebes",
+      "name": {
+        "en": "Grebes",
+        "nl": "Futen"
+      },
+      "species": [
+        "eargre"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "cormorants-and-anhingas",
+      "name": {
+        "en": "Cormorants and Anhingas",
+        "nl": "Aalscholvers en Slangehalsvogels"
+      },
+      "species": [
+        "pygcor2"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "herons-ibis-and-allies",
+      "name": {
+        "en": "Herons, Ibis, and Allies",
+        "nl": "Reigers, Ibissen en aanverwanten"
+      },
+      "species": [
+        "grebit1",
+        "litbit1",
+        "bcnher",
+        "litegr",
+        "greegr",
+        "purher1",
+        "eurspo1"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "vultures-hawks-and-allies",
+      "name": {
+        "en": "Vultures, Hawks, and Allies",
+        "nl": "Gieren, Arenden, Buizerds, Haviken en aanverwanten"
+      },
+      "species": [
+        "osprey",
+        "whteag"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "penduline-tits-and-verdin",
+      "name": {
+        "en": "Penduline-Tits and Verdin",
+        "nl": "Buidelmezen en Staartmezen"
+      },
+      "species": [
+        "euptit1"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "bearded-reedling",
+      "name": {
+        "en": "Bearded Reedling",
+        "nl": "Baardman"
+      },
+      "species": [
+        "bearee1"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "reed-warblers-and-allies",
+      "name": {
+        "en": "Reed Warblers and Allies",
+        "nl": "Karekieten en aanverwanten"
+      },
+      "species": [
+        "mouwar1",
+        "sedwar1",
+        "marwar3",
+        "eurwar1",
+        "grrwar1"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "grassbirds-and-allies",
+      "name": {
+        "en": "Grassbirds and Allies",
+        "nl": "Grassbirds and Allies"
+      },
+      "species": [
+        "savwar1"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "bush-warblers-and-allies",
+      "name": {
+        "en": "Bush Warblers and Allies",
+        "nl": "Struikzangers en aanverwanten"
+      },
+      "species": [
+        "cetwar1"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "old-world-flycatchers",
+      "name": {
+        "en": "Old World Flycatchers",
+        "nl": "Vliegenvangers van de Oude Wereld"
+      },
+      "species": [
+        "blueth"
+      ],
+      "endemics": []
+    }
+  ],
+  "first_day": [],
+  "units": [
+    {
+      "slug": "dabbling-ducks",
+      "title": {
+        "en": "Dabbling ducks and the shelduck",
+        "nl": "Eenden van het ondiepe water"
+      },
+      "groups": [
+        "waterfowl"
+      ],
+      "species": [
+        "gadwal",
+        "eurwig",
+        "norsho",
+        "norpin",
+        "gnwtea",
+        "gargan",
+        "comshe"
+      ]
+    },
+    {
+      "slug": "diving-ducks-and-grebe",
+      "title": {
+        "en": "Diving ducks and the Black-necked Grebe",
+        "nl": "Duikeenden en de zwarthalsfuut"
+      },
+      "groups": [
+        "waterfowl",
+        "grebes"
+      ],
+      "species": [
+        "recpoc",
+        "ferduc",
+        "comgol",
+        "eargre"
+      ]
+    },
+    {
+      "slug": "herons-egrets-spoonbill",
+      "title": {
+        "en": "Herons, egrets, bitterns and the spoonbill",
+        "nl": "Reigers, roerdompen en de lepelaar"
+      },
+      "groups": [
+        "herons-ibis-and-allies"
+      ],
+      "species": [
+        "purher1",
+        "bcnher",
+        "litegr",
+        "greegr",
+        "litbit1",
+        "grebit1",
+        "eurspo1"
+      ]
+    },
+    {
+      "slug": "eagles-and-marsh-birds",
+      "title": {
+        "en": "Fish eagles and secretive marsh birds",
+        "nl": "Visarenden en schuwe moerasvogels"
+      },
+      "groups": [
+        "vultures-hawks-and-allies",
+        "cormorants-and-anhingas",
+        "rails-gallinules-and-allies"
+      ],
+      "species": [
+        "osprey",
+        "whteag",
+        "pygcor2",
+        "watrai1",
+        "spocra1"
+      ]
+    },
+    {
+      "slug": "lake-waders",
+      "title": {
+        "en": "Waders of the lake shore",
+        "nl": "Steltlopers van de meeroever"
+      },
+      "groups": [
+        "shorebirds"
+      ],
+      "species": [
+        "pieavo1",
+        "bkwsti",
+        "ruff",
+        "comred1",
+        "comgre",
+        "woosan",
+        "eurcur"
+      ]
+    },
+    {
+      "slug": "lake-gulls-and-terns",
+      "title": {
+        "en": "Gulls and terns",
+        "nl": "Meeuwen en sterns"
+      },
+      "groups": [
+        "gulls-terns-and-skimmers"
+      ],
+      "species": [
+        "medgul1",
+        "litgul",
+        "whiter2",
+        "blkter",
+        "comter"
+      ]
+    },
+    {
+      "slug": "reed-warblers",
+      "title": {
+        "en": "Reed warblers",
+        "nl": "Rietzangers"
+      },
+      "groups": [
+        "reed-warblers-and-allies"
+      ],
+      "species": [
+        "grrwar1",
+        "eurwar1",
+        "sedwar1",
+        "marwar3"
+      ]
+    },
+    {
+      "slug": "reedbed-specialists",
+      "title": {
+        "en": "Reedbed specialists",
+        "nl": "Rietbewoners"
+      },
+      "groups": [
+        "grassbirds-and-allies",
+        "reed-warblers-and-allies",
+        "bush-warblers-and-allies",
+        "old-world-flycatchers",
+        "bearded-reedling",
+        "penduline-tits-and-verdin"
+      ],
+      "species": [
+        "savwar1",
+        "mouwar1",
+        "cetwar1",
+        "blueth",
+        "bearee1",
+        "euptit1"
+      ]
+    }
+  ],
+  "endemic_units": []
+}

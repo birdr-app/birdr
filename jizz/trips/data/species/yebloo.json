@@ -1,0 +1,22 @@
+{
+  "code": "yebloo",
+  "name": {
+    "en": "White-billed Diver",
+    "nl": "Geelsnavelduiker"
+  },
+  "latin": "Gavia adamsii",
+  "look_for": [
+    {
+      "en": "Huge diver with a pale yellow-ivory **bill**",
+      "nl": "Enorme duiker met een bleke geelwitte **snavel**"
+    },
+    {
+      "en": "**Bill** looks upturned, with a straight upper edge",
+      "nl": "**Snavel** lijkt omhoog gericht, bovenrand recht"
+    },
+    {
+      "en": "Heavier than Great Northern Diver, thicker **neck**",
+      "nl": "Zwaarder dan ijsduiker, dikkere **nek**"
+    }
+  ]
+}

@@ -1,0 +1,262 @@
+{
+  "country": "NORDICS-TAIGA",
+  "groups": [
+    {
+      "slug": "waterfowl",
+      "name": {
+        "en": "Waterfowl",
+        "nl": "Watervogels"
+      },
+      "species": [
+        "taibeg1",
+        "smew"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "grouse-quail-and-allies",
+      "name": {
+        "en": "Grouse, Quail, and Allies",
+        "nl": "Hoenders, Kwartels en aanverwanten"
+      },
+      "species": [
+        "hazgro1",
+        "wescap1",
+        "blagro1"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "shorebirds",
+      "name": {
+        "en": "Shorebirds",
+        "nl": "Steltlopers"
+      },
+      "species": [
+        "jacsni",
+        "gresni1",
+        "spored"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "owls",
+      "name": {
+        "en": "Owls",
+        "nl": "Uilen"
+      },
+      "species": [
+        "eueowl1",
+        "nohowl",
+        "eupowl1",
+        "uraowl1",
+        "grgowl",
+        "borowl"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "woodpeckers",
+      "name": {
+        "en": "Woodpeckers",
+        "nl": "Spechten"
+      },
+      "species": [
+        "ettwoo1",
+        "whbwoo1"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "jays-magpies-crows-and-ravens",
+      "name": {
+        "en": "Jays, Magpies, Crows, and Ravens",
+        "nl": "Gaaien, Eksters, Kraaien en Raven"
+      },
+      "species": [
+        "sibjay1",
+        "eurnut3"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "tits-chickadees-and-titmice",
+      "name": {
+        "en": "Tits, Chickadees, and Titmice",
+        "nl": "Mezen"
+      },
+      "species": [
+        "gyhchi"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "leaf-warblers",
+      "name": {
+        "en": "Leaf Warblers",
+        "nl": "Boszangers"
+      },
+      "species": [
+        "arcwar1"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "old-world-flycatchers",
+      "name": {
+        "en": "Old World Flycatchers",
+        "nl": "Vliegenvangers van de Oude Wereld"
+      },
+      "species": [
+        "refblu1"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "waxwings",
+      "name": {
+        "en": "Waxwings",
+        "nl": "Pestvogels"
+      },
+      "species": [
+        "bohwax"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "finches-euphonias-and-allies",
+      "name": {
+        "en": "Finches, Euphonias, and Allies",
+        "nl": "Vinken, Euphonia's en aanverwanten"
+      },
+      "species": [
+        "pingro",
+        "parcro2",
+        "whwcro"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "old-world-buntings",
+      "name": {
+        "en": "Old World Buntings",
+        "nl": "Gorzen van de Oude Wereld"
+      },
+      "species": [
+        "rusbun",
+        "litbun"
+      ],
+      "endemics": []
+    }
+  ],
+  "first_day": [],
+  "units": [
+    {
+      "slug": "grouse-and-bog-birds",
+      "title": {
+        "en": "Grouse and bog birds",
+        "nl": "Grouse and bog birds"
+      },
+      "groups": [
+        "grouse-quail-and-allies",
+        "shorebirds"
+      ],
+      "species": [
+        "wescap1",
+        "blagro1",
+        "hazgro1",
+        "gresni1",
+        "jacsni"
+      ]
+    },
+    {
+      "slug": "taiga-owls",
+      "title": {
+        "en": "Taiga owls",
+        "nl": "Taiga owls"
+      },
+      "groups": [
+        "owls"
+      ],
+      "species": [
+        "nohowl",
+        "borowl",
+        "eupowl1",
+        "grgowl",
+        "uraowl1",
+        "eueowl1"
+      ]
+    },
+    {
+      "slug": "woodpeckers-jays-and-tits",
+      "title": {
+        "en": "Woodpeckers jays and tits",
+        "nl": "Woodpeckers jays and tits"
+      },
+      "groups": [
+        "woodpeckers",
+        "jays-magpies-crows-and-ravens",
+        "tits-chickadees-and-titmice"
+      ],
+      "species": [
+        "ettwoo1",
+        "whbwoo1",
+        "sibjay1",
+        "gyhchi",
+        "eurnut3"
+      ]
+    },
+    {
+      "slug": "taiga-finches",
+      "title": {
+        "en": "Taiga finches",
+        "nl": "Taiga finches"
+      },
+      "groups": [
+        "finches-euphonias-and-allies",
+        "waxwings"
+      ],
+      "species": [
+        "pingro",
+        "parcro2",
+        "whwcro",
+        "bohwax"
+      ]
+    },
+    {
+      "slug": "eastern-forest-songbirds",
+      "title": {
+        "en": "Eastern forest songbirds",
+        "nl": "Eastern forest songbirds"
+      },
+      "groups": [
+        "old-world-flycatchers",
+        "leaf-warblers",
+        "old-world-buntings"
+      ],
+      "species": [
+        "refblu1",
+        "arcwar1",
+        "rusbun",
+        "litbun"
+      ]
+    },
+    {
+      "slug": "bog-and-lake-birds",
+      "title": {
+        "en": "Bog and lake birds",
+        "nl": "Bog and lake birds"
+      },
+      "groups": [
+        "waterfowl",
+        "shorebirds"
+      ],
+      "species": [
+        "taibeg1",
+        "smew",
+        "spored"
+      ]
+    }
+  ],
+  "endemic_units": []
+}

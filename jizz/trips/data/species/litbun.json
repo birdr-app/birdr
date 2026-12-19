@@ -1,0 +1,22 @@
+{
+  "code": "litbun",
+  "name": {
+    "en": "Little Bunting",
+    "nl": "Dwerggors"
+  },
+  "latin": "Schoeniclus pusillus",
+  "look_for": [
+    {
+      "en": "Tiny bunting, clearly smaller than Reed Bunting",
+      "nl": "Heel klein, duidelijk kleiner dan rietgors"
+    },
+    {
+      "en": "Chestnut **crown** with black side stripes",
+      "nl": "Kastanjebruine **kruin** met zwarte zijstrepen"
+    },
+    {
+      "en": "Chestnut **cheek** edged dark, pale eye-ring",
+      "nl": "Kastanjebruine **wang** met donkere rand, lichte oogring"
+    }
+  ]
+}

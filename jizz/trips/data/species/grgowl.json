@@ -1,0 +1,22 @@
+{
+  "code": "grgowl",
+  "name": {
+    "en": "Great Grey Owl",
+    "nl": "Laplanduil"
+  },
+  "latin": "Strix nebulosa",
+  "look_for": [
+    {
+      "en": "Very large grey owl with no **ear** tufts",
+      "nl": "Zeer grote grijze uil zonder **oorpluimen**"
+    },
+    {
+      "en": "Huge round **face** with rings, small yellow eyes",
+      "nl": "Enorm rond **gezicht** met ringen, kleine gele ogen"
+    },
+    {
+      "en": "Black **chin** between two white patches",
+      "nl": "Zwarte **kin** tussen twee witte vlekken"
+    }
+  ]
+}

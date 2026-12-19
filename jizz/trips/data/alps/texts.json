@@ -1,0 +1,456 @@
+{
+  "country": "ALPS",
+  "intro": {
+    "en": "Switzerland and Austria are the heart of the Alps: lakes and farmland in the lowlands, forests in the valleys and bare rock above. This trip holds the 107 birds you meet in towns, farmland, woods and by water, on any visit and in any season. Four regions add 99 more: the high Alps, mountain forests, lakes and wetlands, and the warm dry valleys and steppe.",
+    "nl": "Zwitserland en Oostenrijk vormen het hart van de Alpen: meren en akkerland in het laagland, bossen in de dalen en kale rots daarboven. Deze reis bevat de 107 vogels die je in steden, op akkers, in bossen en aan het water ziet, op elk bezoek en in elk seizoen. Vier regio's voegen er 99 toe: de hoge Alpen, bergbossen, meren en moerassen, en de warme droge dalen en steppe."
+  },
+  "groups": {
+    "waterfowl": {
+      "here": {
+        "en": "Six ducks, geese and a swan. Mallard and Mute Swan live on every park pond; Tufted Duck, Pochard and Goosander are on the big lakes, and the Goosander also follows fast rivers.",
+        "nl": "Zes eenden, ganzen en een zwaan. Wilde eend en knobbelzwaan zwemmen op elke stadsvijver; kuifeend en tafeleend zitten op de grote meren, en de grote zaagbek volgt ook snelle rivieren."
+      }
+    },
+    "grouse-quail-and-allies": {
+      "here": {
+        "en": "One introduced ground bird, the Pheasant, on farmland and field edges. The mountain grouse are in the packs.",
+        "nl": "Eén uitgezette hoenderachtige, de fazant, op akkers en langs veldranden. De berghoenders zitten in de regio's."
+      }
+    },
+    "pigeons-and-doves": {
+      "here": {
+        "en": "Five pigeons. Woodpigeon and Collared Dove are in every town; Stock Dove and Turtle Dove are birds of fields and woodland edge, and Rock Dove is the feral town pigeon.",
+        "nl": "Vijf duiven. Houtduif en Turkse tortel zitten in elke stad; holenduif en zomertortel horen bij akkers en bosrand, en de rotsduif is de verwilderde stadsduif."
+      }
+    },
+    "cuckoos": {
+      "here": {
+        "en": "The Cuckoo is heard far more often than seen, from April on, in woodland and open country.",
+        "nl": "De koekoek hoor je veel vaker dan je hem ziet, vanaf april, in bos en open land."
+      }
+    },
+    "swifts": {
+      "here": {
+        "en": "Two swifts. Common Swift screams over towns all summer; Alpine Swift is larger and nests on tall buildings and cliffs, for instance in Bern, Basel and Biel.",
+        "nl": "Twee gierzwaluwen. De gierzwaluw gilt de hele zomer boven steden; de alpengierzwaluw is groter en nestelt op hoge gebouwen en rotswanden, bijvoorbeeld in Bern, Bazel en Biel."
+      }
+    },
+    "rails-gallinules-and-allies": {
+      "here": {
+        "en": "Moorhen and Coot, the two waterbirds that swim on almost every pond and slow river.",
+        "nl": "Waterhoen en meerkoet, twee watervogels die op bijna elke vijver en trage rivier zwemmen."
+      }
+    },
+    "shorebirds": {
+      "here": {
+        "en": "Five waders. Lapwing and Snipe are birds of wet fields; the two sandpipers and Little Ringed Plover live on gravel banks and lake shores.",
+        "nl": "Vijf steltlopers. Kievit en watersnip horen bij natte weilanden; de twee oeverlopers en de kleine plevier leven op grindbanken en meeroevers."
+      }
+    },
+    "gulls-terns-and-skimmers": {
+      "here": {
+        "en": "Three gulls. Black-headed Gull is on every lake and river; Common Gull is mostly a winter visitor; Yellow-legged Gull is the big gull, with yellow legs, of the larger lakes and rivers.",
+        "nl": "Drie meeuwen. De kokmeeuw zit op elk meer en elke rivier; de stormmeeuw is vooral wintergast; de geelpootmeeuw is de grote meeuw met gele poten van de grotere meren en rivieren."
+      }
+    },
+    "grebes": {
+      "here": {
+        "en": "Great Crested Grebe and Little Grebe, the two grebes of lakes, ponds and slow rivers.",
+        "nl": "Fuut en dodaars, de twee futen van meren, vijvers en trage rivieren."
+      }
+    },
+    "storks": {
+      "here": {
+        "en": "White Stork nests on roofs and poles, especially in the lowlands and in Austria's east; in Switzerland it has returned along the Aare.",
+        "nl": "De ooievaar broedt op daken en palen, vooral in het laagland en in het oosten van Oostenrijk; in Zwitserland is hij teruggekeerd langs de Aare."
+      }
+    },
+    "cormorants-and-anhingas": {
+      "here": {
+        "en": "Great Cormorant, a black fish-eater on every large lake and river, often drying its wings.",
+        "nl": "De aalscholver, een zwarte viseter op elk groot meer en elke grote rivier, vaak met gespreide vleugels."
+      }
+    },
+    "herons-ibis-and-allies": {
+      "here": {
+        "en": "Grey Heron, the large grey heron that stands at water edges and in wet fields.",
+        "nl": "De blauwe reiger, de grote grijze reiger die aan waterkanten en in natte weilanden staat."
+      }
+    },
+    "vultures-hawks-and-allies": {
+      "here": {
+        "en": "Seven birds of prey of the lowlands and valleys. Buzzard and Red Kite are everywhere; Black Kite, Honey-buzzard and Marsh Harrier come in summer; Sparrowhawk and Goshawk hunt in and around woods.",
+        "nl": "Zeven roofvogels van laagland en dalen. Buizerd en rode wouw zie je overal; zwarte wouw, wespendief en bruine kiekendief komen in de zomer; sperwer en havik jagen in en rond bossen."
+      }
+    },
+    "owls": {
+      "here": {
+        "en": "Tawny Owl, heard in woods and parks after dark: the hooting is the male, the sharp 'kewick' the female.",
+        "nl": "De bosuil, die je na zonsondergang hoort in bossen en parken: het hoeoeoe is het mannetje, het scherpe 'kuwiet' het vrouwtje."
+      }
+    },
+    "kingfishers": {
+      "here": {
+        "en": "Common Kingfisher, a small blue and orange bird that flashes along clear streams and lakes.",
+        "nl": "De ijsvogel, een klein blauw-oranje vogeltje dat langs heldere beken en meren flitst."
+      }
+    },
+    "woodpeckers": {
+      "here": {
+        "en": "Three woodpeckers of woods, parks and orchards. Great Spotted is the common one, Green Woodpecker feeds on the ground, and Lesser Spotted is small and hard to find.",
+        "nl": "Drie spechten van bossen, parken en boomgaarden. De grote bonte specht is de gewone, de groene specht foerageert op de grond en de kleine bonte specht is klein en moeilijk te vinden."
+      }
+    },
+    "falcons-and-caracaras": {
+      "here": {
+        "en": "Kestrel, Hobby and Peregrine. The Kestrel hovers over fields and verges, the Hobby hunts dragonflies and swallows in summer, and the Peregrine nests on cliffs and tall buildings.",
+        "nl": "Torenvalk, boomvalk en slechtvalk. De torenvalk bidt boven velden en bermen, de boomvalk jaagt in de zomer op libellen en zwaluwen en de slechtvalk broedt op rotsen en hoge gebouwen."
+      }
+    },
+    "old-world-orioles": {
+      "here": {
+        "en": "Golden Oriole, a yellow and black bird of tall trees that you hear (a fluting call) more than see, from May to August.",
+        "nl": "De wielewaal, een geel-zwarte vogel van hoge bomen die je (met zijn fluitende roep) vaker hoort dan ziet, van mei tot augustus."
+      }
+    },
+    "shrikes": {
+      "here": {
+        "en": "Red-backed Shrike, a summer visitor that sits on thorny bushes in open country with hedges.",
+        "nl": "De grauwe klauwier, een zomergast die op doornstruiken zit in open land met heggen."
+      }
+    },
+    "jays-magpies-crows-and-ravens": {
+      "here": {
+        "en": "Five crows. Carrion Crow, Magpie and Jackdaw live in towns and fields; Jay hides in woodland; Raven is the big one over mountain slopes and cliffs.",
+        "nl": "Vijf kraaiachtigen. Zwarte kraai, ekster en kauw leven in steden en op akkers; de gaai verstopt zich in het bos; de raaf is de grote soort boven berghellingen en rotsen."
+      }
+    },
+    "tits-chickadees-and-titmice": {
+      "here": {
+        "en": "Four tits. Great Tit and Blue Tit are in gardens everywhere, Coal Tit prefers conifers, and Marsh Tit is a quiet bird of broadleaf woods.",
+        "nl": "Vier mezen. Koolmees en pimpelmees zitten overal in tuinen, de zwarte mees geeft de voorkeur aan naaldbos en de glanskop is een stille vogel van loofbos."
+      }
+    },
+    "larks": {
+      "here": {
+        "en": "Skylark, a brown bird that sings in a long hovering song flight over fields and meadows.",
+        "nl": "De veldleeuwerik, een bruine vogel die in een lange zwevende zangvlucht boven velden en weiden zingt."
+      }
+    },
+    "reed-warblers-and-allies": {
+      "here": {
+        "en": "Icterine Warbler, a yellowish summer visitor that sings loudly from the tops of trees in parks and gardens.",
+        "nl": "De spotvogel, een geelachtige zomergast die luid zingt vanuit boomtoppen in parken en tuinen."
+      }
+    },
+    "martins-and-swallows": {
+      "here": {
+        "en": "Barn Swallow, House Martin and Sand Martin, the three small summer visitors that hunt insects over fields, villages and water.",
+        "nl": "Boerenzwaluw, huiszwaluw en oeverzwaluw, de drie kleine zomergasten die insecten vangen boven velden, dorpen en water."
+      }
+    },
+    "leaf-warblers": {
+      "here": {
+        "en": "Chiffchaff and Willow Warbler, two small olive-green birds that look almost the same and are told apart by song.",
+        "nl": "Tjiftjaf en fitis, twee kleine olijfgroene vogeltjes die er bijna hetzelfde uitzien en aan hun zang te herkennen zijn."
+      }
+    },
+    "long-tailed-tits-and-bushtit": {
+      "here": {
+        "en": "Long-tailed Tit, a tiny black, white and pink ball with a very long tail, in flocks in woods and hedges.",
+        "nl": "De staartmees, een klein zwart-wit-roze bolletje met een heel lange staart, in groepjes in bossen en heggen."
+      }
+    },
+    "sylviid-warblers": {
+      "here": {
+        "en": "Four warblers of scrub and hedges: Blackcap and Garden Warbler in woods, the two whitethroats in hedges and farmland. Summer visitors, easier to hear than to see.",
+        "nl": "Vier zangers van struikgewas en heggen: zwartkop en tuinfluiter in bossen, de twee grasmussen in heggen en akkerland. Zomergasten, makkelijker te horen dan te zien."
+      }
+    },
+    "kinglets": {
+      "here": {
+        "en": "Goldcrest and Firecrest, Europe's smallest birds, in conifers and mixed woods and often with tit flocks.",
+        "nl": "Goudhaan en vuurgoudhaan, de kleinste vogels van Europa, in naaldbos en gemengd bos en vaak tussen groepjes mezen."
+      }
+    },
+    "nuthatches": {
+      "here": {
+        "en": "Nuthatch, a blue-grey bird that climbs trunks head first and also down.",
+        "nl": "De boomklever, een blauwgrijze vogel die met zijn kop vooruit in bomen klimt, ook omlaag."
+      }
+    },
+    "treecreepers": {
+      "here": {
+        "en": "Two treecreepers that look almost identical: Eurasian and Short-toed. Short-toed is the one of low-lying parks and gardens; both climb trunks like mice.",
+        "nl": "Twee boomkruipers die er bijna hetzelfde uitzien: de taigaboomkruiper en de boomkruiper. De boomkruiper is die van parken en tuinen in het laagland; beide klimmen als muisjes langs stammen."
+      }
+    },
+    "wrens": {
+      "here": {
+        "en": "Wren, a tiny brown bird with a cocked tail and a very loud song, low in undergrowth.",
+        "nl": "De winterkoning, een klein bruin vogeltje met een omhoog gehouden staartje en een heel luide zang, laag in het kreupelhout."
+      }
+    },
+    "starlings-and-mynas": {
+      "here": {
+        "en": "Common Starling, glossy black with white speckles in winter, in flocks on lawns and fields.",
+        "nl": "De spreeuw, glanzend zwart met witte stippen in de winter, in groepen op gazons en velden."
+      }
+    },
+    "thrushes": {
+      "here": {
+        "en": "Five thrushes. Blackbird and Song Thrush are in every garden; Mistle Thrush is bigger; Fieldfare and Redwing arrive from the north in autumn and winter.",
+        "nl": "Vijf lijsters. Merel en zanglijster zitten in elke tuin; de grote lijster is groter; kramsvogel en koperwiek komen in herfst en winter uit het noorden."
+      }
+    },
+    "old-world-flycatchers": {
+      "here": {
+        "en": "Eight small birds of woods, gardens and open ground: Robin and Black Redstart are everywhere, Nightingale sings in thickets, and the flycatchers and Whinchat are summer visitors.",
+        "nl": "Acht kleine vogels van bossen, tuinen en open terrein: roodborst en zwarte roodstaart zie je overal, de nachtegaal zingt in struikgewas en de vliegenvangers en paapje zijn zomergasten."
+      }
+    },
+    "accentors": {
+      "here": {
+        "en": "Dunnock, a quiet grey and brown bird that creeps under hedges.",
+        "nl": "De heggenmus, een rustig grijsbruin vogeltje dat onder heggen sluipt."
+      }
+    },
+    "old-world-sparrows": {
+      "here": {
+        "en": "House Sparrow and Tree Sparrow, the two small brown birds of villages and farmyards; the Tree Sparrow has a chestnut cap and a black cheek spot.",
+        "nl": "Huismus en ringmus, de twee kleine bruine vogels van dorpen en erven; de ringmus heeft een kastanjebruine kruin en een zwarte wangvlek."
+      }
+    },
+    "wagtails-and-pipits": {
+      "here": {
+        "en": "Five birds of open ground. The wagtails have long tails that bob; Grey Wagtail follows fast streams, and the pipits are streaky brown birds of meadows and woodland edge.",
+        "nl": "Vijf vogels van open terrein. De kwikstaarten hebben lange staarten die op en neer gaan; de grote gele kwikstaart volgt snelle beken, en de piepers zijn gestreepte bruine vogels van weiden en bosranden."
+      }
+    },
+    "finches-euphonias-and-allies": {
+      "here": {
+        "en": "Nine finches. Chaffinch, Greenfinch and Goldfinch are in every garden and park; Hawfinch and Bullfinch are stout birds of woodland; Brambling and Siskin come in winter; Serin and Linnet sing from open ground.",
+        "nl": "Negen vinken. Vink, groenling en putter zitten in elke tuin en elk park; appelvink en goudvink zijn gedrongen bosvogels; keep en sijs komen in de winter; europese kanarie en kneu zingen vanuit open terrein."
+      }
+    },
+    "old-world-buntings": {
+      "here": {
+        "en": "Yellowhammer and Reed Bunting, two streaky buntings of fields and reedy ditches; the male Yellowhammer is bright yellow.",
+        "nl": "Geelgors en rietgors, twee gestreepte gorzen van velden en rietige sloten; het mannetje van de geelgors is felgeel."
+      }
+    }
+  },
+  "units": {
+    "park-pond-ducks": {
+      "title": {
+        "en": "Ducks, swans and geese",
+        "nl": "Eenden, zwanen en ganzen"
+      },
+      "intro": {
+        "en": "Six waterbirds of park ponds, lakes and rivers. Mallard and Mute Swan are the ones you know at once; tell Tufted Duck and Pochard apart by head colour, and look for the long red bill of the Goosander on fast rivers.",
+        "nl": "Zes watervogels van stadsvijvers, meren en rivieren. Wilde eend en knobbelzwaan ken je meteen; kuifeend en tafeleend onderscheid je aan de kleur van de kop, en let op de lange rode snavel van de grote zaagbek op snelle rivieren."
+      }
+    },
+    "pheasant-and-pigeons": {
+      "title": {
+        "en": "Pheasant and pigeons",
+        "nl": "Fazant en duiven"
+      },
+      "intro": {
+        "en": "Six birds of farmland, parks and towns: the Pheasant and five pigeons. Start with the Woodpigeon and its white neck patch, then separate the smaller Stock Dove, Turtle Dove and Collared Dove by neck and wing pattern.",
+        "nl": "Zes vogels van akkers, parken en steden: de fazant en vijf duiven. Begin met de houtduif en zijn witte nekvlek en onderscheid dan de kleinere holenduif, zomertortel en Turkse tortel aan nek en vleugeltekening."
+      }
+    },
+    "lake-and-river-birds": {
+      "title": {
+        "en": "Birds of lakes and rivers",
+        "nl": "Vogels van meren en rivieren"
+      },
+      "intro": {
+        "en": "Seven big water birds. Coot and Moorhen swim on small water; the two grebes dive; Cormorant, Grey Heron and White Stork stand and fish at the edge or sit on nests.",
+        "nl": "Zeven grote watervogels. Meerkoet en waterhoen zwemmen op klein water; de twee futen duiken; aalscholver, blauwe reiger en ooievaar staan aan de rand te vissen of zitten op hun nest."
+      }
+    },
+    "waders": {
+      "title": {
+        "en": "Waders of fields and gravel banks",
+        "nl": "Steltlopers van akkers en grindbanken"
+      },
+      "intro": {
+        "en": "Five waders of wet meadows and gravel banks. The Lapwing has a long crest and shows black and white in flight; the others are small and brown, so use the habitat: sandpipers on shores, Snipe in wet grass.",
+        "nl": "Vijf steltlopers van natte weilanden en grindbanken. De kievit heeft een lange kuif en toont zwart en wit in de vlucht; de andere zijn klein en bruin, dus let op de plek: oeverlopers aan oevers, watersnip in nat gras."
+      }
+    },
+    "gulls-and-kingfisher": {
+      "title": {
+        "en": "Gulls and the kingfisher",
+        "nl": "Meeuwen en de ijsvogel"
+      },
+      "intro": {
+        "en": "Three gulls and the kingfisher. Black-headed Gull has a dark hood in summer; Common Gull is gentler-looking, with a thin yellow bill; Yellow-legged Gull is large and has a white head, grey back and yellow legs. The kingfisher is a quick blue flash over a stream.",
+        "nl": "Drie meeuwen en de ijsvogel. De kokmeeuw heeft in de zomer een donkere kap; de stormmeeuw ziet er vriendelijker uit, met een dunne gele snavel; de geelpootmeeuw is groot met een witte kop, grijze rug en gele poten. De ijsvogel is een snelle blauwe flits boven een beek."
+      }
+    },
+    "swifts-swallows-cuckoo": {
+      "title": {
+        "en": "Swifts, swallows and the cuckoo",
+        "nl": "Gierzwaluwen, zwaluwen en de koekoek"
+      },
+      "intro": {
+        "en": "Six birds that hunt or call in the air in summer. Swifts have sickle wings and never perch; swallows and martins perch on wires; the cuckoo is heard first, then seen flying like a small hawk.",
+        "nl": "Zes vogels die in de zomer in de lucht jagen of roepen. Gierzwaluwen hebben sikkelvleugels en gaan nooit zitten; zwaluwen zitten op draden; de koekoek hoor je eerst en zie je dan vliegen als een kleine havik."
+      }
+    },
+    "kites-and-buzzards": {
+      "title": {
+        "en": "Birds of prey I: kites and buzzards",
+        "nl": "Roofvogels I: wouwen en buizerds"
+      },
+      "intro": {
+        "en": "Five birds of prey that soar over fields and valleys. Red Kite has a deeply forked tail, Black Kite a shallow one; Buzzard is broad and brown; Honey-buzzard flies with a small head and a long tail, and Marsh Harrier holds its wings in a V.",
+        "nl": "Vijf roofvogels die boven velden en dalen zweven. De rode wouw heeft een diep gevorkte staart, de zwarte wouw een ondiepe; de buizerd is breed en bruin; de wespendief vliegt met een kleine kop en lange staart, en de bruine kiekendief houdt zijn vleugels in een V."
+      }
+    },
+    "hawks-and-falcons": {
+      "title": {
+        "en": "Birds of prey II: hawks and falcons",
+        "nl": "Roofvogels II: haviken en valken"
+      },
+      "intro": {
+        "en": "Five fast hunters. Sparrowhawk and Goshawk are woodland hawks with barred undersides; Kestrel hovers, Hobby has long pointed wings and hunts at dusk, and Peregrine is a heavy falcon that dives on prey.",
+        "nl": "Vijf snelle jagers. Sperwer en havik zijn boshaviken met een gebandeerde onderkant; de torenvalk bidt, de boomvalk heeft lange, spitse vleugels en jaagt in de schemering, en de slechtvalk is een zware valk die op zijn prooi duikt."
+      }
+    },
+    "woodpeckers-and-owl": {
+      "title": {
+        "en": "Woodpeckers and the Tawny Owl",
+        "nl": "Spechten en de bosuil"
+      },
+      "intro": {
+        "en": "Three woodpeckers and the Tawny Owl. Great Spotted is black and white with red under the tail, Green Woodpecker is green with a red cap, and Lesser Spotted is sparrow-sized. The owl is heard after dark.",
+        "nl": "Drie spechten en de bosuil. De grote bonte specht is zwart-wit met rood onder de staart, de groene specht is groen met een rode kruin en de kleine bonte specht is zo groot als een mus. De uil hoor je na zonsondergang."
+      }
+    },
+    "crows-and-jay": {
+      "title": {
+        "en": "Crows, jays and magpies",
+        "nl": "Kraaiachtigen"
+      },
+      "intro": {
+        "en": "Five crows. Learn them by size and colour: black Carrion Crow, grey-necked Jackdaw, black and white Magpie, pinkish Jay with a blue wing patch and the huge Raven with a wedge-shaped tail.",
+        "nl": "Vijf kraaiachtigen. Leer ze op grootte en kleur: zwarte kraai, kauw met grijze nek, zwart-witte ekster, roze gaai met blauwe vleugelvlek en de enorme raaf met een wigvormige staart."
+      }
+    },
+    "tits": {
+      "title": {
+        "en": "Tits",
+        "nl": "Mezen"
+      },
+      "intro": {
+        "en": "Five tits of woods and gardens. Great Tit has a black stripe down the belly, Blue Tit a blue cap, Coal Tit a white nape patch, Marsh Tit a glossy black cap and Long-tailed Tit a tail longer than its body.",
+        "nl": "Vijf mezen van bossen en tuinen. De koolmees heeft een zwarte streep over de buik, de pimpelmees een blauwe kruin, de zwarte mees een witte nekvlek, de glanskop een glanzend zwarte kop en de staartmees een staart die langer is dan zijn lijf."
+      }
+    },
+    "small-woodland-birds": {
+      "title": {
+        "en": "Small woodland birds",
+        "nl": "Kleine bosvogels"
+      },
+      "intro": {
+        "en": "Six small birds that live on trunks and branches. Goldcrest and Firecrest are tiny; Nuthatch climbs both up and down; the two treecreepers only go up; the Wren is a small brown bird with a cocked tail.",
+        "nl": "Zes kleine vogels van stammen en takken. Goudhaan en vuurgoudhaan zijn piepklein; de boomklever klimt omhoog en omlaag; de twee boomkruipers klimmen alleen omhoog; de winterkoning is een klein bruin vogeltje met omhoog gehouden staartje."
+      }
+    },
+    "leaf-warblers-and-blackcap": {
+      "title": {
+        "en": "Leaf warblers, Blackcap and Garden Warbler",
+        "nl": "Zangers van het bos"
+      },
+      "intro": {
+        "en": "Five warblers of woods and gardens, mostly summer visitors. Chiffchaff and Willow Warbler are the two small olive ones: learn their songs. Blackcap, Garden Warbler and Icterine Warbler are bigger and sing for long from cover.",
+        "nl": "Vijf zangers van bossen en tuinen, meestal zomergasten. Tjiftjaf en fitis zijn de twee kleine olijfkleurige: leer hun zang. Zwartkop, tuinfluiter en spotvogel zijn groter en zingen lang vanuit dekking."
+      }
+    },
+    "whitethroats-shrike-oriole": {
+      "title": {
+        "en": "Whitethroats, nightingale, shrike and oriole",
+        "nl": "Grasmussen, nachtegaal, klauwier en wielewaal"
+      },
+      "intro": {
+        "en": "Five summer birds of hedges and thickets. The whitethroats sing from bushes with a scratchy song, the Nightingale sings from deep cover, the Red-backed Shrike watches from a thorn bush and the Golden Oriole stays in the treetops.",
+        "nl": "Vijf zomervogels van heggen en struiken. De grasmussen zingen krassend vanuit struiken, de nachtegaal zingt vanuit dichte dekking, de grauwe klauwier speurt vanaf een doornstruik en de wielewaal blijft in de boomtoppen."
+      }
+    },
+    "thrushes": {
+      "title": {
+        "en": "Thrushes",
+        "nl": "Lijsters"
+      },
+      "intro": {
+        "en": "Five thrushes. Blackbird is all black (male) or brown (female), Song Thrush has a spotted breast, Mistle Thrush is bigger and paler, and Fieldfare and Redwing come from the north in autumn and winter.",
+        "nl": "Vijf lijsters. De merel is helemaal zwart (mannetje) of bruin (vrouwtje), de zanglijster heeft een gevlekte borst, de grote lijster is groter en bleker, en kramsvogel en koperwiek komen in herfst en winter uit het noorden."
+      }
+    },
+    "chats-and-flycatchers": {
+      "title": {
+        "en": "Redstarts, chats and flycatchers",
+        "nl": "Roodstaarten, tapuiten en vliegenvangers"
+      },
+      "intro": {
+        "en": "Six small birds that sit up in the open. The two redstarts have a rust-red tail that quivers; Pied and Spotted Flycatcher catch insects in flight; Whinchat and Stonechat perch on fence posts and weeds.",
+        "nl": "Zes kleine vogels die in het open zitten. De twee roodstaarten hebben een roestrode staart die trilt; bonte en grauwe vliegenvanger vangen insecten in de vlucht; paapje en roodborsttapuit zitten op hekpalen en kruiden."
+      }
+    },
+    "robin-sparrows-starling": {
+      "title": {
+        "en": "Robin, starling, Dunnock and sparrows",
+        "nl": "Roodborst, spreeuw, heggenmus en mussen"
+      },
+      "intro": {
+        "en": "Five very common birds of towns and gardens. Robin has an orange face, Starling is glossy and speckled, Dunnock is grey and brown and quiet, and the two sparrows are told apart by cap and cheek.",
+        "nl": "Vijf zeer algemene vogels van steden en tuinen. De roodborst heeft een oranje gezicht, de spreeuw is glanzend en gestippeld, de heggenmus is grijsbruin en rustig, en de twee mussen onderscheid je aan kruin en wang."
+      }
+    },
+    "wagtails-pipits-skylark": {
+      "title": {
+        "en": "Wagtails, pipits and the skylark",
+        "nl": "Kwikstaarten, piepers en de veldleeuwerik"
+      },
+      "intro": {
+        "en": "Six birds of open ground. The three wagtails have long tails and bounce along the ground; the pipits and the Skylark are streaky brown birds, told apart by song and by where they sit.",
+        "nl": "Zes vogels van open terrein. De drie kwikstaarten hebben lange staarten en lopen wippend over de grond; de piepers en de veldleeuwerik zijn gestreepte bruine vogels, te onderscheiden aan zang en zitplaats."
+      }
+    },
+    "finches-1": {
+      "title": {
+        "en": "Finches I: chaffinch to hawfinch",
+        "nl": "Vinken I: vink tot appelvink"
+      },
+      "intro": {
+        "en": "Five finches of gardens, woods and fields. Chaffinch is the commonest, with two white wing bars; Brambling is its winter cousin; Greenfinch is green and yellow, Hawfinch has a huge bill and Bullfinch a black cap and pink breast.",
+        "nl": "Vijf vinken van tuinen, bossen en velden. De vink is de algemeenste, met twee witte vleugelstrepen; de keep is zijn wintervriend; de groenling is groen en geel, de appelvink heeft een enorme snavel en de goudvink een zwarte kap en roze borst."
+      }
+    },
+    "finches-and-buntings": {
+      "title": {
+        "en": "Finches II and buntings",
+        "nl": "Vinken II en gorzen"
+      },
+      "intro": {
+        "en": "Six small birds of open ground and edges. Goldfinch has a red face, Serin is a tiny streaky yellow finch, Siskin a small green one, and Linnet a brown one. The buntings are Yellowhammer and Reed Bunting: yellow head, and black head with a white collar.",
+        "nl": "Zes kleine vogels van open terrein en randen. De putter heeft een rood gezicht, de europese kanarie is een klein gestreept geel vinkje, de sijs een klein groen vinkje en de kneu een bruin vinkje. De gorzen zijn geelgors en rietgors: gele kop, en zwarte kop met een witte kraag."
+      }
+    }
+  },
+  "species": {},
+  "first_day": {
+    "title": {
+      "en": "Your first day in Switzerland and Austria",
+      "nl": "Je eerste dag in Zwitserland en Oostenrijk"
+    },
+    "intro": {
+      "en": "Twenty birds you are very likely to meet in the first days: in towns and villages, on farmland, in woods and along lakes and rivers.",
+      "nl": "Twintig vogels die je de eerste dagen vrijwel zeker ziet: in steden en dorpen, op akkers, in bossen en langs meren en rivieren."
+    }
+  }
+}

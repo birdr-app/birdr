@@ -1,0 +1,30 @@
+{
+  "model": "BirdNET GeoModel v3.0.4 (Apache-2.0, birdnet-team/geomodel)",
+  "model_version": "v3.0.4",
+  "likely_threshold": 0.5,
+  "ebird_filter": true,
+  "month_score": "mean of the 4 BirdNET weeks of the month",
+  "generated": "2026-12-19",
+  "regions": {
+    "ALPS": {
+      "areas": 51,
+      "species": 340
+    },
+    "ALPS-HIGH": {
+      "areas": 10,
+      "species": 223
+    },
+    "ALPS-FOREST": {
+      "areas": 11,
+      "species": 309
+    },
+    "ALPS-LAKES": {
+      "areas": 8,
+      "species": 321
+    },
+    "ALPS-WARM": {
+      "areas": 8,
+      "species": 327
+    }
+  }
+}

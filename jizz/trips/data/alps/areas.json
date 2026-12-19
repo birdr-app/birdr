@@ -1,0 +1,95 @@
+{
+  "note": "Where a visitor on a normal trip through Switzerland and Austria goes (one or two places per region, mostly the lowlands and valley floors where people stay), for GeoModel scores (trip_prep_geoscore). `packs` is the route mix of the region packs (high alpine, montane forest, lakes and wetlands, warm valleys and steppe): each pack's areas share the weight given, so the first day stays a mixed valley-floor day. The country cut uses these own areas only. The model has no elevation input, so it cannot tell a valley from a summit at the same coordinates. Coordinates typed by hand, not eBird hotspots; edit by hand.",
+  "packs": {
+    "ALPS-HIGH": 3,
+    "ALPS-FOREST": 3,
+    "ALPS-LAKES": 3,
+    "ALPS-WARM": 2
+  },
+  "areas": [
+    {
+      "name": "Zurich and Lake Zurich (CH)",
+      "lat": 47.37,
+      "lon": 8.54,
+      "weight": 1
+    },
+    {
+      "name": "Basel and the Rhine (CH)",
+      "lat": 47.56,
+      "lon": 7.59,
+      "weight": 1
+    },
+    {
+      "name": "Geneva and Lake Geneva (CH)",
+      "lat": 46.21,
+      "lon": 6.15,
+      "weight": 1
+    },
+    {
+      "name": "Bern and the Aare (CH)",
+      "lat": 46.95,
+      "lon": 7.44,
+      "weight": 1
+    },
+    {
+      "name": "Lucerne (CH)",
+      "lat": 47.05,
+      "lon": 8.31,
+      "weight": 1
+    },
+    {
+      "name": "Chur and the Rhine valley (CH)",
+      "lat": 46.85,
+      "lon": 9.53,
+      "weight": 1
+    },
+    {
+      "name": "Lugano and Ticino (CH)",
+      "lat": 46.0,
+      "lon": 8.95,
+      "weight": 1
+    },
+    {
+      "name": "Vienna, Prater and Lobau (AT)",
+      "lat": 48.2,
+      "lon": 16.5,
+      "weight": 1
+    },
+    {
+      "name": "Salzburg (AT)",
+      "lat": 47.8,
+      "lon": 13.05,
+      "weight": 1
+    },
+    {
+      "name": "Innsbruck and the Inn valley (AT)",
+      "lat": 47.27,
+      "lon": 11.4,
+      "weight": 1
+    },
+    {
+      "name": "Graz and the Mur (AT)",
+      "lat": 47.07,
+      "lon": 15.43,
+      "weight": 1
+    },
+    {
+      "name": "Klagenfurt and Worthersee (AT)",
+      "lat": 46.62,
+      "lon": 14.3,
+      "weight": 1
+    },
+    {
+      "name": "Linz and the Danube (AT)",
+      "lat": 48.3,
+      "lon": 14.29,
+      "weight": 1
+    },
+    {
+      "name": "Bregenz and Lake Constance (AT)",
+      "lat": 47.5,
+      "lon": 9.75,
+      "weight": 1
+    }
+  ]
+}

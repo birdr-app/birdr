@@ -1,0 +1,50 @@
+{
+  "country": "ALPS-WARM",
+  "intro": {
+    "en": "The Alps have warm, dry corners where southern and eastern birds live: the Parndorf Plateau, Hundsheim hills, Wachau and March floodplain in the east of Austria, and the Valais, Domleschg and Monte San Giorgio in Switzerland. This pack adds 20 birds on top of the Alps trip. May to July is the best time. Great Bustard, Saker Falcon and Imperial Eagle are rare and local, so check where they are before you go.",
+    "nl": "De Alpen hebben warme, droge hoeken waar zuidelijke en oostelijke vogels leven: het Parndorfer Platte, de Hundsheimer Berge, de Wachau en de Marchauen in het oosten van Oostenrijk, en het Wallis, het Domleschg en de Monte San Giorgio in Zwitserland. Dit pakket voegt 20 vogels toe bovenop de reis naar de Alpen. Mei tot juli is de beste tijd. De grote trap, de sakervalk en de keizerarend zijn zeldzaam en plaatselijk, dus zoek vooraf uit waar ze zitten."
+  },
+  "units": {
+    "steppe-birds": {
+      "title": {
+        "en": "Steppe and open farmland",
+        "nl": "Steppe en open akkerland"
+      },
+      "intro": {
+        "en": "Five birds of open country. Great Bustard is a huge ground bird; Saker Falcon and Imperial Eagle are rare big raptors; Quail is heard in cereal fields; Little Owl sits on posts and walls in daylight.",
+        "nl": "Vijf vogels van open land. De grote trap is een enorme grondvogel; sakervalk en keizerarend zijn zeldzame grote roofvogels; de kwartel hoor je in graanvelden; de steenuil zit overdag op palen en muren."
+      }
+    },
+    "hoopoe-bee-eater-wryneck": {
+      "title": {
+        "en": "Hoopoe, bee-eater and woodpeckers of the orchards",
+        "nl": "Hop, bijeneter en spechten van de boomgaard"
+      },
+      "intro": {
+        "en": "Five colourful birds of vineyards and orchards. Hoopoe has a crest and black-and-white wings, Bee-eater is bright and calls in flight, Wryneck is a brown woodpecker that twists its neck, and Syrian Woodpecker looks like Great Spotted Woodpecker. The Scops Owl is heard at night.",
+        "nl": "Vijf kleurrijke vogels van wijngaarden en boomgaarden. De hop heeft een kuif en zwart-witte vleugels, de bijeneter is fel gekleurd en roept in de vlucht, de draaihals is een bruine specht die zijn nek draait, en de Syrische bonte specht lijkt op de grote bonte specht. De dwergooruil hoor je 's nachts."
+      }
+    },
+    "larks-pipit-martin": {
+      "title": {
+        "en": "Larks, pipits and the crag martin",
+        "nl": "Leeuweriken, piepers en de rotszwaluw"
+      },
+      "intro": {
+        "en": "Five birds of dry, rocky slopes. Woodlark and Crested Lark are brown larks, Tawny Pipit walks on bare ground, Crag Martin is a dusky brown swallow on cliffs, and Subalpine Warbler is a small warbler of warm scrub with an orange throat.",
+        "nl": "Vijf vogels van droge, rotsachtige hellingen. Boomleeuwerik en kuifleeuwerik zijn bruine leeuweriken, de duinpieper loopt op kale grond, de rotszwaluw is een donkerbruine zwaluw op rotswanden, en de baardgrasmus is een klein zangertje van warm struikgewas met een oranje keel."
+      }
+    },
+    "shrikes-and-buntings": {
+      "title": {
+        "en": "Shrikes and buntings",
+        "nl": "Klauwieren en gorzen"
+      },
+      "intro": {
+        "en": "Five birds that sit up on bushes and wires. Lesser Grey Shrike and Woodchat Shrike are summer visitors, the Ortolan, Corn and Cirl Bunting are buntings of farmland and warm slopes: the Corn Bunting is plain brown and sings like jingling keys.",
+        "nl": "Vijf vogels die zichtbaar op struiken en draden zitten. Kleine klapekster en roodkopklauwier zijn zomergasten; ortolaan, grauwe gors en cirlgors zijn gorzen van akkerland en warme hellingen: de grauwe gors is effen bruin en zingt als rinkelende sleutels."
+      }
+    }
+  },
+  "species": {}
+}

@@ -1,0 +1,65 @@
+{
+  "note": "Where a visitor to the high Alps goes, above the tree line (cable cars, passes and high huts): Jungfraujoch and Kleine Scheidegg, Gornergrat above Zermatt, the Engadin and Swiss National Park, the Grimsel and Susten passes, the Grossglockner High Alpine Road, Hohe Tauern, Silvretta and Dachstein. Coordinates are place centres typed by hand. The model has no elevation input, so scores here describe the valley below, not the summit.",
+  "areas": [
+    {
+      "name": "Jungfrau region and Kleine Scheidegg (CH)",
+      "lat": 46.58,
+      "lon": 7.96,
+      "weight": 1
+    },
+    {
+      "name": "Gornergrat and Zermatt (CH)",
+      "lat": 46.02,
+      "lon": 7.78,
+      "weight": 1
+    },
+    {
+      "name": "Engadin and Piz Languard (CH)",
+      "lat": 46.5,
+      "lon": 9.9,
+      "weight": 1
+    },
+    {
+      "name": "Swiss National Park, Zernez (CH)",
+      "lat": 46.7,
+      "lon": 10.15,
+      "weight": 1
+    },
+    {
+      "name": "Grimsel and Susten passes (CH)",
+      "lat": 46.73,
+      "lon": 8.4,
+      "weight": 1
+    },
+    {
+      "name": "Aletsch region (CH)",
+      "lat": 46.45,
+      "lon": 8.05,
+      "weight": 1
+    },
+    {
+      "name": "Grossglockner High Alpine Road (AT)",
+      "lat": 47.08,
+      "lon": 12.84,
+      "weight": 1
+    },
+    {
+      "name": "Kaprun and Kitzsteinhorn (AT)",
+      "lat": 47.2,
+      "lon": 12.7,
+      "weight": 1
+    },
+    {
+      "name": "Silvretta and Arlberg (AT)",
+      "lat": 47.0,
+      "lon": 10.1,
+      "weight": 1
+    },
+    {
+      "name": "Dachstein (AT)",
+      "lat": 47.48,
+      "lon": 13.6,
+      "weight": 1
+    }
+  ]
+}

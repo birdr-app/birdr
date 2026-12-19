@@ -1,0 +1,90 @@
+{
+  "country": "ALPS-LAKES",
+  "intro": {
+    "en": "Lakes and wetlands bring water birds the Alps do not otherwise have: Neusiedler See and the Seewinkel, the Rheindelta on Lake Constance, the Fanel shore of Lake Neuchâtel, Klingnauer Stausee, the Bolle di Magadino and the Danube floodplain east of Vienna. This pack adds 45 birds on top of the Alps trip. Spring and autumn bring migrants, summer the reedbed birds, and winter the ducks and gulls.",
+    "nl": "Meren en moerassen brengen watervogels die de Alpen verder niet hebben: de Neusiedler See en de Seewinkel, de Rheindelta aan de Bodensee, de Fanel-oever van het meer van Neuchâtel, het Klingnauer Stausee, de Bolle di Magadino en de Donau-uiterwaarden ten oosten van Wenen. Dit pakket voegt 45 vogels toe bovenop de reis naar de Alpen. Voorjaar en najaar brengen trekvogels, de zomer de rietvogels en de winter de eenden en meeuwen."
+  },
+  "units": {
+    "dabbling-ducks": {
+      "title": {
+        "en": "Dabbling ducks and the shelduck",
+        "nl": "Eenden van het ondiepe water"
+      },
+      "intro": {
+        "en": "Seven ducks of shallow water that tip up to feed. Wigeon, Gadwall, Pintail, Shoveler and Teal are mostly winter birds; Garganey is a spring and summer visitor; the Shelduck is large, white, with a green head and a red bill.",
+        "nl": "Zeven eenden van ondiep water die kopstaan om te eten. Smient, krakeend, pijlstaart, slobeend en wintertaling zijn vooral wintergasten; de zomertaling is een lente- en zomergast; de bergeend is groot en wit, met een groene kop en een rode snavel."
+      }
+    },
+    "diving-ducks-and-grebe": {
+      "title": {
+        "en": "Diving ducks and the Black-necked Grebe",
+        "nl": "Duikeenden en de geoorde fuut"
+      },
+      "intro": {
+        "en": "Four birds that dive for food. Red-crested Pochard has an orange head, Ferruginous Duck is all chestnut and rare, Goldeneye comes in winter with a white cheek spot, and the Black-necked Grebe has golden ear tufts in summer.",
+        "nl": "Vier vogels die duiken om te eten. De krooneend heeft een oranje kop, de witoogeend is helemaal kastanjebruin en zeldzaam, de brilduiker komt in de winter met een witte wangvlek, en de geoorde fuut heeft in de zomer gouden oorpluimen."
+      }
+    },
+    "herons-egrets-spoonbill": {
+      "title": {
+        "en": "Herons, egrets, bitterns and the spoonbill",
+        "nl": "Reigers, roerdompen en de lepelaar"
+      },
+      "intro": {
+        "en": "Seven tall birds of reedbeds and shores. The Great and Little Egret are white; Purple Heron is dark and slim, and the Night Heron is thick-set and hunts at dusk. The two bitterns hide in the reeds and the Spoonbill sweeps its bill from side to side.",
+        "nl": "Zeven hoge vogels van rietvelden en oevers. De grote en kleine zilverreiger zijn wit; de purperreiger is donker en slank, en de kwak is gedrongen en jaagt in de schemering. De twee roerdompen verbergen zich in het riet en de lepelaar zwaait zijn snavel heen en weer."
+      }
+    },
+    "eagles-and-marsh-birds": {
+      "title": {
+        "en": "Fish eagles and secretive marsh birds",
+        "nl": "Visarenden en schuwe moerasvogels"
+      },
+      "intro": {
+        "en": "Five birds of the water's edge. Osprey and White-tailed Eagle are big fish-eaters; Pygmy Cormorant is a small dark cormorant; Water Rail and Spotted Crake are skulking marsh birds that you hear more often than see.",
+        "nl": "Vijf vogels van de waterkant. Visarend en zeearend zijn grote viseters; de dwergaalscholver is een kleine donkere aalscholver; waterral en porseleinhoen zijn schuwe moerasvogels die je vaker hoort dan ziet."
+      }
+    },
+    "lake-waders": {
+      "title": {
+        "en": "Waders of the lake shore",
+        "nl": "Steltlopers van de meeroever"
+      },
+      "intro": {
+        "en": "Seven waders of shallow lakes and muddy shores. Avocet and Black-winged Stilt are black and white; the Curlew has a long curved bill; Redshank and Greenshank have long legs; Wood Sandpiper is spotted; the Ruff varies hugely in colour.",
+        "nl": "Zeven steltlopers van ondiepe meren en modderige oevers. Kluut en steltkluut zijn zwart-wit; de wulp heeft een lange gebogen snavel; tureluur en groenpootruiter hebben lange poten; de bosruiter is gespikkeld; de kemphaan verschilt enorm in kleur."
+      }
+    },
+    "lake-gulls-and-terns": {
+      "title": {
+        "en": "Gulls and terns",
+        "nl": "Meeuwen en sterns"
+      },
+      "intro": {
+        "en": "Five birds that fly over water. Mediterranean Gull has a pure black hood, Little Gull is small and dark below, and the three terns dive for fish: Common Tern, Black Tern in a dark summer plumage and Whiskered Tern with a grey body.",
+        "nl": "Vijf vogels die boven water vliegen. De zwartkopmeeuw heeft een zuiver zwarte kap, de dwergmeeuw is klein en donker onderaan, en de drie sterns duiken naar vis: de visdief, de zwarte stern in donker zomerkleed en de witwangstern met een grijs lijf."
+      }
+    },
+    "reed-warblers": {
+      "title": {
+        "en": "Reed warblers",
+        "nl": "Rietzangers"
+      },
+      "intro": {
+        "en": "Four brown warblers of reeds and wet scrub. Great Reed Warbler is the biggest and loudest; Reed Warbler is plain brown; Sedge Warbler has a pale eyebrow stripe; Marsh Warbler is hard to tell from Reed Warbler by sight, and you identify it by its varied song.",
+        "nl": "Vier bruine zangers van riet en nat struikgewas. De grote karekiet is de grootste en luidste; de kleine karekiet is effen bruin; de rietzanger heeft een lichte wenkbrauwstreep; de bosrietzanger is op het oog moeilijk van de kleine karekiet te onderscheiden en herken je aan zijn afwisselende zang."
+      }
+    },
+    "reedbed-specialists": {
+      "title": {
+        "en": "Reedbed specialists",
+        "nl": "Rietbewoners"
+      },
+      "intro": {
+        "en": "Six small birds of dense reed. Savi's, Moustached and Cetti's Warbler are heard more than seen, Bluethroat sings from the top of a reed, and Bearded Tit and Penduline Tit are small and active: the Bearded Tit has a long tail, the Penduline Tit a black mask.",
+        "nl": "Zes kleine vogels van dicht riet. Snor, zwartkoprietzanger en Cetti's zanger hoor je vaker dan je ze ziet, de blauwborst zingt vanaf de top van een rietstengel, en baardman en buidelmees zijn klein en beweeglijk: de baardman heeft een lange staart, de buidelmees een zwart masker."
+      }
+    }
+  },
+  "species": {}
+}

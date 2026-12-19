@@ -1,0 +1,51 @@
+{
+  "country": "ALPS-WARM",
+  "notes": "Warm, dry valleys and the Pannonian steppe: the Parndorf Plateau, Hundsheim hills, Wachau, Weinviertel and March floodplain in the east of Austria, and the Valais, Domleschg and Monte San Giorgio in Switzerland. Hoopoe, Bee-eater, Wryneck, Ortolan Bunting, Lesser Grey and Woodchat Shrike, Great Bustard, Saker Falcon, Imperial Eagle, Eurasian Scops Owl. Hand-picked: the Pannonian specialists are rare in the model and some (Great Bustard, Saker, Imperial Eagle, Lesser Grey Shrike) are few and local; the writer should say so. Photos: Saker Falcon has no approved photos, so its picks (card 553338, 553333, 553326) are chosen by eye from a contact sheet of unreviewed candidates (some Saker photos are of nest boxes on pylons; falcon identity not double-checked against Peregrine and Lanner): approve them on /trip-photos. Everything else uses approved photos.",
+  "manual": true,
+  "add": [
+    "hoopoe",
+    "eubeat1",
+    "eurwry",
+    "ortbun1",
+    "woolar1",
+    "corbun1",
+    "comqua1",
+    "grebus1",
+    "sakfal1",
+    "impeag1",
+    "eursco1",
+    "litowl1",
+    "legshr2",
+    "wooshr1",
+    "crelar1",
+    "tawpip1",
+    "eurcrm1",
+    "subwar6",
+    "cirbun1",
+    "syrwoo1"
+  ],
+  "drop": [],
+  "first_day": [],
+  "lookalikes": [
+    {
+      "here": "cirbun1",
+      "home": "yellow2"
+    },
+    {
+      "here": "syrwoo1",
+      "home": "grswoo"
+    },
+    {
+      "here": "legshr2",
+      "home": "norshr1"
+    },
+    {
+      "here": "wooshr1",
+      "home": "rebshr1"
+    },
+    {
+      "here": "sakfal1",
+      "home": "perfal"
+    }
+  ]
+}

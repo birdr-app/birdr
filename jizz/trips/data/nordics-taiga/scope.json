@@ -1,0 +1,62 @@
+{
+  "country": "NORDICS-TAIGA",
+  "notes": "Taiga forests and bogs: Oulanka and Kuusamo, Kuhmo, Hossa, Pyhä-Luosto, Inari, Pasvik, Muddus, Idre, Färnebofjärden, Femundsmarka. Hand-picked: the grouse, owls and woodpeckers of the old forest, Siberian Jay and Siberian Tit, Pine Grosbeak, the rarer crossbills, Bohemian Waxwing, and the eastern warblers and buntings of Finland's border forests (Red-flanked Bluetail, Rustic Bunting, Little Bunting, Arctic Warbler), plus Taiga Bean Goose, Spotted Redshank, Smew, Jack Snipe and Great Snipe of the bogs and lakes. Most are hard to find in a short visit: a note for the writer, who should say so on the cards (owls and Hazel Grouse need luck, a local guide or a hide). Black Grouse sits here with the other grouse. Photos: Siberian Jay, Spotted Nutcracker and Red-flanked Bluetail have no approved photos on production, so their picks are unreviewed (Siberian Jay from the Swedish and Norwegian records, the other two reused from the Seeurope-mountains and Japan trips): approve them on /trip-photos.",
+  "manual": true,
+  "add": [
+    "wescap1",
+    "blagro1",
+    "hazgro1",
+    "ettwoo1",
+    "whbwoo1",
+    "nohowl",
+    "borowl",
+    "eupowl1",
+    "grgowl",
+    "uraowl1",
+    "sibjay1",
+    "gyhchi",
+    "eurnut3",
+    "pingro",
+    "whwcro",
+    "parcro2",
+    "bohwax",
+    "refblu1",
+    "rusbun",
+    "arcwar1",
+    "litbun",
+    "taibeg1",
+    "spored",
+    "smew",
+    "jacsni",
+    "gresni1",
+    "eueowl1"
+  ],
+  "drop": [],
+  "first_day": [],
+  "lookalikes": [
+    {
+      "here": "parcro2",
+      "home": "redcro"
+    },
+    {
+      "here": "gyhchi",
+      "home": "wiltit1"
+    },
+    {
+      "here": "borowl",
+      "home": "litowl1"
+    },
+    {
+      "here": "rusbun",
+      "home": "reebun"
+    },
+    {
+      "here": "eurnut3",
+      "home": "eurjay1"
+    },
+    {
+      "here": "arcwar1",
+      "home": "wlwwar"
+    }
+  ]
+}

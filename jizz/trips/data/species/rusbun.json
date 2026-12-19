@@ -1,0 +1,22 @@
+{
+  "code": "rusbun",
+  "name": {
+    "en": "Rustic Bunting",
+    "nl": "Bosgors"
+  },
+  "latin": "Schoeniclus rusticus",
+  "look_for": [
+    {
+      "en": "Male: boldly striped black and white **head**",
+      "nl": "Mannetje: opvallend zwart-wit gestreepte **kop**"
+    },
+    {
+      "en": "Rusty **breast** band, streaked chestnut flanks",
+      "nl": "Roestkleurige **borst**band, gestreepte kastanjebruine flanken"
+    },
+    {
+      "en": "Rusty **rump** and a slightly peaked nape",
+      "nl": "Roestkleurige **stuit** en een licht puntige nek"
+    }
+  ]
+}
