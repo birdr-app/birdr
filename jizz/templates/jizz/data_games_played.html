@@ -183,6 +183,26 @@
         <canvas id="games-played-chart"></canvas>
     </div>
 
+    <h2>Game types</h2>
+    <p class="muted">
+        Which game types are played most in the selected date range, and how each one develops over time.
+        Click a legend entry to hide or show a type.
+    </p>
+    <div class="chart-wrap">
+        <canvas id="game-types-chart"></canvas>
+    </div>
+    <table class="data-table" id="game-types-table">
+        <thead>
+            <tr>
+                <th>Game type</th>
+                <th class="num">Games</th>
+                <th class="num">Share</th>
+                <th class="num">Players</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
     <h2>Countries played</h2>
     <p class="muted">Distinct games with scores per quiz country in the selected date range.</p>
 
@@ -272,8 +292,28 @@
             const initial = JSON.parse(document.getElementById("games-played-data").textContent);
             const form = document.getElementById("games-played-form");
             const canvas = document.getElementById("games-played-chart");
+            const typeCanvas = document.getElementById("game-types-chart");
             let chart = null;
+            let typeChart = null;
             let worldMap = null;
+
+            // Fixed order so a type keeps its colour when the range changes.
+            const TYPE_COLORS = {
+                standard: "#8b6419",
+                extreme: "#c0392b",
+                pair_practice: "#2a6b8b",
+                species_practice: "#3a8f5c",
+                mixup_practice: "#8e5ba8",
+                flock_challenge: "#d9822b",
+                survival: "#34495e",
+                league: "#c2418a",
+                trip_prep: "#7f8c3a",
+            };
+            const FALLBACK_COLORS = ["#999999", "#5b8def", "#b07d62"];
+
+            function typeColor(gameType, index) {
+                return TYPE_COLORS[gameType] || FALLBACK_COLORS[index % FALLBACK_COLORS.length];
+            }
 
             const DEFAULT_MAP_STYLE = {
                 color_scale: ["#dcc19c", "#d4b88a", "#c5a470", "#b8923a", "#ae8027", "#8b6419"],
@@ -477,6 +517,88 @@
                 });
             }
 
+            function buildTypeChart(payload) {
+                const labels = payload.series.map((row) => formatLabel(row, payload.granularity));
+                const types = payload.type_series || [];
+                if (typeChart) {
+                    typeChart.destroy();
+                }
+                typeChart = new Chart(typeCanvas, {
+                    type: "line",
+                    data: {
+                        labels,
+                        datasets: types.map((t, i) => ({
+                            label: t.label,
+                            data: t.data,
+                            borderColor: typeColor(t.game_type, i),
+                            backgroundColor: typeColor(t.game_type, i),
+                            borderWidth: 2,
+                            tension: 0.25,
+                            pointRadius: payload.granularity === "day" ? 0 : 3,
+                        })),
+                    },
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        interaction: { mode: "index", intersect: false },
+                        plugins: {
+                            legend: { position: "top" },
+                            tooltip: {
+                                itemSort: (a, b) => b.parsed.y - a.parsed.y,
+                            },
+                            zoom: {
+                                pan: { enabled: true, mode: "x", modifierKey: "shift" },
+                                zoom: { wheel: { enabled: true }, pinch: { enabled: true }, mode: "x" },
+                                limits: { x: { min: "original", max: "original" } },
+                            },
+                        },
+                        scales: {
+                            x: {
+                                ticks: {
+                                    maxRotation: 45,
+                                    minRotation: 0,
+                                    autoSkip: true,
+                                    maxTicksLimit: payload.granularity === "day" ? 20 : 14,
+                                },
+                            },
+                            y: {
+                                beginAtZero: true,
+                                title: { display: true, text: "Games" },
+                            },
+                        },
+                    },
+                });
+            }
+
+            function updateTypeTable(payload) {
+                const tbody = document.querySelector("#game-types-table tbody");
+                tbody.innerHTML = "";
+                const rows = payload.by_type || [];
+                const total = rows.reduce((sum, r) => sum + r.games, 0);
+                rows.forEach((row, i) => {
+                    const tr = document.createElement("tr");
+                    const name = document.createElement("td");
+                    const dot = document.createElement("span");
+                    dot.className = "legend-dot";
+                    dot.style.background = typeColor(row.game_type, i);
+                    name.append(dot, row.label);
+                    const games = document.createElement("td");
+                    games.className = "num";
+                    games.textContent = String(row.games);
+                    const share = document.createElement("td");
+                    share.className = "num";
+                    share.textContent = total ? (row.games / total * 100).toFixed(1) + "%" : "—";
+                    const players = document.createElement("td");
+                    players.className = "num";
+                    players.textContent = String(row.players);
+                    tr.append(name, games, share, players);
+                    tbody.appendChild(tr);
+                });
+                if (!rows.length) {
+                    tbody.innerHTML = "<tr><td colspan=\"4\">No games in this period.</td></tr>";
+                }
+            }
+
             function updateCountryTable(payload) {
                 const tbody = document.querySelector("#countries-table tbody");
                 tbody.innerHTML = "";
@@ -620,6 +742,8 @@
 
             function renderPayload(payload) {
                 buildChart(payload);
+                buildTypeChart(payload);
+                updateTypeTable(payload);
                 updateCountryTable(payload);
                 buildWorldMap(payload);
             }
@@ -658,6 +782,9 @@
             document.getElementById("reset-zoom").addEventListener("click", () => {
                 if (chart) {
                     chart.resetZoom();
+                }
+                if (typeChart) {
+                    typeChart.resetZoom();
                 }
             });
 

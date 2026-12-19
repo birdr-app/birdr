@@ -6,6 +6,7 @@ from django.utils import timezone
 from jizz.games_played_stats import (
     default_date_range,
     games_played_by_country,
+    games_played_by_type,
     games_played_payload,
     games_played_rows,
     world_map_country_code,
@@ -129,3 +130,28 @@ class GamesPlayedStatsTests(TestCase):
         self.assertEqual(payload["map_style"]["color_scale"][-1], "#8b6419")
         self.assertEqual(payload["map_style"]["color_scale"][0], "#dcc19c")
         self.assertEqual(payload["map_style"]["region_initial_fill"], "#e0e0e0")
+
+    def test_by_type_totals_and_series(self):
+        def game(when, game_type, player_indexes):
+            g = self._game_with_scores(when, player_indexes=player_indexes)
+            Game.objects.filter(pk=g.pk).update(game_type=game_type)
+
+        game(date(2026, 1, 5), "standard", (0,))
+        game(date(2026, 1, 6), "standard", (1,))
+        game(date(2026, 2, 3), "standard", (0,))
+        game(date(2026, 2, 4), "survival", (0, 1))
+
+        result = games_played_by_type(date(2026, 1, 1), date(2026, 2, 28), granularity="month")
+
+        self.assertEqual([r["game_type"] for r in result["by_type"]], ["standard", "survival"])
+        self.assertEqual(result["by_type"][0]["games"], 3)
+        self.assertEqual(result["by_type"][0]["players"], 2)
+        self.assertEqual(result["by_type"][0]["label"], "Standard")
+        series = {s["game_type"]: s["data"] for s in result["type_series"]}
+        self.assertEqual(series["standard"], [2, 1])
+        self.assertEqual(series["survival"], [0, 1])
+
+    def test_payload_includes_type_stats(self):
+        payload = games_played_payload(date(2026, 1, 1), date(2026, 2, 28), granularity="month")
+        self.assertIn("by_type", payload)
+        self.assertIn("type_series", payload)
