@@ -105,8 +105,6 @@ class AdvancedCoursePagesTestCase(TestCase):
         self.assertIn('Early Beta Preview', page)
         self.assertIn('action="/site/feedback/"', page)
         self.assertIn('name="topic" value="Advanced birding course (early beta preview)"', page)
-        # The finished beginners courses carry no such banner.
-        self.assertNotIn('Early Beta Preview', self.client.get('/site/bird-course/').content.decode())
         practice = self.client.get('/site/advanced-bird-course/practice/')
         self.assertEqual(practice.status_code, 200)
         text = practice.content.decode()
@@ -118,14 +116,34 @@ class AdvancedCoursePagesTestCase(TestCase):
         from jizz.courses.content import course_lessons
         from jizz.marketing.course import ADVANCED_COURSE, lesson_path
 
-        for course, expected in ((ADVANCED_COURSE, True), ('uk-beginners', False)):
+        for course in (ADVANCED_COURSE, 'uk-beginners'):
             week = course_lessons(course)[0]['week']
             response = self.client.get(lesson_path(week, course), follow=True)
             self.assertEqual(response.status_code, 200)
             page = response.content.decode()
-            self.assertEqual('Early Beta Preview' in page, expected, course)
-            if expected:
-                self.assertIn('name="topic" value="Advanced birding course (early beta preview)"', page)
+            self.assertIn('Early Beta Preview', page, course)
+            self.assertIn('name="topic" value="', page, course)
+
+    def test_beta_banner_topics_name_the_course(self):
+        for url, topic in (
+            ('/site/bird-course/', 'Beginners course, UK (early beta preview)'),
+            ('/site/vogelcursus/', 'Beginners course, Dutch (early beta preview)'),
+            ('/site/gevorderde-vogelcursus/', 'Advanced birding course, Dutch (early beta preview)'),
+        ):
+            page = self.client.get(url, follow=True).content.decode()
+            self.assertIn('Early Beta Preview', page, url)
+            self.assertIn(f'name="topic" value="{topic}"', page, url)
+        self.assertIn('Deze cursus is nog in ontwikkeling', self.client.get('/site/vogelcursus/', follow=True).content.decode())
+
+    def test_every_course_has_the_beta_banner_in_its_own_language(self):
+        from jizz.marketing.course import SITES, course_overview
+
+        for slug, site in SITES.items():
+            beta = site['ui']['beta']
+            self.assertEqual(beta['badge'], 'Early Beta Preview', slug)
+            self.assertTrue(beta['topic'].endswith('(early beta preview)'), slug)
+            self.assertEqual(beta['title'] == 'Deze cursus is nog in ontwikkeling', site['locale'] == 'nl', slug)
+        self.assertTrue(all(row['beta'] for row in course_overview()))
 
     def test_other_languages_go_to_the_english_page_and_unknown_lessons_are_404(self):
         self.assertEqual(self.client.get('/nl/site/advanced-bird-course/').status_code, 302)

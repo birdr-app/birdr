@@ -28,6 +28,54 @@ UK_COURSE = 'uk-beginners'
 ADVANCED_COURSE = 'nw-europe-advanced'
 ADVANCED_COURSE_NL = 'nw-europe-advanced-nl'
 
+# The "Early beta" banner and its feedback form, shown on every course: the courses are all still
+# being finished (the photos have to be selected and checked). `topic` goes in front of the feedback.
+BETA_TEXTS = {
+    'en': {
+        'badge': 'Early Beta Preview',
+        'title': 'This course is still in development',
+        'body': (
+            'You are looking at an early preview. The lessons and quizzes work, but the course is not finished: '
+            'the photos still have to be selected and checked, so some pictures may be weak or not show the right plumage. '
+            'Texts and lessons will change.'
+        ),
+        'cta': 'What do you think?',
+        'intro': 'Nice that you are trying this out! Tell us what you like, what is missing or what goes wrong.',
+        'placeholder': 'Your feedback…',
+        'send': 'Send feedback',
+        'thanks': 'Thank you. We read every message.',
+        'missing': 'Please write a short message.',
+        'email_error': 'That email address does not look valid.',
+        'name': 'Name',
+        'email': 'Email',
+        'optional': 'optional',
+    },
+    'nl': {
+        'badge': 'Early Beta Preview',
+        'title': 'Deze cursus is nog in ontwikkeling',
+        'body': (
+            'Je bekijkt een vroege preview. De lessen en quizzen werken, maar de cursus is nog niet af: '
+            'de foto’s moeten nog worden uitgezocht en gecontroleerd, dus sommige plaatjes zijn misschien zwak '
+            'of laten niet het juiste kleed zien. Teksten en lessen veranderen nog.'
+        ),
+        'cta': 'Wat vind je ervan?',
+        'intro': 'Fijn dat je dit uitprobeert! Laat weten wat je goed vindt, wat er mist of wat er misgaat.',
+        'placeholder': 'Je feedback…',
+        'send': 'Stuur feedback',
+        'thanks': 'Dank je wel. We lezen elk bericht.',
+        'missing': 'Schrijf even een kort bericht.',
+        'email_error': 'Dat e-mailadres lijkt niet te kloppen.',
+        'name': 'Naam',
+        'email': 'E-mail',
+        'optional': 'optioneel',
+    },
+}
+
+
+def _beta_ui(locale: str, topic: str) -> dict:
+    return {'topic': topic, **BETA_TEXTS[locale]}
+
+
 # What the pages say around the lesson texts, per course. "{x}" parts are filled in by the page.
 SITES = {
     COURSE: {
@@ -35,6 +83,7 @@ SITES = {
         'index_name': 'marketing-course',
         'lesson_name': 'marketing-course-lesson',
         'ui': {
+            'beta': _beta_ui('nl', 'Beginners course, Dutch (early beta preview)'),
             'index_title': 'Vogelcursus voor beginners: vogels van Nederland herkennen | Motmot',
             'index_description': (
                 'Gratis online vogelcursus voor beginners: in twintig korte lessen leer je de vogels van '
@@ -113,6 +162,7 @@ SITES = {
         'index_name': 'marketing-course-uk',
         'lesson_name': 'marketing-course-uk-lesson',
         'ui': {
+            'beta': _beta_ui('en', 'Beginners course, UK (early beta preview)'),
             'index_title': 'Bird course for beginners: learn the birds of Britain | Motmot',
             'index_description': (
                 'Free online bird course for beginners: learn to recognise the birds of Britain in twenty short '
@@ -194,26 +244,7 @@ SITES = {
         'srs': True,
         'ui': {
             'level': 'Advanced',
-            'beta': {
-                'topic': 'Advanced birding course (early beta preview)',
-                'badge': 'Early Beta Preview',
-                'title': 'This course is still in development',
-                'body': (
-                    'You are looking at an early preview. The lessons and quizzes work, but the course is not finished: '
-                    'the photos still have to be selected and checked, so some pictures may be weak or not show the right plumage. '
-                    'Texts and lessons will change.'
-                ),
-                'cta': 'What do you think?',
-                'intro': 'Nice that you are trying this out! Tell us what you like, what is missing or what goes wrong.',
-                'placeholder': 'Your feedback…',
-                'send': 'Send feedback',
-                'thanks': 'Thank you. We read every message.',
-                'missing': 'Please write a short message.',
-                'email_error': 'That email address does not look valid.',
-                'name': 'Name',
-                'email': 'Email',
-                'optional': 'optional',
-            },
+            'beta': _beta_ui('en', 'Advanced birding course (early beta preview)'),
             'index_title': 'Advanced birding course for North-West Europe: gulls, warblers, waders and strays | Motmot',
             'index_description': (
                 'Free advanced bird identification course for the UK, Ireland, the Netherlands, Germany, France and Scandinavia: '
@@ -316,6 +347,7 @@ SITES = {
         'srs': True,
         'ui': {
             'level': 'Gevorderd',
+            'beta': _beta_ui('nl', 'Advanced birding course, Dutch (early beta preview)'),
             'index_title': 'Gevorderde vogelcursus voor Noordwest-Europa: meeuwen, zangers, steltlopers en dwaalgasten | Motmot',
             'index_description': (
                 'Gratis gevorderde vogelcursus voor Nederland, België, het Verenigd Koninkrijk, Duitsland, Frankrijk en Scandinavië: '
