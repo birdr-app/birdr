@@ -156,7 +156,8 @@
           }
         ],
         "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "available": 20,
+        "want": "call"
       },
       "note": {
         "en": "It flocks in beech woods. In winter a male has a mottled head, and in summer he is jet black. Look for the white rump."
@@ -293,7 +294,8 @@
           }
         ],
         "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "available": 20,
+        "want": "call"
       },
       "note": {
         "en": "A finch of the moors and the saltmarsh. It is seen on a winter beach, feeding on the seeds of sea-aster and glasswort."
@@ -430,7 +432,8 @@
           }
         ],
         "status": "chosen on xeno-canto details; listen before use",
-        "available": 60
+        "available": 60,
+        "want": "call"
       },
       "note": {
         "en": "A bird of birches, in tight flocks that hang upside down. The size of a Siskin but with a red forehead."
@@ -567,7 +570,8 @@
           }
         ],
         "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "available": 20,
+        "want": "call"
       },
       "note": {
         "en": "The male is red, the female green, the young streaked. The call is the best way to find them in a pine tree top."
@@ -700,7 +704,8 @@
           }
         ],
         "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "available": 20,
+        "want": "call"
       },
       "note": {
         "en": "The bill can crack cherry stones. A bird that is quite easy to overlook, sitting still at the top of a tall tree."
@@ -829,7 +834,8 @@
           }
         ],
         "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "available": 20,
+        "want": "call"
       },
       "note": {
         "en": "In an irruption year, flocks of Waxwings eat berries in supermarket car parks and gardens."

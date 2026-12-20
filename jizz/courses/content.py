@@ -44,6 +44,13 @@ COURSES = {
         'languages': ('nl',),
         'translation_of': 'nw-europe-advanced',
     },
+    # The French edition: same overlay mechanism (data/nw-europe-advanced-fr/lesson-NN.json).
+    'nw-europe-advanced-fr': {
+        'title': {'fr': 'Cours d’ornithologie avancé : Europe du Nord-Ouest'},
+        'subtitle': {'fr': 'Goélands, fauvettes, limicoles, oiseaux de mer, canes et égarés, avec beaucoup de révisions'},
+        'languages': ('fr',),
+        'translation_of': 'nw-europe-advanced',
+    },
 }
 
 
@@ -61,28 +68,30 @@ def translated_slugs(slug: str) -> list[str]:
     return [other for other, meta in COURSES.items() if meta.get('translation_of') == slug]
 
 
-def _set_translation(lesson: dict, path: str, value: str) -> None:
+def _set_translation(lesson: dict, path: str, value: str, lang: str) -> None:
     """Put a translated string at a path such as ``birds/3/look_for/0`` of a lesson."""
     parts = path.split('/')
     node = lesson
     for part in parts[:-1]:
         node = node[int(part)] if isinstance(node, list) else node[part]
     last = parts[-1]
-    node[int(last) if isinstance(node, list) else last] = {'nl': value}
+    node[int(last) if isinstance(node, list) else last] = {lang: value}
 
 
 def _translated_lessons(slug: str) -> list[dict]:
     """The lessons of the source course with the translated strings of ``slug`` in place of the English ones.
 
-    A string without a translation stays English, so a half-translated lesson still works.
+    A string without a translation stays English, so a half-translated lesson still works. Each string is
+    stored under the course's own language (``{"nl": ...}``, ``{"fr": ...}``).
     """
+    lang = COURSES[slug]['languages'][0]
     lessons = [copy.deepcopy(lesson) for lesson in course_lessons(source_course(slug))]
     by_week = {lesson['week']: lesson for lesson in lessons}
     for path in sorted((DATA_DIR / slug).glob('lesson-*.json')):
         strings = json.loads(path.read_text(encoding='utf-8'))
         lesson = by_week[int(path.stem.split('-')[1])]
         for key, value in strings.items():
-            _set_translation(lesson, key, value)
+            _set_translation(lesson, key, value, lang)
     for lesson in lessons:
         lesson['course'] = slug
     return lessons

@@ -2,7 +2,7 @@
 
 Each course is written in one language and has its own pages (Dutch: /site/vogelcursus/,
 British English: /site/bird-course/, advanced: /site/advanced-bird-course/ and its Dutch edition
-/site/gevorderde-vogelcursus/). The texts around the lessons are in ``SITES``.
+/site/gevorderde-vogelcursus/, French edition /site/cours-ornithologie-avance/). The texts around the lessons are in ``SITES``.
 """
 
 from __future__ import annotations
@@ -19,7 +19,7 @@ from django.utils.text import slugify
 from django.views.decorators.http import require_GET
 
 from jizz.courses.content import LessonNotFound, course_lessons, course_payload, lesson_payload, text
-from jizz.marketing.i18n import locale_from_request, localize_path
+from jizz.marketing.i18n import INDEXED_LOCALES, locale_from_request, localize_path
 from jizz.marketing.pages import SITE_HOME, base_context, canonical_origin, dumps_json_ld
 
 COURSE = 'nl-beginners'
@@ -27,6 +27,7 @@ LOCALE = 'nl'
 UK_COURSE = 'uk-beginners'
 ADVANCED_COURSE = 'nw-europe-advanced'
 ADVANCED_COURSE_NL = 'nw-europe-advanced-nl'
+ADVANCED_COURSE_FR = 'nw-europe-advanced-fr'
 
 # The "Early beta" banner and its feedback form, shown on every course: the courses are all still
 # being finished (the photos have to be selected and checked). `topic` goes in front of the feedback.
@@ -68,6 +69,25 @@ BETA_TEXTS = {
         'name': 'Naam',
         'email': 'E-mail',
         'optional': 'optioneel',
+    },
+    'fr': {
+        'badge': 'Early Beta Preview',
+        'title': 'Ce cours est encore en développement',
+        'body': (
+            'Tu consultes une préversion. Les leçons et les quiz fonctionnent, mais le cours n’est pas terminé : '
+            'les photos doivent encore être sélectionnées et vérifiées, donc certaines images peuvent être faibles '
+            'ou ne pas montrer le bon plumage. Les textes et les leçons vont encore changer.'
+        ),
+        'cta': 'Qu’en penses-tu ?',
+        'intro': 'Merci d’essayer ce cours ! Dis-nous ce qui te plaît, ce qui manque ou ce qui ne va pas.',
+        'placeholder': 'Ton avis…',
+        'send': 'Envoyer mon avis',
+        'thanks': 'Merci. Nous lisons chaque message.',
+        'missing': 'Écris un court message.',
+        'email_error': 'Cette adresse e-mail ne semble pas valide.',
+        'name': 'Nom',
+        'email': 'E-mail',
+        'optional': 'facultatif',
     },
 }
 
@@ -448,6 +468,115 @@ SITES = {
             'next_lesson': 'Terug naar de cursus',
         },
     },
+    ADVANCED_COURSE_FR: {
+        'locale': 'fr',
+        'index_name': 'marketing-course-advanced-fr',
+        'lesson_name': 'marketing-course-advanced-fr-lesson',
+        'practice_name': 'marketing-course-advanced-fr-practice',
+        'srs': True,
+        'ui': {
+            'level': 'Avancé',
+            'beta': _beta_ui('fr', 'Advanced birding course, French (early beta preview)'),
+            'index_title': 'Cours d’ornithologie avancé pour l’Europe du Nord-Ouest : goélands, fauvettes, limicoles et oiseaux égarés | Motmot',
+            'index_description': (
+                'Cours d’ornithologie avancé gratuit pour la France, la Belgique, les Pays-Bas, le Royaume-Uni, l’Allemagne et la Scandinavie : '
+                'grands goélands, pouillots sibériens, bécasseaux, oiseaux de mer vus de la côte, femelles de canards et raretés, '
+                'avec photos, sons et révisions espacées.'
+            ),
+            'crumb_course': 'Cours d’ornithologie avancé',
+            'crumb_lesson': 'Leçon {week}',
+            'syllabus_name': 'Leçon {week} : {title}',
+            'lesson_title': 'Leçon {week} : {title} | Cours d’ornithologie avancé | Motmot',
+            'lesson_description': '{subtitle}. Leçon {week} du cours d’ornithologie avancé de Motmot pour l’Europe du Nord-Ouest, avec photos, sons et révisions espacées.',
+            'h1': 'Ornithologie avancée : Europe du Nord-Ouest',
+            'lead': (
+                'Tu sais distinguer un Pouillot véloce d’un Pouillot fitis et un Bécasseau variable d’un Bécasseau minute. Maintenant, on avance groupe par groupe : '
+                'grands goélands, pouillots sibériens, bécasseaux et chevaliers, oiseaux de mer observés depuis la côte par tempête d’automne, '
+                'femelles de canards et oiseaux égarés qui apparaissent quand le vent tourne. Quarante leçons avec photos, sons et '
+                'beaucoup de révisions, pour que les oiseaux déjà vus reviennent juste avant que tu ne les oublies. Gratuit, et sans compte.'
+            ),
+            'start': 'Commencer la leçon 1',
+            'practice': 'S’entraîner',
+            'how_title': 'Comment se déroule une leçon',
+            'steps': [
+                ('Groupe par groupe', 'Une famille à la fois : ce qui distingue des oiseaux qui se ressemblent, et les mots pour le décrire.'),
+                ('Saisons et migration', 'Quand chaque oiseau est présent, et où en Europe du Nord-Ouest il est commun ou égaré.'),
+                ('Photos et sons', 'Des questions avec une photo, un enregistrement ou les deux, y compris sur les femelles, les jeunes et les plumages d’hiver.'),
+                ('Révision', 'Les oiseaux que tu rates reviennent vite, ceux que tu connais plus tard. Dans « S’entraîner », tu trouves les oiseaux à réviser.'),
+            ],
+            'all_title': 'Toutes les leçons',
+            'all_lead': 'Une leçon sur cinq est une révision. Ta progression et les oiseaux à réviser sont enregistrés dans ce navigateur, et dans ton compte si tu es connecté.',
+            'parts': [
+                (1, 'Bloc 1 : goélands et sternes'), (6, 'Bloc 2 : fauvettes et pouillots'), (11, 'Bloc 3 : limicoles'), (16, 'Bloc 4 : oiseaux de mer vus de la côte'),
+                (21, 'Bloc 5 : canards et oies'), (26, 'Bloc 6 : oiseaux des milieux ouverts'), (31, 'Bloc 7 : oiseaux égarés'), (36, 'Bloc 8 : pour les vrais connaisseurs'),
+            ],
+            'birds_count': '{n} oiseaux',
+            'minutes_short': '{n} min',
+            'kicker': 'Ornithologie avancée · Leçon {week} · {minutes} minutes',
+            'today': 'Aujourd’hui : {n} oiseaux',
+            'anchor': 'oiseau',
+            'to_quiz': 'Aller au quiz',
+            'photo_by': 'Photo :',
+            'unknown': 'inconnu',
+            'bird_word': 'Oiseau',
+            'of_word': 'sur',
+            'look_for': 'Comment le reconnaître',
+            'where_when': 'Où et quand',
+            'recording': 'Enregistrement :',
+            'dont_confuse': 'À ne pas confondre avec :',
+            'quiz': 'Quiz',
+            'quiz_questions': '{n} questions',
+            'quiz_sound_only': ', son uniquement',
+            'quiz_with_review': ', avec des oiseaux à réviser mêlés aux autres',
+            'quiz_tail': '. Tes réponses déterminent quand chaque oiseau reviendra.',
+            'quiz_start': 'Commencer le quiz',
+            'outside': 'Cette semaine, dehors',
+            'lessons_nav': 'Leçons',
+            'prev': '← Leçon {week}',
+            'all_lessons': 'Toutes les leçons',
+            'next': 'Leçon {week} →',
+            'sound_label': {'song': 'Chant', 'call': 'Cri', 'other': 'Son'},
+            'practice_title': 'S’entraîner',
+            'practice_lead': 'Dix questions sur les oiseaux dont c’est le tour de revenir. Une bonne réponse éloigne l’oiseau, une mauvaise le ramène demain.',
+            'practice_start': 'Commencer l’entraînement',
+            'practice_back': 'Retour au cours',
+        },
+        'js': {
+            'done_line': 'Terminé · {score} bonnes réponses sur {total}',
+            'continue': 'Continuer avec la leçon {week}',
+            'progress': '{done} leçons sur {total} terminées',
+            'question_n_of': 'Question {n} sur {total}',
+            'review': ' · révision',
+            'which_see': 'Quel est cet oiseau ?',
+            'which_hear': 'Quel oiseau entends-tu ?',
+            'which_both': 'Quel est cet oiseau ? Regarde et écoute.',
+            'right': 'Bravo, c’est {name}.',
+            'wrong': 'C’était {name}.',
+            'next_question': 'Question suivante',
+            'see_score': 'Voir mon score',
+            'good': 'Bien joué ! La leçon {week} est terminée.',
+            'try_again': 'La leçon {week} est terminée. Regarde encore les oiseaux que tu as ratés et réessaie.',
+            'again': 'Refaire le quiz',
+            'next_lesson': 'Passer à la leçon suivante',
+            'no_questions': 'Il n’y a pas encore de questions de quiz pour cette leçon.',
+            'show_plumage': True,
+            'photo_shows': 'Cette photo montre : {label}.',
+            'loading': 'Chargement…',
+            'due_count': '{n} oiseaux à réviser',
+            'none_due': 'Rien à réviser pour le moment. Reviens plus tard, ou relis une leçon.',
+            'plumage_words': {
+                'male': 'mâle', 'female': 'femelle',
+                'adult': 'adulte', 'immature': 'immature', 'juvenile': 'juvénile', 'chick': 'poussin',
+                'breeding': 'plumage nuptial', 'non-breeding': 'plumage internuptial', 'eclipse': 'plumage d’éclipse',
+            },
+        },
+        'practice_js': {
+            'good': 'Bien joué ! L’entraînement est terminé.',
+            'try_again': 'L’entraînement est terminé. Les oiseaux que tu as ratés reviendront bientôt.',
+            'again': 'S’entraîner encore',
+            'next_lesson': 'Retour au cours',
+        },
+    },
 }
 
 
@@ -479,13 +608,18 @@ def course_paths(course: str = COURSE) -> list[str]:
     return [reverse(SITES[course]['index_name'])] + [lesson_path(l['week'], course) for l in course_lessons(course)]
 
 
+def _indexed_courses() -> list[str]:
+    """Courses in a language Google may index; the others (French for now) stay out of the sitemaps."""
+    return [course for course, site in SITES.items() if site['locale'] in INDEXED_LOCALES]
+
+
 def all_course_paths() -> list[str]:
-    return [path for course in SITES for path in course_paths(course)]
+    return [path for course in _indexed_courses() for path in course_paths(course)]
 
 
 def course_path_locales() -> dict[str, tuple[str, ...]]:
     """The one language each course page exists in."""
-    return {path: (SITES[course]['locale'],) for course in SITES for path in course_paths(course)}
+    return {path: (SITES[course]['locale'],) for course in _indexed_courses() for path in course_paths(course)}
 
 
 def _bold(value: str) -> str:
@@ -733,12 +867,28 @@ def course_practice_advanced_nl(request):
     return _course_practice(request, ADVANCED_COURSE_NL)
 
 
+@require_GET
+def course_index_advanced_fr(request):
+    return _course_index(request, ADVANCED_COURSE_FR)
+
+
+@require_GET
+def course_lesson_advanced_fr(request, week: int, slug: str):
+    return _course_lesson(request, ADVANCED_COURSE_FR, week, slug)
+
+
+@require_GET
+def course_practice_advanced_fr(request):
+    return _course_practice(request, ADVANCED_COURSE_FR)
+
+
 # The courses on offer, for the overview page: (course, level, region, language).
 COURSE_OVERVIEW = [
     (COURSE, 'Beginners', 'Netherlands', 'Dutch'),
     (UK_COURSE, 'Beginners', 'United Kingdom', 'English'),
     (ADVANCED_COURSE, 'Advanced', 'North-West Europe', 'English'),
     (ADVANCED_COURSE_NL, 'Advanced', 'North-West Europe', 'Dutch'),
+    (ADVANCED_COURSE_FR, 'Advanced', 'North-West Europe', 'French'),
 ]
 COURSES_PATH = '/site/courses/'
 
@@ -780,7 +930,7 @@ def courses_overview(request):
         title='Bird courses by country and language | Motmot',
         description=(
             'Free bird identification courses from Motmot: beginners and advanced courses for the Netherlands, '
-            'the United Kingdom and North-West Europe, in English and Dutch. Ask for a course in your country or language.'
+            'the United Kingdom and North-West Europe, in English, Dutch and French. Ask for a course in your country or language.'
         ),
         path=COURSES_PATH,
         breadcrumbs=[('Home', SITE_HOME), ('Courses', COURSES_PATH)],
@@ -848,6 +998,34 @@ APP_COURSE_TEXTS = {
         'opens_after': 'Opens after lesson {n}',
         'step_n_of': 'Step {n} of {total}',
         'unlock_hint': 'A lesson opens when you have done the one before.',
+    },
+    'fr': {
+        'bird_n_of': 'Oiseau {n} sur {total}',
+        'start_birds': 'Commencer par l’oiseau 1',
+        'back': 'Retour',
+        'next_bird': 'Oiseau suivant',
+        'listen': 'Écouter',
+        'listen_to': 'Écouter : {name}',
+        'lesson_done': 'Leçon {week} terminée',
+        'back_to_course': 'Retour au cours',
+        'finish_lesson': 'Terminer la leçon',
+        'lesson_load_error': 'Impossible de charger la leçon.',
+        'course_load_error': 'Impossible de charger le cours.',
+        'retry': 'Réessayer',
+        'lessons_done': '{done} leçons sur {total} terminées',
+        'practice_button': 'S’entraîner',
+        'loading': 'Chargement…',
+        'none_due': 'Rien à réviser pour le moment. Reviens plus tard, ou relis une leçon.',
+        'due_count': '{n} oiseaux à réviser',
+        'which_both': 'Quel est cet oiseau ?',
+        'next_lesson_button': 'Leçon suivante',
+        'here_start': 'Commence ici',
+        'start_lesson': 'Commencer la leçon',
+        'course_complete': 'Tu as terminé tout le cours !',
+        'repeat_hint': 'Refais une leçon quand tu veux.',
+        'opens_after': 'S’ouvre après la leçon {n}',
+        'step_n_of': 'Étape {n} sur {total}',
+        'unlock_hint': 'Une leçon s’ouvre quand tu as terminé la précédente.',
     },
 }
 # What the apps take from a course's website texts (``ui`` entries; the quiz texts in ``js`` come whole).

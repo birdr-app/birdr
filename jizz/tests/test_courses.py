@@ -34,7 +34,12 @@ class CourseContentTestCase(TestCase):
                     if not bird.get('needs_photos'):
                         self.assertTrue(bird['media']['card'], label)
                         self.assertGreaterEqual(len(bird['media']['quiz']), 3, label)
-                    self.assertTrue(bird['sound'].get('chosen'), label)
+                    # Recordings only for birds you tell apart by voice (pick_course_sounds); a bird without
+                    # them says why, so a missing recording is never an accident.
+                    sound = bird['sound']
+                    if not sound.get('chosen'):
+                        self.assertTrue(sound.get('status', '').startswith('no recordings'), label)
+                    self.assertIn(sound.get('want', 'song'), ('song', 'call', 'both', 'flight', 'none'), label)
                     for line in bird['look_for']:
                         bold.update(re.findall(r'\*\*(.+?)\*\*', line[lang]))
                 for word in lesson.get('words', []):

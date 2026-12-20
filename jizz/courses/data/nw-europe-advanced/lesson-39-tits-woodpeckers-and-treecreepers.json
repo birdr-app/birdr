@@ -149,7 +149,8 @@
           }
         ],
         "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "available": 20,
+        "want": "call"
       },
       "note": {
         "en": "The call is the way to tell it from the Willow Tit, and a shiny cap from a dull cap helps if you get a good view."
@@ -273,7 +274,8 @@
           }
         ],
         "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "available": 20,
+        "want": "call"
       },
       "note": {
         "en": "It excavates a hole in rotten birch or alder, which is why it likes damp woods. The call is a nasal buzz, unlike any other tit."
@@ -392,7 +394,8 @@
           }
         ],
         "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "available": 20,
+        "want": "both"
       },
       "note": {
         "en": "The only British tit with a crest. It lives in old pine forest, in the Highlands."
@@ -988,7 +991,8 @@
           }
         ],
         "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "available": 20,
+        "want": "both"
       },
       "note": {
         "en": "Many Short-toed Treecreepers are recorded as Eurasian Treecreepers, unless you hear the song or call."

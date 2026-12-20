@@ -14,6 +14,8 @@ exam. Ten countries: UK, IE, NL, BE, DE, FR, DK, NO, SE, FI.
 - Content only: no code was changed for this step.
 - **Dutch edition:** course `nw-europe-advanced-nl`, website `/nl/site/gevorderde-vogelcursus/` (practice at
   `.../oefenen/`). See "Dutch edition" below.
+- **French edition:** course `nw-europe-advanced-fr`, website `/fr/site/cours-ornithologie-avance/` (practice at
+  `.../entrainement/`). See "French edition" below.
 
 ## Numbers
 
@@ -181,3 +183,27 @@ course. A string with no Dutch version falls back to English.
   (`sound/describe`), the terms in `words/*/term`, and the Dutch names of rare species.
 - Changing an English text? The Dutch string stays as it was; update both. Tests (`jizz/tests/test_course_advanced_nl.py`) check
   that every text is translated and that `**bold**` markers and paragraph breaks match the English.
+
+## French edition (`nw-europe-advanced-fr`)
+
+Same mechanism as the Dutch edition: a translation overlay in `jizz/courses/data/nw-europe-advanced-fr/lesson-NN.json` (flat
+`{"birds/3/look_for/0": "...", ...}`, keys identical to the Dutch overlay), loaded by `jizz/courses/content.py`
+(`COURSES['nw-europe-advanced-fr']`, `translation_of`, language `fr`). Species, photos, recordings, quiz settings, look-alike groups
+and admin photo picks are shared with the English course (pick on `/course-photos?course=nw-europe-advanced`).
+
+- Website texts, quiz texts and the app's course texts are in `SITES[ADVANCED_COURSE_FR]` and `APP_COURSE_TEXTS['fr']` in
+  `jizz/marketing/course.py`; routes in `jizz/urls.py`. The apps need no change: they read the overview (`/api/courses/`) and the
+  texts (`/api/courses/<slug>/texts/`).
+- French is not in `INDEXED_LOCALES`, so the French course pages are `noindex` and left out of the sitemaps
+  (`course_path_locales` skips courses whose language is not indexed). Widen `INDEXED_LOCALES` and the course sitemap will pick them up.
+- Bird names (`birds/N/name`) are the French eBird names of the species rows (`SpeciesName`, language `fr`), so they follow the
+  taxonomy sync (Goéland argenté, Goéland leucophée, Goéland pontique, Goéland brun, Goéland marin, Mouette mélanocéphale, ...).
+  The Pied/White Wagtail card is named "Bergeronnette grise / de Yarrell". Names to double-check with a French birder: Fauvette des
+  Balkans (Eastern Subalpine Warbler; also found as « Fauvette passerinette orientale »), Robin à flancs roux (Red-flanked Bluetail;
+  also « Rossignol à flancs roux »), Cygne siffleur (Bewick's Swan: the eBird name of the Tundra Swan group).
+- Plumage strings are fixed (`adulte`, `femelle adulte`, `mâle adulte`, `premier hiver`, `juvénile`, `plumage internuptial`...) because
+  they are part of the spaced-repetition key (`course:nw-europe-advanced-fr:srs`).
+- Country codes in `where_when` are ISO codes (GB, IE, NL, BE, DK, DE, FR, SE, NO, FI), so "UK" reads "GB".
+- The translation was written by an AI model and has not been read by a French-speaking birder yet. Worth a look: the sound
+  imitations (`sound/describe`), the terms in `words/*/term`, and the French names of rare species.
+- Tests: `jizz/tests/test_course_advanced_fr.py`.

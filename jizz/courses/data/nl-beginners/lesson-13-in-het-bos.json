@@ -166,7 +166,8 @@
           }
         ],
         "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "available": 20,
+        "want": "both"
       },
       "media": {
         "card": [
@@ -236,7 +237,8 @@
           }
         ],
         "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "available": 20,
+        "want": "call"
       },
       "note": {
         "nl": "Familie van de kraaien uit week 3, al zou je het niet zeggen."
@@ -382,7 +384,8 @@
           }
         ],
         "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "available": 20,
+        "want": "call"
       },
       "note": {
         "nl": "Sommige winters komen er staartmezen uit het noorden met een helemaal witte kop."

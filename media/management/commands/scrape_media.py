@@ -5,7 +5,7 @@ from django.core.management.base import BaseCommand
 from django.db import transaction
 from jizz.models import Species
 from media.duplicates import image_url_exists
-from media.models import Media
+from media.models import Media, MediaSound
 from media.utils import normalize_contributor, parse_copyright, safe_truncate
 from media.scrapers.xeno_canto import XenoCantoScraper
 from media.scrapers.inaturalist import iNaturalistScraper
@@ -190,7 +190,7 @@ class Command(BaseCommand):
             copyright_text = safe_truncate(item.get('copyright_text'), 500)
             copyright_standardized, non_commercial_only = parse_copyright(copyright_text)
             
-            Media.objects.create(
+            media = Media.objects.create(
                 species=species,
                 type='audio',
                 source='xeno_canto',
@@ -201,6 +201,8 @@ class Command(BaseCommand):
                 url=item.get('url'),
                 link=item.get('link'),
             )
+            if item.get('sound_details'):
+                MediaSound.objects.update_or_create(media=media, defaults=item['sound_details'])
             created_count += 1
         
         if created_count > 0:

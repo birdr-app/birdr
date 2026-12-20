@@ -164,7 +164,8 @@
           }
         ],
         "status": "chosen on xeno-canto details; listen before use",
-        "available": 19
+        "available": 19,
+        "want": "call"
       },
       "dont_confuse": {
         "nl": "Heggenmus (week 4): dunne snavel, grijze kop en keel."
@@ -236,7 +237,8 @@
           }
         ],
         "status": "chosen on xeno-canto details; listen before use",
-        "available": 19
+        "available": 19,
+        "want": "both"
       },
       "media": {
         "card": [
