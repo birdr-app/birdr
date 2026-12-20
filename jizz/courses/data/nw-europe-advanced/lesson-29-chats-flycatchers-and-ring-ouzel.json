@@ -122,24 +122,24 @@
         },
         "chosen": [
           {
-            "media_id": 1317381,
-            "xeno_canto": "XC1080029",
-            "type": "call",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 40,
-            "background_species": 0,
-            "recordist": "Marc Anderson"
-          },
-          {
             "media_id": 1317391,
             "xeno_canto": "XC1048966",
             "type": "song",
             "country": "France",
             "quality": "A",
-            "seconds": 38,
+            "seconds": 38.0,
             "background_species": 0,
             "recordist": "Jack Berteau"
+          },
+          {
+            "media_id": 1317381,
+            "xeno_canto": "XC1080029",
+            "type": "call",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 40.0,
+            "background_species": 0,
+            "recordist": "Marc Anderson"
           },
           {
             "media_id": 1317398,
@@ -147,14 +147,15 @@
             "type": "song",
             "country": "Sweden",
             "quality": "A",
-            "seconds": 57,
+            "seconds": 57.0,
             "background_species": 0,
             "recordist": "Lars Edenius"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
+        "status": "chosen on stored xeno-canto details; listen before use",
         "available": 20,
-        "want": "both"
+        "want": "both",
+        "pick": "xeno-canto both, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "A male in spring is one of the loveliest birds of the woodland. The tail is the key: rusty, and always on the move."
@@ -256,9 +257,19 @@
             "type": "song",
             "country": "France",
             "quality": "A",
-            "seconds": 107,
+            "seconds": 107.0,
             "background_species": 3,
             "recordist": "Olivier SWIFT"
+          },
+          {
+            "media_id": 1317454,
+            "xeno_canto": "XC1077736",
+            "type": "call",
+            "country": "Spain",
+            "quality": "B",
+            "seconds": 122.0,
+            "background_species": 0,
+            "recordist": "Esperanza Poveda"
           },
           {
             "media_id": 1317455,
@@ -266,14 +277,15 @@
             "type": "song",
             "country": "Hungary",
             "quality": "A",
-            "seconds": 99,
+            "seconds": 99.0,
             "background_species": 1,
             "recordist": "András Schmidt"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20,
-        "want": "both"
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 18,
+        "want": "both",
+        "pick": "xeno-canto both, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "A town bird: a male on a church roof, singing, is a Black Redstart. Females and young are brown-grey with a rusty tail."
@@ -369,39 +381,40 @@
         },
         "chosen": [
           {
-            "media_id": 1317721,
-            "xeno_canto": "XC732132",
-            "type": "call",
-            "country": "Belgium",
-            "quality": "A",
-            "seconds": 38,
-            "background_species": 0,
-            "recordist": "Hans Matheve"
-          },
-          {
             "media_id": 1317705,
             "xeno_canto": "XC1002724",
             "type": "song",
             "country": "France",
             "quality": "A",
-            "seconds": 138,
+            "seconds": 138.0,
             "background_species": 0,
             "recordist": "Christian Kerihuel"
           },
           {
-            "media_id": 1317704,
-            "xeno_canto": "XC1040356",
+            "media_id": 1317721,
+            "xeno_canto": "XC732132",
             "type": "call",
-            "country": "France",
+            "country": "Belgium",
             "quality": "A",
-            "seconds": 230,
+            "seconds": 38.0,
             "background_species": 0,
-            "recordist": "Chèvremont Fabian"
+            "recordist": "Hans Matheve"
+          },
+          {
+            "media_id": 1317722,
+            "xeno_canto": "XC728184",
+            "type": "song",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 88.0,
+            "background_species": 0,
+            "recordist": "Lars Edenius"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
+        "status": "chosen on stored xeno-canto details; listen before use",
         "available": 20,
-        "want": "both"
+        "want": "both",
+        "pick": "xeno-canto both, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "A bird of meadows and rough grass that perches on a stem or a fence post. It is the one you find on a fence in September."
@@ -488,35 +501,46 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "song and call",
         "describe": {
           "en": "A hard “tsak-tsak” like two stones being knocked together, and a high, scratchy song."
         },
         "chosen": [
-          {
-            "media_id": 1317762,
-            "xeno_canto": "XC1001029",
-            "type": "alarm call",
-            "country": "Spain",
-            "quality": "A",
-            "seconds": 180,
-            "background_species": 5,
-            "recordist": "João Tomás"
-          },
           {
             "media_id": 1317753,
             "xeno_canto": "XC1068179",
             "type": "song",
             "country": "Spain",
             "quality": "A",
-            "seconds": 69,
+            "seconds": 69.0,
             "background_species": 0,
             "recordist": "Esperanza Poveda"
+          },
+          {
+            "media_id": 1317765,
+            "xeno_canto": "XC994603",
+            "type": "call",
+            "country": "Belgium",
+            "quality": "B",
+            "seconds": 70.0,
+            "background_species": 2,
+            "recordist": "Kelle Moreau"
+          },
+          {
+            "media_id": 1317764,
+            "xeno_canto": "XC994714",
+            "type": "song",
+            "country": "Spain",
+            "quality": "A",
+            "seconds": 122.0,
+            "background_species": 3,
+            "recordist": "João Tomás"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20,
-        "want": "both"
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 19,
+        "want": "both",
+        "pick": "xeno-canto both, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "A heath and coast bird that sits on top of a gorse bush. The male's black head and white neck patch are distinct."
@@ -608,44 +632,45 @@
         }
       },
       "sound": {
-        "type": "song and call",
+        "type": "song",
         "describe": {
           "en": "A short, scratchy song with a rattle, and a hard “chak-chak”."
         },
         "chosen": [
-          {
-            "media_id": 1318136,
-            "xeno_canto": "XC809903",
-            "type": "call, Ocean",
-            "country": "Ireland",
-            "quality": "A",
-            "seconds": 69,
-            "background_species": 0,
-            "recordist": "Paul Kelly"
-          },
           {
             "media_id": 1318131,
             "xeno_canto": "XC942272",
             "type": "song",
             "country": "United Kingdom",
             "quality": "A",
-            "seconds": 219,
+            "seconds": 219.0,
             "background_species": 0,
             "recordist": "Arjun Dutta"
           },
           {
-            "media_id": 1318141,
-            "xeno_canto": "XC724009",
-            "type": "call",
+            "media_id": 1318138,
+            "xeno_canto": "XC769228",
+            "type": "song",
+            "country": "Netherlands",
+            "quality": "A",
+            "seconds": 48.0,
+            "background_species": 0,
+            "recordist": "Michel Veldt"
+          },
+          {
+            "media_id": 1318128,
+            "xeno_canto": "XC982401",
+            "type": "song",
             "country": "France",
             "quality": "A",
-            "seconds": 34,
+            "seconds": 53.0,
             "background_species": 0,
-            "recordist": "Camille Monnet"
+            "recordist": "Benjamin Drillat"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto song, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "One of the first spring migrants, often seen on coastal fields in late March. The white rump is the sign."
@@ -706,26 +731,25 @@
             "type": "call",
             "country": "Sweden",
             "quality": "A",
-            "seconds": 44,
+            "seconds": 44.0,
             "background_species": 0,
-            "recordist": "Lars Edenius",
-            "hidden_locally": true
+            "recordist": "Lars Edenius"
           },
           {
             "media_id": 1314167,
             "xeno_canto": "XC1027523",
-            "type": "alarm call",
+            "type": "call",
             "country": "Finland",
             "quality": "A",
-            "seconds": 37,
+            "seconds": 37.0,
             "background_species": 1,
-            "recordist": "Miika Silfverberg",
-            "hidden_locally": true
+            "recordist": "Miika Silfverberg"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20,
-        "want": "both"
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 2,
+        "want": "both",
+        "pick": "xeno-canto both, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "It sits on a perch and flies out, catches a fly and returns to the same perch. Small and quiet, and not spotted."
@@ -814,28 +838,18 @@
         }
       },
       "sound": {
-        "type": "song and call",
+        "type": "song",
         "describe": {
           "en": "A short, sweet, repeated song with a clear, rhythmic “tsee-tsee-tsee-tsee”, and a sharp “whit” call."
         },
         "chosen": [
-          {
-            "media_id": 1317061,
-            "xeno_canto": "XC1032384",
-            "type": "alarm call, \"Pinch\" call",
-            "country": "Spain",
-            "quality": "A",
-            "seconds": 31,
-            "background_species": 1,
-            "recordist": "João Ferreira Tomás"
-          },
           {
             "media_id": 1317075,
             "xeno_canto": "XC991541",
             "type": "song",
             "country": "United Kingdom",
             "quality": "A",
-            "seconds": 44,
+            "seconds": 44.0,
             "background_species": 0,
             "recordist": "David Pennington"
           },
@@ -845,13 +859,24 @@
             "type": "song",
             "country": "Netherlands",
             "quality": "A",
-            "seconds": 69,
+            "seconds": 69.0,
             "background_species": 0,
             "recordist": "Joost van Bruggen"
+          },
+          {
+            "media_id": 1317067,
+            "xeno_canto": "XC1003606",
+            "type": "song",
+            "country": "Norway",
+            "quality": "A",
+            "seconds": 137.0,
+            "background_species": 0,
+            "recordist": "Stein Ø. Nilsen"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto song, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "A woodland bird that often nests in boxes. Males in spring are clear, but in autumn all birds are brown."
@@ -942,44 +967,45 @@
         }
       },
       "sound": {
-        "type": "song and call",
+        "type": "song",
         "describe": {
           "en": "A short, loud, piping song of two or three repeated notes, and a rattling “tac-tac-tac” call."
         },
         "chosen": [
           {
-            "media_id": 1313924,
-            "xeno_canto": "XC989587",
-            "type": "alarm call, call, flight call, various calls",
+            "media_id": 1313934,
+            "xeno_canto": "XC730471",
+            "type": "song",
             "country": "France",
             "quality": "A",
-            "seconds": 32,
+            "seconds": 41.0,
             "background_species": 0,
             "recordist": "Stanislas Wroza"
           },
           {
-            "media_id": 1313923,
-            "xeno_canto": "XC990710",
-            "type": "call, song",
-            "country": "Sweden",
+            "media_id": 1313928,
+            "xeno_canto": "XC905629",
+            "type": "song",
+            "country": "Bulgaria",
             "quality": "A",
-            "seconds": 149,
+            "seconds": 63.0,
             "background_species": 0,
-            "recordist": "Ulf Elman"
+            "recordist": "David Darrell-Lambert"
           },
           {
-            "media_id": 1313922,
-            "xeno_canto": "XC1075167",
-            "type": "alarm call",
+            "media_id": 1313935,
+            "xeno_canto": "XC724232",
+            "type": "song",
             "country": "Poland",
             "quality": "A",
-            "seconds": 33,
+            "seconds": 147.0,
             "background_species": 0,
             "recordist": "Romuald Mikusek"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto song, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "A mountain blackbird. On passage in autumn it stops at the coast to feed on hawthorn and rowan berries."

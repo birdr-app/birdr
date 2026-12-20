@@ -74,34 +74,12 @@
         "en": "Everywhere: fields, parks and gardens. Takes off with a loud clatter of wings."
       },
       "sound": {
-        "type": "song",
+        "type": "",
         "describe": {
           "en": "A soft, five-note \"my TOE hurts, Betty\" rhythm: \"coo-COO-coo, coo-coo\", repeated a few times."
         },
-        "chosen": [
-          {
-            "media_id": 1200697,
-            "xeno_canto": "XC1032301",
-            "type": "song",
-            "country": "France",
-            "quality": "A",
-            "seconds": 60.0,
-            "background_species": 0,
-            "recordist": "Grégoire Chauvot"
-          },
-          {
-            "media_id": 1200693,
-            "xeno_canto": "XC1038261",
-            "type": "song",
-            "country": "United Kingdom",
-            "quality": "B",
-            "seconds": 36.0,
-            "background_species": 0,
-            "recordist": "David Darrell-Lambert"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 18
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "media": {
         "card": [
@@ -147,34 +125,12 @@
         "en": "Squares, stations and bridges, in flocks. Rarely far from people."
       },
       "sound": {
-        "type": "song",
+        "type": "",
         "describe": {
           "en": "A rolling, purring \"oo-roo-coo\"."
         },
-        "chosen": [
-          {
-            "media_id": 1200612,
-            "xeno_canto": "XC270097",
-            "type": "song",
-            "country": "France",
-            "quality": "A",
-            "seconds": 12.7,
-            "background_species": 0,
-            "recordist": "Timo Schnabel"
-          },
-          {
-            "media_id": 1200610,
-            "xeno_canto": "XC342145",
-            "type": "song",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 13.9,
-            "background_species": 0,
-            "recordist": "Patrik Åberg"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 19
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "All those different colours are one species, descended from the wild Rock Dove of sea cliffs. In the quiz it is called Feral Pigeon."
@@ -223,34 +179,12 @@
         "en": "Villages and towns, on roof aerials and wires. Usually in pairs."
       },
       "sound": {
-        "type": "song",
+        "type": "",
         "describe": {
           "en": "Three notes, the middle one stressed: \"coo-COO-coo\"."
         },
-        "chosen": [
-          {
-            "media_id": 1201307,
-            "xeno_canto": "XC1015828",
-            "type": "song",
-            "country": "Poland",
-            "quality": "A",
-            "seconds": 47.6,
-            "background_species": 0,
-            "recordist": "Romuald Mikusek"
-          },
-          {
-            "media_id": 1201318,
-            "xeno_canto": "XC951676",
-            "type": "song",
-            "country": "Poland",
-            "quality": "A",
-            "seconds": 66.0,
-            "background_species": 0,
-            "recordist": "Jarek Matusiak"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 19
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "It arrived from the Balkans and bred in Britain for the first time in 1955, in Norfolk. Now it is everywhere."
@@ -311,24 +245,35 @@
             "type": "call",
             "country": "United Kingdom",
             "quality": "A",
-            "seconds": 31.3,
+            "seconds": 31.0,
             "background_species": 0,
             "recordist": "Mark Plummer"
           },
           {
-            "media_id": 1285368,
-            "xeno_canto": "XC1079336",
+            "media_id": 1285374,
+            "xeno_canto": "XC1055218",
             "type": "call",
-            "country": "Sweden",
+            "country": "France",
             "quality": "A",
-            "seconds": 61.7,
+            "seconds": 124.0,
             "background_species": 0,
-            "recordist": "Marc Anderson"
+            "recordist": "Stanislas Wroza"
+          },
+          {
+            "media_id": 1285377,
+            "xeno_canto": "XC1038902",
+            "type": "call",
+            "country": "Germany",
+            "quality": "A",
+            "seconds": 185.0,
+            "background_species": 0,
+            "recordist": "Frank Holzapfel"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
+        "status": "chosen on stored xeno-canto details; listen before use",
         "available": 20,
-        "want": "call"
+        "want": "call",
+        "pick": "xeno-canto call, United Kingdom, Ireland, France first, quality A, no other birds"
       },
       "media": {
         "card": [
@@ -382,14 +327,24 @@
         },
         "chosen": [
           {
-            "media_id": 1286086,
-            "xeno_canto": "XC783785",
+            "media_id": 1286097,
+            "xeno_canto": "XC596512",
             "type": "call",
-            "country": "Belgium",
+            "country": "United Kingdom",
             "quality": "A",
-            "seconds": 36.0,
+            "seconds": 53.0,
             "background_species": 0,
-            "recordist": "Bernard Collet"
+            "recordist": "Simon Elliott"
+          },
+          {
+            "media_id": 1286098,
+            "xeno_canto": "XC593483",
+            "type": "call",
+            "country": "United Kingdom",
+            "quality": "A",
+            "seconds": 98.0,
+            "background_species": 0,
+            "recordist": "Nikolay Sariev"
           },
           {
             "media_id": 1286088,
@@ -397,14 +352,15 @@
             "type": "call",
             "country": "Netherlands",
             "quality": "A",
-            "seconds": 74.4,
+            "seconds": 74.0,
             "background_species": 0,
             "recordist": "Joost van Bruggen"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
+        "status": "chosen on stored xeno-canto details; listen before use",
         "available": 20,
-        "want": "call"
+        "want": "call",
+        "pick": "xeno-canto call, United Kingdom, Ireland, France first, quality A, no other birds"
       },
       "note": {
         "en": "In Scotland and Ireland you may meet a grey-and-black Hooded Crow, a close relative. A black crow in a big noisy flock with a bare grey face is a Rook."
@@ -460,29 +416,40 @@
         },
         "chosen": [
           {
-            "media_id": 1285620,
-            "xeno_canto": "XC770931",
-            "type": "call",
-            "country": "Netherlands",
-            "quality": "A",
-            "seconds": 83.9,
-            "background_species": 0,
-            "recordist": "Michel Veldt"
-          },
-          {
             "media_id": 1285605,
             "xeno_canto": "XC894175",
             "type": "call",
             "country": "United Kingdom",
             "quality": "A",
-            "seconds": 31.5,
+            "seconds": 31.0,
             "background_species": 0,
             "recordist": "Simon Elliott"
+          },
+          {
+            "media_id": 1285620,
+            "xeno_canto": "XC770931",
+            "type": "call",
+            "country": "Netherlands",
+            "quality": "A",
+            "seconds": 83.0,
+            "background_species": 0,
+            "recordist": "Michel Veldt"
+          },
+          {
+            "media_id": 1285604,
+            "xeno_canto": "XC959254",
+            "type": "call",
+            "country": "Spain",
+            "quality": "A",
+            "seconds": 86.0,
+            "background_species": 0,
+            "recordist": "João Tomás"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
+        "status": "chosen on stored xeno-canto details; listen before use",
         "available": 17,
-        "want": "call"
+        "want": "call",
+        "pick": "xeno-canto call, United Kingdom, Ireland, France first, quality A, no other birds"
       },
       "media": {
         "card": [

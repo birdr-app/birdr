@@ -80,28 +80,39 @@
         },
         "chosen": [
           {
-            "media_id": 1328825,
-            "xeno_canto": "XC1052341",
-            "type": "song (Traffic Noise, light aircraft, industrial noise)",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 52.0,
-            "background_species": 0,
-            "recordist": "Lee Alder"
-          },
-          {
             "media_id": 1328833,
             "xeno_canto": "XC819266",
             "type": "song",
             "country": "France",
             "quality": "A",
-            "seconds": 46.9,
+            "seconds": 46.0,
             "background_species": 0,
             "recordist": "Alain Malengreau"
+          },
+          {
+            "media_id": 1328836,
+            "xeno_canto": "XC810580",
+            "type": "song",
+            "country": "France",
+            "quality": "A",
+            "seconds": 94.0,
+            "background_species": 0,
+            "recordist": "Dominique Guillerme"
+          },
+          {
+            "media_id": 1328840,
+            "xeno_canto": "XC797484",
+            "type": "song",
+            "country": "France",
+            "quality": "A",
+            "seconds": 94.0,
+            "background_species": 0,
+            "recordist": "Grégoire Chauvot"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto song, Netherlands, Belgium, Germany first, quality A, no other birds"
       },
       "note": {
         "nl": "Mannetje en vrouwtje zien er bijna hetzelfde uit."
@@ -154,28 +165,39 @@
         },
         "chosen": [
           {
-            "media_id": 1328022,
-            "xeno_canto": "XC937275",
+            "media_id": 1328025,
+            "xeno_canto": "XC798295",
             "type": "song",
-            "country": "Sweden",
+            "country": "France",
             "quality": "A",
-            "seconds": 39.1,
+            "seconds": 90.0,
             "background_species": 0,
-            "recordist": "Lars Edenius"
+            "recordist": "Dominique Guillerme"
           },
           {
-            "media_id": 1328033,
-            "xeno_canto": "XC707458",
+            "media_id": 1328017,
+            "xeno_canto": "XC1047734",
+            "type": "song",
+            "country": "France",
+            "quality": "A",
+            "seconds": 95.0,
+            "background_species": 0,
+            "recordist": "Jack Berteau"
+          },
+          {
+            "media_id": 1328034,
+            "xeno_canto": "XC707029",
             "type": "song",
             "country": "Sweden",
             "quality": "A",
-            "seconds": 42.7,
+            "seconds": 37.0,
             "background_species": 0,
             "recordist": "Lars Edenius"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto song, Netherlands, Belgium, Germany first, quality A, no other birds"
       },
       "note": {
         "nl": "Houd je voederplek schoon: daarmee help je de groenling."
@@ -233,9 +255,19 @@
             "type": "song",
             "country": "France",
             "quality": "A",
-            "seconds": 34.2,
+            "seconds": 34.0,
             "background_species": 0,
             "recordist": "Stanislas Wroza"
+          },
+          {
+            "media_id": 1328618,
+            "xeno_canto": "XC892912",
+            "type": "song",
+            "country": "Portugal",
+            "quality": "A",
+            "seconds": 244.0,
+            "background_species": 0,
+            "recordist": "Jorge Leitão"
           },
           {
             "media_id": 1328614,
@@ -243,13 +275,14 @@
             "type": "song",
             "country": "Ireland",
             "quality": "A",
-            "seconds": 43.1,
+            "seconds": 43.0,
             "background_species": 0,
             "recordist": "Paul Kelly"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 19
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 19,
+        "pick": "xeno-canto song, Netherlands, Belgium, Germany first, quality A, no other birds"
       },
       "note": {
         "nl": "In de winter en bij het vrouwtje is het rood bijna weg. In een vervolgcursus vergelijken we hem met de frater."
@@ -290,34 +323,45 @@
         "nl": "Vooral van oktober tot april, in groepjes in elzen en berken langs het water. Hangt als een mees aan de dunne takjes. Een klein aantal broedt in naaldbossen."
       },
       "sound": {
-        "type": "call",
+        "type": "song",
         "describe": {
           "nl": "Een helder, klagend \"tluu-ie\", vaak vanuit een groepje in een boomtop."
         },
         "chosen": [
           {
-            "media_id": 1329045,
-            "xeno_canto": "XC711220",
-            "type": "call",
+            "media_id": 1329054,
+            "xeno_canto": "XC628008",
+            "type": "song",
+            "country": "Spain",
+            "quality": "A",
+            "seconds": 73.0,
+            "background_species": 0,
+            "recordist": "Marcel Gil Velasco"
+          },
+          {
+            "media_id": 1329047,
+            "xeno_canto": "XC702167",
+            "type": "song",
             "country": "Sweden",
             "quality": "A",
-            "seconds": 39.8,
+            "seconds": 31.0,
             "background_species": 0,
             "recordist": "Lars Edenius"
           },
           {
-            "media_id": 1329042,
-            "xeno_canto": "XC780084",
-            "type": "call (chatter)",
-            "country": "Norway",
+            "media_id": 1329053,
+            "xeno_canto": "XC629859",
+            "type": "song",
+            "country": "United Kingdom",
             "quality": "A",
-            "seconds": 58.0,
-            "background_species": 0,
-            "recordist": "Frode Falkenberg"
+            "seconds": 319.0,
+            "background_species": 1,
+            "recordist": "Simon Elliott"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto song, Netherlands, Belgium, Germany first, quality A, no other birds"
       },
       "media": {
         "card": [
@@ -376,19 +420,30 @@
             "recordist": "Dominique Guillerme"
           },
           {
-            "media_id": 1327683,
-            "xeno_canto": "XC938052",
+            "media_id": 1327690,
+            "xeno_canto": "XC637393",
             "type": "call",
-            "country": "Sweden",
+            "country": "France",
             "quality": "A",
-            "seconds": 39.3,
+            "seconds": 230.0,
             "background_species": 0,
-            "recordist": "Lars Edenius"
+            "recordist": "Stanislas Wroza"
+          },
+          {
+            "media_id": 1327693,
+            "xeno_canto": "XC613587",
+            "type": "call",
+            "country": "Estonia",
+            "quality": "A",
+            "seconds": 70.0,
+            "background_species": 0,
+            "recordist": "Uku Paal"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
+        "status": "chosen on stored xeno-canto details; listen before use",
         "available": 20,
-        "want": "call"
+        "want": "call",
+        "pick": "xeno-canto call, Netherlands, Belgium, Germany first, quality A, no other birds"
       },
       "note": {
         "nl": "Het vrouwtje lijkt erop, maar is grijsbruin waar het mannetje rood is."

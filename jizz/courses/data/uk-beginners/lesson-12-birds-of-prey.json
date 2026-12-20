@@ -66,34 +66,12 @@
         "en": "Over woods and fields, soaring in circles, or sitting on a post or a pylon. The commonest bird of prey in Britain, especially in the west."
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A far-carrying, mewing \"pee-ow\", often given high up in the sky."
         },
-        "chosen": [
-          {
-            "media_id": 1228099,
-            "xeno_canto": "XC1019332",
-            "type": "call, flight call",
-            "country": "Germany",
-            "quality": "A",
-            "seconds": 33.4,
-            "background_species": 0,
-            "recordist": "Beatrix Saadi-Varchmin"
-          },
-          {
-            "media_id": 1228092,
-            "xeno_canto": "XC1052241",
-            "type": "call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 47.4,
-            "background_species": 0,
-            "recordist": "Jack Berteau"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "They vary a lot, from almost white to nearly black. The shape does not."
@@ -143,34 +121,12 @@
         "en": "Roadside verges, fields and motorways. Hovers over the grass, looking for voles. Sits on poles and wires."
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A shrill, quick \"kee-kee-kee-kee\", usually near the nest."
         },
-        "chosen": [
-          {
-            "media_id": 1242175,
-            "xeno_canto": "XC1012105",
-            "type": "alarm call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 34.7,
-            "background_species": 0,
-            "recordist": "David Darrell-Lambert"
-          },
-          {
-            "media_id": 1242178,
-            "xeno_canto": "XC1004092",
-            "type": "call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 46.7,
-            "background_species": 0,
-            "recordist": "Thierry THOMAS"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "The female has a brown, barred tail, and a brown head."
@@ -218,34 +174,12 @@
         "en": "Woods, hedges and gardens. Flies low and fast, then bursts out from behind a hedge to catch a small bird. You often see a flash, then a puff of feathers."
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A fast, chattering \"kek-kek-kek-kek\", usually only heard near the nest."
         },
-        "chosen": [
-          {
-            "media_id": 1227193,
-            "xeno_canto": "XC1024300",
-            "type": "call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 35.9,
-            "background_species": 0,
-            "recordist": "David Darrell-Lambert"
-          },
-          {
-            "media_id": 1227194,
-            "xeno_canto": "XC1015205",
-            "type": "call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 37.7,
-            "background_species": 0,
-            "recordist": "David Darrell-Lambert"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "dont_confuse": {
         "en": "Kestrel (just before): longer, pointed wings, and a habit of hovering."
@@ -295,33 +229,12 @@
         "en": "Open countryside in the Chilterns, Wales, central Scotland, Yorkshire and the east Midlands, soaring slowly and gliding low over fields. Often seen over villages and roads, and at feeding stations."
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A thin, mewing \"weeoo-weeoo-weeoo\", higher and thinner than a Buzzard."
         },
-        "chosen": [
-          {
-            "media_id": 1227271,
-            "xeno_canto": "XC811505",
-            "type": "call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 39.6,
-            "background_species": 0,
-            "recordist": "Paul Driver"
-          },
-          {
-            "media_id": 1227259,
-            "xeno_canto": "XC1015811",
-            "type": "call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 46.8,
-            "background_species": 0,
-            "recordist": "Arjun Dutta"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use"
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "Red Kites were reintroduced to England and Scotland from 1989, with birds from Spain and Sweden."

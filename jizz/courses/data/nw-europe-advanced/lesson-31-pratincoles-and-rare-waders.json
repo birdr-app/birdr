@@ -80,44 +80,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A tern-like, rolling “kikik” or “kitik” in flight."
         },
-        "chosen": [
-          {
-            "media_id": 1220355,
-            "xeno_canto": "XC379451",
-            "type": "call, flight call, trill",
-            "country": "France",
-            "quality": "A",
-            "seconds": 34,
-            "background_species": 0,
-            "recordist": "Stanislas Wroza"
-          },
-          {
-            "media_id": 1220351,
-            "xeno_canto": "XC712463",
-            "type": "call, flight call",
-            "country": "Spain",
-            "quality": "A",
-            "seconds": 33,
-            "background_species": 0,
-            "recordist": "SonoNatura"
-          },
-          {
-            "media_id": 1220349,
-            "xeno_canto": "XC758484",
-            "type": "call",
-            "country": "Zambia",
-            "quality": "A",
-            "seconds": 33,
-            "background_species": 0,
-            "recordist": "Dries Van de Loock"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "A strange bird that seems half wader, half swallow. A perched bird looks plover-like, a flying bird looks like a tern."
@@ -167,44 +135,12 @@
       },
       "where_data": {},
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A dry, ringing “kirli” or “kit-kit”, harsher than the Collared."
         },
-        "chosen": [
-          {
-            "media_id": 1220325,
-            "xeno_canto": "XC1031152",
-            "type": "flight call",
-            "country": "Kazakhstan",
-            "quality": "A",
-            "seconds": 12,
-            "background_species": 0,
-            "recordist": "Frank Lambert"
-          },
-          {
-            "media_id": 1220330,
-            "xeno_canto": "XC304519",
-            "type": "alarm call, call",
-            "country": "Russian Federation",
-            "quality": "A",
-            "seconds": 13,
-            "background_species": 0,
-            "recordist": "Vladimir Arkhipov"
-          },
-          {
-            "media_id": 1220328,
-            "xeno_canto": "XC813414",
-            "type": "call",
-            "country": "Kazakhstan",
-            "quality": "A",
-            "seconds": 21,
-            "background_species": 0,
-            "recordist": "Peter Boesman"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "A black underwing is the sure sign, but it is easier said than done: the bird must fly with the sun at a good angle."
@@ -279,44 +215,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A sharp, yelping “kyik, kyik” or “kek”, repeated."
         },
-        "chosen": [
-          {
-            "media_id": 1217264,
-            "xeno_canto": "XC1073345",
-            "type": "call, flight call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 31,
-            "background_species": 0,
-            "recordist": "Adrien Peillon"
-          },
-          {
-            "media_id": 1217268,
-            "xeno_canto": "XC1067146",
-            "type": "call",
-            "country": "Spain",
-            "quality": "A",
-            "seconds": 55,
-            "background_species": 0,
-            "recordist": "Esperanza Poveda"
-          },
-          {
-            "media_id": 1217276,
-            "xeno_canto": "XC1059438",
-            "type": "call, flight call",
-            "country": "Saudi Arabia",
-            "quality": "A",
-            "seconds": 33,
-            "background_species": 0,
-            "recordist": "Lucas-Chen"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "Its legs are the longest of any wader relative to the body. A pair that attempts to breed in the UK or the Netherlands is a big event."
@@ -404,44 +308,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A soft, short, trilling “pit-pit-pit” and a gentle “wit”."
         },
-        "chosen": [
-          {
-            "media_id": 1350723,
-            "xeno_canto": "XC1045965",
-            "type": "call, flight call",
-            "country": "Netherlands",
-            "quality": "A",
-            "seconds": 8,
-            "background_species": 0,
-            "recordist": "Hans van Loon"
-          },
-          {
-            "media_id": 1350718,
-            "xeno_canto": "XC1036900",
-            "type": "flight call",
-            "country": "Netherlands",
-            "quality": "A",
-            "seconds": 63,
-            "background_species": 0,
-            "recordist": "Toy Janssen"
-          },
-          {
-            "media_id": 1350727,
-            "xeno_canto": "XC545531",
-            "type": "flight call, nocturnal flight call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 8,
-            "background_species": 0,
-            "recordist": "AUDEVARD Aurélien"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "The female is the brighter bird and the male incubates the eggs. In spring, a few birds visit the same Dutch fields every year."
@@ -521,44 +393,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A dry, short, buzzing “tirrek” or “tr-r-rit”."
         },
-        "chosen": [
-          {
-            "media_id": 1219694,
-            "xeno_canto": "XC875299",
-            "type": "flight call",
-            "country": "Norway",
-            "quality": "A",
-            "seconds": 55,
-            "background_species": 0,
-            "recordist": "Stein Ø. Nilsen"
-          },
-          {
-            "media_id": 1219711,
-            "xeno_canto": "XC835230",
-            "type": "nocturnal flight call",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 15,
-            "background_species": 0,
-            "recordist": "Alan Dalton"
-          },
-          {
-            "media_id": 1219706,
-            "xeno_canto": "XC837723",
-            "type": "call, flight call",
-            "country": "China",
-            "quality": "A",
-            "seconds": 8,
-            "background_species": 0,
-            "recordist": "Ray Tsu 诸仁"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "A bird to find by looking at each Dunlin in a flock. The double eyebrow and the heavy bill show up at a good distance."
@@ -638,44 +478,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A soft, clear, single “tiu” or a thin “yeep”, quite different from a Greenshank."
         },
-        "chosen": [
-          {
-            "media_id": 1219419,
-            "xeno_canto": "XC835957",
-            "type": "flight call",
-            "country": "Mongolia",
-            "quality": "A",
-            "seconds": 8,
-            "background_species": 0,
-            "recordist": "Martin Billard"
-          },
-          {
-            "media_id": 1219416,
-            "xeno_canto": "XC840657",
-            "type": "call",
-            "country": "China",
-            "quality": "A",
-            "seconds": 10,
-            "background_species": 0,
-            "recordist": "Bo Shunqi 薄顺奇"
-          },
-          {
-            "media_id": 1219428,
-            "xeno_canto": "XC722947",
-            "type": "call, song",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 11,
-            "background_species": 0,
-            "recordist": "Lars Edenius"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "A Greenshank that has been to a gym for the wrong exercises: smaller, slimmer, and very long-legged. A bird for a warm day in May."
@@ -730,44 +538,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A rapid, fluty trill, “wiwiwiwi”, with a ringing quality."
         },
-        "chosen": [
-          {
-            "media_id": 1219284,
-            "xeno_canto": "XC135150",
-            "type": "call",
-            "country": "Oman",
-            "quality": "A",
-            "seconds": 33,
-            "background_species": 0,
-            "recordist": "R. Martin"
-          },
-          {
-            "media_id": 1219277,
-            "xeno_canto": "XC580778",
-            "type": "call",
-            "country": "Russian Federation",
-            "quality": "A",
-            "seconds": 46,
-            "background_species": 0,
-            "recordist": "Albert Lastukhin"
-          },
-          {
-            "media_id": 1219274,
-            "xeno_canto": "XC745858",
-            "type": "song",
-            "country": "Norway",
-            "quality": "A",
-            "seconds": 134,
-            "background_species": 3,
-            "recordist": "Stein Ø. Nilsen"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "An odd bird: the upturned bill and the orange legs make it look like a Common Sandpiper that has gone wrong."

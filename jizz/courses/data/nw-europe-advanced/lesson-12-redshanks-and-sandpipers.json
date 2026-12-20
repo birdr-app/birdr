@@ -119,44 +119,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A loud, ringing “tyu-hu-hu”, and a yodelling song in the display flight."
         },
-        "chosen": [
-          {
-            "media_id": 1219466,
-            "xeno_canto": "XC766638",
-            "type": "flight call",
-            "country": "Ireland",
-            "quality": "A",
-            "seconds": 32,
-            "background_species": 0,
-            "recordist": "Irish Wildlife Sounds"
-          },
-          {
-            "media_id": 1219458,
-            "xeno_canto": "XC859544",
-            "type": "alarm call",
-            "country": "Netherlands",
-            "quality": "A",
-            "seconds": 73,
-            "background_species": 0,
-            "recordist": "Maarten Sluijter"
-          },
-          {
-            "media_id": 1219453,
-            "xeno_canto": "XC922571",
-            "type": "call",
-            "country": "Germany",
-            "quality": "A",
-            "seconds": 32,
-            "background_species": 0,
-            "recordist": "Markus Jacobs"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "The bird everyone else listens to. The white trailing edge and the red legs are enough, and you hear it long before you see it."
@@ -256,44 +224,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A clear, ringing “chu-it!”, quite unlike a Redshank."
         },
-        "chosen": [
-          {
-            "media_id": 1219523,
-            "xeno_canto": "XC535544",
-            "type": "flight call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 39,
-            "background_species": 0,
-            "recordist": "Stanislas Wroza"
-          },
-          {
-            "media_id": 1219537,
-            "xeno_canto": "XC799609",
-            "type": "flight call",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 11,
-            "background_species": 0,
-            "recordist": "Lars Edenius"
-          },
-          {
-            "media_id": 1219528,
-            "xeno_canto": "XC67294",
-            "type": "alarm call",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 46,
-            "background_species": 0,
-            "recordist": "Patrik Åberg"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "A tall, elegant wader that likes to swim and upend like a duck. In winter it is a ghostly pale grey; in May it is jet black with white spots."
@@ -393,44 +329,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A loud, ringing, rapid “tew-tew-tew”, always three notes, and carries a long way."
         },
-        "chosen": [
-          {
-            "media_id": 1219550,
-            "xeno_canto": "XC831860",
-            "type": "alarm call",
-            "country": "Germany",
-            "quality": "A",
-            "seconds": 49,
-            "background_species": 0,
-            "recordist": "W. Agster"
-          },
-          {
-            "media_id": 1219540,
-            "xeno_canto": "XC1029380",
-            "type": "call",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 35,
-            "background_species": 0,
-            "recordist": "Ulf Elman"
-          },
-          {
-            "media_id": 1219556,
-            "xeno_canto": "XC723199",
-            "type": "song",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 55,
-            "background_species": 0,
-            "recordist": "Lars Edenius"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "A tall, pale wader. The three-note call is the easiest way to know it and you hear it before you see the bird."
@@ -530,44 +434,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A ringing, rising “tluit-weet-weet” as it flies off."
         },
-        "chosen": [
-          {
-            "media_id": 1219330,
-            "xeno_canto": "XC1029203",
-            "type": "call",
-            "country": "Belgium",
-            "quality": "A",
-            "seconds": 36,
-            "background_species": 0,
-            "recordist": "Xavier Riera"
-          },
-          {
-            "media_id": 1219346,
-            "xeno_canto": "XC667394",
-            "type": "call, flight call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 32,
-            "background_species": 0,
-            "recordist": "Quentin Giraud"
-          },
-          {
-            "media_id": 1219341,
-            "xeno_canto": "XC755124",
-            "type": "alarm call",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 111,
-            "background_species": 0,
-            "recordist": "Mats Olsson"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "The bird you flush from a ditch, with a ringing call and a flash of white rump on a black bird. It nests in old thrush nests, not on the ground."
@@ -667,44 +539,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A high, rapid, rather sharp “chiff-iff-iff”, always three notes."
         },
-        "chosen": [
-          {
-            "media_id": 1219448,
-            "xeno_canto": "XC431212",
-            "type": "alarm call, flight call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 35,
-            "background_species": 0,
-            "recordist": "AUDEVARD Aurélien"
-          },
-          {
-            "media_id": 1219437,
-            "xeno_canto": "XC799978",
-            "type": "alarm call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 56,
-            "background_species": 0,
-            "recordist": "Stanislas Wroza"
-          },
-          {
-            "media_id": 1219438,
-            "xeno_canto": "XC747223",
-            "type": "alarm call, call",
-            "country": "Norway",
-            "quality": "A",
-            "seconds": 95,
-            "background_species": 0,
-            "recordist": "Stein Ø. Nilsen"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "A very pretty, slim, elegant wader. The long white eyebrow and the pale underwing say it is not a Green Sandpiper."
@@ -804,44 +644,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A high, thin, piping “tswee-wee-wee”, repeated."
         },
-        "chosen": [
-          {
-            "media_id": 1219306,
-            "xeno_canto": "XC281134",
-            "type": "call",
-            "country": "Belgium",
-            "quality": "A",
-            "seconds": 52,
-            "background_species": 0,
-            "recordist": "Peter Boesman"
-          },
-          {
-            "media_id": 1219307,
-            "xeno_canto": "XC241902",
-            "type": "call, flight call, display",
-            "country": "Norway",
-            "quality": "A",
-            "seconds": 50,
-            "background_species": 0,
-            "recordist": "Terje Kolaas"
-          },
-          {
-            "media_id": 1219305,
-            "xeno_canto": "XC373910",
-            "type": "call",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 44,
-            "background_species": 0,
-            "recordist": "Mats Rellmar"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "A bobbing wader of rivers and reservoir edges. The flight is distinctive: low over the water, with shallow, flickering wingbeats and a white wing bar."
@@ -941,44 +749,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A hard, rattling “tuk-a-tuk” and a clear “kyu”."
         },
-        "chosen": [
-          {
-            "media_id": 1219603,
-            "xeno_canto": "XC1030053",
-            "type": "call, flight call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 13,
-            "background_species": 0,
-            "recordist": "Krzysztof Deoniziak"
-          },
-          {
-            "media_id": 1219598,
-            "xeno_canto": "XC403054",
-            "type": "alarm call, call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 63,
-            "background_species": 0,
-            "recordist": "Fraser Simpson"
-          },
-          {
-            "media_id": 1219592,
-            "xeno_canto": "XC592488",
-            "type": "call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 89,
-            "background_species": 0,
-            "recordist": "Simon Elliott"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "It turns stones. In winter it is a dark, chunky wader of rocky shores and harbours. In May it is a harlequin, with a chestnut back and a black-and-white head."

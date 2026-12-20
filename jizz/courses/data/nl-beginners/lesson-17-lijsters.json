@@ -72,28 +72,39 @@
         },
         "chosen": [
           {
+            "media_id": 1312614,
+            "xeno_canto": "XC1040843",
+            "type": "song",
+            "country": "France",
+            "quality": "A",
+            "seconds": 147.0,
+            "background_species": 0,
+            "recordist": "Jack Berteau"
+          },
+          {
+            "media_id": 1312624,
+            "xeno_canto": "XC1009822",
+            "type": "song",
+            "country": "France",
+            "quality": "A",
+            "seconds": 208.0,
+            "background_species": 0,
+            "recordist": "Olivier SWIFT"
+          },
+          {
             "media_id": 1312617,
             "xeno_canto": "XC1019089",
             "type": "song",
             "country": "United Kingdom",
             "quality": "A",
-            "seconds": 31.6,
+            "seconds": 31.0,
             "background_species": 0,
             "recordist": "Filippo Ceccolini"
-          },
-          {
-            "media_id": 1312623,
-            "xeno_canto": "XC1010005",
-            "type": "song",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 32.7,
-            "background_species": 0,
-            "recordist": "David Darrell-Lambert"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto song, Netherlands, Belgium, Germany first, quality A, no other birds"
       },
       "dont_confuse": {
         "nl": "Merel-vrouwtje (week 5): donkerder bruin, langere staart en alleen vage vlekjes op de keel."
@@ -146,28 +157,39 @@
         },
         "chosen": [
           {
-            "media_id": 1312594,
-            "xeno_canto": "XC986909",
-            "type": "song",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 33.8,
-            "background_species": 0,
-            "recordist": "Lars Edenius"
-          },
-          {
             "media_id": 1312604,
             "xeno_canto": "XC879652",
             "type": "song",
             "country": "Denmark",
             "quality": "A",
-            "seconds": 62.2,
+            "seconds": 62.0,
             "background_species": 0,
             "recordist": "Christian Vemmelund Helligsø"
+          },
+          {
+            "media_id": 1312594,
+            "xeno_canto": "XC986909",
+            "type": "song",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 33.0,
+            "background_species": 0,
+            "recordist": "Lars Edenius"
+          },
+          {
+            "media_id": 1312587,
+            "xeno_canto": "XC1041651",
+            "type": "song",
+            "country": "China",
+            "quality": "A",
+            "seconds": 134.0,
+            "background_species": 0,
+            "recordist": "Geoff Carey"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto song, Netherlands, Belgium, Germany first, quality A, no other birds"
       },
       "media": {
         "card": [
@@ -221,9 +243,19 @@
             "type": "call",
             "country": "Germany",
             "quality": "A",
-            "seconds": 58.5,
+            "seconds": 58.0,
             "background_species": 0,
             "recordist": "Beatrix Saadi-Varchmin"
+          },
+          {
+            "media_id": 1313878,
+            "xeno_canto": "XC670308",
+            "type": "call",
+            "country": "Norway",
+            "quality": "A",
+            "seconds": 33.0,
+            "background_species": 0,
+            "recordist": "Frode Falkenberg"
           },
           {
             "media_id": 1313866,
@@ -231,14 +263,15 @@
             "type": "call",
             "country": "Sweden",
             "quality": "A",
-            "seconds": 36.6,
+            "seconds": 36.0,
             "background_species": 0,
             "recordist": "Lars Edenius"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
+        "status": "chosen on stored xeno-canto details; listen before use",
         "available": 19,
-        "want": "call"
+        "want": "call",
+        "pick": "xeno-canto call, Netherlands, Belgium, Germany first, quality A, no other birds"
       },
       "media": {
         "card": [
@@ -290,12 +323,22 @@
           {
             "media_id": 1312681,
             "xeno_canto": "XC819680",
-            "type": "call (wing flutter)",
+            "type": "call",
             "country": "Sweden",
             "quality": "A",
-            "seconds": 34.8,
+            "seconds": 34.0,
             "background_species": 0,
             "recordist": "Lars Edenius"
+          },
+          {
+            "media_id": 1312673,
+            "xeno_canto": "XC956129",
+            "type": "call",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 98.0,
+            "background_species": 0,
+            "recordist": "Ulf Elman"
           },
           {
             "media_id": 1312678,
@@ -303,14 +346,15 @@
             "type": "call",
             "country": "Sweden",
             "quality": "A",
-            "seconds": 86.2,
+            "seconds": 86.0,
             "background_species": 0,
             "recordist": "Lars Edenius"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
+        "status": "chosen on stored xeno-canto details; listen before use",
         "available": 20,
-        "want": "call"
+        "want": "call",
+        "pick": "xeno-canto call, Netherlands, Belgium, Germany first, quality A, no other birds"
       },
       "note": {
         "nl": "Op heldere oktobernachten trekken er duizenden over. Daar komen we op terug in een vervolgcursus."

@@ -116,44 +116,12 @@
         }
       },
       "sound": {
-        "type": "song and call",
+        "type": "",
         "describe": {
           "en": "A soft, moaning, crooning “aah-oooh”, like someone shocked, from a raft."
         },
-        "chosen": [
-          {
-            "media_id": 1195491,
-            "xeno_canto": "XC539071",
-            "type": "call, display-call",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 61,
-            "background_species": 3,
-            "recordist": "Thomas Bergman"
-          },
-          {
-            "media_id": 1195486,
-            "xeno_canto": "XC830964",
-            "type": "call, song",
-            "country": "Norway",
-            "quality": "A",
-            "seconds": null,
-            "background_species": 2,
-            "recordist": "Stein Ø. Nilsen"
-          },
-          {
-            "media_id": 1195496,
-            "xeno_canto": "XC448701",
-            "type": "call",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 82,
-            "background_species": 3,
-            "recordist": "Patrik Åberg"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "The big, chunky duck of the sea, often in lines or in rafts of hundreds. The females are brown and barred, and many in a raft are young or female."
@@ -245,24 +213,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A soft, piping whistle, a melancholic “cour-lou”, from rafts."
         },
-        "chosen": [
-          {
-            "media_id": 1195569,
-            "xeno_canto": "XC101006",
-            "type": "call",
-            "country": "Estonia",
-            "quality": "A",
-            "seconds": 118,
-            "background_species": 2,
-            "recordist": "Jarek Matusiak"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "The ducks in a long dark line flying past are Common Scoters. A female has a pale cheek and a dark cap, and it is dark brown, not black."
@@ -354,44 +310,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A hoarse, low “rrrrr”, rarely heard except in spring."
         },
-        "chosen": [
-          {
-            "media_id": 1195555,
-            "xeno_canto": "XC448663",
-            "type": "call",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 13,
-            "background_species": 0,
-            "recordist": "Patrik Åberg"
-          },
-          {
-            "media_id": 1195541,
-            "xeno_canto": "XC659692",
-            "type": "alarm call, call, ice-tinkling electric calls",
-            "country": "Norway",
-            "quality": "A",
-            "seconds": 53,
-            "background_species": 2,
-            "recordist": "Stein Ø. Nilsen"
-          },
-          {
-            "media_id": 1195545,
-            "xeno_canto": "XC610920",
-            "type": "flight call",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 11,
-            "background_species": 2,
-            "recordist": "Lars Edenius"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "A scoter with a white wing. A single bird in a raft of Common Scoters is easy to find if you scan for white."
@@ -451,34 +375,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "Silent on its wintering grounds."
         },
-        "chosen": [
-          {
-            "media_id": 1195521,
-            "xeno_canto": "XC1013572",
-            "type": "flight call, wingbeats",
-            "country": "Canada",
-            "quality": "A",
-            "seconds": 12,
-            "background_species": 0,
-            "recordist": "Stanislas Wroza"
-          },
-          {
-            "media_id": 1195520,
-            "xeno_canto": "XC1013573",
-            "type": "flight call, wingbeats",
-            "country": "Canada",
-            "quality": "A",
-            "seconds": 13,
-            "background_species": 1,
-            "recordist": "Stanislas Wroza"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "A scoter with a clown's face: white patches on the head and a multicoloured bill. One of the rarer ducks, found by scanning flocks of Common Scoters."
@@ -566,44 +468,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A yodelling, musical “ow-ow-owdle-ow” from a raft, quite loud."
         },
-        "chosen": [
-          {
-            "media_id": 1195621,
-            "xeno_canto": "XC263941",
-            "type": "call",
-            "country": "Norway",
-            "quality": "A",
-            "seconds": 36,
-            "background_species": 0,
-            "recordist": "Terje Kolaas"
-          },
-          {
-            "media_id": 1195623,
-            "xeno_canto": "XC202050",
-            "type": "song",
-            "country": "Poland",
-            "quality": "A",
-            "seconds": 31,
-            "background_species": 0,
-            "recordist": "Jarek Matusiak"
-          },
-          {
-            "media_id": 1195609,
-            "xeno_canto": "XC909900",
-            "type": "call, duet",
-            "country": "Estonia",
-            "quality": "A",
-            "seconds": 142,
-            "background_species": 0,
-            "recordist": "Uku Paal"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "The call is the best clue, and it carries over the waves. It is the noisiest duck on the sea in winter, and one of the most beautiful."
@@ -679,34 +549,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A crooning “ah-oo”, deeper than the Common Eider."
         },
-        "chosen": [
-          {
-            "media_id": 1195469,
-            "xeno_canto": "XC181186",
-            "type": "call",
-            "country": "Norway",
-            "quality": "A",
-            "seconds": 8,
-            "background_species": 0,
-            "recordist": "Stein Ø. Nilsen"
-          },
-          {
-            "media_id": 1195465,
-            "xeno_canto": "XC203481",
-            "type": "call, wing noise",
-            "country": "United States",
-            "quality": "A",
-            "seconds": 34,
-            "background_species": 0,
-            "recordist": "Andrew Spencer"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 19
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "A rare bird in a flock of Common Eiders. Look for the black back, which stands out in profile, and the rounded head."
@@ -786,44 +634,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A hoarse, grunting “arrk” at the colony, and a hissing croak."
         },
-        "chosen": [
-          {
-            "media_id": 1224208,
-            "xeno_canto": "XC661641",
-            "type": "call, hatchling or nestling",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 10,
-            "background_species": 0,
-            "recordist": "Sean Morris"
-          },
-          {
-            "media_id": 1224209,
-            "xeno_canto": "XC642381",
-            "type": "call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 12,
-            "background_species": 0,
-            "recordist": "Andrew Harrop"
-          },
-          {
-            "media_id": 1224197,
-            "xeno_canto": "XC734723",
-            "type": "call",
-            "country": "Ireland",
-            "quality": "A",
-            "seconds": 52,
-            "background_species": 0,
-            "recordist": "Irish Wildlife Sounds"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "It is the Cormorant's smaller, slimmer, sea-going cousin. It rarely goes inland and it does not have a white thigh patch."
@@ -913,44 +729,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A hoarse, guttural “gorrk” at the colony."
         },
-        "chosen": [
-          {
-            "media_id": 1224134,
-            "xeno_canto": "XC1059525",
-            "type": "call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 33,
-            "background_species": 0,
-            "recordist": "Sonothèque ADVL"
-          },
-          {
-            "media_id": 1224151,
-            "xeno_canto": "XC771643",
-            "type": "call",
-            "country": "Spain",
-            "quality": "A",
-            "seconds": 42,
-            "background_species": 0,
-            "recordist": "SonoNatura"
-          },
-          {
-            "media_id": 1224152,
-            "xeno_canto": "XC738996",
-            "type": "call",
-            "country": "Poland",
-            "quality": "A",
-            "seconds": 58,
-            "background_species": 0,
-            "recordist": "Ireneusz Oleksik"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "A familiar bird, but the pale-faced adult and the first-winter, with its white belly, can look different from each other."
@@ -1001,9 +785,7 @@
     ],
     "review_questions": 3,
     "modes": {
-      "photo": 6,
-      "photo_sound": 4,
-      "sound": 2
+      "photo": 12
     },
     "position": "last step of the lesson"
   },

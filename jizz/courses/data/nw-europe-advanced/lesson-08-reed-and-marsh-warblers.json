@@ -116,44 +116,45 @@
         }
       },
       "sound": {
-        "type": "song and call",
+        "type": "song",
         "describe": {
           "en": "A monotonous, rhythmic, churring song, each phrase repeated two or three times."
         },
         "chosen": [
           {
-            "media_id": 1293069,
-            "xeno_canto": "XC936438",
-            "type": "call, \"tscheck\"",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 34,
-            "background_species": 4,
-            "recordist": "Thomas Bergman"
-          },
-          {
             "media_id": 1293067,
             "xeno_canto": "XC987078",
-            "type": "aberrant, song, minicking",
+            "type": "song",
             "country": "United Kingdom",
             "quality": "A",
-            "seconds": 35,
+            "seconds": 35.0,
             "background_species": 0,
             "recordist": "David Darrell-Lambert"
           },
           {
-            "media_id": 1293058,
-            "xeno_canto": "XC1007377",
-            "type": "call",
-            "country": "Italy",
+            "media_id": 1293055,
+            "xeno_canto": "XC1009419",
+            "type": "song",
+            "country": "Sweden",
             "quality": "A",
-            "seconds": 42,
-            "background_species": 3,
-            "recordist": "Francesco Sottile"
+            "seconds": 31.0,
+            "background_species": 0,
+            "recordist": "Lars Edenius"
+          },
+          {
+            "media_id": 1293056,
+            "xeno_canto": "XC1008621",
+            "type": "song",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 72.0,
+            "background_species": 0,
+            "recordist": "Dag Österlund"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto song, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "The reed warbler is the bird you hear in the reeds all day in May. A long, sloping head and a rusty rump are the best marks."
@@ -240,44 +241,45 @@
         }
       },
       "sound": {
-        "type": "song and call",
+        "type": "song",
         "describe": {
           "en": "A rich, fast, sweet song that mimics other birds, with a lot of ‘chee-chee’ and ‘tchuk’ notes."
         },
         "chosen": [
-          {
-            "media_id": 1293045,
-            "xeno_canto": "XC1017234",
-            "type": "call",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 916,
-            "background_species": 0,
-            "recordist": "Ulf Elman"
-          },
           {
             "media_id": 1293048,
             "xeno_canto": "XC1008447",
             "type": "song",
             "country": "Germany",
             "quality": "A",
-            "seconds": 98,
+            "seconds": 98.0,
             "background_species": 0,
             "recordist": "Bodo Sonnenburg"
           },
           {
-            "media_id": 1293039,
-            "xeno_canto": "XC1026832",
-            "type": "call",
-            "country": "Ukraine",
+            "media_id": 1293036,
+            "xeno_canto": "XC1067667",
+            "type": "song",
+            "country": "Denmark",
             "quality": "A",
-            "seconds": 58,
-            "background_species": 1,
-            "recordist": "Taras Vykhovanets"
+            "seconds": 945.0,
+            "background_species": 0,
+            "recordist": "Gunnar Knudsen"
+          },
+          {
+            "media_id": 1293046,
+            "xeno_canto": "XC1008622",
+            "type": "song",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 81.0,
+            "background_species": 0,
+            "recordist": "Dag Österlund"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto song, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "A song that is almost impossible to describe, which includes copies of House Sparrow, Blackbird, Swallow and African species. You will not see the singer: it sings from deep in the nettles."
@@ -367,28 +369,18 @@
         }
       },
       "sound": {
-        "type": "song and call",
+        "type": "song",
         "describe": {
           "en": "A rapid, chattering, random mix of harsh and sweet notes, with no repeating pattern."
         },
         "chosen": [
-          {
-            "media_id": 1292930,
-            "xeno_canto": "XC1001237",
-            "type": "alarm call, song",
-            "country": "Russian Federation",
-            "quality": "A",
-            "seconds": 50,
-            "background_species": 2,
-            "recordist": "Albert Lastukhin"
-          },
           {
             "media_id": 1292925,
             "xeno_canto": "XC1014935",
             "type": "song",
             "country": "Sweden",
             "quality": "A",
-            "seconds": 50,
+            "seconds": 50.0,
             "background_species": 0,
             "recordist": "Lars Edenius"
           },
@@ -398,13 +390,24 @@
             "type": "song",
             "country": "Sweden",
             "quality": "A",
-            "seconds": 267,
+            "seconds": 267.0,
             "background_species": 0,
             "recordist": "SonoNatura"
+          },
+          {
+            "media_id": 1292915,
+            "xeno_canto": "XC1079371",
+            "type": "song",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 1434.0,
+            "background_species": 0,
+            "recordist": "Marc Anderson"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto song, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "The loudest, most excited singer of the reedbed. If there is a bold eyebrow and streaked back, it is a Sedge Warbler."
@@ -487,7 +490,7 @@
         }
       },
       "sound": {
-        "type": "song and call",
+        "type": "song",
         "describe": {
           "en": "A loud, hoarse, croaking “karra-karra-gurk-gurk” that can be heard 200 metres away."
         },
@@ -498,7 +501,7 @@
             "type": "song",
             "country": "Netherlands",
             "quality": "A",
-            "seconds": 40,
+            "seconds": 40.0,
             "background_species": 0,
             "recordist": "Maarten Sluijter"
           },
@@ -508,7 +511,7 @@
             "type": "song",
             "country": "France",
             "quality": "A",
-            "seconds": 102,
+            "seconds": 102.0,
             "background_species": 0,
             "recordist": "Mat Eric Hart"
           },
@@ -518,13 +521,14 @@
             "type": "song",
             "country": "Sweden",
             "quality": "A",
-            "seconds": 57,
+            "seconds": 57.0,
             "background_species": 0,
             "recordist": "Fredrik Grahn"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto song, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "Twice the size of a Reed Warbler, with a song like a frog in a bucket. If a reed warbler is bigger than expected, check the bill."
@@ -613,24 +617,24 @@
         },
         "chosen": [
           {
-            "media_id": 1293004,
-            "xeno_canto": "XC1005619",
-            "type": "alarm call",
-            "country": "Finland",
-            "quality": "A",
-            "seconds": 43,
-            "background_species": 0,
-            "recordist": "Aku Kalliomäki"
-          },
-          {
             "media_id": 1292994,
             "xeno_canto": "XC1008594",
             "type": "song",
             "country": "Sweden",
             "quality": "A",
-            "seconds": 58,
+            "seconds": 58.0,
             "background_species": 0,
             "recordist": "Gregorio Para"
+          },
+          {
+            "media_id": 1293004,
+            "xeno_canto": "XC1005619",
+            "type": "call",
+            "country": "Finland",
+            "quality": "A",
+            "seconds": 43.0,
+            "background_species": 0,
+            "recordist": "Aku Kalliomäki"
           },
           {
             "media_id": 1292992,
@@ -638,14 +642,15 @@
             "type": "song",
             "country": "Sweden",
             "quality": "A",
-            "seconds": 63,
+            "seconds": 63.0,
             "background_species": 0,
             "recordist": "Kalle Brinell"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
+        "status": "chosen on stored xeno-canto details; listen before use",
         "available": 20,
-        "want": "both"
+        "want": "both",
+        "pick": "xeno-canto both, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "Close to a Marsh Warbler in song, and plain in looks. If it is cold-toned, with a short wing, singing in June in Finland or Sweden, it is probably a Blyth's."
@@ -701,12 +706,22 @@
         },
         "chosen": [
           {
+            "media_id": 1292941,
+            "xeno_canto": "XC972258",
+            "type": "song",
+            "country": "Turkey",
+            "quality": "A",
+            "seconds": 82.0,
+            "background_species": 0,
+            "recordist": "Manuel Oudard"
+          },
+          {
             "media_id": 1292935,
             "xeno_canto": "XC1032757",
             "type": "call",
             "country": "France",
             "quality": "A",
-            "seconds": 50,
+            "seconds": 50.0,
             "background_species": 0,
             "recordist": "Stanislas Wroza"
           },
@@ -716,24 +731,15 @@
             "type": "song",
             "country": "Kazakhstan",
             "quality": "A",
-            "seconds": 63,
+            "seconds": 63.0,
             "background_species": 0,
             "recordist": "Peter Boesman"
-          },
-          {
-            "media_id": 1292944,
-            "xeno_canto": "XC818994",
-            "type": "alarm call",
-            "country": "Russian Federation",
-            "quality": "A",
-            "seconds": 52,
-            "background_species": 0,
-            "recordist": "Albert Lastukhin"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
+        "status": "chosen on stored xeno-canto details; listen before use",
         "available": 20,
-        "want": "both"
+        "want": "both",
+        "pick": "xeno-canto both, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "A small reed warbler with a strong head pattern, like a mini Sedge Warbler with a rusty back. Check the short bill, the rusty rump and the dark upper edge to the eyebrow."
@@ -783,30 +789,30 @@
       },
       "where_data": {},
       "sound": {
-        "type": "song and call",
+        "type": "song",
         "describe": {
           "en": "A Sedge-Warbler-like, but quieter and more musical, song with a whistling note at the end."
         },
         "chosen": [
-          {
-            "media_id": 1345019,
-            "xeno_canto": "XC912912",
-            "type": "alarm call",
-            "country": "Poland",
-            "quality": "A",
-            "seconds": 53,
-            "background_species": 1,
-            "recordist": "Romuald Mikusek"
-          },
           {
             "media_id": 1345011,
             "xeno_canto": "XC1068467",
             "type": "song",
             "country": "Hungary",
             "quality": "A",
-            "seconds": 35,
+            "seconds": 35.0,
             "background_species": 0,
             "recordist": "András Schmidt"
+          },
+          {
+            "media_id": 1345020,
+            "xeno_canto": "XC912742",
+            "type": "song",
+            "country": "Poland",
+            "quality": "A",
+            "seconds": 50.0,
+            "background_species": 0,
+            "recordist": "Romuald Mikusek"
           },
           {
             "media_id": 1345021,
@@ -814,13 +820,14 @@
             "type": "song",
             "country": "Poland",
             "quality": "A",
-            "seconds": 47,
+            "seconds": 47.0,
             "background_species": 3,
             "recordist": "Manuel Oudard"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto song, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "Europe's rarest passerine, and a conservation icon. The pale crown stripe, not the streaked back, is the one reliable mark."
@@ -923,7 +930,7 @@
             "type": "song",
             "country": "Belgium",
             "quality": "A",
-            "seconds": 197,
+            "seconds": 197.0,
             "background_species": 0,
             "recordist": "Jérémy Simar"
           },
@@ -933,7 +940,7 @@
             "type": "song",
             "country": "France",
             "quality": "A",
-            "seconds": 47,
+            "seconds": 47.0,
             "background_species": 0,
             "recordist": "Dominique Guillerme"
           },
@@ -943,13 +950,14 @@
             "type": "song",
             "country": "France",
             "quality": "A",
-            "seconds": 48,
+            "seconds": 48.0,
             "background_species": 0,
             "recordist": "Stanislas Wroza"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 18,
+        "pick": "xeno-canto song, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "Easier to hear than to see. Like a mouse running along a hedge bottom, it creeps out only when you stay still."

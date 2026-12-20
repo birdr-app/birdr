@@ -119,44 +119,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A rough, rolling “treeep” or “kree”, always from a flock."
         },
-        "chosen": [
-          {
-            "media_id": 1219883,
-            "xeno_canto": "XC172379",
-            "type": "call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 58,
-            "background_species": 0,
-            "recordist": "Michele Peron"
-          },
-          {
-            "media_id": 1219878,
-            "xeno_canto": "XC282218",
-            "type": "call, social calls",
-            "country": "Poland",
-            "quality": "A",
-            "seconds": 34,
-            "background_species": 0,
-            "recordist": "Jarek Matusiak"
-          },
-          {
-            "media_id": 1219877,
-            "xeno_canto": "XC323109",
-            "type": "song",
-            "country": "United States",
-            "quality": "A",
-            "seconds": 34,
-            "background_species": 0,
-            "recordist": "Peter Boesman"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "Everything else is compared with the Dunlin. In summer a black belly patch and a chestnut back make it easy; in winter it is a plain grey-brown wader."
@@ -256,44 +224,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A short, sharp “tit” or “stit”, quite unlike the Dunlin."
         },
-        "chosen": [
-          {
-            "media_id": 1219958,
-            "xeno_canto": "XC383562",
-            "type": "call",
-            "country": "Norway",
-            "quality": "A",
-            "seconds": 37,
-            "background_species": 0,
-            "recordist": "Terje Kolaas"
-          },
-          {
-            "media_id": 1219961,
-            "xeno_canto": "XC1036115",
-            "type": "flight call",
-            "country": "Estonia",
-            "quality": "A",
-            "seconds": 6,
-            "background_species": 0,
-            "recordist": "Uku Paal"
-          },
-          {
-            "media_id": 1219963,
-            "xeno_canto": "XC989490",
-            "type": "call",
-            "country": "Chad",
-            "quality": "A",
-            "seconds": 25,
-            "background_species": 0,
-            "recordist": "Julien Birard"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "A juvenile in September is one of the most attractive waders, with rusty edges and a clean V. The size is the key: the size of a House Sparrow, not a Starling."
@@ -389,44 +325,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A dry, high trill, “tirrr-rr”, often given as it flies up and away, like a tiny ringing bell."
         },
-        "chosen": [
-          {
-            "media_id": 1219783,
-            "xeno_canto": "XC903063",
-            "type": "flight call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 19,
-            "background_species": 0,
-            "recordist": "Stanislas Wroza"
-          },
-          {
-            "media_id": 1219782,
-            "xeno_canto": "XC994979",
-            "type": "flight call",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 3,
-            "background_species": 2,
-            "recordist": "Johan Södercrantz"
-          },
-          {
-            "media_id": 1219770,
-            "xeno_canto": "XC1052890",
-            "type": "flight call",
-            "country": "United Arab Emirates",
-            "quality": "B",
-            "seconds": 3,
-            "background_species": 0,
-            "recordist": "David Darrell-Lambert"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "It sits in a crouch, creeps like a mouse, and often flushes to a rattling call. A grey-brown stint with yellow-green legs is it."
@@ -526,44 +430,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A soft, rippling “chirrup” or “chirri”, more liquid than the Dunlin."
         },
-        "chosen": [
-          {
-            "media_id": 1219726,
-            "xeno_canto": "XC1041776",
-            "type": "flight call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 36,
-            "background_species": 0,
-            "recordist": "David Darrell-Lambert"
-          },
-          {
-            "media_id": 1219737,
-            "xeno_canto": "XC923464",
-            "type": "nocturnal flight call",
-            "country": "Netherlands",
-            "quality": "A",
-            "seconds": 4,
-            "background_species": 0,
-            "recordist": "Stefan van Schaik"
-          },
-          {
-            "media_id": 1219733,
-            "xeno_canto": "XC1050782",
-            "type": "nocturnal flight call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 4,
-            "background_species": 0,
-            "recordist": "MILLON Xavier"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "A juvenile Curlew Sandpiper is a stunner. Its numbers swing wildly: a good year is when the Siberian lemmings crash."
@@ -663,44 +535,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A short, hard “twick” or “tchik”."
         },
-        "chosen": [
-          {
-            "media_id": 1219864,
-            "xeno_canto": "XC1030106",
-            "type": "call, flight call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 12,
-            "background_species": 0,
-            "recordist": "Lionel FREDERIC"
-          },
-          {
-            "media_id": 1219867,
-            "xeno_canto": "XC938622",
-            "type": "call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 14,
-            "background_species": 0,
-            "recordist": "Sonothèque ADVL"
-          },
-          {
-            "media_id": 1219855,
-            "xeno_canto": "XC589109",
-            "type": "flight call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 31,
-            "background_species": 0,
-            "recordist": "Stanislas Wroza"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "A beach bird more than a mud bird. The black shoulder patch and the pale look are the features, and it runs in and out with the waves."
@@ -788,44 +628,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A low, reedy “krrrk”, a bit like a grasshopper."
         },
-        "chosen": [
-          {
-            "media_id": 1220014,
-            "xeno_canto": "XC735511",
-            "type": "flight call",
-            "country": "Ireland",
-            "quality": "A",
-            "seconds": 44,
-            "background_species": 0,
-            "recordist": "Irish Wildlife Sounds"
-          },
-          {
-            "media_id": 1220023,
-            "xeno_canto": "XC935128",
-            "type": "flight call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 3,
-            "background_species": 0,
-            "recordist": "Stanislas Wroza"
-          },
-          {
-            "media_id": 1220018,
-            "xeno_canto": "XC113150",
-            "type": "call",
-            "country": "United States",
-            "quality": "A",
-            "seconds": 36,
-            "background_species": 0,
-            "recordist": "Tayler Brooks"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "A juvenile Pectoral is a classic autumn rarity. It stands higher than a Dunlin and stretches its neck up, and it hides in the grass at the edge of a pool."

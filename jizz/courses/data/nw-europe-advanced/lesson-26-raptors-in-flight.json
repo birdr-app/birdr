@@ -116,44 +116,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A loud, mewing, drawn-out “pee-ay” while soaring."
         },
-        "chosen": [
-          {
-            "media_id": 1228099,
-            "xeno_canto": "XC1019332",
-            "type": "call, flight call",
-            "country": "Germany",
-            "quality": "A",
-            "seconds": 33,
-            "background_species": 0,
-            "recordist": "Beatrix Saadi-Varchmin"
-          },
-          {
-            "media_id": 1228092,
-            "xeno_canto": "XC1052241",
-            "type": "call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 47,
-            "background_species": 0,
-            "recordist": "Jack Berteau"
-          },
-          {
-            "media_id": 1228104,
-            "xeno_canto": "XC993000",
-            "type": "flight call",
-            "country": "Estonia",
-            "quality": "A",
-            "seconds": 46,
-            "background_species": 0,
-            "recordist": "Alvin Tarkmees"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "Common in the west and the south, and the bird people call an \"eagle\". The shape is the key: broad wings and a short tail."
@@ -240,44 +208,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A mewing “piyaah”, similar to a Common Buzzard."
         },
-        "chosen": [
-          {
-            "media_id": 1228058,
-            "xeno_canto": "XC182145",
-            "type": "alarm call",
-            "country": "Norway",
-            "quality": "A",
-            "seconds": 72,
-            "background_species": 0,
-            "recordist": "Elias A. Ryberg"
-          },
-          {
-            "media_id": 1228061,
-            "xeno_canto": "XC106028",
-            "type": "call",
-            "country": "Norway",
-            "quality": "A",
-            "seconds": 77,
-            "background_species": 0,
-            "recordist": "Stein Ø. Nilsen"
-          },
-          {
-            "media_id": 1228066,
-            "xeno_canto": "XC666513",
-            "type": "alarm call",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 17,
-            "background_species": 0,
-            "recordist": "Lars Edenius"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "Numbers swing with the lemming cycle in the north. In a good year many reach the coast. The white tail with a black band is the first thing you see."
@@ -364,44 +300,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A high, thin, clear “pee-ee-ee-ee”."
         },
-        "chosen": [
-          {
-            "media_id": 1225872,
-            "xeno_canto": "XC817997",
-            "type": "call",
-            "country": "Belgium",
-            "quality": "A",
-            "seconds": 50,
-            "background_species": 0,
-            "recordist": "Alain Malengreau"
-          },
-          {
-            "media_id": 1225862,
-            "xeno_canto": "XC1027226",
-            "type": "call, duet",
-            "country": "Germany",
-            "quality": "A",
-            "seconds": 44,
-            "background_species": 0,
-            "recordist": "Mathieu Franzkeit "
-          },
-          {
-            "media_id": 1225880,
-            "xeno_canto": "XC502410",
-            "type": "call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 37,
-            "background_species": 0,
-            "recordist": "Olivier SWIFT"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "A buzzard-like bird, but it eats wasp grubs, not mice. The long tail and the small head separate it from Common Buzzard."
@@ -492,44 +396,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A thin, high, whistling “kwee-ay” in display."
         },
-        "chosen": [
-          {
-            "media_id": 1226990,
-            "xeno_canto": "XC782713",
-            "type": "call",
-            "country": "Spain",
-            "quality": "A",
-            "seconds": 46,
-            "background_species": 0,
-            "recordist": "Pere Josa"
-          },
-          {
-            "media_id": 1226994,
-            "xeno_canto": "XC709822",
-            "type": "call",
-            "country": "Spain",
-            "quality": "A",
-            "seconds": 46,
-            "background_species": 0,
-            "recordist": "SonoNatura"
-          },
-          {
-            "media_id": 1226996,
-            "xeno_canto": "XC608666",
-            "type": "alarm call, flight call",
-            "country": "Hungary",
-            "quality": "A",
-            "seconds": 34,
-            "background_species": 1,
-            "recordist": "Jarek Matusiak"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "The commonest harrier of the reedbeds. The female is dark with a pale head, and the male has a grey tail and wings."
@@ -629,44 +501,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A chattering “ke-ke-ke-ke” near the nest."
         },
-        "chosen": [
-          {
-            "media_id": 1227093,
-            "xeno_canto": "XC674537",
-            "type": "call, flight call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 9,
-            "background_species": 0,
-            "recordist": "Peter Stronach"
-          },
-          {
-            "media_id": 1227094,
-            "xeno_canto": "XC642296",
-            "type": "flight call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 14,
-            "background_species": 0,
-            "recordist": "Cureau Hervé"
-          },
-          {
-            "media_id": 1227086,
-            "xeno_canto": "XC973843",
-            "type": "alarm call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 19,
-            "background_species": 0,
-            "recordist": "Robin et Julien SOURIOU"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "In winter, ringtails (females and young) outnumber the grey males five to one. The white rump is the sign."
@@ -758,44 +598,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A rapid “kek-kek-kek-kek”, near the nest."
         },
-        "chosen": [
-          {
-            "media_id": 1227142,
-            "xeno_canto": "XC502909",
-            "type": "alarm call, immature",
-            "country": "Poland",
-            "quality": "A",
-            "seconds": 31,
-            "background_species": 0,
-            "recordist": "Jarek Matusiak"
-          },
-          {
-            "media_id": 1227149,
-            "xeno_canto": "XC433712",
-            "type": "call",
-            "country": "Spain",
-            "quality": "A",
-            "seconds": 47,
-            "background_species": 0,
-            "recordist": "José Carlos Sires"
-          },
-          {
-            "media_id": 1227136,
-            "xeno_canto": "XC921847",
-            "type": "alarm call",
-            "country": "Spain",
-            "quality": "A",
-            "seconds": 57,
-            "background_species": 4,
-            "recordist": "João Tomás"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "The most graceful of the harriers. Many nests are now protected by farmers and volunteers who mark and fence them."
@@ -888,44 +696,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A series of short, sharp, whistled notes, “pyew-pyew-pyew”."
         },
-        "chosen": [
-          {
-            "media_id": 1225625,
-            "xeno_canto": "XC721671",
-            "type": "flight call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 63,
-            "background_species": 0,
-            "recordist": "Peter Stronach"
-          },
-          {
-            "media_id": 1225623,
-            "xeno_canto": "XC799597",
-            "type": "call",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 32,
-            "background_species": 0,
-            "recordist": "Lars Edenius"
-          },
-          {
-            "media_id": 1225622,
-            "xeno_canto": "XC996742",
-            "type": "call",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 78,
-            "background_species": 0,
-            "recordist": "Ulf Elman"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "A fish-eating raptor that pulls itself from the water with a fish in its talons. It appears on reservoirs and lakes on migration."
@@ -1004,44 +780,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A shrill, trembling whinny, “pi-ii-i-i-i-i-i”."
         },
-        "chosen": [
-          {
-            "media_id": 1227282,
-            "xeno_canto": "XC884100",
-            "type": "flight call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 34,
-            "background_species": 0,
-            "recordist": "Christian Kerihuel"
-          },
-          {
-            "media_id": 1227284,
-            "xeno_canto": "XC788899",
-            "type": "flight call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 40,
-            "background_species": 0,
-            "recordist": "Bernard BOUSQUET"
-          },
-          {
-            "media_id": 1227278,
-            "xeno_canto": "XC1080296",
-            "type": "call",
-            "country": "Spain",
-            "quality": "A",
-            "seconds": 39,
-            "background_species": 0,
-            "recordist": "Frank Lambert"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "A kite that is a migrant, not a resident. The tail is less deeply forked than a Red Kite's, and the bird is darker overall."

@@ -66,34 +66,45 @@
         "en": "Woods, parks and big gardens, and on peanut feeders. Climbs up a tree trunk in jerks, and hammers on the wood."
       },
       "sound": {
-        "type": "other",
+        "type": "call",
         "describe": {
           "en": "Not a song but a drum: a fast, short burst of hammering on a branch, in late winter and spring."
         },
         "chosen": [
+          {
+            "media_id": 1239989,
+            "xeno_canto": "XC1025975",
+            "type": "call",
+            "country": "Spain",
+            "quality": "A",
+            "seconds": 54.0,
+            "background_species": 0,
+            "recordist": "SonoNatura"
+          },
           {
             "media_id": 1239975,
             "xeno_canto": "XC1079930",
             "type": "call",
             "country": "Sweden",
             "quality": "A",
-            "seconds": 39.8,
+            "seconds": 39.0,
             "background_species": 0,
             "recordist": "Marc Anderson"
           },
           {
-            "media_id": 1239978,
-            "xeno_canto": "XC1061195",
-            "type": "song (feeding)",
-            "country": "United Kingdom",
+            "media_id": 1239982,
+            "xeno_canto": "XC1053218",
+            "type": "call",
+            "country": "Sweden",
             "quality": "A",
-            "seconds": 49.4,
+            "seconds": 45.0,
             "background_species": 0,
-            "recordist": "David Darrell-Lambert"
+            "recordist": "Lennart Jeppsson"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 19,
+        "pick": "xeno-canto call, United Kingdom, Ireland, France first, quality A, no other birds"
       },
       "note": {
         "en": "The young bird has a red crown. The adult female has no red on the head at all."
@@ -143,35 +154,46 @@
         "en": "Old woods and parks with big trees, mostly in England and Wales. Wedges nuts in the bark and hammers them open."
       },
       "sound": {
-        "type": "call",
+        "type": "song and call",
         "describe": {
           "en": "A loud, ringing \"chwit-chwit-chwit\" and a piping whistle."
         },
         "chosen": [
+          {
+            "media_id": 1307303,
+            "xeno_canto": "XC897670",
+            "type": "song",
+            "country": "Spain",
+            "quality": "A",
+            "seconds": 43.0,
+            "background_species": 0,
+            "recordist": "Jacobo Ramil Millarengo"
+          },
           {
             "media_id": 1307305,
             "xeno_canto": "XC883622",
             "type": "call",
             "country": "Spain",
             "quality": "A",
-            "seconds": 41.6,
+            "seconds": 41.0,
             "background_species": 0,
             "recordist": "SonoNatura"
           },
           {
-            "media_id": 1307294,
-            "xeno_canto": "XC972628",
-            "type": "call",
-            "country": "Italy",
+            "media_id": 1307293,
+            "xeno_canto": "XC979128",
+            "type": "song",
+            "country": "Sweden",
             "quality": "A",
-            "seconds": 63.1,
-            "background_species": 0,
-            "recordist": "Francesco Sottile"
+            "seconds": 253.0,
+            "background_species": 2,
+            "recordist": "Ulf Elman"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
+        "status": "chosen on stored xeno-canto details; listen before use",
         "available": 20,
-        "want": "both"
+        "want": "both",
+        "pick": "xeno-canto both, United Kingdom, Ireland, France first, quality A, no other birds"
       },
       "media": {
         "card": [
@@ -239,14 +261,25 @@
             "type": "call",
             "country": "Spain",
             "quality": "A",
-            "seconds": 40.4,
+            "seconds": 40.0,
             "background_species": 0,
             "recordist": "Jacobo Ramil Millarengo"
+          },
+          {
+            "media_id": 1284941,
+            "xeno_canto": "XC932631",
+            "type": "call",
+            "country": "Taiwan",
+            "quality": "A",
+            "seconds": 39.0,
+            "background_species": 0,
+            "recordist": "Chi-Hsuan Shao"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
+        "status": "chosen on stored xeno-canto details; listen before use",
         "available": 20,
-        "want": "call"
+        "want": "call",
+        "pick": "xeno-canto call, United Kingdom, Ireland, France first, quality A, no other birds"
       },
       "media": {
         "card": [
@@ -304,22 +337,34 @@
             "type": "song",
             "country": "Ireland",
             "quality": "A",
-            "seconds": 41.1,
+            "seconds": 41.0,
             "background_species": 0,
             "recordist": "Irish Wildlife Sounds"
           },
           {
-            "media_id": 1307340,
-            "xeno_canto": "XC1005084",
-            "type": "call, song",
+            "media_id": 1307347,
+            "xeno_canto": "XC807845",
+            "type": "song",
+            "country": "Switzerland",
+            "quality": "A",
+            "seconds": 51.0,
+            "background_species": 0,
+            "recordist": "Jerome Fischer"
+          },
+          {
+            "media_id": 1307348,
+            "xeno_canto": "XC780619",
+            "type": "song",
             "country": "Sweden",
             "quality": "A",
-            "seconds": 37.0,
+            "seconds": 47.0,
             "background_species": 0,
-            "recordist": "Ulf Elman"
+            "recordist": "Lars Edenius"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use"
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto song, United Kingdom, Ireland, France first, quality A, no other birds"
       },
       "media": {
         "card": [
@@ -372,7 +417,7 @@
             "type": "call",
             "country": "France",
             "quality": "A",
-            "seconds": 35.1,
+            "seconds": 35.0,
             "background_species": 0,
             "recordist": "Esteban Vilboux"
           },
@@ -382,14 +427,25 @@
             "type": "call",
             "country": "France",
             "quality": "A",
-            "seconds": 56.7,
+            "seconds": 56.0,
             "background_species": 0,
             "recordist": "Laura Martin"
+          },
+          {
+            "media_id": 1300078,
+            "xeno_canto": "XC951573",
+            "type": "call",
+            "country": "Poland",
+            "quality": "A",
+            "seconds": 36.0,
+            "background_species": 0,
+            "recordist": "Jarek Matusiak"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
+        "status": "chosen on stored xeno-canto details; listen before use",
         "available": 20,
-        "want": "call"
+        "want": "call",
+        "pick": "xeno-canto call, United Kingdom, Ireland, France first, quality A, no other birds"
       },
       "note": {
         "en": "It is not a real tit but belongs to a family of its own. The nest is a ball of moss, spider webs and feathers."

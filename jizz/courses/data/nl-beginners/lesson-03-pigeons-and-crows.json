@@ -93,36 +93,14 @@
         "nl": "Overal: akkers, parken en tuinen. Vliegt op met luid vleugelgeklapper."
       },
       "sound": {
-        "type": "song",
+        "type": "",
         "describe": {
           "en": "A soft, five-note \"roo-COO-coo, coo-coo\", repeated a few times.",
           "nl": "Een zacht, vijftonig \"roe-KOE-koe, koe-koe\", een paar keer herhaald."
         },
         "pick": "xeno-canto song, NL/BE, quality A",
-        "available": 18,
-        "chosen": [
-          {
-            "media_id": 1200697,
-            "xeno_canto": "XC1032301",
-            "type": "song",
-            "country": "France",
-            "quality": "A",
-            "seconds": 60.0,
-            "background_species": 0,
-            "recordist": "Grégoire Chauvot"
-          },
-          {
-            "media_id": 1200693,
-            "xeno_canto": "XC1038261",
-            "type": "song",
-            "country": "United Kingdom",
-            "quality": "B",
-            "seconds": 36.0,
-            "background_species": 0,
-            "recordist": "David Darrell-Lambert"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use"
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "media": {
         "card": [
@@ -171,36 +149,14 @@
         "nl": "Pleinen, stations en bruggen, in groepen. Zelden ver van mensen."
       },
       "sound": {
-        "type": "song",
+        "type": "",
         "describe": {
           "en": "A rolling, purring \"oo-roo-coo\".",
           "nl": "Een rollend, rommelend \"oeroe-koe\"."
         },
         "pick": "xeno-canto song, town recording, quality A",
-        "available": 19,
-        "chosen": [
-          {
-            "media_id": 1200612,
-            "xeno_canto": "XC270097",
-            "type": "song",
-            "country": "France",
-            "quality": "A",
-            "seconds": 12.7,
-            "background_species": 0,
-            "recordist": "Timo Schnabel"
-          },
-          {
-            "media_id": 1200610,
-            "xeno_canto": "XC342145",
-            "type": "song",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 13.9,
-            "background_species": 0,
-            "recordist": "Patrik Åberg"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use"
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "media": {
         "card": [
@@ -253,36 +209,14 @@
         "nl": "Dorpen en steden, op antennes en draden. Meestal per twee."
       },
       "sound": {
-        "type": "song",
+        "type": "",
         "describe": {
           "en": "Three notes, the middle one stressed: \"koo-KOO-koo\".",
           "nl": "Drie tonen, de middelste met nadruk: \"koe-KOE-koe\"."
         },
         "pick": "xeno-canto song, NL, quality A",
-        "available": 19,
-        "chosen": [
-          {
-            "media_id": 1201307,
-            "xeno_canto": "XC1015828",
-            "type": "song",
-            "country": "Poland",
-            "quality": "A",
-            "seconds": 47.6,
-            "background_species": 0,
-            "recordist": "Romuald Mikusek"
-          },
-          {
-            "media_id": 1201318,
-            "xeno_canto": "XC951676",
-            "type": "song",
-            "country": "Poland",
-            "quality": "A",
-            "seconds": 66.0,
-            "background_species": 0,
-            "recordist": "Jarek Matusiak"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use"
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "It arrived from the Balkans and bred in the Netherlands for the first time in 1950.",
@@ -341,31 +275,41 @@
           "en": "A dry, rattling \"chak-chak-chak-chak\".",
           "nl": "Een droog, ratelend \"tsjak-tsjak-tsjak-tsjak\"."
         },
-        "pick": "xeno-canto call, rattle, NL, quality A",
+        "pick": "xeno-canto call, Netherlands, Belgium, Germany first, quality A, no other birds",
         "available": 20,
         "chosen": [
+          {
+            "media_id": 1285377,
+            "xeno_canto": "XC1038902",
+            "type": "call",
+            "country": "Germany",
+            "quality": "A",
+            "seconds": 185.0,
+            "background_species": 0,
+            "recordist": "Frank Holzapfel"
+          },
+          {
+            "media_id": 1285374,
+            "xeno_canto": "XC1055218",
+            "type": "call",
+            "country": "France",
+            "quality": "A",
+            "seconds": 124.0,
+            "background_species": 0,
+            "recordist": "Stanislas Wroza"
+          },
           {
             "media_id": 1285372,
             "xeno_canto": "XC1059919",
             "type": "call",
             "country": "United Kingdom",
             "quality": "A",
-            "seconds": 31.3,
+            "seconds": 31.0,
             "background_species": 0,
             "recordist": "Mark Plummer"
-          },
-          {
-            "media_id": 1285368,
-            "xeno_canto": "XC1079336",
-            "type": "call",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 61.7,
-            "background_species": 0,
-            "recordist": "Marc Anderson"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
+        "status": "chosen on stored xeno-canto details; listen before use",
         "want": "call"
       },
       "media": {
@@ -422,9 +366,19 @@
           "en": "A hoarse \"kraa, kraa, kraa\".",
           "nl": "Een hees \"kraa, kraa, kraa\"."
         },
-        "pick": "xeno-canto call, NL, quality A",
+        "pick": "xeno-canto call, Netherlands, Belgium, Germany first, quality A, no other birds",
         "available": 20,
         "chosen": [
+          {
+            "media_id": 1286088,
+            "xeno_canto": "XC758246",
+            "type": "call",
+            "country": "Netherlands",
+            "quality": "A",
+            "seconds": 74.0,
+            "background_species": 0,
+            "recordist": "Joost van Bruggen"
+          },
           {
             "media_id": 1286086,
             "xeno_canto": "XC783785",
@@ -436,17 +390,17 @@
             "recordist": "Bernard Collet"
           },
           {
-            "media_id": 1286088,
-            "xeno_canto": "XC758246",
+            "media_id": 1286094,
+            "xeno_canto": "XC615142",
             "type": "call",
-            "country": "Netherlands",
+            "country": "Germany",
             "quality": "A",
-            "seconds": 74.4,
+            "seconds": 88.0,
             "background_species": 0,
-            "recordist": "Joost van Bruggen"
+            "recordist": "Sven Kransel"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
+        "status": "chosen on stored xeno-canto details; listen before use",
         "want": "call"
       },
       "note": {
@@ -511,7 +465,7 @@
           "en": "A short, bright \"kyak!\".",
           "nl": "Een kort, helder \"kjak!\"."
         },
-        "pick": "xeno-canto call, NL, quality A",
+        "pick": "xeno-canto call, Netherlands, Belgium, Germany first, quality A, no other birds",
         "available": 17,
         "chosen": [
           {
@@ -520,7 +474,7 @@
             "type": "call",
             "country": "Netherlands",
             "quality": "A",
-            "seconds": 83.9,
+            "seconds": 83.0,
             "background_species": 0,
             "recordist": "Michel Veldt"
           },
@@ -530,12 +484,22 @@
             "type": "call",
             "country": "United Kingdom",
             "quality": "A",
-            "seconds": 31.5,
+            "seconds": 31.0,
             "background_species": 0,
             "recordist": "Simon Elliott"
+          },
+          {
+            "media_id": 1285604,
+            "xeno_canto": "XC959254",
+            "type": "call",
+            "country": "Spain",
+            "quality": "A",
+            "seconds": 86.0,
+            "background_species": 0,
+            "recordist": "João Tomás"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
+        "status": "chosen on stored xeno-canto details; listen before use",
         "want": "call"
       },
       "media": {

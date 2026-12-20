@@ -130,34 +130,35 @@
             "type": "call",
             "country": "Netherlands",
             "quality": "A",
-            "seconds": 124,
+            "seconds": 124.0,
             "background_species": 0,
             "recordist": "Twan Mols"
           },
           {
             "media_id": 1326271,
             "xeno_canto": "XC743861",
-            "type": "call, various call types",
+            "type": "call",
             "country": "Sweden",
             "quality": "A",
-            "seconds": 49,
+            "seconds": 49.0,
             "background_species": 0,
             "recordist": "Lars Edenius"
           },
           {
-            "media_id": 1326254,
-            "xeno_canto": "XC1079914",
-            "type": "song",
-            "country": "Sweden",
+            "media_id": 1326269,
+            "xeno_canto": "XC796280",
+            "type": "call",
+            "country": "Poland",
             "quality": "A",
-            "seconds": 35,
+            "seconds": 74.0,
             "background_species": 0,
-            "recordist": "Marc Anderson"
+            "recordist": "Romuald Mikusek"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20,
-        "want": "call"
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 19,
+        "want": "call",
+        "pick": "xeno-canto call, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "It flocks in beech woods. In winter a male has a mottled head, and in summer he is jet black. Look for the white rump."
@@ -268,34 +269,35 @@
             "type": "call",
             "country": "Poland",
             "quality": "A",
-            "seconds": 36,
+            "seconds": 36.0,
             "background_species": 0,
             "recordist": "Jarek Matusiak"
           },
           {
-            "media_id": 1328587,
-            "xeno_canto": "XC992942",
-            "type": "call, flight call",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 32,
-            "background_species": 2,
-            "recordist": "Johan Södercrantz"
+            "media_id": 1328590,
+            "xeno_canto": "XC837628",
+            "type": "call",
+            "country": "Denmark",
+            "quality": "B",
+            "seconds": 315.0,
+            "background_species": 0,
+            "recordist": "Jens Kirkeby"
           },
           {
-            "media_id": 1328597,
-            "xeno_canto": "XC679082",
-            "type": "song",
-            "country": "Norway",
-            "quality": "A",
-            "seconds": 68,
-            "background_species": 1,
-            "recordist": "Stein Ø. Nilsen"
+            "media_id": 1328592,
+            "xeno_canto": "XC824428",
+            "type": "call",
+            "country": "India",
+            "quality": "B",
+            "seconds": 79.0,
+            "background_species": 0,
+            "recordist": "Viral joshi"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
+        "status": "chosen on stored xeno-canto details; listen before use",
         "available": 20,
-        "want": "call"
+        "want": "call",
+        "pick": "xeno-canto call, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "A finch of the moors and the saltmarsh. It is seen on a winter beach, feeding on the seeds of sea-aster and glasswort."
@@ -401,39 +403,40 @@
         },
         "chosen": [
           {
-            "media_id": 1328659,
-            "xeno_canto": "XC791647",
-            "type": "flight call",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 12,
-            "background_species": 0,
-            "recordist": "Teet Sirotkin"
-          },
-          {
             "media_id": 1328661,
             "xeno_canto": "XC710795",
             "type": "call",
             "country": "Sweden",
             "quality": "A",
-            "seconds": 18,
+            "seconds": 18.0,
             "background_species": 0,
             "recordist": "Lars Edenius"
           },
           {
-            "media_id": 1328652,
-            "xeno_canto": "XC535779",
-            "type": "alarm call, call, flight call, song",
-            "country": "France",
+            "media_id": 1328655,
+            "xeno_canto": "XC107048",
+            "type": "call",
+            "country": "Sweden",
             "quality": "A",
-            "seconds": 73,
+            "seconds": 48.0,
             "background_species": 0,
-            "recordist": "Stanislas Wroza"
+            "recordist": "Patrik Åberg"
+          },
+          {
+            "media_id": 1328656,
+            "xeno_canto": "XC41076",
+            "type": "call",
+            "country": "Poland",
+            "quality": "A",
+            "seconds": 42.0,
+            "background_species": 0,
+            "recordist": "Jarek Matusiak"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 60,
-        "want": "call"
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 78,
+        "want": "call",
+        "pick": "xeno-canto call, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "A bird of birches, in tight flocks that hang upside down. The size of a Siskin but with a red forehead."
@@ -539,24 +542,14 @@
         },
         "chosen": [
           {
-            "media_id": 1328761,
-            "xeno_canto": "XC837959",
-            "type": "flight call",
+            "media_id": 1328762,
+            "xeno_canto": "XC837909",
+            "type": "call",
             "country": "Sweden",
             "quality": "A",
-            "seconds": 31,
+            "seconds": 32.0,
             "background_species": 0,
             "recordist": "Lars Edenius"
-          },
-          {
-            "media_id": 1328758,
-            "xeno_canto": "XC856750",
-            "type": "call, flight call",
-            "country": "United States",
-            "quality": "A",
-            "seconds": 34,
-            "background_species": 0,
-            "recordist": "Richard E. Webster"
           },
           {
             "media_id": 1328751,
@@ -564,14 +557,25 @@
             "type": "call",
             "country": "Cyprus",
             "quality": "A",
-            "seconds": 36,
+            "seconds": 36.0,
             "background_species": 0,
             "recordist": "Hans Matheve"
+          },
+          {
+            "media_id": 1328754,
+            "xeno_canto": "XC938927",
+            "type": "call",
+            "country": "United States",
+            "quality": "A",
+            "seconds": 55.0,
+            "background_species": 0,
+            "recordist": "Richard E. Webster"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
+        "status": "chosen on stored xeno-canto details; listen before use",
         "available": 20,
-        "want": "call"
+        "want": "call",
+        "pick": "xeno-canto call, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "The male is red, the female green, the young streaked. The call is the best way to find them in a pine tree top."
@@ -673,39 +677,40 @@
         },
         "chosen": [
           {
-            "media_id": 1327000,
-            "xeno_canto": "XC975647",
-            "type": "alarm call",
-            "country": "Germany",
-            "quality": "A",
-            "seconds": 37,
-            "background_species": 0,
-            "recordist": "Stephan Börnecke"
-          },
-          {
             "media_id": 1326996,
             "xeno_canto": "XC989993",
             "type": "call",
             "country": "Hungary",
             "quality": "B",
-            "seconds": 59,
+            "seconds": 59.0,
             "background_species": 2,
             "recordist": "András Schmidt"
           },
           {
-            "media_id": 1327002,
-            "xeno_canto": "XC974829",
-            "type": "call, song, subsong",
-            "country": "Sweden",
-            "quality": "B",
-            "seconds": 111,
-            "background_species": 3,
-            "recordist": "Mats Cornmark"
+            "media_id": 1326991,
+            "xeno_canto": "XC1000708",
+            "type": "call",
+            "country": "Denmark",
+            "quality": "C",
+            "seconds": 32.0,
+            "background_species": 1,
+            "recordist": "Christian Bøggild"
+          },
+          {
+            "media_id": 1326989,
+            "xeno_canto": "XC1059431",
+            "type": "call",
+            "country": "China",
+            "quality": "C",
+            "seconds": 71.0,
+            "background_species": 2,
+            "recordist": "Shuangqi Liu"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20,
-        "want": "call"
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 18,
+        "want": "call",
+        "pick": "xeno-canto call, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "The bill can crack cherry stones. A bird that is quite easy to overlook, sitting still at the top of a tall tree."
@@ -808,19 +813,9 @@
             "type": "call",
             "country": "Netherlands",
             "quality": "A",
-            "seconds": 12,
+            "seconds": 12.0,
             "background_species": 0,
             "recordist": "Alwin van Lubeck"
-          },
-          {
-            "media_id": 1318606,
-            "xeno_canto": "XC342797",
-            "type": "call, flight call",
-            "country": "Netherlands",
-            "quality": "A",
-            "seconds": 50,
-            "background_species": 0,
-            "recordist": "Lars Buckx"
           },
           {
             "media_id": 1318623,
@@ -828,14 +823,25 @@
             "type": "call",
             "country": "Sweden",
             "quality": "A",
-            "seconds": 28,
+            "seconds": 28.0,
             "background_species": 0,
             "recordist": "Patrik Åberg"
+          },
+          {
+            "media_id": 1318616,
+            "xeno_canto": "XC113537",
+            "type": "call",
+            "country": "Poland",
+            "quality": "A",
+            "seconds": 36.0,
+            "background_species": 0,
+            "recordist": "Jarek Matusiak"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
+        "status": "chosen on stored xeno-canto details; listen before use",
         "available": 20,
-        "want": "call"
+        "want": "call",
+        "pick": "xeno-canto call, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "In an irruption year, flocks of Waxwings eat berries in supermarket car parks and gardens."
@@ -931,44 +937,45 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "song",
         "describe": {
           "en": "A harsh, scolding “shek-shek”, and a quiet, varied song."
         },
         "chosen": [
           {
-            "media_id": 1283881,
-            "xeno_canto": "XC875491",
-            "type": "call",
+            "media_id": 1283877,
+            "xeno_canto": "XC989768",
+            "type": "song",
+            "country": "Poland",
+            "quality": "A",
+            "seconds": 49.0,
+            "background_species": 0,
+            "recordist": "Jarek Matusiak"
+          },
+          {
+            "media_id": 1283882,
+            "xeno_canto": "XC855983",
+            "type": "song",
             "country": "Spain",
             "quality": "A",
-            "seconds": 35,
+            "seconds": 76.0,
             "background_species": 0,
-            "recordist": "Michael John O Mahony"
+            "recordist": "Mats Rellmar"
           },
           {
-            "media_id": 1283887,
-            "xeno_canto": "XC710446",
-            "type": "call",
-            "country": "Sweden",
+            "media_id": 1283878,
+            "xeno_canto": "XC951312",
+            "type": "song",
+            "country": "Oman",
             "quality": "A",
-            "seconds": 42,
-            "background_species": 3,
-            "recordist": "Lars Edenius"
-          },
-          {
-            "media_id": 1283885,
-            "xeno_canto": "XC758866",
-            "type": "call, song",
-            "country": "Germany",
-            "quality": "A",
-            "seconds": 36,
+            "seconds": 151.0,
             "background_species": 0,
-            "recordist": "Bodo Sonnenburg"
+            "recordist": "Stanislas Wroza"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto song, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "A pale grey predator of open heath in winter. It impales its prey on thorns, a habit that gives the shrikes their name “butcher birds”."
@@ -1064,44 +1071,45 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "song",
         "describe": {
           "en": "A harsh, short “chek-chek”, and a quiet, rambling song."
         },
         "chosen": [
           {
-            "media_id": 1283670,
-            "xeno_canto": "XC817766",
-            "type": "call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 40,
-            "background_species": 0,
-            "recordist": "Dominique Guillerme"
-          },
-          {
-            "media_id": 1283675,
-            "xeno_canto": "XC802208",
-            "type": "call",
+            "media_id": 1283664,
+            "xeno_canto": "XC904308",
+            "type": "song",
             "country": "Sweden",
             "quality": "A",
-            "seconds": 68,
+            "seconds": 87.0,
             "background_species": 0,
-            "recordist": "Alan Dalton"
+            "recordist": "Ulf Elman"
           },
           {
-            "media_id": 1283674,
-            "xeno_canto": "XC803339",
-            "type": "call",
+            "media_id": 1283676,
+            "xeno_canto": "XC799948",
+            "type": "song",
+            "country": "Germany",
+            "quality": "A",
+            "seconds": 96.0,
+            "background_species": 0,
+            "recordist": "Franck Hollander"
+          },
+          {
+            "media_id": 1283667,
+            "xeno_canto": "XC826542",
+            "type": "song",
             "country": "Sweden",
             "quality": "A",
-            "seconds": 73,
+            "seconds": 48.0,
             "background_species": 0,
-            "recordist": "Lars Edenius"
+            "recordist": "Esperanza Poveda"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto song, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "A female is brown and scaly, and much harder than the male with his grey head. Look at the scaly flanks and the rufous back."

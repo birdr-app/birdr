@@ -78,7 +78,7 @@
             "type": "call",
             "country": "Poland",
             "quality": "B",
-            "seconds": 40,
+            "seconds": 40.0,
             "background_species": 0,
             "recordist": "Jarek Matusiak"
           },
@@ -88,7 +88,7 @@
             "type": "call",
             "country": "China",
             "quality": "B",
-            "seconds": 16,
+            "seconds": 16.0,
             "background_species": 0,
             "recordist": "Dong Bei"
           },
@@ -98,14 +98,15 @@
             "type": "call",
             "country": "China",
             "quality": "B",
-            "seconds": 11,
+            "seconds": 11.0,
             "background_species": 0,
             "recordist": "Oscar Campbell"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
+        "status": "chosen on stored xeno-canto details; listen before use",
         "available": 20,
-        "want": "call"
+        "want": "call",
+        "pick": "xeno-canto call, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "In 2016, hundreds appeared across north-west Europe. A bird that looks like a bright Dunnock in an October garden."
@@ -161,22 +162,12 @@
         },
         "chosen": [
           {
-            "media_id": 1344697,
-            "xeno_canto": "XC1051415",
-            "type": "alarm call, call",
-            "country": "Russian Federation",
-            "quality": "A",
-            "seconds": 37,
-            "background_species": 0,
-            "recordist": "Albert Lastukhin"
-          },
-          {
             "media_id": 1344703,
             "xeno_canto": "XC992604",
             "type": "call",
             "country": "China",
             "quality": "A",
-            "seconds": 46,
+            "seconds": 46.0,
             "background_species": 0,
             "recordist": "小菜鸟"
           },
@@ -186,14 +177,25 @@
             "type": "call",
             "country": "China",
             "quality": "A",
-            "seconds": 72,
+            "seconds": 72.0,
             "background_species": 0,
             "recordist": "Ray Tsu 诸仁"
+          },
+          {
+            "media_id": 1344697,
+            "xeno_canto": "XC1051415",
+            "type": "call",
+            "country": "Russian Federation",
+            "quality": "A",
+            "seconds": 37.0,
+            "background_species": 0,
+            "recordist": "Albert Lastukhin"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
+        "status": "chosen on stored xeno-canto details; listen before use",
         "available": 20,
-        "want": "call"
+        "want": "call",
+        "pick": "xeno-canto call, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "A bird that surprises: from a distance it is a dull brown bird, but when it flies, a flash of blue. An adult male is deep blue above."
@@ -271,39 +273,40 @@
         },
         "chosen": [
           {
-            "media_id": 1325444,
-            "xeno_canto": "XC947328",
-            "type": "flight call",
-            "country": "France",
+            "media_id": 1325450,
+            "xeno_canto": "XC861028",
+            "type": "call",
+            "country": "Laos",
             "quality": "A",
-            "seconds": 13,
+            "seconds": 9.0,
             "background_species": 0,
-            "recordist": "Testaert Dominique"
+            "recordist": "Bram Piot"
           },
           {
-            "media_id": 1325446,
-            "xeno_canto": "XC938255",
-            "type": "flight call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 28,
-            "background_species": 0,
-            "recordist": "Stanislas Wroza"
+            "media_id": 1325443,
+            "xeno_canto": "XC1069765",
+            "type": "call",
+            "country": "Sweden",
+            "quality": "B",
+            "seconds": 6.0,
+            "background_species": 1,
+            "recordist": "Petter Westberg"
           },
           {
-            "media_id": 1325445,
-            "xeno_canto": "XC943898",
+            "media_id": 1325449,
+            "xeno_canto": "XC862396",
             "type": "flight call",
             "country": "France",
             "quality": "A",
-            "seconds": 30,
+            "seconds": 3.0,
             "background_species": 0,
-            "recordist": "Sonothèque ADVL"
+            "recordist": "Martin Billard"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
+        "status": "chosen on stored xeno-canto details; listen before use",
         "available": 20,
-        "want": "call"
+        "want": "call",
+        "pick": "xeno-canto call, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "Called a 'bruiser' of a pipit, it stands upright like a wagtail. It is a classic find on an autumn coast."
@@ -362,39 +365,40 @@
         },
         "chosen": [
           {
+            "media_id": 1325793,
+            "xeno_canto": "XC1068420",
+            "type": "call",
+            "country": "China",
+            "quality": "A",
+            "seconds": 44.0,
+            "background_species": 0,
+            "recordist": "Ray Tsu 诸仁"
+          },
+          {
             "media_id": 1325794,
             "xeno_canto": "XC1063896",
-            "type": "call, flight call",
+            "type": "call",
             "country": "France",
             "quality": "A",
-            "seconds": 54,
+            "seconds": 54.0,
             "background_species": 0,
             "recordist": "Julien Birard"
           },
           {
             "media_id": 1325795,
             "xeno_canto": "XC1055806",
-            "type": "call, flight call",
+            "type": "call",
             "country": "Sweden",
             "quality": "A",
-            "seconds": 60,
+            "seconds": 60.0,
             "background_species": 0,
             "recordist": "Kasper Wieck"
-          },
-          {
-            "media_id": 1325799,
-            "xeno_canto": "XC1046324",
-            "type": "flight call",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 65,
-            "background_species": 0,
-            "recordist": "Mårten Müller"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
+        "status": "chosen on stored xeno-canto details; listen before use",
         "available": 20,
-        "want": "call"
+        "want": "call",
+        "pick": "xeno-canto call, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "A pipit of the trees, sitting up in a sycamore. The plain olive back and the bold, black breast streaks stand out."
@@ -479,39 +483,40 @@
         },
         "chosen": [
           {
-            "media_id": 1330103,
-            "xeno_canto": "XC766255",
-            "type": "alarm call, call, two types of calls",
+            "media_id": 1330104,
+            "xeno_canto": "XC766252",
+            "type": "call",
             "country": "Mongolia",
             "quality": "A",
-            "seconds": 31,
+            "seconds": 60.0,
             "background_species": 0,
             "recordist": "Stanislas Wroza"
           },
           {
-            "media_id": 1330106,
-            "xeno_canto": "XC675908",
-            "type": "alarm call",
-            "country": "Russian Federation",
+            "media_id": 1330097,
+            "xeno_canto": "XC975011",
+            "type": "call",
+            "country": "China",
             "quality": "A",
-            "seconds": 60,
+            "seconds": 70.0,
             "background_species": 0,
-            "recordist": "Albert Lastukhin"
+            "recordist": "Ray Tsu 诸仁"
           },
           {
-            "media_id": 1330099,
-            "xeno_canto": "XC809482",
-            "type": "song",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 39,
+            "media_id": 1330088,
+            "xeno_canto": "XC1060057",
+            "type": "call",
+            "country": "France",
+            "quality": "C",
+            "seconds": 43.0,
             "background_species": 0,
-            "recordist": "Kasper Wieck"
+            "recordist": "MERCIER Christophe"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
+        "status": "chosen on stored xeno-canto details; listen before use",
         "available": 20,
-        "want": "call"
+        "want": "call",
+        "pick": "xeno-canto call, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "A small, tidy bunting. The rufous cheek with the dark edge is the mark, and the call is the first clue."
@@ -592,39 +597,40 @@
         },
         "chosen": [
           {
-            "media_id": 1330124,
-            "xeno_canto": "XC830805",
-            "type": "call, flight call",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 34,
-            "background_species": 0,
-            "recordist": "Alan Dalton"
-          },
-          {
             "media_id": 1330107,
             "xeno_canto": "XC1046348",
             "type": "call",
             "country": "Spain",
             "quality": "A",
-            "seconds": 53,
+            "seconds": 53.0,
             "background_species": 0,
             "recordist": "Maties"
           },
           {
-            "media_id": 1330114,
-            "xeno_canto": "XC916023",
-            "type": "alarm call, contact-alarm call, \"tzit\"",
+            "media_id": 1330124,
+            "xeno_canto": "XC830805",
+            "type": "call",
             "country": "Sweden",
             "quality": "A",
-            "seconds": 55,
-            "background_species": 4,
-            "recordist": "Thomas Bergman"
+            "seconds": 34.0,
+            "background_species": 0,
+            "recordist": "Alan Dalton"
+          },
+          {
+            "media_id": 1330121,
+            "xeno_canto": "XC902271",
+            "type": "call",
+            "country": "Finland",
+            "quality": "A",
+            "seconds": 41.0,
+            "background_species": 2,
+            "recordist": "Hannu Varkki"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
+        "status": "chosen on stored xeno-canto details; listen before use",
         "available": 20,
-        "want": "call"
+        "want": "call",
+        "pick": "xeno-canto call, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "A smart bunting, which often turns up in a spring flock of Reed Buntings. The chestnut breast band is a good clue."
@@ -707,30 +713,30 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "song and call",
         "describe": {
           "en": "A dry, rattling “trrrt” and a clear, soft “tzik”."
         },
         "chosen": [
+          {
+            "media_id": 1317027,
+            "xeno_canto": "XC915703",
+            "type": "song",
+            "country": "United Kingdom",
+            "quality": "A",
+            "seconds": 41.0,
+            "background_species": 0,
+            "recordist": "David Darrell-Lambert"
+          },
           {
             "media_id": 1317031,
             "xeno_canto": "XC834591",
             "type": "call",
             "country": "France",
             "quality": "A",
-            "seconds": 46,
+            "seconds": 46.0,
             "background_species": 0,
             "recordist": "Stanislas Wroza"
-          },
-          {
-            "media_id": 1317026,
-            "xeno_canto": "XC915704",
-            "type": "call, song",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 40,
-            "background_species": 0,
-            "recordist": "David Darrell-Lambert"
           },
           {
             "media_id": 1317019,
@@ -738,14 +744,15 @@
             "type": "song",
             "country": "Netherlands",
             "quality": "A",
-            "seconds": 45,
+            "seconds": 45.0,
             "background_species": 0,
             "recordist": "Maarten Sluijter"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
+        "status": "chosen on stored xeno-canto details; listen before use",
         "available": 20,
-        "want": "both"
+        "want": "both",
+        "pick": "xeno-canto both, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "The white tail base when it flits is the best sign. In autumn many are brown, with no red in them."
@@ -801,44 +808,45 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "song",
         "describe": {
           "en": "A harsh “chek-chek”, a hard, dry rattle."
         },
         "chosen": [
           {
-            "media_id": 1283735,
-            "xeno_canto": "XC1043058",
-            "type": "call",
-            "country": "India",
+            "media_id": 1283721,
+            "xeno_canto": "XC925090",
+            "type": "song",
+            "country": "China",
             "quality": "A",
-            "seconds": 25,
+            "seconds": 55.0,
             "background_species": 0,
-            "recordist": "Ujjal Kishor De"
+            "recordist": "Bo Shunqi 薄顺奇"
           },
           {
-            "media_id": 1283727,
-            "xeno_canto": "XC844614",
-            "type": "alarm call",
-            "country": "India",
+            "media_id": 1283731,
+            "xeno_canto": "XC468346",
+            "type": "song",
+            "country": "Mongolia",
             "quality": "A",
-            "seconds": 34,
+            "seconds": 76.0,
             "background_species": 0,
-            "recordist": "Sandip das"
+            "recordist": "Frank Lambert"
           },
           {
-            "media_id": 1283728,
-            "xeno_canto": "XC776336",
-            "type": "call",
-            "country": "Singapore",
+            "media_id": 1283734,
+            "xeno_canto": "XC237395",
+            "type": "song",
+            "country": "Malaysia",
             "quality": "A",
-            "seconds": 42,
+            "seconds": 103.0,
             "background_species": 0,
-            "recordist": "Ding Li Yong"
+            "recordist": "Mike Nelson"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto song, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "A shrike that belongs to the Far East. A bird to check carefully against Red-backed Shrike: the tail and the mask."

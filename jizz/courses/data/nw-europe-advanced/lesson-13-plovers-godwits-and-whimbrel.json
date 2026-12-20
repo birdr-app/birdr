@@ -119,44 +119,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A soft, fluty “tu-li” or “too-li”, rising at the end."
         },
-        "chosen": [
-          {
-            "media_id": 1217775,
-            "xeno_canto": "XC592489",
-            "type": "call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 74,
-            "background_species": 0,
-            "recordist": "Simon Elliott"
-          },
-          {
-            "media_id": 1217774,
-            "xeno_canto": "XC594696",
-            "type": "call",
-            "country": "Netherlands",
-            "quality": "A",
-            "seconds": 71,
-            "background_species": 0,
-            "recordist": "Peter Boesman"
-          },
-          {
-            "media_id": 1217784,
-            "xeno_canto": "XC401958",
-            "type": "call",
-            "country": "Norway",
-            "quality": "A",
-            "seconds": 41,
-            "background_species": 0,
-            "recordist": "Karl-Birger Strann"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "The ringed plover of the beach. Its call, a soft double note, is quite different from the Little Ringed Plover's “pew”."
@@ -256,44 +224,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A short, clear, falling “pee-oo”, less musical than the Ringed Plover."
         },
-        "chosen": [
-          {
-            "media_id": 1350692,
-            "xeno_canto": "XC570030",
-            "type": "alarm call, call, hatchling or nestling",
-            "country": "Germany",
-            "quality": "A",
-            "seconds": 57,
-            "background_species": 0,
-            "recordist": "Regina Eidner"
-          },
-          {
-            "media_id": 1350691,
-            "xeno_canto": "XC669005",
-            "type": "alarm call, call, flight call, various calls",
-            "country": "France",
-            "quality": "A",
-            "seconds": 31,
-            "background_species": 0,
-            "recordist": "Stanislas Wroza"
-          },
-          {
-            "media_id": 1350695,
-            "xeno_canto": "XC541214",
-            "type": "call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 57,
-            "background_species": 0,
-            "recordist": "AUDEVARD Aurélien"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "It arrives in spring weeks before most summer migrants and breeds on gravel pits and shingle. The yellow eye ring is the first thing you see."
@@ -373,44 +309,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A short, soft “wit” and a hard, rapid “prrrp”."
         },
-        "chosen": [
-          {
-            "media_id": 1350716,
-            "xeno_canto": "XC671979",
-            "type": "call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 52,
-            "background_species": 0,
-            "recordist": "Jack Berteau"
-          },
-          {
-            "media_id": 1350698,
-            "xeno_canto": "XC1165363",
-            "type": "alarm call, call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 56,
-            "background_species": 0,
-            "recordist": "Lionel FREDERIC"
-          },
-          {
-            "media_id": 1350708,
-            "xeno_canto": "XC907241",
-            "type": "nocturnal flight call",
-            "country": "Spain",
-            "quality": "A",
-            "seconds": 31,
-            "background_species": 0,
-            "recordist": "Sergi Carreras"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "A pale, small plover with a small head. Incomplete breast patches and dark legs are the marks."
@@ -510,44 +414,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A plaintive, three-note “tlee-oo-ee”, melancholic and clear."
         },
-        "chosen": [
-          {
-            "media_id": 1350779,
-            "xeno_canto": "XC767680",
-            "type": "nocturnal flight call",
-            "country": "Ireland",
-            "quality": "A",
-            "seconds": 17,
-            "background_species": 0,
-            "recordist": "Irish Wildlife Sounds"
-          },
-          {
-            "media_id": 1350788,
-            "xeno_canto": "XC416969",
-            "type": "flight call",
-            "country": "Belgium",
-            "quality": "A",
-            "seconds": 15,
-            "background_species": 0,
-            "recordist": "Hans Matheve"
-          },
-          {
-            "media_id": 1350784,
-            "xeno_canto": "XC626246",
-            "type": "call",
-            "country": "Belgium",
-            "quality": "A",
-            "seconds": 142,
-            "background_species": 0,
-            "recordist": "Peter Boesman"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 32
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "The black armpits are the thing: the biggest difference to the Golden Plover, which has white ones. It is a coastal bird, rarely seen on fields."
@@ -647,44 +519,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A clear, mournful “tlu-ee”, one or two notes, from a flock in flight."
         },
-        "chosen": [
-          {
-            "media_id": 1217645,
-            "xeno_canto": "XC592663",
-            "type": "alarm call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 58,
-            "background_species": 0,
-            "recordist": "Simon Elliott"
-          },
-          {
-            "media_id": 1217639,
-            "xeno_canto": "XC836757",
-            "type": "call, flight call",
-            "country": "Ireland",
-            "quality": "A",
-            "seconds": 40,
-            "background_species": 0,
-            "recordist": "Paul Kelly"
-          },
-          {
-            "media_id": 1217636,
-            "xeno_canto": "XC1006087",
-            "type": "song",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 35,
-            "background_species": 0,
-            "recordist": "Dag Österlund"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "A flock of Golden Plovers on a ploughed field is a good sight, often with Lapwings. The white armpits are the best way to separate it from a Grey Plover."
@@ -784,44 +624,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A ringing “wicka-wicka-wicka” in the display flight, and a short “weet” in flocks."
         },
-        "chosen": [
-          {
-            "media_id": 1218674,
-            "xeno_canto": "XC745163",
-            "type": "alarm call",
-            "country": "Poland",
-            "quality": "A",
-            "seconds": 45,
-            "background_species": 0,
-            "recordist": "Romuald Mikusek"
-          },
-          {
-            "media_id": 1218666,
-            "xeno_canto": "XC841380",
-            "type": "call",
-            "country": "China",
-            "quality": "A",
-            "seconds": 38,
-            "background_species": 0,
-            "recordist": "Bo Shunqi 薄顺奇"
-          },
-          {
-            "media_id": 1218670,
-            "xeno_canto": "XC813470",
-            "type": "call",
-            "country": "Kazakhstan",
-            "quality": "A",
-            "seconds": 61,
-            "background_species": 0,
-            "recordist": "Peter Boesman"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "The wet meadow bird of the Netherlands. Its bold white wing bar sets it apart from every other wader in flight."
@@ -921,44 +729,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A hard, yapping “kirruc” and a short “wik-wik”."
         },
-        "chosen": [
-          {
-            "media_id": 1218641,
-            "xeno_canto": "XC926152",
-            "type": "nocturnal flight call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 47,
-            "background_species": 0,
-            "recordist": "Martin Sutherland"
-          },
-          {
-            "media_id": 1218648,
-            "xeno_canto": "XC686279",
-            "type": "flight call",
-            "country": "Ireland",
-            "quality": "A",
-            "seconds": 39,
-            "background_species": 0,
-            "recordist": "Irish Wildlife Sounds"
-          },
-          {
-            "media_id": 1218647,
-            "xeno_canto": "XC742406",
-            "type": "nocturnal flight call",
-            "country": "Netherlands",
-            "quality": "A",
-            "seconds": 73,
-            "background_species": 0,
-            "recordist": "Gosse Hoekstra"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "The estuary godwit, as the Black-tailed is the meadow one. The shorter legs and the uptilted bill make it look compact."
@@ -1017,44 +793,12 @@
       },
       "where_data": {},
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A rapid, rippling series of seven notes, “pi-pi-pi-pi-pi-pi-pi”."
         },
-        "chosen": [
-          {
-            "media_id": 1218553,
-            "xeno_canto": "XC898663",
-            "type": "flight call, nocturnal flight call",
-            "country": "Netherlands",
-            "quality": "A",
-            "seconds": 211,
-            "background_species": 0,
-            "recordist": "guus van duin"
-          },
-          {
-            "media_id": 1218557,
-            "xeno_canto": "XC836060",
-            "type": "call",
-            "country": "China",
-            "quality": "A",
-            "seconds": 88,
-            "background_species": 0,
-            "recordist": "Ray Tsu 诸仁"
-          },
-          {
-            "media_id": 1218559,
-            "xeno_canto": "XC835271",
-            "type": "alarm call, call",
-            "country": "Iceland",
-            "quality": "A",
-            "seconds": 130,
-            "background_species": 1,
-            "recordist": "Frantz Barrault"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "The call is the best clue: seven even whistles, quite different from the sad, bubbling “cur-lee” of a Curlew."

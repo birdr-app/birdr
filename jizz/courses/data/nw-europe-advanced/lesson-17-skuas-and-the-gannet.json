@@ -115,44 +115,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "At colonies a hoarse, repeated “uk-uk-uk”."
         },
-        "chosen": [
-          {
-            "media_id": 1220429,
-            "xeno_canto": "XC642112",
-            "type": "call, flight call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 13,
-            "background_species": 0,
-            "recordist": "Andrew Harrop"
-          },
-          {
-            "media_id": 1220436,
-            "xeno_canto": "XC314798",
-            "type": "call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 7,
-            "background_species": 0,
-            "recordist": "Fraser Simpson"
-          },
-          {
-            "media_id": 1220435,
-            "xeno_canto": "XC319896",
-            "type": "song",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 6,
-            "background_species": 0,
-            "recordist": "Timo Janhonen"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "A bird that will chase anything, from Gannets to Peregrines. If a gull is forced to drop its fish, look for this bird."
@@ -252,44 +220,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A short, mewing “ka-aaow” and a nasal wail."
         },
-        "chosen": [
-          {
-            "media_id": 1220394,
-            "xeno_canto": "XC674548",
-            "type": "alarm call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 43,
-            "background_species": 0,
-            "recordist": "Peter Stronach"
-          },
-          {
-            "media_id": 1220411,
-            "xeno_canto": "XC1019209",
-            "type": "flight call",
-            "country": "Norway",
-            "quality": "A",
-            "seconds": 16,
-            "background_species": 0,
-            "recordist": "Sven Normant"
-          },
-          {
-            "media_id": 1220396,
-            "xeno_canto": "XC428823",
-            "type": "call, flight call",
-            "country": "Norway",
-            "quality": "A",
-            "seconds": 42,
-            "background_species": 0,
-            "recordist": "Stein Ø. Nilsen"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "Skuas are best told by the way they hunt: the Arctic Skua chases terns with a fast, twisting pursuit, like a falcon after a swallow."
@@ -361,34 +297,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "Silent at sea; a harsh “which-yew” on the breeding grounds."
         },
-        "chosen": [
-          {
-            "media_id": 1220415,
-            "xeno_canto": "XC1010213",
-            "type": "call",
-            "country": "United States",
-            "quality": "A",
-            "seconds": 14,
-            "background_species": 0,
-            "recordist": "Benjamin Drillat"
-          },
-          {
-            "media_id": 1220416,
-            "xeno_canto": "XC184383",
-            "type": "call",
-            "country": "United States",
-            "quality": "A",
-            "seconds": 26,
-            "background_species": 0,
-            "recordist": "Andrew Spencer"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 10
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "A big, heavy skua, often compared with a Herring Gull. The twisted spoons are not always visible, so look at the barrel-chested shape."
@@ -464,44 +378,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "Normally silent; a short, hoarse “kreek” at the colony."
         },
-        "chosen": [
-          {
-            "media_id": 1220390,
-            "xeno_canto": "XC139097",
-            "type": "call, flight call",
-            "country": "Norway",
-            "quality": "A",
-            "seconds": 40,
-            "background_species": 0,
-            "recordist": "Fernand DEROUSSEN"
-          },
-          {
-            "media_id": 1220388,
-            "xeno_canto": "XC198125",
-            "type": "alarm call",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 41,
-            "background_species": 0,
-            "recordist": "Rob van Bemmelen"
-          },
-          {
-            "media_id": 1220392,
-            "xeno_canto": "XC84034",
-            "type": "alarm call",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 42,
-            "background_species": 0,
-            "recordist": "Patrik Åberg"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "A juvenile Long-tailed is a delicate, tern-like bird that flies by gracefully. The grey, barred look and the small size help tell it from the Arctic."
@@ -601,44 +483,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "At the colony, a loud, rhythmic “arrrah-arrrah”."
         },
-        "chosen": [
-          {
-            "media_id": 1223885,
-            "xeno_canto": "XC321464",
-            "type": "call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 31,
-            "background_species": 0,
-            "recordist": "David Darrell-Lambert"
-          },
-          {
-            "media_id": 1223890,
-            "xeno_canto": "XC134228",
-            "type": "call",
-            "country": "Ireland",
-            "quality": "A",
-            "seconds": 96,
-            "background_species": 0,
-            "recordist": "Fernand DEROUSSEN"
-          },
-          {
-            "media_id": 1223877,
-            "xeno_canto": "XC737072",
-            "type": "call",
-            "country": "Ireland",
-            "quality": "A",
-            "seconds": 198,
-            "background_species": 0,
-            "recordist": "Irish Wildlife Sounds"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "A gannet takes five years to become white. Juveniles are brown and spangled, then pied, and eventually white with a yellow head."
@@ -738,44 +588,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A high, nasal “kitti-waaake” and a whining begging call."
         },
-        "chosen": [
-          {
-            "media_id": 1220758,
-            "xeno_canto": "XC929958",
-            "type": "call, flight call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 44,
-            "background_species": 0,
-            "recordist": "Arjun Dutta"
-          },
-          {
-            "media_id": 1220763,
-            "xeno_canto": "XC928148",
-            "type": "call, flight call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 38,
-            "background_species": 0,
-            "recordist": "FREDERIC Lionel"
-          },
-          {
-            "media_id": 1220755,
-            "xeno_canto": "XC930790",
-            "type": "song",
-            "country": "Ireland",
-            "quality": "A",
-            "seconds": 67,
-            "background_species": 0,
-            "recordist": "Paul Lynch"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "A juvenile Kittiwake is a high-contrast black-and-white gull. It is one of the first birds you see from a seawatch."
@@ -832,9 +650,7 @@
     ],
     "review_questions": 3,
     "modes": {
-      "photo": 6,
-      "photo_sound": 4,
-      "sound": 2
+      "photo": 12
     },
     "position": "last step of the lesson"
   },

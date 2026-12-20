@@ -66,34 +66,12 @@
         "nl": "Het hele jaar, in het hele land. Zit rechtop op paaltjes en lantaarnpalen langs de weg, of cirkelt hoog boven bos en weiland."
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "nl": "Een klagend, miauwend \"pieeuw\", vaak hoog in de lucht."
         },
-        "chosen": [
-          {
-            "media_id": 1228099,
-            "xeno_canto": "XC1019332",
-            "type": "call, flight call",
-            "country": "Germany",
-            "quality": "A",
-            "seconds": 33.4,
-            "background_species": 0,
-            "recordist": "Beatrix Saadi-Varchmin"
-          },
-          {
-            "media_id": 1228092,
-            "xeno_canto": "XC1052241",
-            "type": "call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 47.4,
-            "background_species": 0,
-            "recordist": "Jack Berteau"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "nl": "Geen twee buizerds zijn hetzelfde: sommige zijn bijna wit, andere bijna zwart. Let daarom op de vorm, niet op de kleur."
@@ -139,34 +117,12 @@
         "nl": "Het hele jaar, boven bermen, dijken en weilanden. Hangt biddend op één plek met de kop doodstil en duikt dan op een muis. Spitse vleugels en een lange staart."
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "nl": "Een snel, schel \"kie-kie-kie-kie\", vooral bij het nest."
         },
-        "chosen": [
-          {
-            "media_id": 1242175,
-            "xeno_canto": "XC1012105",
-            "type": "alarm call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 34.7,
-            "background_species": 0,
-            "recordist": "David Darrell-Lambert"
-          },
-          {
-            "media_id": 1242178,
-            "xeno_canto": "XC1004092",
-            "type": "call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 46.7,
-            "background_species": 0,
-            "recordist": "Thierry THOMAS"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "nl": "Het vrouwtje heeft een bruine kop en een bruine, gestreepte staart. Bidden doet ze net zo goed."
@@ -210,34 +166,12 @@
         "nl": "Het hele jaar, ook in dorpen en steden. Schiet laag langs een heg of over het dak en grijpt een mus of mees bij het voederhuisje. Daarna is het even doodstil in de tuin."
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "nl": "Meestal stil. Bij het nest in het voorjaar een snel, scherp \"kek-kek-kek\"."
         },
-        "chosen": [
-          {
-            "media_id": 1227193,
-            "xeno_canto": "XC1024300",
-            "type": "call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 35.9,
-            "background_species": 0,
-            "recordist": "David Darrell-Lambert"
-          },
-          {
-            "media_id": 1227194,
-            "xeno_canto": "XC1015205",
-            "type": "call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 37.7,
-            "background_species": 0,
-            "recordist": "David Darrell-Lambert"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "nl": "Het mannetje heeft een blauwgrijze rug, oranje dwarsstreepjes en oranje wangen. Het vrouwtje is veel groter, met een bruingrijze rug en grijze dwarsstreepjes."
@@ -286,34 +220,12 @@
         "nl": "Van maart tot oktober boven rietvelden, moerassen en akkers. Zweeft langzaam en wiegend vlak boven het riet en laat zich dan plots vallen. De meeste trekken in de winter naar het zuiden."
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "nl": "Meestal stil. In het voorjaar hoor je soms hoge, miauwende roepjes boven het riet."
         },
-        "chosen": [
-          {
-            "media_id": 1226990,
-            "xeno_canto": "XC782713",
-            "type": "call",
-            "country": "Spain",
-            "quality": "A",
-            "seconds": 46.9,
-            "background_species": 0,
-            "recordist": "Pere Josa"
-          },
-          {
-            "media_id": 1226994,
-            "xeno_canto": "XC709822",
-            "type": "call",
-            "country": "Spain",
-            "quality": "A",
-            "seconds": 46.0,
-            "background_species": 0,
-            "recordist": "SonoNatura"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 19
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "nl": "Het mannetje heeft een bruin lijf, grijze vleugels met zwarte punten en een grijze staart."

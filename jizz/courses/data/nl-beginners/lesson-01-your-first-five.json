@@ -108,7 +108,7 @@
           "en": "Slow, relaxed, fluting phrases from a rooftop or treetop, at dawn and dusk from February to July.",
           "nl": "Langzame, ontspannen fluitende zinnen vanaf een dak of boomtop, bij zonsopkomst en schemer van februari tot juli."
         },
-        "pick": "xeno-canto song, NL/BE/DE, quality A, under 30 s, no other birds",
+        "pick": "xeno-canto song, Netherlands, Belgium, Germany first, quality A, no other birds",
         "available": 20,
         "chosen": [
           {
@@ -117,22 +117,32 @@
             "type": "song",
             "country": "Spain",
             "quality": "A",
-            "seconds": 51.5,
+            "seconds": 51.0,
             "background_species": 0,
             "recordist": "Marc Anderson"
           },
           {
-            "media_id": 1312716,
-            "xeno_canto": "XC1075796",
+            "media_id": 1312706,
+            "xeno_canto": "XC1079136",
             "type": "song",
-            "country": "Spain",
+            "country": "Germany",
             "quality": "A",
-            "seconds": 82.9,
-            "background_species": 0,
-            "recordist": "Marc Anderson"
+            "seconds": 87.0,
+            "background_species": 1,
+            "recordist": "Amselforscher"
+          },
+          {
+            "media_id": 1312719,
+            "xeno_canto": "XC1075301",
+            "type": "song",
+            "country": "United Kingdom",
+            "quality": "A",
+            "seconds": 134.0,
+            "background_species": 2,
+            "recordist": "Lee Alder"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use"
+        "status": "chosen on stored xeno-canto details; listen before use"
       },
       "note": {
         "en": "Only the male is black. A brown \"blackbird\" is a female: week 5.",
@@ -206,7 +216,7 @@
           "en": "Endless \"chilp, chilp\" chirping from a hedge full of sparrows.",
           "nl": "Eindeloos \"tjilp, tjilp\" uit een heg vol mussen."
         },
-        "pick": "xeno-canto call, group chirping, NL/BE, quality A",
+        "pick": "xeno-canto call, Netherlands, Belgium, Germany first, quality A, no other birds",
         "available": 19,
         "chosen": [
           {
@@ -215,22 +225,32 @@
             "type": "call",
             "country": "Spain",
             "quality": "A",
-            "seconds": 69.3,
+            "seconds": 69.0,
             "background_species": 0,
             "recordist": "Esperanza Poveda"
           },
           {
-            "media_id": 1324531,
-            "xeno_canto": "XC1047611",
+            "media_id": 1324529,
+            "xeno_canto": "XC1053149",
             "type": "call",
-            "country": "Spain",
+            "country": "Germany",
             "quality": "A",
-            "seconds": 111.5,
-            "background_species": 0,
-            "recordist": "Esperanza Poveda"
+            "seconds": 189.0,
+            "background_species": 1,
+            "recordist": "Johannes Worona"
+          },
+          {
+            "media_id": 1324519,
+            "xeno_canto": "XC1075321",
+            "type": "call",
+            "country": "United Kingdom",
+            "quality": "A",
+            "seconds": 110.0,
+            "background_species": 1,
+            "recordist": "Lee Alder"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
+        "status": "chosen on stored xeno-canto details; listen before use",
         "want": "call"
       },
       "note": {
@@ -293,13 +313,13 @@
         "nl": "Tuinen, parken en bossen. De vaste klant aan het pindanetje."
       },
       "sound": {
-        "type": "song",
+        "type": "song and call",
         "describe": {
           "en": "A loud, see-sawing \"tee-chu, tee-chu\", already from January.",
           "nl": "Een luid, zagend \"tie-tuu, tie-tuu\", al vanaf januari."
         },
-        "pick": "xeno-canto song, classic two-note, NL/BE, quality A",
-        "available": 17,
+        "pick": "xeno-canto both, Netherlands, Belgium, Germany first, quality A, no other birds",
+        "available": 16,
         "chosen": [
           {
             "media_id": 1288063,
@@ -307,9 +327,19 @@
             "type": "song",
             "country": "Netherlands",
             "quality": "A",
-            "seconds": 79.1,
+            "seconds": 79.0,
             "background_species": 0,
             "recordist": "Joost van Bruggen"
+          },
+          {
+            "media_id": 1288051,
+            "xeno_canto": "XC1072503",
+            "type": "call",
+            "country": "France",
+            "quality": "A",
+            "seconds": 72.0,
+            "background_species": 1,
+            "recordist": "Pablo Guillemaud"
           },
           {
             "media_id": 1288057,
@@ -317,12 +347,12 @@
             "type": "song",
             "country": "France",
             "quality": "A",
-            "seconds": 63.8,
+            "seconds": 63.0,
             "background_species": 0,
             "recordist": "Jack Berteau"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
+        "status": "chosen on stored xeno-canto details; listen before use",
         "want": "both"
       },
       "note": {
@@ -384,31 +414,41 @@
           "en": "A high \"tsee-tsee-tsirrrr\": two thin notes and a trill.",
           "nl": "Een hoog \"tsie-tsie-tsirrrr\": twee dunne tonen en een trilletje."
         },
-        "pick": "xeno-canto song, NL/BE, quality A",
+        "pick": "xeno-canto song, Netherlands, Belgium, Germany first, quality A, no other birds",
         "available": 20,
         "chosen": [
-          {
-            "media_id": 1287848,
-            "xeno_canto": "XC1070960",
-            "type": "song",
-            "country": "Ireland",
-            "quality": "A",
-            "seconds": 42.1,
-            "background_species": 0,
-            "recordist": "Paul Kelly"
-          },
           {
             "media_id": 1287865,
             "xeno_canto": "XC964470",
             "type": "song",
             "country": "Poland",
             "quality": "A",
-            "seconds": 36.8,
+            "seconds": 36.0,
             "background_species": 0,
             "recordist": "Jarek Matusiak"
+          },
+          {
+            "media_id": 1287852,
+            "xeno_canto": "XC991723",
+            "type": "song",
+            "country": "Spain",
+            "quality": "A",
+            "seconds": 52.0,
+            "background_species": 0,
+            "recordist": "Jacobo Ramil Millarengo"
+          },
+          {
+            "media_id": 1287861,
+            "xeno_canto": "XC972603",
+            "type": "song",
+            "country": "Italy",
+            "quality": "A",
+            "seconds": 70.0,
+            "background_species": 0,
+            "recordist": "Francesco Sottile"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use"
+        "status": "chosen on stored xeno-canto details; listen before use"
       },
       "media": {
         "card": [

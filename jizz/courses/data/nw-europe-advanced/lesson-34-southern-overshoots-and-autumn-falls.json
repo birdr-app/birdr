@@ -80,44 +80,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A soft, deep, far-carrying “hoop-hoop-hoop”, three notes."
         },
-        "chosen": [
-          {
-            "media_id": 1350770,
-            "xeno_canto": "XC560383",
-            "type": "call, flight call, interaction calls",
-            "country": "France",
-            "quality": "A",
-            "seconds": 52,
-            "background_species": 0,
-            "recordist": "Stanislas Wroza"
-          },
-          {
-            "media_id": 1350758,
-            "xeno_canto": "XC1153997",
-            "type": "call, flight call",
-            "country": "Spain",
-            "quality": "A",
-            "seconds": 63,
-            "background_species": 0,
-            "recordist": "Esperanza Poveda"
-          },
-          {
-            "media_id": 1350768,
-            "xeno_canto": "XC681365",
-            "type": "song",
-            "country": "Netherlands",
-            "quality": "A",
-            "seconds": 453,
-            "background_species": 0,
-            "recordist": "Joost van Bruggen"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "Probably the most obvious of all overshoots. A bird that stands on a lawn is an event."
@@ -188,44 +156,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A rolling, liquid “prrip-prrip”, often heard before the bird is seen."
         },
-        "chosen": [
-          {
-            "media_id": 1234821,
-            "xeno_canto": "XC910218",
-            "type": "flight call",
-            "country": "Italy",
-            "quality": "A",
-            "seconds": 33,
-            "background_species": 0,
-            "recordist": "Gianluca Congi"
-          },
-          {
-            "media_id": 1234815,
-            "xeno_canto": "XC919762",
-            "type": "flight call",
-            "country": "Poland",
-            "quality": "A",
-            "seconds": 36,
-            "background_species": 1,
-            "recordist": "Romuald Mikusek"
-          },
-          {
-            "media_id": 1234822,
-            "xeno_canto": "XC908887",
-            "type": "call, flight call",
-            "country": "Italy",
-            "quality": "A",
-            "seconds": 254,
-            "background_species": 4,
-            "recordist": "Francesco Sottile"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "A bird of unbelievable colour that you hear first. It is regular in small flocks that stay a day or two."
@@ -282,44 +218,45 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "song",
         "describe": {
           "en": "A short, harsh “kwik”, and a soft, warbling song."
         },
         "chosen": [
-          {
-            "media_id": 1284135,
-            "xeno_canto": "XC736008",
-            "type": "alarm call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 80,
-            "background_species": 0,
-            "recordist": "Dominique Guillerme"
-          },
-          {
-            "media_id": 1284125,
-            "xeno_canto": "XC834425",
-            "type": "call",
-            "country": "Spain",
-            "quality": "A",
-            "seconds": 38,
-            "background_species": 0,
-            "recordist": "Esperanza Poveda"
-          },
           {
             "media_id": 1284124,
             "xeno_canto": "XC839897",
             "type": "song",
             "country": "France",
             "quality": "A",
-            "seconds": 90,
+            "seconds": 90.0,
             "background_species": 0,
             "recordist": "Corentin Rivière"
+          },
+          {
+            "media_id": 1284137,
+            "xeno_canto": "XC647719",
+            "type": "song",
+            "country": "France",
+            "quality": "A",
+            "seconds": 263.0,
+            "background_species": 0,
+            "recordist": "Stanislas Wroza"
+          },
+          {
+            "media_id": 1284120,
+            "xeno_canto": "XC908883",
+            "type": "song",
+            "country": "Croatia",
+            "quality": "A",
+            "seconds": 32.0,
+            "background_species": 0,
+            "recordist": "Stephan Risch"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto song, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "A bright, striking shrike that turns up almost every spring. Juveniles in autumn are scaly brown-grey."
@@ -378,44 +315,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A short, harsh croak, “kra”, usually silent."
         },
-        "chosen": [
-          {
-            "media_id": 1224877,
-            "xeno_canto": "XC577793",
-            "type": "call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 9,
-            "background_species": 0,
-            "recordist": "Cedric Mroczko"
-          },
-          {
-            "media_id": 1224874,
-            "xeno_canto": "XC800189",
-            "type": "flight call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 11,
-            "background_species": 0,
-            "recordist": "Stanislas Wroza"
-          },
-          {
-            "media_id": 1224875,
-            "xeno_canto": "XC749814",
-            "type": "call",
-            "country": "Portugal",
-            "quality": "A",
-            "seconds": 4,
-            "background_species": 0,
-            "recordist": "Jorge Leitão"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "A hidden bird, until it flies and the white wings flash. A small, buff bird crouched at the edge of a pond."
@@ -487,44 +392,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A deep, grunting “graaa”, hoarse and croaking."
         },
-        "chosen": [
-          {
-            "media_id": 1225124,
-            "xeno_canto": "XC749206",
-            "type": "flight call",
-            "country": "Ireland",
-            "quality": "A",
-            "seconds": 106,
-            "background_species": 0,
-            "recordist": "Irish Wildlife Sounds"
-          },
-          {
-            "media_id": 1225126,
-            "xeno_canto": "XC632947",
-            "type": "call, flight call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 42,
-            "background_species": 0,
-            "recordist": "Charlie Bodin"
-          },
-          {
-            "media_id": 1225131,
-            "xeno_canto": "XC145799",
-            "type": "call",
-            "country": "United States",
-            "quality": "A",
-            "seconds": 31,
-            "background_species": 0,
-            "recordist": "Paul Marvin"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "Not so long ago a very rare bird; now flocks overwinter in Ireland and England, and birds breed in the UK."
@@ -574,7 +447,7 @@
       },
       "where_data": {},
       "sound": {
-        "type": "call",
+        "type": "song",
         "describe": {
           "en": "A dry, ticking “tek-tek” like a Stonechat, and a fast, rattling song."
         },
@@ -585,7 +458,7 @@
             "type": "song",
             "country": "France",
             "quality": "A",
-            "seconds": 70,
+            "seconds": 70.0,
             "background_species": 0,
             "recordist": "François Grimal"
           },
@@ -595,23 +468,24 @@
             "type": "song",
             "country": "Italy",
             "quality": "A",
-            "seconds": 40,
+            "seconds": 40.0,
             "background_species": 0,
             "recordist": "Gianluca Congi"
           },
           {
-            "media_id": 1300708,
-            "xeno_canto": "XC476499",
+            "media_id": 1300689,
+            "xeno_canto": "XC1007243",
             "type": "song",
-            "country": "Sweden",
+            "country": "Croatia",
             "quality": "A",
-            "seconds": 100,
+            "seconds": 39.0,
             "background_species": 1,
-            "recordist": "Patrik Åberg"
+            "recordist": "Dare Šere"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto song, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "A pale, pink warbler of the spring overshoots. A male is easy; females and autumn birds are paler and harder."
@@ -702,28 +576,18 @@
         }
       },
       "sound": {
-        "type": "song and call",
+        "type": "song",
         "describe": {
           "en": "A loud, whistled, rising “pleased to meet you!”, and a clear “too-ee” call."
         },
         "chosen": [
-          {
-            "media_id": 1327219,
-            "xeno_canto": "XC916112",
-            "type": "call, song",
-            "country": "China",
-            "quality": "A",
-            "seconds": 48,
-            "background_species": 0,
-            "recordist": "Peter Boesman"
-          },
           {
             "media_id": 1327224,
             "xeno_canto": "XC912797",
             "type": "song",
             "country": "Belgium",
             "quality": "A",
-            "seconds": 58,
+            "seconds": 58.0,
             "background_species": 0,
             "recordist": "Hans Matheve"
           },
@@ -733,13 +597,24 @@
             "type": "song",
             "country": "Sweden",
             "quality": "A",
-            "seconds": 37,
+            "seconds": 37.0,
             "background_species": 0,
             "recordist": "Lennart Jeppsson"
+          },
+          {
+            "media_id": 1327225,
+            "xeno_canto": "XC908711",
+            "type": "song",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 55.0,
+            "background_species": 0,
+            "recordist": "Niclas Backstrom"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto song, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "A male in spring is a spectacular red bird. In autumn, the plain, big-eyed young birds in a fall are harder to find."
@@ -830,28 +705,18 @@
         }
       },
       "sound": {
-        "type": "song and call",
+        "type": "song",
         "describe": {
           "en": "A repeated series of piercing, nasal “quee-quee-quee-quee”, like a small falcon."
         },
         "chosen": [
-          {
-            "media_id": 1238404,
-            "xeno_canto": "XC796278",
-            "type": "song",
-            "country": "Netherlands",
-            "quality": "A",
-            "seconds": 129,
-            "background_species": 0,
-            "recordist": "Joost van Bruggen"
-          },
           {
             "media_id": 1238395,
             "xeno_canto": "XC919143",
             "type": "song",
             "country": "Germany",
             "quality": "A",
-            "seconds": 43,
+            "seconds": 43.0,
             "background_species": 0,
             "recordist": "Markus Jacobs"
           },
@@ -861,13 +726,24 @@
             "type": "song",
             "country": "Sweden",
             "quality": "A",
-            "seconds": 44,
+            "seconds": 44.0,
             "background_species": 0,
             "recordist": "Lars Edenius"
+          },
+          {
+            "media_id": 1238390,
+            "xeno_canto": "XC1005503",
+            "type": "song",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 140.0,
+            "background_species": 0,
+            "recordist": "Mats Olsson"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 19,
+        "pick": "xeno-canto song, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "A bird to find by luck after an autumn east wind: on the ground, in a bramble hedge, in the early morning."

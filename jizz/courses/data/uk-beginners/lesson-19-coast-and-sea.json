@@ -66,33 +66,12 @@
         "en": "Estuaries, marshes, rivers and lakes, mostly in the south and east. Runs through the shallows, stirring up fish with its feet."
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A harsh, croaking \"arrk\", given in flight or at a roost."
         },
-        "chosen": [
-          {
-            "media_id": 1224762,
-            "xeno_canto": "XC1049198",
-            "type": "flight call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 8.7,
-            "background_species": 0,
-            "recordist": "Agris Celmins"
-          },
-          {
-            "media_id": 1224754,
-            "xeno_canto": "XC773992",
-            "type": "flight call",
-            "country": "Ireland",
-            "quality": "A",
-            "seconds": 45.8,
-            "background_species": 0,
-            "recordist": "Irish Wildlife Sounds"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use"
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "The first Little Egrets bred in Britain in 1996. Now there are thousands."
@@ -138,34 +117,12 @@
         "en": "Coasts, estuaries, rivers and lakes, inland too. Dives for fish and then sits on a post, with its wings held out."
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A deep, croaking \"gorrk\", usually only heard at colonies."
         },
-        "chosen": [
-          {
-            "media_id": 1224134,
-            "xeno_canto": "XC1059525",
-            "type": "call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 33.6,
-            "background_species": 0,
-            "recordist": "Sonothèque ADVL"
-          },
-          {
-            "media_id": 1224151,
-            "xeno_canto": "XC771643",
-            "type": "call",
-            "country": "Spain",
-            "quality": "A",
-            "seconds": 42.1,
-            "background_species": 0,
-            "recordist": "SonoNatura"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 19
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "media": {
         "card": [
@@ -213,33 +170,12 @@
         "en": "Muddy estuaries and shores, and the occasional gravel pit. Sweeps its bill through the mud, and nests in rabbit burrows."
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A deep, nasal \"ah-ah-ah\" and, in spring, a whistled \"wheee\"."
         },
-        "chosen": [
-          {
-            "media_id": 1194304,
-            "xeno_canto": "XC936128",
-            "type": "call, song",
-            "country": "United Kingdom",
-            "quality": "B",
-            "seconds": 51.9,
-            "background_species": 0,
-            "recordist": "Arjun Dutta"
-          },
-          {
-            "media_id": 1194310,
-            "xeno_canto": "XC793117",
-            "type": "flight call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 62.6,
-            "background_species": 0,
-            "recordist": "Stanislas Wroza"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use"
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "It is closer to a goose than to a duck, and much bigger than a Mallard."
@@ -282,33 +218,12 @@
         "en": "Over the sea, and at big cliff colonies like Bass Rock, Grassholm and Bempton. Around half the world's Gannets nest in Britain and Ireland."
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A harsh, rhythmic \"arrah-arrah\", from a colony, with thousands going at once."
         },
-        "chosen": [
-          {
-            "media_id": 1223885,
-            "xeno_canto": "XC321464",
-            "type": "call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 31.8,
-            "background_species": 0,
-            "recordist": "David Darrell-Lambert"
-          },
-          {
-            "media_id": 1223890,
-            "xeno_canto": "XC134228",
-            "type": "call",
-            "country": "Ireland",
-            "quality": "A",
-            "seconds": 96.1,
-            "background_species": 0,
-            "recordist": "Fernand DEROUSSEN"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use"
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "Young birds are dark brown with white spots, and slowly turn white over five years."

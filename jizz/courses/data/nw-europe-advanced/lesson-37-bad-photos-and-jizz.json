@@ -108,44 +108,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A fast, sharp “kek-kek-kek-kek”, near the nest."
         },
-        "chosen": [
-          {
-            "media_id": 1227210,
-            "xeno_canto": "XC589041",
-            "type": "call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 113,
-            "background_species": 0,
-            "recordist": "Simon Elliott"
-          },
-          {
-            "media_id": 1227192,
-            "xeno_canto": "XC1027383",
-            "type": "call",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 172,
-            "background_species": 0,
-            "recordist": "Richard Brahmstaedt"
-          },
-          {
-            "media_id": 1227195,
-            "xeno_canto": "XC905385",
-            "type": "call",
-            "country": "Portugal",
-            "quality": "A",
-            "seconds": 84,
-            "background_species": 3,
-            "recordist": "Jorge Leitão"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "Sparrowhawk is the hawk of the garden and the hedge. Rounded wings and a long tail are the first things to see."
@@ -196,44 +164,12 @@
       },
       "where_data": {},
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A fast, hard “gik-gik-gik-gik” near the nest, much deeper than a Sparrowhawk's."
         },
-        "chosen": [
-          {
-            "media_id": 1350738,
-            "xeno_canto": "XC1163231",
-            "type": "call",
-            "country": "Austria",
-            "quality": "A",
-            "seconds": 48,
-            "background_species": 0,
-            "recordist": "Walter Wallner"
-          },
-          {
-            "media_id": 1350756,
-            "xeno_canto": "XC626018",
-            "type": "call",
-            "country": "Poland",
-            "quality": "A",
-            "seconds": 114,
-            "background_species": 0,
-            "recordist": "Jarek Matusiak"
-          },
-          {
-            "media_id": 1350747,
-            "xeno_canto": "XC797056",
-            "type": "call",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 113,
-            "background_species": 2,
-            "recordist": "Alan Dalton"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "A huge and powerful hawk. In the spring, a high display flight with white undertail feathers puffed out is the best way to see one."
@@ -324,44 +260,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A harsh, repeated “kak-kak-kak-kak” near the nest."
         },
-        "chosen": [
-          {
-            "media_id": 1242545,
-            "xeno_canto": "XC1013434",
-            "type": "call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 49,
-            "background_species": 0,
-            "recordist": "David Darrell-Lambert"
-          },
-          {
-            "media_id": 1242544,
-            "xeno_canto": "XC1025334",
-            "type": "alarm call, call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 193,
-            "background_species": 0,
-            "recordist": "David Boyle"
-          },
-          {
-            "media_id": 1242553,
-            "xeno_canto": "XC974043",
-            "type": "alarm call, call",
-            "country": "Ireland",
-            "quality": "A",
-            "seconds": 107,
-            "background_species": 0,
-            "recordist": "Dean McDonnell"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "A bird that nests on cathedrals and tall buildings. A pigeon flock that suddenly scatters often means a Peregrine."
@@ -411,44 +315,12 @@
       },
       "where_data": {},
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A clear, quick “kew-kew-kew-kew”, higher than a Kestrel."
         },
-        "chosen": [
-          {
-            "media_id": 1242391,
-            "xeno_canto": "XC101462",
-            "type": "alarm call",
-            "country": "Norway",
-            "quality": "A",
-            "seconds": 33,
-            "background_species": 0,
-            "recordist": "Elias A. Ryberg"
-          },
-          {
-            "media_id": 1242377,
-            "xeno_canto": "XC798255",
-            "type": "call, duet",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 41,
-            "background_species": 0,
-            "recordist": "Lars Edenius"
-          },
-          {
-            "media_id": 1242383,
-            "xeno_canto": "XC577476",
-            "type": "flight call, song",
-            "country": "France",
-            "quality": "A",
-            "seconds": 58,
-            "background_species": 0,
-            "recordist": "Stanislas Wroza"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "Hobbies follow Swifts and hunt martins. A falcon with a Swift-like silhouette in summer is a Hobby."
@@ -539,44 +411,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A fast, high “kee-kee-kee-kee” near the nest."
         },
-        "chosen": [
-          {
-            "media_id": 1242369,
-            "xeno_canto": "XC588891",
-            "type": "call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 212,
-            "background_species": 0,
-            "recordist": "Simon Elliott"
-          },
-          {
-            "media_id": 1242360,
-            "xeno_canto": "XC861876",
-            "type": "alarm call, call, flight call",
-            "country": "Norway",
-            "quality": "A",
-            "seconds": 32,
-            "background_species": 0,
-            "recordist": "Stein Ø. Nilsen"
-          },
-          {
-            "media_id": 1242364,
-            "xeno_canto": "XC731075",
-            "type": "alarm call",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 38,
-            "background_species": 0,
-            "recordist": "Lars Edenius"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "A small, fast falcon, with a low, dashing flight over a field of Meadow Pipits."
@@ -667,44 +507,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A shrill, repeated “kee-kee-kee-kee”."
         },
-        "chosen": [
-          {
-            "media_id": 1242175,
-            "xeno_canto": "XC1012105",
-            "type": "alarm call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 34,
-            "background_species": 0,
-            "recordist": "David Darrell-Lambert"
-          },
-          {
-            "media_id": 1242178,
-            "xeno_canto": "XC1004092",
-            "type": "call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 46,
-            "background_species": 0,
-            "recordist": "Thierry THOMAS"
-          },
-          {
-            "media_id": 1242180,
-            "xeno_canto": "XC986903",
-            "type": "alarm call",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 42,
-            "background_species": 0,
-            "recordist": "Lars Edenius"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "The hovering falcon of the roadside. A silhouette hovering is almost always a Kestrel, and only a hovering Buzzard or Rough-legged Buzzard is similar."
@@ -795,30 +603,30 @@
         }
       },
       "sound": {
-        "type": "song and call",
+        "type": "song",
         "describe": {
           "en": "A clear, two-note “cu-coo” from the male, and a bubbling, rolling call from the female."
         },
         "chosen": [
-          {
-            "media_id": 1207487,
-            "xeno_canto": "XC1041513",
-            "type": "flight call",
-            "country": "China",
-            "quality": "B",
-            "seconds": 31,
-            "background_species": 0,
-            "recordist": "Lim Ying Hien 林勇贤"
-          },
           {
             "media_id": 1207475,
             "xeno_canto": "XC1079919",
             "type": "song",
             "country": "Sweden",
             "quality": "A",
-            "seconds": 86,
+            "seconds": 86.0,
             "background_species": 0,
             "recordist": "Marc Anderson"
+          },
+          {
+            "media_id": 1207483,
+            "xeno_canto": "XC1047792",
+            "type": "song",
+            "country": "United Kingdom",
+            "quality": "B",
+            "seconds": 37.0,
+            "background_species": 0,
+            "recordist": "David Darrell-Lambert"
           },
           {
             "media_id": 1207478,
@@ -826,13 +634,14 @@
             "type": "song",
             "country": "Germany",
             "quality": "B",
-            "seconds": 52,
+            "seconds": 52.0,
             "background_species": 0,
             "recordist": "Lars Lachmann"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto song, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "A bird with the shape of a Sparrowhawk and the flight of a pigeon, that you hear more often than you see."
@@ -896,44 +705,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A loud, trilling, chattering “trrrrree-ree-ree-ree”, much louder than a Common Swift."
         },
-        "chosen": [
-          {
-            "media_id": 1209927,
-            "xeno_canto": "XC570117",
-            "type": "flight call",
-            "country": "Germany",
-            "quality": "A",
-            "seconds": 40,
-            "background_species": 0,
-            "recordist": "Beatrix Saadi-Varchmin"
-          },
-          {
-            "media_id": 1209936,
-            "xeno_canto": "XC1048775",
-            "type": "flight call",
-            "country": "Italy",
-            "quality": "A",
-            "seconds": 11,
-            "background_species": 0,
-            "recordist": "Gianluca Congi"
-          },
-          {
-            "media_id": 1209932,
-            "xeno_canto": "XC1052507",
-            "type": "nocturnal flight call",
-            "country": "Italy",
-            "quality": "A",
-            "seconds": 23,
-            "background_species": 0,
-            "recordist": "Francesco Sottile"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "A swift that is the size of a Hobby, with a white belly, which looks like a Swift that has been to a gym."

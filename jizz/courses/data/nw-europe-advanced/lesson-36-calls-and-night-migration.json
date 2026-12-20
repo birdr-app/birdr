@@ -127,7 +127,7 @@
             "type": "call",
             "country": "Ireland",
             "quality": "A",
-            "seconds": 56,
+            "seconds": 56.0,
             "background_species": 0,
             "recordist": "Paul Kelly"
           },
@@ -137,7 +137,7 @@
             "type": "call",
             "country": "Netherlands",
             "quality": "A",
-            "seconds": 73,
+            "seconds": 73.0,
             "background_species": 0,
             "recordist": "David Darrell-Lambert"
           },
@@ -147,13 +147,14 @@
             "type": "call",
             "country": "Estonia",
             "quality": "A",
-            "seconds": 133,
+            "seconds": 133.0,
             "background_species": 0,
             "recordist": "Uku Paal"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto call, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "You hear it on a winter walk by a frozen reedbed: a sound like a pig being squeezed. A bird that walks out onto the ice in the cold."
@@ -245,44 +246,45 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "song",
         "describe": {
           "en": "A dry, rasping, two-part “crex-crex” that sounds like a comb being drawn across a matchbox."
         },
         "chosen": [
           {
-            "media_id": 1215333,
-            "xeno_canto": "XC810141",
-            "type": "call, song, Ocean",
+            "media_id": 1215318,
+            "xeno_canto": "XC1016184",
+            "type": "song",
+            "country": "United Kingdom",
+            "quality": "A",
+            "seconds": 45.0,
+            "background_species": 0,
+            "recordist": "David Darrell-Lambert"
+          },
+          {
+            "media_id": 1215332,
+            "xeno_canto": "XC810279",
+            "type": "song",
             "country": "Ireland",
             "quality": "A",
-            "seconds": 96,
+            "seconds": 83.0,
             "background_species": 0,
             "recordist": "Paul Kelly"
           },
           {
-            "media_id": 1215321,
-            "xeno_canto": "XC1006946",
-            "type": "call, song",
+            "media_id": 1215320,
+            "xeno_canto": "XC1009125",
+            "type": "song",
             "country": "France",
             "quality": "A",
-            "seconds": 34,
+            "seconds": 36.0,
             "background_species": 0,
-            "recordist": "Ryan Boswarthick"
-          },
-          {
-            "media_id": 1215331,
-            "xeno_canto": "XC909741",
-            "type": "aberrant, call, song",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 65,
-            "background_species": 4,
-            "recordist": "Johan Södercrantz"
+            "recordist": "Azens"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto song, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "The sound of an unmown hay meadow. The call is so loud that it can be heard from 1 km."
@@ -370,28 +372,18 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "song",
         "describe": {
           "en": "A sharp, rhythmic “whit-whit-whit”, one a second, like a whiplash, at night."
         },
         "chosen": [
-          {
-            "media_id": 1215730,
-            "xeno_canto": "XC1026504",
-            "type": "call, song",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 141,
-            "background_species": 0,
-            "recordist": "SonoNatura"
-          },
           {
             "media_id": 1215739,
             "xeno_canto": "XC896120",
             "type": "song",
             "country": "Belgium",
             "quality": "A",
-            "seconds": 261,
+            "seconds": 261.0,
             "background_species": 0,
             "recordist": "Jan Vanwynsberghe"
           },
@@ -401,13 +393,24 @@
             "type": "song",
             "country": "Finland",
             "quality": "A",
-            "seconds": 287,
+            "seconds": 287.0,
             "background_species": 0,
             "recordist": "Aku Kalliomäki"
+          },
+          {
+            "media_id": 1215748,
+            "xeno_canto": "XC721620",
+            "type": "song",
+            "country": "Poland",
+            "quality": "A",
+            "seconds": 37.0,
+            "background_species": 0,
+            "recordist": "Jarek Matusiak"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto song, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "A night bird of marshes that is found by its call, often by chance on a spring night."
@@ -499,44 +502,45 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "song",
         "describe": {
           "en": "A liquid, three-note “whit, whit-whit”, often rendered as “wet-my-lips”, and a lot of repeats."
         },
         "chosen": [
           {
-            "media_id": 1199627,
-            "xeno_canto": "XC1017817",
-            "type": "nocturnal flight call, Wingbeats.",
-            "country": "Denmark",
+            "media_id": 1199633,
+            "xeno_canto": "XC915429",
+            "type": "song",
+            "country": "Sweden",
             "quality": "A",
-            "seconds": 46,
+            "seconds": 34.0,
             "background_species": 0,
-            "recordist": "Lars Mogensen"
+            "recordist": "Lars Edenius"
           },
           {
-            "media_id": 1199634,
-            "xeno_canto": "XC914741",
-            "type": "call, song",
-            "country": "Netherlands",
+            "media_id": 1199635,
+            "xeno_canto": "XC872455",
+            "type": "song",
+            "country": "Sweden",
             "quality": "A",
-            "seconds": 217,
+            "seconds": 151.0,
             "background_species": 0,
-            "recordist": "Joost van Bruggen"
+            "recordist": "Mats Olsson"
           },
           {
-            "media_id": 1199625,
-            "xeno_canto": "XC1022431",
-            "type": "nocturnal flight call, song, two-types",
-            "country": "France",
+            "media_id": 1199636,
+            "xeno_canto": "XC833318",
+            "type": "song",
+            "country": "Sweden",
             "quality": "A",
-            "seconds": 86,
+            "seconds": 255.0,
             "background_species": 0,
-            "recordist": "Stanislas Wroza"
+            "recordist": "Ulf Elman"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto song, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "The only migratory game bird of the region. Easy to hear on a May evening, hard to see."
@@ -628,44 +632,45 @@
         }
       },
       "sound": {
-        "type": "song and call",
+        "type": "song",
         "describe": {
           "en": "A long, even, mechanical churr, changing pitch, for minutes, and a sharp “koo-ik” flight call."
         },
         "chosen": [
           {
-            "media_id": 1208696,
-            "xeno_canto": "XC1010531",
-            "type": "call, wing clapping",
-            "country": "Spain",
-            "quality": "A",
-            "seconds": 69,
-            "background_species": 0,
-            "recordist": "Jacobo Ramil Millarengo"
-          },
-          {
             "media_id": 1208692,
             "xeno_canto": "XC1011928",
-            "type": "song, Wing clapping",
+            "type": "song",
             "country": "United Kingdom",
             "quality": "A",
-            "seconds": 48,
+            "seconds": 48.0,
             "background_species": 0,
             "recordist": "David Boyle"
           },
           {
             "media_id": 1208703,
             "xeno_canto": "XC997494",
-            "type": "song, winbeat",
+            "type": "song",
             "country": "Netherlands",
             "quality": "A",
-            "seconds": 39,
+            "seconds": 39.0,
             "background_species": 0,
             "recordist": "Timo Roeke"
+          },
+          {
+            "media_id": 1208685,
+            "xeno_canto": "XC1079557",
+            "type": "song",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 40.0,
+            "background_species": 0,
+            "recordist": "Marc Anderson"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto song, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "A heath on a warm June evening at dusk is the place. The churring seems to come from all directions."
@@ -757,7 +762,7 @@
         }
       },
       "sound": {
-        "type": "song and call",
+        "type": "call",
         "describe": {
           "en": "A soft, deep, croaking “orrt-orrt-orrt” and a sharp “tsiwick” in the roding flight."
         },
@@ -768,35 +773,36 @@
             "type": "flight call",
             "country": "Poland",
             "quality": "A",
-            "seconds": 54,
+            "seconds": 54.0,
             "background_species": 0,
             "recordist": "Jarek Matusiak"
           },
           {
-            "media_id": 1218819,
-            "xeno_canto": "XC471936",
-            "type": "song",
-            "country": "France",
-            "quality": "A",
-            "seconds": 52,
-            "background_species": 0,
-            "recordist": "Jérémy Simar"
+            "media_id": 1218811,
+            "xeno_canto": "XC740550",
+            "type": "flight call",
+            "country": "Poland",
+            "quality": "C",
+            "seconds": 39.0,
+            "background_species": 1,
+            "recordist": "Romuald Mikusek"
           },
           {
-            "media_id": 1218821,
-            "xeno_canto": "XC922073",
-            "type": "song",
-            "country": "Sweden",
+            "media_id": 1218823,
+            "xeno_canto": "XC915811",
+            "type": "call",
+            "country": "Finland",
             "quality": "A",
-            "seconds": 13,
+            "seconds": 11.0,
             "background_species": 0,
-            "recordist": "Teet Sirotkin"
+            "recordist": "Aku Kalliomäki"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20,
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 16,
         "want": "call",
-        "force": true
+        "force": true,
+        "pick": "xeno-canto call, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "A wader that lives in the wood, and flies in the evening above the treetops. The first Woodcock of the winter flies in on a moonlit night in October."
@@ -888,44 +894,45 @@
         }
       },
       "sound": {
-        "type": "song and call",
+        "type": "song",
         "describe": {
           "en": "A low, soft, regular “hoo” (one every 2-3 seconds), and a creaky, squeaking call from the young in summer."
         },
         "chosen": [
-          {
-            "media_id": 1230973,
-            "xeno_canto": "XC964799",
-            "type": "interaction calls, clapping",
-            "country": "France",
-            "quality": "A",
-            "seconds": 63,
-            "background_species": 0,
-            "recordist": "PAULUS"
-          },
           {
             "media_id": 1230965,
             "xeno_canto": "XC986925",
             "type": "song",
             "country": "Sweden",
             "quality": "A",
-            "seconds": 33,
+            "seconds": 33.0,
             "background_species": 0,
             "recordist": "Lars Edenius"
           },
           {
-            "media_id": 1230963,
-            "xeno_canto": "XC996840",
-            "type": "alarm call",
-            "country": "Spain",
+            "media_id": 1230964,
+            "xeno_canto": "XC993358",
+            "type": "song",
+            "country": "Sweden",
             "quality": "A",
-            "seconds": 115,
+            "seconds": 47.0,
             "background_species": 0,
-            "recordist": "João Tomás"
+            "recordist": "Dag Österlund"
+          },
+          {
+            "media_id": 1230966,
+            "xeno_canto": "XC986421",
+            "type": "song",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 38.0,
+            "background_species": 1,
+            "recordist": "Lars Edenius"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto song, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "A woodland owl that roosts in groups in winter, in a dense hawthorn or a conifer."
@@ -1018,24 +1025,24 @@
         },
         "chosen": [
           {
-            "media_id": 1230725,
-            "xeno_canto": "XC1043088",
-            "type": "call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 51,
-            "background_species": 0,
-            "recordist": "Mark Plummer"
-          },
-          {
             "media_id": 1230710,
             "xeno_canto": "XC1075999",
             "type": "song",
             "country": "Spain",
             "quality": "A",
-            "seconds": 74,
+            "seconds": 74.0,
             "background_species": 0,
             "recordist": "Marc Anderson"
+          },
+          {
+            "media_id": 1230725,
+            "xeno_canto": "XC1043088",
+            "type": "call",
+            "country": "United Kingdom",
+            "quality": "A",
+            "seconds": 51.0,
+            "background_species": 0,
+            "recordist": "Mark Plummer"
           },
           {
             "media_id": 1230715,
@@ -1043,14 +1050,15 @@
             "type": "song",
             "country": "Portugal",
             "quality": "A",
-            "seconds": 103,
+            "seconds": 103.0,
             "background_species": 0,
             "recordist": "Nelson Conceição"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
+        "status": "chosen on stored xeno-canto details; listen before use",
         "available": 34,
-        "want": "both"
+        "want": "both",
+        "pick": "xeno-canto both, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "Not a single bird: it takes a pair to give the full call, “ke-wick” and “hoo-hoo-hooo”. They usually sit in a tree near a house."

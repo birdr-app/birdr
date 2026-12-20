@@ -91,44 +91,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A thin, high, mouse-like squeak, “jeeet”, quite unlike any European wader."
         },
-        "chosen": [
-          {
-            "media_id": 1219979,
-            "xeno_canto": "XC526479",
-            "type": "flight call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 2,
-            "background_species": 0,
-            "recordist": "Stanislas Wroza"
-          },
-          {
-            "media_id": 1219984,
-            "xeno_canto": "XC185625",
-            "type": "call",
-            "country": "United States",
-            "quality": "A",
-            "seconds": 8,
-            "background_species": 0,
-            "recordist": "Andrew Spencer"
-          },
-          {
-            "media_id": 1219975,
-            "xeno_canto": "XC711562",
-            "type": "flight call",
-            "country": "Chile",
-            "quality": "A",
-            "seconds": 10,
-            "background_species": 0,
-            "recordist": "Ignacio Escobar"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "The call is the best clue, and the wings projecting beyond the tail make it look long and slim."
@@ -192,44 +160,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A soft, trilling, low “kreep”, quite different from a Little Stint."
         },
-        "chosen": [
-          {
-            "media_id": 1219938,
-            "xeno_canto": "XC767039",
-            "type": "call, flight call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 5,
-            "background_species": 0,
-            "recordist": "Stanislas Wroza"
-          },
-          {
-            "media_id": 1219948,
-            "xeno_canto": "XC185624",
-            "type": "call",
-            "country": "United States",
-            "quality": "A",
-            "seconds": 21,
-            "background_species": 0,
-            "recordist": "Andrew Spencer"
-          },
-          {
-            "media_id": 1219931,
-            "xeno_canto": "XC470766",
-            "type": "call, alarm call?",
-            "country": "Argentina",
-            "quality": "A",
-            "seconds": 42,
-            "background_species": 0,
-            "recordist": "Bobby Wilcox"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "A juvenile Baird's is the most beautiful: scaly buff, with a long body, like a stint in a tweed jacket."
@@ -305,34 +241,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "Mostly silent; a low, soft “tick” or “preet”."
         },
-        "chosen": [
-          {
-            "media_id": 1219836,
-            "xeno_canto": "XC997531",
-            "type": "flight call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 14,
-            "background_species": 0,
-            "recordist": "Stanislas Wroza"
-          },
-          {
-            "media_id": 1219840,
-            "xeno_canto": "XC48603",
-            "type": "alarm call",
-            "country": "Uruguay",
-            "quality": "A",
-            "seconds": 9,
-            "background_species": 0,
-            "recordist": "Bernabe Lopez-Lanus"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 13
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "A tame, upright, pale-buff wader of dry fields. It looks like a small Ruff with a plainer face."
@@ -408,44 +322,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A sharp, two-note “queedle” or “chu-wee”, quite different from the European bird."
         },
-        "chosen": [
-          {
-            "media_id": 1217668,
-            "xeno_canto": "XC806658",
-            "type": "flight call",
-            "country": "Brazil",
-            "quality": "A",
-            "seconds": 8,
-            "background_species": 0,
-            "recordist": "Vinícius Soares Domingues"
-          },
-          {
-            "media_id": 1217654,
-            "xeno_canto": "XC356253",
-            "type": "call",
-            "country": "United States",
-            "quality": "A",
-            "seconds": 32,
-            "background_species": 0,
-            "recordist": "Frank Lambert"
-          },
-          {
-            "media_id": 1217660,
-            "xeno_canto": "XC322809",
-            "type": "call",
-            "country": "United States",
-            "quality": "A",
-            "seconds": 34,
-            "background_species": 0,
-            "recordist": "Peter Boesman"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "Check every Golden Plover flock for one with a bold eyebrow and a grey look. The grey, not white, underwing is the sign."
@@ -525,44 +407,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A short, soft “tu” or “tu-tu”, one or two notes, quieter than a Greenshank."
         },
-        "chosen": [
-          {
-            "media_id": 1219487,
-            "xeno_canto": "XC1048819",
-            "type": "alarm call, call",
-            "country": "United States",
-            "quality": "A",
-            "seconds": 9,
-            "background_species": 0,
-            "recordist": "AUDEVARD Aurélien"
-          },
-          {
-            "media_id": 1219486,
-            "xeno_canto": "XC54361",
-            "type": "alarm call",
-            "country": "Colombia",
-            "quality": "A",
-            "seconds": 33,
-            "background_species": 0,
-            "recordist": "Bernabe Lopez-Lanus"
-          },
-          {
-            "media_id": 1219485,
-            "xeno_canto": "XC147744",
-            "type": "alarm call",
-            "country": "United States",
-            "quality": "A",
-            "seconds": 35,
-            "background_species": 0,
-            "recordist": "Davyd Betchkal"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "A Redshank-sized wader with yellow legs. The call is one or two soft notes, unlike the three-note call of a Greenshank."
@@ -638,44 +488,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A thin, high “keek”, single or a short series, like a Turnstone."
         },
-        "chosen": [
-          {
-            "media_id": 1218756,
-            "xeno_canto": "XC323112",
-            "type": "call",
-            "country": "United States",
-            "quality": "A",
-            "seconds": 37,
-            "background_species": 0,
-            "recordist": "Peter Boesman"
-          },
-          {
-            "media_id": 1218758,
-            "xeno_canto": "XC203540",
-            "type": "call",
-            "country": "United States",
-            "quality": "A",
-            "seconds": 45,
-            "background_species": 0,
-            "recordist": "Andrew Spencer"
-          },
-          {
-            "media_id": 1218765,
-            "xeno_canto": "XC1046345",
-            "type": "song",
-            "country": "United States",
-            "quality": "A",
-            "seconds": 22,
-            "background_species": 0,
-            "recordist": "AUDEVARD Aurélien"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "A big, fat, dark wader with a snipe's bill, often seen asleep. Its call, a thin “keek”, is the thing that gives it away."
@@ -751,44 +569,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A short, dry, rather sparrow-like “cherk”, quite different from the sharp “tit” of a Little Stint."
         },
-        "chosen": [
-          {
-            "media_id": 1220054,
-            "xeno_canto": "XC1027132",
-            "type": "call",
-            "country": "United States",
-            "quality": "A",
-            "seconds": 41,
-            "background_species": 0,
-            "recordist": "Paul Driver"
-          },
-          {
-            "media_id": 1220049,
-            "xeno_canto": "XC1060879",
-            "type": "song, song",
-            "country": "United States",
-            "quality": "A",
-            "seconds": 61,
-            "background_species": 0,
-            "recordist": "Benjamin Drillat"
-          },
-          {
-            "media_id": 1220064,
-            "xeno_canto": "XC424198",
-            "type": "song",
-            "country": "United States",
-            "quality": "A",
-            "seconds": 81,
-            "background_species": 0,
-            "recordist": "Jarmo Pirhonen"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "A very hard bird: a good photograph of the bill and a recording of the call are both needed to be sure."
@@ -852,44 +638,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A low, grunting “wurk” or “yurp”, quite unlike the other phalaropes."
         },
-        "chosen": [
-          {
-            "media_id": 1219213,
-            "xeno_canto": "XC294469",
-            "type": "call",
-            "country": "United States",
-            "quality": "A",
-            "seconds": 10,
-            "background_species": 0,
-            "recordist": "Paul Marvin"
-          },
-          {
-            "media_id": 1219211,
-            "xeno_canto": "XC877030",
-            "type": "call",
-            "country": "United States",
-            "quality": "A",
-            "seconds": 3,
-            "background_species": 0,
-            "recordist": "Skyler Bol"
-          },
-          {
-            "media_id": 1219210,
-            "xeno_canto": "XC105342",
-            "type": "call",
-            "country": "United States",
-            "quality": "A",
-            "seconds": 129,
-            "background_species": 0,
-            "recordist": "Andrew Spencer"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "The biggest of the phalaropes, and the one that feeds on land more than the other two."

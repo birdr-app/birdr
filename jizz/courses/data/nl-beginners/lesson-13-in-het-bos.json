@@ -66,34 +66,45 @@
         "nl": "Het hele jaar in bossen, parken en tuinen met bomen. Hakt in stammen, komt aan vetbollen en pindanetjes, en vliegt in golven."
       },
       "sound": {
-        "type": "other",
+        "type": "call",
         "describe": {
           "nl": "In het voorjaar roffelt hij op een droge tak: een kort, snel \"trrrrt\" van nog geen seconde. Roept ook een scherp, kort \"kik!\"."
         },
         "chosen": [
+          {
+            "media_id": 1239989,
+            "xeno_canto": "XC1025975",
+            "type": "call",
+            "country": "Spain",
+            "quality": "A",
+            "seconds": 54.0,
+            "background_species": 0,
+            "recordist": "SonoNatura"
+          },
           {
             "media_id": 1239975,
             "xeno_canto": "XC1079930",
             "type": "call",
             "country": "Sweden",
             "quality": "A",
-            "seconds": 39.8,
+            "seconds": 39.0,
             "background_species": 0,
             "recordist": "Marc Anderson"
           },
           {
-            "media_id": 1239978,
-            "xeno_canto": "XC1061195",
-            "type": "song (feeding)",
-            "country": "United Kingdom",
+            "media_id": 1239982,
+            "xeno_canto": "XC1053218",
+            "type": "call",
+            "country": "Sweden",
             "quality": "A",
-            "seconds": 49.4,
+            "seconds": 45.0,
             "background_species": 0,
-            "recordist": "David Darrell-Lambert"
+            "recordist": "Lennart Jeppsson"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 19,
+        "pick": "xeno-canto call, Netherlands, Belgium, Germany first, quality A, no other birds"
       },
       "note": {
         "nl": "Er bestaan ook een middelste en een kleine bonte specht. Die komen in een vervolgcursus."
@@ -139,35 +150,46 @@
         "nl": "Het hele jaar in bossen en parken met oude bomen, ook aan de voederplek. Maakt de opening van zijn nestholte met modder kleiner, tot hij er net door past."
       },
       "sound": {
-        "type": "call",
+        "type": "song and call",
         "describe": {
           "nl": "Een luid, helder \"twiet-twiet-twiet\", en in het voorjaar een snelle reeks fluittonen."
         },
         "chosen": [
+          {
+            "media_id": 1307303,
+            "xeno_canto": "XC897670",
+            "type": "song",
+            "country": "Spain",
+            "quality": "A",
+            "seconds": 43.0,
+            "background_species": 0,
+            "recordist": "Jacobo Ramil Millarengo"
+          },
           {
             "media_id": 1307305,
             "xeno_canto": "XC883622",
             "type": "call",
             "country": "Spain",
             "quality": "A",
-            "seconds": 41.6,
+            "seconds": 41.0,
             "background_species": 0,
             "recordist": "SonoNatura"
           },
           {
-            "media_id": 1307294,
-            "xeno_canto": "XC972628",
-            "type": "call",
-            "country": "Italy",
+            "media_id": 1307293,
+            "xeno_canto": "XC979128",
+            "type": "song",
+            "country": "Sweden",
             "quality": "A",
-            "seconds": 63.1,
-            "background_species": 0,
-            "recordist": "Francesco Sottile"
+            "seconds": 253.0,
+            "background_species": 2,
+            "recordist": "Ulf Elman"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
+        "status": "chosen on stored xeno-canto details; listen before use",
         "available": 20,
-        "want": "both"
+        "want": "both",
+        "pick": "xeno-canto both, Netherlands, Belgium, Germany first, quality A, no other birds"
       },
       "media": {
         "card": [
@@ -231,14 +253,25 @@
             "type": "call",
             "country": "Spain",
             "quality": "A",
-            "seconds": 40.4,
+            "seconds": 40.0,
             "background_species": 0,
             "recordist": "Jacobo Ramil Millarengo"
+          },
+          {
+            "media_id": 1284941,
+            "xeno_canto": "XC932631",
+            "type": "call",
+            "country": "Taiwan",
+            "quality": "A",
+            "seconds": 39.0,
+            "background_species": 0,
+            "recordist": "Chi-Hsuan Shao"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
+        "status": "chosen on stored xeno-canto details; listen before use",
         "available": 20,
-        "want": "call"
+        "want": "call",
+        "pick": "xeno-canto call, Netherlands, Belgium, Germany first, quality A, no other birds"
       },
       "note": {
         "nl": "Familie van de kraaien uit week 3, al zou je het niet zeggen."
@@ -290,28 +323,39 @@
         },
         "chosen": [
           {
-            "media_id": 1307430,
-            "xeno_canto": "XC1044169",
+            "media_id": 1307422,
+            "xeno_canto": "XC1075779",
             "type": "song",
-            "country": "Poland",
+            "country": "Spain",
             "quality": "A",
-            "seconds": 81.7,
+            "seconds": 52.0,
             "background_species": 0,
-            "recordist": "Adam Gruszczyński"
+            "recordist": "Marc Anderson"
           },
           {
-            "media_id": 1307431,
-            "xeno_canto": "XC1044156",
+            "media_id": 1307435,
+            "xeno_canto": "XC1002949",
             "type": "song",
-            "country": "Poland",
+            "country": "Spain",
             "quality": "A",
-            "seconds": 45.3,
+            "seconds": 59.0,
+            "background_species": 2,
+            "recordist": "João Ferreira Tomás"
+          },
+          {
+            "media_id": 1307423,
+            "xeno_canto": "XC1073542",
+            "type": "song",
+            "country": "France",
+            "quality": "B",
+            "seconds": 118.0,
             "background_species": 0,
-            "recordist": "Adam Gruszczyński"
+            "recordist": "François Guibert"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 18
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 18,
+        "pick": "xeno-canto song, Netherlands, Belgium, Germany first, quality A, no other birds"
       },
       "note": {
         "nl": "Er is ook een taigaboomkruiper, die er bijna precies hetzelfde uitziet. Die is in Nederland veel zeldzamer en herken je vooral aan zijn zang."
@@ -368,7 +412,7 @@
             "type": "call",
             "country": "France",
             "quality": "A",
-            "seconds": 35.1,
+            "seconds": 35.0,
             "background_species": 0,
             "recordist": "Esteban Vilboux"
           },
@@ -378,14 +422,25 @@
             "type": "call",
             "country": "France",
             "quality": "A",
-            "seconds": 56.7,
+            "seconds": 56.0,
             "background_species": 0,
             "recordist": "Laura Martin"
+          },
+          {
+            "media_id": 1300078,
+            "xeno_canto": "XC951573",
+            "type": "call",
+            "country": "Poland",
+            "quality": "A",
+            "seconds": 36.0,
+            "background_species": 0,
+            "recordist": "Jarek Matusiak"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
+        "status": "chosen on stored xeno-canto details; listen before use",
         "available": 20,
-        "want": "call"
+        "want": "call",
+        "pick": "xeno-canto call, Netherlands, Belgium, Germany first, quality A, no other birds"
       },
       "note": {
         "nl": "Sommige winters komen er staartmezen uit het noorden met een helemaal witte kop."

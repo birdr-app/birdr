@@ -82,12 +82,22 @@
           {
             "media_id": 1328825,
             "xeno_canto": "XC1052341",
-            "type": "song (Traffic Noise, light aircraft, industrial noise)",
+            "type": "song",
             "country": "United Kingdom",
             "quality": "A",
-            "seconds": 52.0,
+            "seconds": 51.0,
             "background_species": 0,
             "recordist": "Lee Alder"
+          },
+          {
+            "media_id": 1328835,
+            "xeno_canto": "XC811560",
+            "type": "song",
+            "country": "United Kingdom",
+            "quality": "A",
+            "seconds": 67.0,
+            "background_species": 0,
+            "recordist": "David Bissett"
           },
           {
             "media_id": 1328833,
@@ -95,13 +105,14 @@
             "type": "song",
             "country": "France",
             "quality": "A",
-            "seconds": 46.9,
+            "seconds": 46.0,
             "background_species": 0,
             "recordist": "Alain Malengreau"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto song, United Kingdom, Ireland, France first, quality A, no other birds"
       },
       "media": {
         "card": [
@@ -155,28 +166,39 @@
         },
         "chosen": [
           {
-            "media_id": 1328022,
-            "xeno_canto": "XC937275",
+            "media_id": 1328025,
+            "xeno_canto": "XC798295",
             "type": "song",
-            "country": "Sweden",
+            "country": "France",
             "quality": "A",
-            "seconds": 39.1,
+            "seconds": 90.0,
             "background_species": 0,
-            "recordist": "Lars Edenius"
+            "recordist": "Dominique Guillerme"
           },
           {
-            "media_id": 1328033,
-            "xeno_canto": "XC707458",
+            "media_id": 1328017,
+            "xeno_canto": "XC1047734",
+            "type": "song",
+            "country": "France",
+            "quality": "A",
+            "seconds": 95.0,
+            "background_species": 0,
+            "recordist": "Jack Berteau"
+          },
+          {
+            "media_id": 1328034,
+            "xeno_canto": "XC707029",
             "type": "song",
             "country": "Sweden",
             "quality": "A",
-            "seconds": 42.7,
+            "seconds": 37.0,
             "background_species": 0,
             "recordist": "Lars Edenius"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto song, United Kingdom, Ireland, France first, quality A, no other birds"
       },
       "note": {
         "en": "Greenfinches have been hit hard by a disease spread at feeders, so clean yours regularly."
@@ -233,28 +255,39 @@
         },
         "chosen": [
           {
-            "media_id": 1328621,
-            "xeno_canto": "XC793053",
-            "type": "song",
-            "country": "France",
-            "quality": "A",
-            "seconds": 34.2,
-            "background_species": 0,
-            "recordist": "Stanislas Wroza"
-          },
-          {
             "media_id": 1328614,
             "xeno_canto": "XC917311",
             "type": "song",
             "country": "Ireland",
             "quality": "A",
-            "seconds": 43.1,
+            "seconds": 43.0,
             "background_species": 0,
             "recordist": "Paul Kelly"
+          },
+          {
+            "media_id": 1328621,
+            "xeno_canto": "XC793053",
+            "type": "song",
+            "country": "France",
+            "quality": "A",
+            "seconds": 34.0,
+            "background_species": 0,
+            "recordist": "Stanislas Wroza"
+          },
+          {
+            "media_id": 1328618,
+            "xeno_canto": "XC892912",
+            "type": "song",
+            "country": "Portugal",
+            "quality": "A",
+            "seconds": 244.0,
+            "background_species": 0,
+            "recordist": "Jorge Leitão"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 19
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 19,
+        "pick": "xeno-canto song, United Kingdom, Ireland, France first, quality A, no other birds"
       },
       "note": {
         "en": "In winter the male loses the red, and looks like the female: streaky brown."
@@ -299,34 +332,45 @@
         "en": "Conifer woods in the north, and in winter alder trees and gardens all over Britain. A tiny acrobat, hanging upside down on a feeder."
       },
       "sound": {
-        "type": "call",
+        "type": "song",
         "describe": {
           "en": "A bright, rising \"tsu-ee\" or \"tszeu\", often from a flock."
         },
         "chosen": [
           {
-            "media_id": 1329045,
-            "xeno_canto": "XC711220",
-            "type": "call",
+            "media_id": 1329054,
+            "xeno_canto": "XC628008",
+            "type": "song",
+            "country": "Spain",
+            "quality": "A",
+            "seconds": 73.0,
+            "background_species": 0,
+            "recordist": "Marcel Gil Velasco"
+          },
+          {
+            "media_id": 1329047,
+            "xeno_canto": "XC702167",
+            "type": "song",
             "country": "Sweden",
             "quality": "A",
-            "seconds": 39.8,
+            "seconds": 31.0,
             "background_species": 0,
             "recordist": "Lars Edenius"
           },
           {
-            "media_id": 1329042,
-            "xeno_canto": "XC780084",
-            "type": "call (chatter)",
-            "country": "Norway",
+            "media_id": 1329053,
+            "xeno_canto": "XC629859",
+            "type": "song",
+            "country": "United Kingdom",
             "quality": "A",
-            "seconds": 58.0,
-            "background_species": 0,
-            "recordist": "Frode Falkenberg"
+            "seconds": 319.0,
+            "background_species": 1,
+            "recordist": "Simon Elliott"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto song, United Kingdom, Ireland, France first, quality A, no other birds"
       },
       "media": {
         "card": [
@@ -389,19 +433,30 @@
             "recordist": "Dominique Guillerme"
           },
           {
-            "media_id": 1327683,
-            "xeno_canto": "XC938052",
+            "media_id": 1327690,
+            "xeno_canto": "XC637393",
             "type": "call",
-            "country": "Sweden",
+            "country": "France",
             "quality": "A",
-            "seconds": 39.3,
+            "seconds": 230.0,
             "background_species": 0,
-            "recordist": "Lars Edenius"
+            "recordist": "Stanislas Wroza"
+          },
+          {
+            "media_id": 1327693,
+            "xeno_canto": "XC613587",
+            "type": "call",
+            "country": "Estonia",
+            "quality": "A",
+            "seconds": 70.0,
+            "background_species": 0,
+            "recordist": "Uku Paal"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
+        "status": "chosen on stored xeno-canto details; listen before use",
         "available": 20,
-        "want": "call"
+        "want": "call",
+        "pick": "xeno-canto call, United Kingdom, Ireland, France first, quality A, no other birds"
       },
       "note": {
         "en": "The females are a plain pinkish-brown, but with the same black cap and white rump."

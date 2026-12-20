@@ -66,34 +66,12 @@
         "nl": "Weilanden en akkers in het hele land. In het voorjaar tuimelt en duikelt het mannetje roepend door de lucht. In de winter vaak in groepen."
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "nl": "Hij roept zijn eigen naam: een schor, klagend \"kie-wiet!\"."
         },
-        "chosen": [
-          {
-            "media_id": 1217857,
-            "xeno_canto": "XC803319",
-            "type": "call (wing beats)",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 38.7,
-            "background_species": 0,
-            "recordist": "Lars Edenius"
-          },
-          {
-            "media_id": 1217850,
-            "xeno_canto": "XC972650",
-            "type": "call, flight call",
-            "country": "Ireland",
-            "quality": "A",
-            "seconds": 32.0,
-            "background_species": 0,
-            "recordist": "Paul Kelly"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "media": {
         "card": [
@@ -137,34 +115,12 @@
         "nl": "Weilanden, de kust en zelfs platte daken in de stad. In de winter met duizenden op het wad."
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "nl": "Een luid, doordringend \"kliep-kliep-kliep\", vaak met een paar tegelijk in een lang piepconcert."
         },
-        "chosen": [
-          {
-            "media_id": 1217426,
-            "xeno_canto": "XC879409",
-            "type": "flight call",
-            "country": "Netherlands",
-            "quality": "A",
-            "seconds": 38.1,
-            "background_species": 0,
-            "recordist": "Jorge Leitão"
-          },
-          {
-            "media_id": 1217425,
-            "xeno_canto": "XC881081",
-            "type": "flight call, nocturnal flight call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 42.9,
-            "background_species": 0,
-            "recordist": "Steve Flynn"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "media": {
         "card": [
@@ -207,34 +163,12 @@
         "nl": "Van maart tot juli in natte, bloemrijke weilanden. Staat graag op een hek of paaltje. Overwintert in het zuiden, tot in West-Afrika."
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "nl": "Een luid, nasaal \"grutto, grutto, grutto\", vaak vanaf een paaltje of vlak boven je hoofd als je te dicht bij de jongen komt."
         },
-        "chosen": [
-          {
-            "media_id": 1218664,
-            "xeno_canto": "XC931049",
-            "type": "call",
-            "country": "United Kingdom",
-            "quality": "B",
-            "seconds": 35.0,
-            "background_species": 0,
-            "recordist": "David Bissett"
-          },
-          {
-            "media_id": 1218672,
-            "xeno_canto": "XC767968",
-            "type": "alarm call (interaction calls, hissing)",
-            "country": "France",
-            "quality": "B",
-            "seconds": 38.7,
-            "background_species": 0,
-            "recordist": "Stanislas Wroza"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "nl": "De grutto is sinds 2015 de nationale vogel van Nederland. Het gaat niet goed met hem: er zijn veel minder grutto's dan vroeger."
@@ -279,34 +213,12 @@
         "nl": "Natte weilanden, kwelders en het wad. Roept luid als je in de buurt komt en zit graag op een paaltje."
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "nl": "Een fluitend, klagend \"tjuu-tjuu-tjuu\". In de baltsvlucht roept hij zijn naam: \"tureluur, tureluur\"."
         },
-        "chosen": [
-          {
-            "media_id": 1219453,
-            "xeno_canto": "XC922571",
-            "type": "call",
-            "country": "Germany",
-            "quality": "A",
-            "seconds": 32.2,
-            "background_species": 0,
-            "recordist": "Markus Jacobs"
-          },
-          {
-            "media_id": 1219458,
-            "xeno_canto": "XC859544",
-            "type": "alarm call",
-            "country": "Netherlands",
-            "quality": "A",
-            "seconds": 73.7,
-            "background_species": 0,
-            "recordist": "Maarten Sluijter"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "dont_confuse": {
         "nl": "Zwarte ruiter: langere snavel en poten, en geen witte achterrand op de vleugel."
@@ -358,28 +270,39 @@
         },
         "chosen": [
           {
-            "media_id": 1289587,
-            "xeno_canto": "XC971992",
-            "type": "call, song",
-            "country": "Belgium",
+            "media_id": 1289585,
+            "xeno_canto": "XC982881",
+            "type": "song",
+            "country": "Germany",
             "quality": "A",
-            "seconds": 35.3,
+            "seconds": 597.0,
             "background_species": 0,
-            "recordist": "Bram Piot"
+            "recordist": "Beatrix Saadi-Varchmin"
           },
           {
-            "media_id": 1289580,
-            "xeno_canto": "XC1008315",
-            "type": "song (Ocean.)",
-            "country": "Ireland",
+            "media_id": 1289583,
+            "xeno_canto": "XC996436",
+            "type": "song",
+            "country": "Spain",
             "quality": "A",
-            "seconds": 64.9,
+            "seconds": 149.0,
             "background_species": 0,
-            "recordist": "Paul Kelly"
+            "recordist": "Jordi Calvet"
+          },
+          {
+            "media_id": 1289582,
+            "xeno_canto": "XC1002306",
+            "type": "song",
+            "country": "Mongolia",
+            "quality": "A",
+            "seconds": 38.0,
+            "background_species": 0,
+            "recordist": "Ding Li Yong"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 18
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 18,
+        "pick": "xeno-canto song, Netherlands, Belgium, Germany first, quality A, no other birds"
       },
       "dont_confuse": {
         "nl": "Graspieper: slanker, met een dunnere snavel en zonder kuifje."

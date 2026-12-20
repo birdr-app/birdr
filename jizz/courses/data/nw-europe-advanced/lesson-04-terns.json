@@ -119,44 +119,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A loud, grating “kirrick”, like a squeaking door."
         },
-        "chosen": [
-          {
-            "media_id": 1222228,
-            "xeno_canto": "XC991738",
-            "type": "call, flight call",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 78,
-            "background_species": 3,
-            "recordist": "Lennart Jeppsson"
-          },
-          {
-            "media_id": 1222223,
-            "xeno_canto": "XC1036780",
-            "type": "flight call",
-            "country": "United Kingdom",
-            "quality": "B",
-            "seconds": 40,
-            "background_species": 0,
-            "recordist": "David Darrell-Lambert"
-          },
-          {
-            "media_id": 1222215,
-            "xeno_canto": "XC1071777",
-            "type": "flight call",
-            "country": "Germany",
-            "quality": "B",
-            "seconds": 81,
-            "background_species": 0,
-            "recordist": "Kai Frueh"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "The first tern to arrive in spring, often at the end of March. The big size and the pale, white look are enough, and you can pick out the call from far away."
@@ -256,44 +224,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A harsh “kee-arr”, with the stress on the last part, and a rapid “kik-kik-kik”."
         },
-        "chosen": [
-          {
-            "media_id": 1222123,
-            "xeno_canto": "XC953262",
-            "type": "call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 63,
-            "background_species": 0,
-            "recordist": "Arjun Dutta"
-          },
-          {
-            "media_id": 1222121,
-            "xeno_canto": "XC1015562",
-            "type": "alarm call, call, flight call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 76,
-            "background_species": 0,
-            "recordist": "Anthony McGeehan "
-          },
-          {
-            "media_id": 1222126,
-            "xeno_canto": "XC906138",
-            "type": "alarm call, call, flight call",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 58,
-            "background_species": 0,
-            "recordist": "Niclas Backstrom"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "The standard tern, and everything else is compared to it. If the bill is red with a black tip, the wings have a dark wedge at the tip, and the tail is short, it is a Common Tern."
@@ -393,44 +329,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A high, ringing “kee-yeah”, a bit more squeaky than a Common Tern."
         },
-        "chosen": [
-          {
-            "media_id": 1222068,
-            "xeno_canto": "XC699760",
-            "type": "alarm call, call, flight call",
-            "country": "Norway",
-            "quality": "A",
-            "seconds": 39,
-            "background_species": 0,
-            "recordist": "Niels Van Doninck"
-          },
-          {
-            "media_id": 1222057,
-            "xeno_canto": "XC1022099",
-            "type": "call",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 34,
-            "background_species": 0,
-            "recordist": "Lars Edenius"
-          },
-          {
-            "media_id": 1222072,
-            "xeno_canto": "XC664081",
-            "type": "alarm call, call",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 35,
-            "background_species": 0,
-            "recordist": "Thomas Bergman"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "A longer tail, a shorter neck and the red bill make it a more graceful bird. The white wing, with no dark wedge, is the field mark that leaps out."
@@ -510,44 +414,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A soft, two-syllable “chi-vik” and a harsh “aaach”."
         },
-        "chosen": [
-          {
-            "media_id": 1222187,
-            "xeno_canto": "XC741015",
-            "type": "flight call",
-            "country": "Ireland",
-            "quality": "A",
-            "seconds": 32,
-            "background_species": 0,
-            "recordist": "Irish Wildlife Sounds"
-          },
-          {
-            "media_id": 1222180,
-            "xeno_canto": "XC931527",
-            "type": "nocturnal flight call",
-            "country": "Spain",
-            "quality": "A",
-            "seconds": 31,
-            "background_species": 0,
-            "recordist": "Ricardo Hevia"
-          },
-          {
-            "media_id": 1222178,
-            "xeno_canto": "XC993637",
-            "type": "call",
-            "country": "Canada",
-            "quality": "A",
-            "seconds": 102,
-            "background_species": 0,
-            "recordist": "Doug Hynes"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "The ghost of the three: pale like a Sandwich Tern in miniature, with a long tail. Listen for the soft “chi-vik”, which no other tern gives."
@@ -647,44 +519,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A high, sharp “kit-kit-kit” and a buzzing “zreek”."
         },
-        "chosen": [
-          {
-            "media_id": 1221744,
-            "xeno_canto": "XC1035828",
-            "type": "call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 31,
-            "background_species": 0,
-            "recordist": "David Darrell-Lambert"
-          },
-          {
-            "media_id": 1221759,
-            "xeno_canto": "XC665292",
-            "type": "flight call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 74,
-            "background_species": 0,
-            "recordist": "Frank Lambert"
-          },
-          {
-            "media_id": 1221762,
-            "xeno_canto": "XC648572",
-            "type": "flight call",
-            "country": "Ireland",
-            "quality": "A",
-            "seconds": 32,
-            "background_species": 0,
-            "recordist": "Irish Wildlife Sounds"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "The size is the first thing you notice: the size of a starling. Its colonies on the shingle beaches are very exposed, and walkers and dogs are the main danger."
@@ -784,44 +624,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A short, sharp “kik” and a nasal “kreee”."
         },
-        "chosen": [
-          {
-            "media_id": 1221976,
-            "xeno_canto": "XC768428",
-            "type": "call, flight call",
-            "country": "Netherlands",
-            "quality": "A",
-            "seconds": 33,
-            "background_species": 0,
-            "recordist": "Michel Veldt"
-          },
-          {
-            "media_id": 1221966,
-            "xeno_canto": "XC931952",
-            "type": "nocturnal flight call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 48,
-            "background_species": 0,
-            "recordist": "Stanislas Wroza"
-          },
-          {
-            "media_id": 1221979,
-            "xeno_canto": "XC664449",
-            "type": "flight call",
-            "country": "Estonia",
-            "quality": "A",
-            "seconds": 33,
-            "background_species": 0,
-            "recordist": "Uku Paal"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "A marsh tern is not a seabird. In autumn it is the dark-backed small tern you see on a reservoir."
@@ -909,44 +717,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A harsh “kesch” and a dry, rasping “kek”."
         },
-        "chosen": [
-          {
-            "media_id": 1221987,
-            "xeno_canto": "XC609427",
-            "type": "call, flight call",
-            "country": "Poland",
-            "quality": "A",
-            "seconds": 31,
-            "background_species": 0,
-            "recordist": "Jarek Matusiak"
-          },
-          {
-            "media_id": 1221988,
-            "xeno_canto": "XC328630",
-            "type": "call",
-            "country": "Poland",
-            "quality": "A",
-            "seconds": 33,
-            "background_species": 0,
-            "recordist": "Patrik Åberg"
-          },
-          {
-            "media_id": 1221998,
-            "xeno_canto": "XC91181",
-            "type": "call",
-            "country": "Poland",
-            "quality": "A",
-            "seconds": 39,
-            "background_species": 0,
-            "recordist": "Lars Lachmann"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "The juvenile has a dark brown saddle that stands out against a pale rump, a pattern that no other tern shows."
@@ -1042,44 +818,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A deep, hoarse “kraa-uk”, like a heron."
         },
-        "chosen": [
-          {
-            "media_id": 1221906,
-            "xeno_canto": "XC740253",
-            "type": "flight call",
-            "country": "Estonia",
-            "quality": "A",
-            "seconds": 60,
-            "background_species": 0,
-            "recordist": "Uku Paal"
-          },
-          {
-            "media_id": 1221904,
-            "xeno_canto": "XC794739",
-            "type": "alarm call, flight call",
-            "country": "Saudi Arabia",
-            "quality": "A",
-            "seconds": 54,
-            "background_species": 0,
-            "recordist": "Oscar Campbell"
-          },
-          {
-            "media_id": 1221905,
-            "xeno_canto": "XC765579",
-            "type": "call, interaction calls",
-            "country": "Mongolia",
-            "quality": "A",
-            "seconds": 143,
-            "background_species": 0,
-            "recordist": "Stanislas Wroza"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "You notice the size first, and the bill is the clincher. It is a rare bird in many of the ten countries and is usually on its own."
@@ -1135,9 +879,7 @@
     ],
     "review_questions": 3,
     "modes": {
-      "photo": 7,
-      "photo_sound": 4,
-      "sound": 1
+      "photo": 12
     },
     "position": "last step of the lesson"
   },

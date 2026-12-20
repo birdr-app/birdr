@@ -85,23 +85,34 @@
             "type": "call",
             "country": "Sweden",
             "quality": "A",
-            "seconds": 36.6,
+            "seconds": 36.0,
             "background_species": 0,
             "recordist": "Lars Edenius"
           },
           {
-            "media_id": 1193701,
-            "xeno_canto": "XC1031817",
-            "type": "flight call",
-            "country": "France",
+            "media_id": 1193707,
+            "xeno_canto": "XC941845",
+            "type": "call",
+            "country": "Sweden",
             "quality": "A",
-            "seconds": 35.0,
+            "seconds": 72.0,
             "background_species": 0,
-            "recordist": "David Darrell-Lambert"
+            "recordist": "Ulf Elman"
+          },
+          {
+            "media_id": 1193714,
+            "xeno_canto": "XC834778",
+            "type": "call",
+            "country": "United Kingdom",
+            "quality": "A",
+            "seconds": 222.0,
+            "background_species": 3,
+            "recordist": "David Bissett"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 19
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 19,
+        "pick": "xeno-canto call, Netherlands, Belgium, Germany first, quality A, no other birds"
       },
       "note": {
         "nl": "De grauwe gans is de stamvader van de witte boerderijgans."
@@ -159,23 +170,34 @@
             "type": "call",
             "country": "United Kingdom",
             "quality": "A",
-            "seconds": 31.7,
+            "seconds": 31.0,
             "background_species": 0,
             "recordist": "David Darrell-Lambert"
           },
           {
-            "media_id": 1193736,
-            "xeno_canto": "XC1073870",
-            "type": "nocturnal flight call",
-            "country": "Belgium",
+            "media_id": 1193738,
+            "xeno_canto": "XC1060877",
+            "type": "call",
+            "country": "United States",
             "quality": "A",
-            "seconds": 46.0,
+            "seconds": 98.0,
             "background_species": 0,
-            "recordist": "Astrid Cervantes"
+            "recordist": "Benjamin Drillat"
+          },
+          {
+            "media_id": 1193746,
+            "xeno_canto": "XC996275",
+            "type": "flight call",
+            "country": "Netherlands",
+            "quality": "A",
+            "seconds": 134.0,
+            "background_species": 0,
+            "recordist": "Joost van Bruggen"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 18
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 18,
+        "pick": "xeno-canto call, Netherlands, Belgium, Germany first, quality A, no other birds"
       },
       "note": {
         "nl": "Kol is een oud woord voor bles. Jonge kolganzen hebben nog geen bles en geen buikstrepen: dat komt in een vervolgcursus."
@@ -226,6 +248,26 @@
         },
         "chosen": [
           {
+            "media_id": 1193868,
+            "xeno_canto": "XC511842",
+            "type": "call",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 56.0,
+            "background_species": 2,
+            "recordist": "Patrik Åberg"
+          },
+          {
+            "media_id": 1193857,
+            "xeno_canto": "XC930164",
+            "type": "call",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 110.0,
+            "background_species": 2,
+            "recordist": "Ulf Elman"
+          },
+          {
             "media_id": 1193867,
             "xeno_canto": "XC589833",
             "type": "flight call",
@@ -234,20 +276,11 @@
             "seconds": 37.0,
             "background_species": 0,
             "recordist": "Peter Boesman"
-          },
-          {
-            "media_id": 1193861,
-            "xeno_canto": "XC691722",
-            "type": "flight call, nocturnal flight call",
-            "country": "Netherlands",
-            "quality": "A",
-            "seconds": 50.4,
-            "background_species": 0,
-            "recordist": "Joost van Bruggen"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto call, Netherlands, Belgium, Germany first, quality A, no other birds"
       },
       "dont_confuse": {
         "nl": "Grote Canadese gans: veel groter, met een bruin lijf en alleen een witte band onder de kin."
@@ -300,28 +333,39 @@
         },
         "chosen": [
           {
-            "media_id": 1193903,
-            "xeno_canto": "XC994358",
+            "media_id": 1193911,
+            "xeno_canto": "XC785499",
             "type": "call",
-            "country": "United Kingdom",
+            "country": "Belgium",
             "quality": "A",
-            "seconds": 32.7,
+            "seconds": 53.0,
             "background_species": 0,
-            "recordist": "David Darrell-Lambert"
+            "recordist": "Bernard Collet"
           },
           {
-            "media_id": 1193907,
-            "xeno_canto": "XC879215",
+            "media_id": 1193914,
+            "xeno_canto": "XC722771",
             "type": "call",
-            "country": "United Kingdom",
+            "country": "Germany",
             "quality": "A",
-            "seconds": 40.0,
+            "seconds": 65.0,
             "background_species": 0,
-            "recordist": "Agris Celmins"
+            "recordist": "Guy Kirwan"
+          },
+          {
+            "media_id": 1193902,
+            "xeno_canto": "XC994512",
+            "type": "call",
+            "country": "France",
+            "quality": "A",
+            "seconds": 68.0,
+            "background_species": 0,
+            "recordist": "Grégoire Chauvot"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto call, Netherlands, Belgium, Germany first, quality A, no other birds"
       },
       "dont_confuse": {
         "nl": "Brandgans: veel kleiner, met een helemaal wit gezicht en een zwarte borst."
@@ -368,34 +412,12 @@
         "nl": "Het hele jaar, overal: parken, weilanden en sloten, soms op daken en in boomtoppen. In de vlucht veel wit in de vleugel. Oorspronkelijk uit Afrika."
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "nl": "Luid en schor: het vrouwtje kakelt en toetert, het mannetje sist hees."
         },
-        "chosen": [
-          {
-            "media_id": 1194206,
-            "xeno_canto": "XC1054324",
-            "type": "call",
-            "country": "Netherlands",
-            "quality": "A",
-            "seconds": 49.6,
-            "background_species": 0,
-            "recordist": "Jorge Leitão"
-          },
-          {
-            "media_id": 1194217,
-            "xeno_canto": "XC985128",
-            "type": "call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 40.0,
-            "background_species": 0,
-            "recordist": "David Darrell-Lambert"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "nl": "Eigenlijk geen echte gans, maar familie van de bergeend."

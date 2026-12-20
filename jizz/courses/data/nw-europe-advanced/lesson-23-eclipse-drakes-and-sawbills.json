@@ -120,44 +120,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A softer, raspy “rhab” from the drake, quite different from the female's loud quack."
         },
-        "chosen": [
-          {
-            "media_id": 1194968,
-            "xeno_canto": "XC774434",
-            "type": "nocturnal flight call",
-            "country": "Ireland",
-            "quality": "A",
-            "seconds": 41,
-            "background_species": 0,
-            "recordist": "Irish Wildlife Sounds"
-          },
-          {
-            "media_id": 1194961,
-            "xeno_canto": "XC1029063",
-            "type": "call",
-            "country": "Belgium",
-            "quality": "A",
-            "seconds": 81,
-            "background_species": 0,
-            "recordist": "Xavier Riera"
-          },
-          {
-            "media_id": 1194970,
-            "xeno_canto": "XC705240",
-            "type": "call, take-off call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 35,
-            "background_species": 0,
-            "recordist": "Dominique Guillerme"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "The bill is the key: yellow and plain in a male in eclipse; orange with a dark blotch in a female."
@@ -258,44 +226,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A low “thuk-thuk” and a soft quack."
         },
-        "chosen": [
-          {
-            "media_id": 1194723,
-            "xeno_canto": "XC996367",
-            "type": "nocturnal flight call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 9,
-            "background_species": 0,
-            "recordist": "David Darrell-Lambert"
-          },
-          {
-            "media_id": 1194729,
-            "xeno_canto": "XC992752",
-            "type": "flight call, nocturnal flight call",
-            "country": "Netherlands",
-            "quality": "A",
-            "seconds": 12,
-            "background_species": 0,
-            "recordist": "Joost van Bruggen"
-          },
-          {
-            "media_id": 1194730,
-            "xeno_canto": "XC800553",
-            "type": "flight call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 9,
-            "background_species": 0,
-            "recordist": "Stanislas Wroza"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "The male gets a plain, dull look, but the spoon bill and the rufous flanks are a giveaway."
@@ -396,44 +332,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A short, dry rattle, “krrk”."
         },
-        "chosen": [
-          {
-            "media_id": 1194600,
-            "xeno_canto": "XC735748",
-            "type": "call",
-            "country": "Ireland",
-            "quality": "A",
-            "seconds": 64,
-            "background_species": 0,
-            "recordist": "Irish Wildlife Sounds"
-          },
-          {
-            "media_id": 1194609,
-            "xeno_canto": "XC544441",
-            "type": "call",
-            "country": "Belgium",
-            "quality": "A",
-            "seconds": 75,
-            "background_species": 0,
-            "recordist": "Hans Matheve"
-          },
-          {
-            "media_id": 1194607,
-            "xeno_canto": "XC632957",
-            "type": "call, flight call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 39,
-            "background_species": 0,
-            "recordist": "Charlie Bodin"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "The males leave first and are mostly in eclipse when they fly south. The blue-grey forewing is the best mark that it is a male."
@@ -534,44 +438,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A soft, quiet “whee” from the male."
         },
-        "chosen": [
-          {
-            "media_id": 1194775,
-            "xeno_canto": "XC994796",
-            "type": "call",
-            "country": "United Kingdom",
-            "quality": "B",
-            "seconds": 34,
-            "background_species": 0,
-            "recordist": "David Darrell-Lambert"
-          },
-          {
-            "media_id": 1194782,
-            "xeno_canto": "XC780322",
-            "type": "call, nocturnal flight call, song",
-            "country": "France",
-            "quality": "A",
-            "seconds": 69,
-            "background_species": 0,
-            "recordist": "Stanislas Wroza"
-          },
-          {
-            "media_id": 1194784,
-            "xeno_canto": "XC774516",
-            "type": "call",
-            "country": "Ireland",
-            "quality": "B",
-            "seconds": 31,
-            "background_species": 0,
-            "recordist": "Irish Wildlife Sounds"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "A male Wigeon in September is half and half: the grey and the pink are coming back, patch by patch."
@@ -671,34 +543,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "Silent in winter; a low, harsh croak."
         },
-        "chosen": [
-          {
-            "media_id": 1195739,
-            "xeno_canto": "XC94636",
-            "type": "call, call female",
-            "country": "Poland",
-            "quality": "A",
-            "seconds": 43,
-            "background_species": 0,
-            "recordist": "Jarek Matusiak"
-          },
-          {
-            "media_id": 1195737,
-            "xeno_canto": "XC96429",
-            "type": "song",
-            "country": "Poland",
-            "quality": "A",
-            "seconds": 69,
-            "background_species": 0,
-            "recordist": "Jarek Matusiak"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "A big, sleek, fish-eating duck. A sharp line between the brown head and the white neck is the key mark."
@@ -798,44 +648,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "Silent in winter; a low, hoarse croak in display."
         },
-        "chosen": [
-          {
-            "media_id": 1195770,
-            "xeno_canto": "XC1029233",
-            "type": "call, flight call",
-            "country": "Netherlands",
-            "quality": "A",
-            "seconds": 13,
-            "background_species": 0,
-            "recordist": "Astrid Cervantes"
-          },
-          {
-            "media_id": 1195776,
-            "xeno_canto": "XC605164",
-            "type": "flight call",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 8,
-            "background_species": 0,
-            "recordist": "Lars Edenius"
-          },
-          {
-            "media_id": 1195781,
-            "xeno_canto": "XC449749",
-            "type": "call",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 12,
-            "background_species": 0,
-            "recordist": "Patrik Åberg"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "More coastal than a Goosander. The shaggy crest gives a punk look, and the dull head merges into the neck."
@@ -935,44 +753,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "Silent in winter; a low, soft croak in display."
         },
-        "chosen": [
-          {
-            "media_id": 1195698,
-            "xeno_canto": "XC564365",
-            "type": "flight call",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 10,
-            "background_species": 0,
-            "recordist": "Lars Edenius"
-          },
-          {
-            "media_id": 1195690,
-            "xeno_canto": "XC26577",
-            "type": "call, calls of a pair",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 38,
-            "background_species": 3,
-            "recordist": "Stuart Fisher"
-          },
-          {
-            "media_id": 1195701,
-            "xeno_canto": "XC466526",
-            "type": "song",
-            "country": "Poland",
-            "quality": "A",
-            "seconds": 12,
-            "background_species": 0,
-            "recordist": "Jarek Matusiak"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "The female Smew is a small, neat duck. In very cold winters, groups of redheads fly west from the Baltic."
@@ -1029,9 +815,7 @@
     ],
     "review_questions": 3,
     "modes": {
-      "photo": 6,
-      "photo_sound": 3,
-      "sound": 3
+      "photo": 12
     },
     "position": "last step of the lesson"
   },

@@ -66,34 +66,12 @@
         "nl": "Het hele jaar op vijvers, grachten en plassen, in de winter in grote groepen. Duikt naar mosseltjes en slakjes."
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "nl": "Meestal stil. Je hoort vooral het lage, knorrende \"kerr-kerr\" van het vrouwtje."
         },
-        "chosen": [
-          {
-            "media_id": 1195388,
-            "xeno_canto": "XC1001514",
-            "type": "call",
-            "country": "United Kingdom",
-            "quality": "B",
-            "seconds": 36.8,
-            "background_species": 0,
-            "recordist": "David Darrell-Lambert"
-          },
-          {
-            "media_id": 1195390,
-            "xeno_canto": "XC736695",
-            "type": "call",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 53.9,
-            "background_species": 0,
-            "recordist": "Alan Dalton"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "media": {
         "card": [
@@ -135,34 +113,12 @@
         "nl": "Vooral van september tot april, op ondiepe plassen en langs slootranden. Vaak in groepjes, dicht bij het riet."
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "nl": "Een helder, fluitend \"kriek\", vaak van een paar mannetjes tegelijk."
         },
-        "chosen": [
-          {
-            "media_id": 1195118,
-            "xeno_canto": "XC698774",
-            "type": "call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 66.4,
-            "background_species": 0,
-            "recordist": "Jack Berteau"
-          },
-          {
-            "media_id": 1195108,
-            "xeno_canto": "XC998356",
-            "type": "call",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 49.4,
-            "background_species": 0,
-            "recordist": "Lars Edenius"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "nl": "In de zomer en het begin van de herfst lijken eendenmannetjes een tijdje op de bruine vrouwtjes. Dat heet het eclipskleed. Daar kijken we naar in een vervolgcursus."
@@ -208,34 +164,12 @@
         "nl": "Van oktober tot maart, met duizenden tegelijk grazend op natte weilanden."
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "nl": "Een helder, fluitend \"wie-joe!\" van de mannetjes. Een grote groep klinkt als een feestje vol fluitjes."
         },
-        "chosen": [
-          {
-            "media_id": 1194774,
-            "xeno_canto": "XC994797",
-            "type": "call",
-            "country": "United Kingdom",
-            "quality": "B",
-            "seconds": 43.7,
-            "background_species": 0,
-            "recordist": "David Darrell-Lambert"
-          },
-          {
-            "media_id": 1194775,
-            "xeno_canto": "XC994796",
-            "type": "call",
-            "country": "United Kingdom",
-            "quality": "B",
-            "seconds": 34.8,
-            "background_species": 0,
-            "recordist": "David Darrell-Lambert"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "media": {
         "card": [
@@ -278,34 +212,12 @@
         "nl": "Het hele jaar op vijvers, sloten en plassen. Zwemt vaak tussen de wilde eenden en wordt makkelijk over het hoofd gezien."
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "nl": "Het mannetje roept een laag, kort \"rep\"; het vrouwtje kwaakt als een wilde eend."
         },
-        "chosen": [
-          {
-            "media_id": 1194731,
-            "xeno_canto": "XC995001",
-            "type": "alarm call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 37.7,
-            "background_species": 0,
-            "recordist": "David Darrell-Lambert"
-          },
-          {
-            "media_id": 1194748,
-            "xeno_canto": "XC323621",
-            "type": "alarm call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 33.9,
-            "background_species": 0,
-            "recordist": "Ashley Fisher"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "nl": "Van ver een saaie grijze eend. Juist dat zwarte achtereind maakt hem herkenbaar."
@@ -352,34 +264,12 @@
         "nl": "Het hele jaar op ondiepe sloten en plassen. Zwemt met de snavel door het water om voedsel uit te zeven."
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "nl": "Een zacht, hol \"tuk-tuk\"."
         },
-        "chosen": [
-          {
-            "media_id": 1194729,
-            "xeno_canto": "XC992752",
-            "type": "flight call, nocturnal flight call",
-            "country": "Netherlands",
-            "quality": "A",
-            "seconds": 12.7,
-            "background_species": 0,
-            "recordist": "Joost van Bruggen"
-          },
-          {
-            "media_id": 1194726,
-            "xeno_canto": "XC996356",
-            "type": "call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 10.0,
-            "background_species": 0,
-            "recordist": "David Darrell-Lambert"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 16
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "dont_confuse": {
         "nl": "Wilde eend (week 2): ook een groene kop, maar een bruine borst en een gewone gele snavel."

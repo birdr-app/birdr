@@ -66,34 +66,45 @@
         "nl": "Overal waar ook mannetjes zijn: op gazons, in borders en parken. Vaak met z'n tweeën in dezelfde tuin."
       },
       "sound": {
-        "type": "call",
+        "type": "song",
         "describe": {
           "nl": "Net als het mannetje een opgewonden, ratelend \"tsjak-tsjak-tsjak\" als er een kat in de buurt is. Zingen doet bijna alleen het mannetje."
         },
         "chosen": [
           {
-            "media_id": 1312714,
-            "xeno_canto": "XC1075815",
-            "type": "call",
+            "media_id": 1312715,
+            "xeno_canto": "XC1075814",
+            "type": "song",
             "country": "Spain",
             "quality": "A",
-            "seconds": 43.8,
+            "seconds": 51.0,
             "background_species": 0,
             "recordist": "Marc Anderson"
           },
           {
-            "media_id": 1312717,
-            "xeno_canto": "XC1075795",
-            "type": "call",
-            "country": "Spain",
+            "media_id": 1312706,
+            "xeno_canto": "XC1079136",
+            "type": "song",
+            "country": "Germany",
             "quality": "A",
-            "seconds": 48.8,
-            "background_species": 0,
-            "recordist": "Marc Anderson"
+            "seconds": 87.0,
+            "background_species": 1,
+            "recordist": "Amselforscher"
+          },
+          {
+            "media_id": 1312719,
+            "xeno_canto": "XC1075301",
+            "type": "song",
+            "country": "United Kingdom",
+            "quality": "A",
+            "seconds": 134.0,
+            "background_species": 2,
+            "recordist": "Lee Alder"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto song, Netherlands, Belgium, Germany first, quality A, no other birds"
       },
       "dont_confuse": {
         "nl": "Zanglijster (week 17): kleiner, met scherpe zwarte stippen op een lichte borst."
@@ -148,24 +159,35 @@
             "type": "call",
             "country": "Spain",
             "quality": "A",
-            "seconds": 69.3,
+            "seconds": 69.0,
             "background_species": 0,
             "recordist": "Esperanza Poveda"
           },
           {
-            "media_id": 1324531,
-            "xeno_canto": "XC1047611",
+            "media_id": 1324529,
+            "xeno_canto": "XC1053149",
             "type": "call",
-            "country": "Spain",
+            "country": "Germany",
             "quality": "A",
-            "seconds": 111.5,
-            "background_species": 0,
-            "recordist": "Esperanza Poveda"
+            "seconds": 189.0,
+            "background_species": 1,
+            "recordist": "Johannes Worona"
+          },
+          {
+            "media_id": 1324519,
+            "xeno_canto": "XC1075321",
+            "type": "call",
+            "country": "United Kingdom",
+            "quality": "A",
+            "seconds": 110.0,
+            "background_species": 1,
+            "recordist": "Lee Alder"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
+        "status": "chosen on stored xeno-canto details; listen before use",
         "available": 19,
-        "want": "call"
+        "want": "call",
+        "pick": "xeno-canto call, Netherlands, Belgium, Germany first, quality A, no other birds"
       },
       "dont_confuse": {
         "nl": "Heggenmus (week 4): dunne snavel, grijze kop en keel."
@@ -210,35 +232,46 @@
         "nl": "Overal waar ook mannetjes zijn: tuinen, parken en bossen. Scharrelt vaak op de grond naar zaadjes."
       },
       "sound": {
-        "type": "call",
+        "type": "song and call",
         "describe": {
           "nl": "Een helder \"pink, pink\". Dat roepen mannetjes en vrouwtjes allebei."
         },
         "chosen": [
+          {
+            "media_id": 1326217,
+            "xeno_canto": "XC1079231",
+            "type": "song",
+            "country": "Spain",
+            "quality": "A",
+            "seconds": 47.0,
+            "background_species": 0,
+            "recordist": "Marc Anderson"
+          },
           {
             "media_id": 1326228,
             "xeno_canto": "XC1023759",
             "type": "call",
             "country": "Spain",
             "quality": "A",
-            "seconds": 62.2,
+            "seconds": 62.0,
             "background_species": 0,
             "recordist": "Paul Driver"
           },
           {
-            "media_id": 1326223,
-            "xeno_canto": "XC1031054",
-            "type": "call",
-            "country": "France",
+            "media_id": 1326230,
+            "xeno_canto": "XC1013520",
+            "type": "song",
+            "country": "Poland",
             "quality": "A",
-            "seconds": 46.3,
-            "background_species": 2,
-            "recordist": "Manuel Grosselet"
+            "seconds": 76.0,
+            "background_species": 0,
+            "recordist": "Romuald Mikusek"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
+        "status": "chosen on stored xeno-canto details; listen before use",
         "available": 19,
-        "want": "both"
+        "want": "both",
+        "pick": "xeno-canto both, Netherlands, Belgium, Germany first, quality A, no other birds"
       },
       "media": {
         "card": [
@@ -280,34 +313,12 @@
         "nl": "Op elke vijver en sloot, meestal vlak bij een mannetje. In het voorjaar zwemt ze met een rij donzige kuikens achter zich aan."
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "nl": "Het bekende, luide \"kwaak-kwaak-kwak-kwak\" dat steeds zachter wordt: dat is altijd een vrouwtje."
         },
-        "chosen": [
-          {
-            "media_id": 1194961,
-            "xeno_canto": "XC1029063",
-            "type": "call",
-            "country": "Belgium",
-            "quality": "A",
-            "seconds": 81.1,
-            "background_species": 0,
-            "recordist": "Xavier Riera"
-          },
-          {
-            "media_id": 1194970,
-            "xeno_canto": "XC705240",
-            "type": "call (take-off call)",
-            "country": "France",
-            "quality": "A",
-            "seconds": 35.8,
-            "background_species": 0,
-            "recordist": "Dominique Guillerme"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "nl": "Veel eendenvrouwtjes zijn bruin. Kijk dan naar de snavel en de spiegel. De andere bruine eenden komen in een vervolgcursus."
@@ -351,34 +362,45 @@
         "nl": "Op grachten, plassen en weilanden, de eerste maanden bij de ouders. Pas in hun tweede jaar zijn ze helemaal wit."
       },
       "sound": {
-        "type": "other",
+        "type": "call",
         "describe": {
           "nl": "Net als bij de ouders: het zoemende \"wiew-wiew-wiew\" van de vleugels in de vlucht."
         },
         "chosen": [
           {
-            "media_id": 1193992,
-            "xeno_canto": "XC780323",
-            "type": "flight call (wingbeats)",
+            "media_id": 1193991,
+            "xeno_canto": "XC793056",
+            "type": "call",
             "country": "France",
             "quality": "A",
-            "seconds": 45.3,
+            "seconds": 154.0,
             "background_species": 0,
             "recordist": "Stanislas Wroza"
           },
           {
-            "media_id": 1193997,
-            "xeno_canto": "XC706444",
-            "type": "not specified (wingbeats)",
-            "country": "Ireland",
+            "media_id": 1193999,
+            "xeno_canto": "XC656394",
+            "type": "call",
+            "country": "United Kingdom",
             "quality": "A",
-            "seconds": 40.7,
+            "seconds": 46.0,
             "background_species": 0,
-            "recordist": "Irish Wildlife Sounds"
+            "recordist": "Guy Kirwan"
+          },
+          {
+            "media_id": 1193988,
+            "xeno_canto": "XC989045",
+            "type": "call",
+            "country": "United Kingdom",
+            "quality": "A",
+            "seconds": 48.0,
+            "background_species": 0,
+            "recordist": "David Darrell-Lambert"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto call, Netherlands, Belgium, Germany first, quality A, no other birds"
       },
       "note": {
         "nl": "Het lelijke jonge eendje uit het sprookje van Andersen was een jonge zwaan."

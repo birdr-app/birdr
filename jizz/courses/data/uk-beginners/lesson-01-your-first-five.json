@@ -93,23 +93,34 @@
             "type": "song",
             "country": "Spain",
             "quality": "A",
-            "seconds": 51.5,
+            "seconds": 51.0,
             "background_species": 0,
             "recordist": "Marc Anderson"
           },
           {
-            "media_id": 1312716,
-            "xeno_canto": "XC1075796",
+            "media_id": 1312719,
+            "xeno_canto": "XC1075301",
             "type": "song",
-            "country": "Spain",
+            "country": "United Kingdom",
             "quality": "A",
-            "seconds": 82.9,
-            "background_species": 0,
-            "recordist": "Marc Anderson"
+            "seconds": 134.0,
+            "background_species": 2,
+            "recordist": "Lee Alder"
+          },
+          {
+            "media_id": 1312706,
+            "xeno_canto": "XC1079136",
+            "type": "song",
+            "country": "Germany",
+            "quality": "A",
+            "seconds": 87.0,
+            "background_species": 1,
+            "recordist": "Amselforscher"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto song, United Kingdom, Ireland, France first, quality A, no other birds"
       },
       "note": {
         "en": "Only the male is black. A brown \"blackbird\" is a female: week 5."
@@ -173,24 +184,35 @@
             "type": "call",
             "country": "Spain",
             "quality": "A",
-            "seconds": 69.3,
+            "seconds": 69.0,
             "background_species": 0,
             "recordist": "Esperanza Poveda"
           },
           {
-            "media_id": 1324531,
-            "xeno_canto": "XC1047611",
+            "media_id": 1324519,
+            "xeno_canto": "XC1075321",
             "type": "call",
-            "country": "Spain",
+            "country": "United Kingdom",
             "quality": "A",
-            "seconds": 111.5,
-            "background_species": 0,
-            "recordist": "Esperanza Poveda"
+            "seconds": 110.0,
+            "background_species": 1,
+            "recordist": "Lee Alder"
+          },
+          {
+            "media_id": 1324529,
+            "xeno_canto": "XC1053149",
+            "type": "call",
+            "country": "Germany",
+            "quality": "A",
+            "seconds": 189.0,
+            "background_species": 1,
+            "recordist": "Johannes Worona"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
+        "status": "chosen on stored xeno-canto details; listen before use",
         "available": 19,
-        "want": "call"
+        "want": "call",
+        "pick": "xeno-canto call, United Kingdom, Ireland, France first, quality A, no other birds"
       },
       "note": {
         "en": "There are far fewer than there were 40 years ago, but you can still find them in most towns and villages."
@@ -237,35 +259,46 @@
         "en": "Gardens, parks and woods. One of the most regular visitors to a peanut feeder."
       },
       "sound": {
-        "type": "song",
+        "type": "song and call",
         "describe": {
           "en": "A loud, see-sawing \"tea-cher, tea-cher\", already from January."
         },
         "chosen": [
-          {
-            "media_id": 1288063,
-            "xeno_canto": "XC996274",
-            "type": "song",
-            "country": "Netherlands",
-            "quality": "A",
-            "seconds": 79.1,
-            "background_species": 0,
-            "recordist": "Joost van Bruggen"
-          },
           {
             "media_id": 1288057,
             "xeno_canto": "XC1046158",
             "type": "song",
             "country": "France",
             "quality": "A",
-            "seconds": 63.8,
+            "seconds": 63.0,
             "background_species": 0,
             "recordist": "Jack Berteau"
+          },
+          {
+            "media_id": 1288051,
+            "xeno_canto": "XC1072503",
+            "type": "call",
+            "country": "France",
+            "quality": "A",
+            "seconds": 72.0,
+            "background_species": 1,
+            "recordist": "Pablo Guillemaud"
+          },
+          {
+            "media_id": 1288063,
+            "xeno_canto": "XC996274",
+            "type": "song",
+            "country": "Netherlands",
+            "quality": "A",
+            "seconds": 79.0,
+            "background_species": 0,
+            "recordist": "Joost van Bruggen"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 17,
-        "want": "both"
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 16,
+        "want": "both",
+        "pick": "xeno-canto both, United Kingdom, Ireland, France first, quality A, no other birds"
       },
       "note": {
         "en": "Tip: a broad tie running down between the legs is a male; a thin one that stops halfway is a female."
@@ -328,7 +361,7 @@
             "type": "song",
             "country": "Ireland",
             "quality": "A",
-            "seconds": 42.1,
+            "seconds": 42.0,
             "background_species": 0,
             "recordist": "Paul Kelly"
           },
@@ -338,13 +371,24 @@
             "type": "song",
             "country": "Poland",
             "quality": "A",
-            "seconds": 36.8,
+            "seconds": 36.0,
             "background_species": 0,
             "recordist": "Jarek Matusiak"
+          },
+          {
+            "media_id": 1287852,
+            "xeno_canto": "XC991723",
+            "type": "song",
+            "country": "Spain",
+            "quality": "A",
+            "seconds": 52.0,
+            "background_species": 0,
+            "recordist": "Jacobo Ramil Millarengo"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto song, United Kingdom, Ireland, France first, quality A, no other birds"
       },
       "media": {
         "card": [

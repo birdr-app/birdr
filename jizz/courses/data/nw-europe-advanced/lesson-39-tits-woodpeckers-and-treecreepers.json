@@ -118,39 +118,40 @@
         },
         "chosen": [
           {
-            "media_id": 1287626,
-            "xeno_canto": "XC822176",
-            "type": "alarm call, call, slightly excited bird",
-            "country": "France",
-            "quality": "A",
-            "seconds": 62,
-            "background_species": 0,
-            "recordist": "Dominique Guillerme"
-          },
-          {
-            "media_id": 1287612,
-            "xeno_canto": "XC983198",
-            "type": "song",
-            "country": "Germany",
-            "quality": "A",
-            "seconds": 55,
-            "background_species": 0,
-            "recordist": "Jorge Leitão"
-          },
-          {
             "media_id": 1287623,
             "xeno_canto": "XC841246",
             "type": "call",
             "country": "Sweden",
             "quality": "A",
-            "seconds": 235,
+            "seconds": 235.0,
             "background_species": 0,
             "recordist": "Ulf Elman"
+          },
+          {
+            "media_id": 1287621,
+            "xeno_canto": "XC864410",
+            "type": "call",
+            "country": "Germany",
+            "quality": "A",
+            "seconds": 56.0,
+            "background_species": 3,
+            "recordist": "Bodo Sonnenburg"
+          },
+          {
+            "media_id": 1287628,
+            "xeno_canto": "XC783846",
+            "type": "call",
+            "country": "France",
+            "quality": "A",
+            "seconds": 32.0,
+            "background_species": 1,
+            "recordist": "Cedric Mroczko"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
+        "status": "chosen on stored xeno-canto details; listen before use",
         "available": 20,
-        "want": "call"
+        "want": "call",
+        "pick": "xeno-canto call, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "The call is the way to tell it from the Willow Tit, and a shiny cap from a dull cap helps if you get a good view."
@@ -248,34 +249,35 @@
             "type": "call",
             "country": "Sweden",
             "quality": "A",
-            "seconds": 38,
+            "seconds": 38.0,
             "background_species": 0,
             "recordist": "Lars Edenius"
           },
           {
-            "media_id": 1287681,
-            "xeno_canto": "XC910961",
-            "type": "song",
-            "country": "Netherlands",
+            "media_id": 1287667,
+            "xeno_canto": "XC990962",
+            "type": "call",
+            "country": "Poland",
             "quality": "A",
-            "seconds": 57,
+            "seconds": 42.0,
             "background_species": 0,
-            "recordist": "Joost van Bruggen"
+            "recordist": "Jarek Matusiak"
           },
           {
-            "media_id": 1287674,
-            "xeno_canto": "XC979668",
-            "type": "song",
-            "country": "Belgium",
+            "media_id": 1287666,
+            "xeno_canto": "XC1070801",
+            "type": "call",
+            "country": "France",
             "quality": "A",
-            "seconds": 85,
+            "seconds": 80.0,
             "background_species": 0,
-            "recordist": "Hans Matheve"
+            "recordist": "Stanislas Wroza"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
+        "status": "chosen on stored xeno-canto details; listen before use",
         "available": 20,
-        "want": "call"
+        "want": "call",
+        "pick": "xeno-canto call, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "It excavates a hole in rotten birch or alder, which is why it likes damp woods. The call is a nasal buzz, unlike any other tit."
@@ -357,45 +359,46 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "song and call",
         "describe": {
           "en": "A soft, purring, trilling “tsee-tsee-trrrr” call."
         },
         "chosen": [
-          {
-            "media_id": 1287466,
-            "xeno_canto": "XC853238",
-            "type": "call",
-            "country": "Netherlands",
-            "quality": "A",
-            "seconds": 34,
-            "background_species": 0,
-            "recordist": "Rob van Bemmelen"
-          },
           {
             "media_id": 1287458,
             "xeno_canto": "XC979681",
             "type": "song",
             "country": "Belgium",
             "quality": "A",
-            "seconds": 46,
+            "seconds": 46.0,
             "background_species": 0,
             "recordist": "Hans Matheve"
           },
           {
-            "media_id": 1287461,
-            "xeno_canto": "XC950455",
+            "media_id": 1287466,
+            "xeno_canto": "XC853238",
             "type": "call",
-            "country": "France",
+            "country": "Netherlands",
             "quality": "A",
-            "seconds": 43,
+            "seconds": 34.0,
             "background_species": 0,
-            "recordist": "Olivier SWIFT"
+            "recordist": "Rob van Bemmelen"
+          },
+          {
+            "media_id": 1287457,
+            "xeno_canto": "XC979811",
+            "type": "song",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 43.0,
+            "background_species": 1,
+            "recordist": "Petter Westberg"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
+        "status": "chosen on stored xeno-canto details; listen before use",
         "available": 20,
-        "want": "both"
+        "want": "both",
+        "pick": "xeno-canto both, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "The only British tit with a crest. It lives in old pine forest, in the Highlands."
@@ -486,44 +489,45 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "song",
         "describe": {
           "en": "A thin, high, “tsee-tsee-tsee” and a repeated, ringing song, “weetsy-weetsy-weetsy”."
         },
         "chosen": [
-          {
-            "media_id": 1287408,
-            "xeno_canto": "XC995207",
-            "type": "call",
-            "country": "Portugal",
-            "quality": "A",
-            "seconds": 40,
-            "background_species": 0,
-            "recordist": "Jorge Leitão"
-          },
           {
             "media_id": 1287397,
             "xeno_canto": "XC1075334",
             "type": "song",
             "country": "France",
             "quality": "A",
-            "seconds": 241,
+            "seconds": 241.0,
             "background_species": 0,
             "recordist": "Olivier SWIFT"
           },
           {
-            "media_id": 1287411,
-            "xeno_canto": "XC991634",
-            "type": "call",
+            "media_id": 1287395,
+            "xeno_canto": "XC1079251",
+            "type": "song",
             "country": "Spain",
             "quality": "A",
-            "seconds": 124,
+            "seconds": 108.0,
             "background_species": 0,
-            "recordist": "Jacobo Ramil Millarengo"
+            "recordist": "Marc Anderson"
+          },
+          {
+            "media_id": 1287404,
+            "xeno_canto": "XC1027963",
+            "type": "song",
+            "country": "Mongolia",
+            "quality": "A",
+            "seconds": 41.0,
+            "background_species": 0,
+            "recordist": "Richard E. Webster"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 19,
+        "pick": "xeno-canto song, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "A small tit with a white spot on the nape, that you see at a garden feeder. It takes a seed and flies away to hide it."
@@ -618,36 +622,37 @@
           {
             "media_id": 1240065,
             "xeno_canto": "XC989608",
-            "type": "call, drumming",
+            "type": "call",
             "country": "France",
             "quality": "A",
-            "seconds": 90,
+            "seconds": 90.0,
             "background_species": 0,
             "recordist": "Stanislas Wroza"
           },
           {
-            "media_id": 1240064,
-            "xeno_canto": "XC989701",
-            "type": "drumming, song",
+            "media_id": 1240070,
+            "xeno_canto": "XC980008",
+            "type": "call",
             "country": "Sweden",
             "quality": "A",
-            "seconds": 190,
+            "seconds": 41.0,
             "background_species": 0,
-            "recordist": "Thomas Bergman"
+            "recordist": "Lars Edenius"
           },
           {
-            "media_id": 1240075,
-            "xeno_canto": "XC877585",
-            "type": "call, drumming, flight call",
-            "country": "France",
+            "media_id": 1240080,
+            "xeno_canto": "XC799401",
+            "type": "call",
+            "country": "Sweden",
             "quality": "A",
-            "seconds": 102,
-            "background_species": 0,
-            "recordist": "Vincent Pourchaire"
+            "seconds": 273.0,
+            "background_species": 5,
+            "recordist": "Alan Dalton"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto call, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "A woodpecker that is rarely seen, as it spends its time in the high branches of a tree. A bird to find by the drumming in March."
@@ -733,19 +738,9 @@
             "type": "call",
             "country": "France",
             "quality": "A",
-            "seconds": 45,
+            "seconds": 45.0,
             "background_species": 0,
             "recordist": "Christian Kerihuel"
-          },
-          {
-            "media_id": 1239623,
-            "xeno_canto": "XC1076671",
-            "type": "song",
-            "country": "Belgium",
-            "quality": "A",
-            "seconds": 49,
-            "background_species": 3,
-            "recordist": "Kelle Moreau"
           },
           {
             "media_id": 1239637,
@@ -753,13 +748,24 @@
             "type": "call",
             "country": "France",
             "quality": "A",
-            "seconds": 74,
+            "seconds": 74.0,
             "background_species": 0,
             "recordist": "FREDERIC Lionel"
+          },
+          {
+            "media_id": 1239638,
+            "xeno_canto": "XC935833",
+            "type": "call",
+            "country": "Slovakia",
+            "quality": "A",
+            "seconds": 49.0,
+            "background_species": 0,
+            "recordist": "Vladimír Nemček"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto call, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "A woodpecker of old oak woods that does not drum much. A bird with a red cap and a pale breast."
@@ -853,7 +859,7 @@
             "type": "call",
             "country": "Sweden",
             "quality": "A",
-            "seconds": 38,
+            "seconds": 38.0,
             "background_species": 0,
             "recordist": "Teet Sirotkin"
           },
@@ -863,23 +869,24 @@
             "type": "call",
             "country": "Sweden",
             "quality": "A",
-            "seconds": 54,
+            "seconds": 54.0,
             "background_species": 0,
             "recordist": "Ulf Elman"
           },
           {
-            "media_id": 1241242,
-            "xeno_canto": "XC910236",
-            "type": "drumming",
-            "country": "Netherlands",
+            "media_id": 1241228,
+            "xeno_canto": "XC1044011",
+            "type": "call",
+            "country": "Sweden",
             "quality": "A",
-            "seconds": 221,
+            "seconds": 88.0,
             "background_species": 0,
-            "recordist": "Joost van Bruggen"
+            "recordist": "Lars Edenius"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto call, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "The biggest woodpecker of the region, with a call that echoes through the forest."
@@ -954,45 +961,46 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "song and call",
         "describe": {
           "en": "A loud, sharp “tiit-tiit” and a song of a short, steady series ending in a note, “tit-tit-tit-teeroyee”."
         },
         "chosen": [
           {
+            "media_id": 1307422,
+            "xeno_canto": "XC1075779",
+            "type": "song",
+            "country": "Spain",
+            "quality": "A",
+            "seconds": 52.0,
+            "background_species": 0,
+            "recordist": "Marc Anderson"
+          },
+          {
             "media_id": 1307425,
             "xeno_canto": "XC1068697",
             "type": "call",
             "country": "Italy",
-            "quality": "A",
-            "seconds": 45,
+            "quality": "B",
+            "seconds": 45.0,
             "background_species": 0,
             "recordist": "Francesco Sottile"
           },
           {
-            "media_id": 1307423,
-            "xeno_canto": "XC1073542",
+            "media_id": 1307435,
+            "xeno_canto": "XC1002949",
             "type": "song",
-            "country": "France",
-            "quality": "A",
-            "seconds": 118,
-            "background_species": 0,
-            "recordist": "François Guibert"
-          },
-          {
-            "media_id": 1307419,
-            "xeno_canto": "XC1075784",
-            "type": "call",
             "country": "Spain",
             "quality": "A",
-            "seconds": 64,
-            "background_species": 0,
-            "recordist": "Marc Anderson"
+            "seconds": 59.0,
+            "background_species": 2,
+            "recordist": "João Ferreira Tomás"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20,
-        "want": "both"
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 18,
+        "want": "both",
+        "pick": "xeno-canto both, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "Many Short-toed Treecreepers are recorded as Eurasian Treecreepers, unless you hear the song or call."

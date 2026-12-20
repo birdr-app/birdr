@@ -66,34 +66,45 @@
         "en": "The same places as the male: lawns, borders, hedges. She builds the nest and does most of the sitting on the eggs."
       },
       "sound": {
-        "type": "call",
+        "type": "song",
         "describe": {
           "en": "A sharp, chattering \"chink-chink-chink\" when alarmed, especially at dusk."
         },
         "chosen": [
           {
-            "media_id": 1312714,
-            "xeno_canto": "XC1075815",
-            "type": "call",
+            "media_id": 1312715,
+            "xeno_canto": "XC1075814",
+            "type": "song",
             "country": "Spain",
             "quality": "A",
-            "seconds": 43.8,
+            "seconds": 51.0,
             "background_species": 0,
             "recordist": "Marc Anderson"
           },
           {
-            "media_id": 1312717,
-            "xeno_canto": "XC1075795",
-            "type": "call",
-            "country": "Spain",
+            "media_id": 1312719,
+            "xeno_canto": "XC1075301",
+            "type": "song",
+            "country": "United Kingdom",
             "quality": "A",
-            "seconds": 48.8,
-            "background_species": 0,
-            "recordist": "Marc Anderson"
+            "seconds": 134.0,
+            "background_species": 2,
+            "recordist": "Lee Alder"
+          },
+          {
+            "media_id": 1312706,
+            "xeno_canto": "XC1079136",
+            "type": "song",
+            "country": "Germany",
+            "quality": "A",
+            "seconds": 87.0,
+            "background_species": 1,
+            "recordist": "Amselforscher"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto song, United Kingdom, Ireland, France first, quality A, no other birds"
       },
       "media": {
         "card": [
@@ -149,24 +160,35 @@
             "type": "call",
             "country": "Spain",
             "quality": "A",
-            "seconds": 69.3,
+            "seconds": 69.0,
             "background_species": 0,
             "recordist": "Esperanza Poveda"
           },
           {
-            "media_id": 1324531,
-            "xeno_canto": "XC1047611",
+            "media_id": 1324519,
+            "xeno_canto": "XC1075321",
             "type": "call",
-            "country": "Spain",
+            "country": "United Kingdom",
             "quality": "A",
-            "seconds": 111.5,
-            "background_species": 0,
-            "recordist": "Esperanza Poveda"
+            "seconds": 110.0,
+            "background_species": 1,
+            "recordist": "Lee Alder"
+          },
+          {
+            "media_id": 1324529,
+            "xeno_canto": "XC1053149",
+            "type": "call",
+            "country": "Germany",
+            "quality": "A",
+            "seconds": 189.0,
+            "background_species": 1,
+            "recordist": "Johannes Worona"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
+        "status": "chosen on stored xeno-canto details; listen before use",
         "available": 19,
-        "want": "call"
+        "want": "call",
+        "pick": "xeno-canto call, United Kingdom, Ireland, France first, quality A, no other birds"
       },
       "dont_confuse": {
         "en": "Dunnock (week 4): slimmer, thin bill, grey head."
@@ -215,35 +237,46 @@
         "en": "Under feeders and in hedges, with the males. In winter the sexes often feed in separate flocks."
       },
       "sound": {
-        "type": "call",
+        "type": "song and call",
         "describe": {
           "en": "A soft \"chip\" and the same ringing \"pink\" as the male."
         },
         "chosen": [
+          {
+            "media_id": 1326217,
+            "xeno_canto": "XC1079231",
+            "type": "song",
+            "country": "Spain",
+            "quality": "A",
+            "seconds": 47.0,
+            "background_species": 0,
+            "recordist": "Marc Anderson"
+          },
           {
             "media_id": 1326228,
             "xeno_canto": "XC1023759",
             "type": "call",
             "country": "Spain",
             "quality": "A",
-            "seconds": 62.2,
+            "seconds": 62.0,
             "background_species": 0,
             "recordist": "Paul Driver"
           },
           {
-            "media_id": 1326223,
-            "xeno_canto": "XC1031054",
-            "type": "call",
-            "country": "France",
+            "media_id": 1326230,
+            "xeno_canto": "XC1013520",
+            "type": "song",
+            "country": "Poland",
             "quality": "A",
-            "seconds": 46.3,
-            "background_species": 2,
-            "recordist": "Manuel Grosselet"
+            "seconds": 76.0,
+            "background_species": 0,
+            "recordist": "Romuald Mikusek"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
+        "status": "chosen on stored xeno-canto details; listen before use",
         "available": 19,
-        "want": "both"
+        "want": "both",
+        "pick": "xeno-canto both, United Kingdom, Ireland, France first, quality A, no other birds"
       },
       "media": {
         "card": [
@@ -289,34 +322,12 @@
         "en": "On every pond, with her ducklings in spring. She is the one that quacks."
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "The loud, descending \"quack-quack-quack-quack\" that everybody knows."
         },
-        "chosen": [
-          {
-            "media_id": 1194961,
-            "xeno_canto": "XC1029063",
-            "type": "call",
-            "country": "Belgium",
-            "quality": "A",
-            "seconds": 81.1,
-            "background_species": 0,
-            "recordist": "Xavier Riera"
-          },
-          {
-            "media_id": 1194970,
-            "xeno_canto": "XC705240",
-            "type": "call (take-off call)",
-            "country": "France",
-            "quality": "A",
-            "seconds": 35.8,
-            "background_species": 0,
-            "recordist": "Dominique Guillerme"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "media": {
         "card": [
@@ -361,34 +372,45 @@
         "en": "Swimming close behind the parents in summer and autumn. By the second summer the young bird is nearly white."
       },
       "sound": {
-        "type": "other",
+        "type": "call",
         "describe": {
           "en": "Quiet hissing and soft grunts; the wing beats of the adults carry far."
         },
         "chosen": [
           {
-            "media_id": 1193992,
-            "xeno_canto": "XC780323",
-            "type": "flight call (wingbeats)",
-            "country": "France",
+            "media_id": 1193999,
+            "xeno_canto": "XC656394",
+            "type": "call",
+            "country": "United Kingdom",
             "quality": "A",
-            "seconds": 45.3,
+            "seconds": 46.0,
             "background_species": 0,
-            "recordist": "Stanislas Wroza"
+            "recordist": "Guy Kirwan"
           },
           {
-            "media_id": 1193997,
-            "xeno_canto": "XC706444",
-            "type": "not specified (wingbeats)",
+            "media_id": 1193988,
+            "xeno_canto": "XC989045",
+            "type": "call",
+            "country": "United Kingdom",
+            "quality": "A",
+            "seconds": 48.0,
+            "background_species": 0,
+            "recordist": "David Darrell-Lambert"
+          },
+          {
+            "media_id": 1194003,
+            "xeno_canto": "XC636218",
+            "type": "call",
             "country": "Ireland",
             "quality": "A",
-            "seconds": 40.7,
+            "seconds": 49.0,
             "background_species": 0,
             "recordist": "Irish Wildlife Sounds"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto call, United Kingdom, Ireland, France first, quality A, no other birds"
       },
       "media": {
         "card": [

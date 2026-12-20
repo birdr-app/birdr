@@ -116,30 +116,30 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "song and call",
         "describe": {
           "en": "A thin, high “tsip-tsip-tsip” in flight, and a parachuting song flight."
         },
         "chosen": [
-          {
-            "media_id": 1325747,
-            "xeno_canto": "XC666827",
-            "type": "alarm call",
-            "country": "Ireland",
-            "quality": "A",
-            "seconds": 33,
-            "background_species": 0,
-            "recordist": "Irish Wildlife Sounds"
-          },
           {
             "media_id": 1325737,
             "xeno_canto": "XC1000070",
             "type": "song",
             "country": "Ireland",
             "quality": "A",
-            "seconds": 67,
+            "seconds": 67.0,
             "background_species": 0,
             "recordist": "Paul Archer"
+          },
+          {
+            "media_id": 1325751,
+            "xeno_canto": "XC637708",
+            "type": "call",
+            "country": "Belgium",
+            "quality": "A",
+            "seconds": 35.0,
+            "background_species": 0,
+            "recordist": "Peter Boesman"
           },
           {
             "media_id": 1325744,
@@ -147,14 +147,15 @@
             "type": "song",
             "country": "Netherlands",
             "quality": "A",
-            "seconds": 59,
+            "seconds": 59.0,
             "background_species": 0,
             "recordist": "Twan Mols"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
+        "status": "chosen on stored xeno-canto details; listen before use",
         "available": 20,
-        "want": "both"
+        "want": "both",
+        "pick": "xeno-canto both, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "The most common small streaky bird of open ground. In October, a stream of Meadow Pipits passes overhead calling."
@@ -245,30 +246,30 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "song and call",
         "describe": {
           "en": "A buzzing “teez” in flight and a loud, trilling song that ends with “see-ah, see-ah”."
         },
         "chosen": [
           {
-            "media_id": 1325785,
-            "xeno_canto": "XC917776",
-            "type": "alarm call",
-            "country": "Spain",
+            "media_id": 1325773,
+            "xeno_canto": "XC1080903",
+            "type": "song",
+            "country": "United Kingdom",
             "quality": "A",
-            "seconds": 34,
+            "seconds": 31.0,
             "background_species": 0,
-            "recordist": "Jacobo Ramil Millarengo"
+            "recordist": "David Darrell-Lambert"
           },
           {
-            "media_id": 1325780,
-            "xeno_canto": "XC998357",
-            "type": "song",
-            "country": "Sweden",
+            "media_id": 1325785,
+            "xeno_canto": "XC917776",
+            "type": "call",
+            "country": "Spain",
             "quality": "A",
-            "seconds": 60,
+            "seconds": 34.0,
             "background_species": 0,
-            "recordist": "Lars Edenius"
+            "recordist": "Jacobo Ramil Millarengo"
           },
           {
             "media_id": 1325788,
@@ -276,14 +277,15 @@
             "type": "song",
             "country": "France",
             "quality": "A",
-            "seconds": 74,
+            "seconds": 74.0,
             "background_species": 4,
             "recordist": "Olivier SWIFT, Hélène CARTAUD"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20,
-        "want": "both"
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 14,
+        "want": "both",
+        "pick": "xeno-canto both, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "The song flight, up from a treetop and down on stiff wings, is the best mark. In migration it is the call that you hear overhead."
@@ -374,45 +376,46 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "song and call",
         "describe": {
           "en": "A thin, rather harsh “fiist” or “feest”, and a rising, trilling song."
         },
         "chosen": [
-          {
-            "media_id": 1325873,
-            "xeno_canto": "XC1080868",
-            "type": "call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 55,
-            "background_species": 0,
-            "recordist": "David Darrell-Lambert"
-          },
-          {
-            "media_id": 1325887,
-            "xeno_canto": "XC687124",
-            "type": "flight call",
-            "country": "Ireland",
-            "quality": "A",
-            "seconds": 51,
-            "background_species": 0,
-            "recordist": "Irish Wildlife Sounds"
-          },
           {
             "media_id": 1325874,
             "xeno_canto": "XC1031273",
             "type": "song",
             "country": "United Kingdom",
             "quality": "A",
-            "seconds": 63,
+            "seconds": 63.0,
             "background_species": 0,
             "recordist": "Meena Haribal"
+          },
+          {
+            "media_id": 1325873,
+            "xeno_canto": "XC1080868",
+            "type": "call",
+            "country": "United Kingdom",
+            "quality": "A",
+            "seconds": 55.0,
+            "background_species": 0,
+            "recordist": "David Darrell-Lambert"
+          },
+          {
+            "media_id": 1325889,
+            "xeno_canto": "XC667503",
+            "type": "song",
+            "country": "Ireland",
+            "quality": "A",
+            "seconds": 264.0,
+            "background_species": 0,
+            "recordist": "Irish Wildlife Sounds"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
+        "status": "chosen on stored xeno-canto details; listen before use",
         "available": 20,
-        "want": "both"
+        "want": "both",
+        "pick": "xeno-canto both, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "A pipit that lives on the shore. A dark, olive-grey pipit on rocks in winter is a Rock Pipit."
@@ -503,45 +506,46 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "song and call",
         "describe": {
           "en": "A thin, sharp “pipit” or “tsweep”, higher than a Rock Pipit."
         },
         "chosen": [
           {
-            "media_id": 1325864,
-            "xeno_canto": "XC924582",
-            "type": "call, flight call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 69,
-            "background_species": 0,
-            "recordist": "Arjun Dutta"
-          },
-          {
-            "media_id": 1325854,
-            "xeno_canto": "XC1048860",
-            "type": "flight call",
-            "country": "Belgium",
-            "quality": "A",
-            "seconds": 42,
-            "background_species": 0,
-            "recordist": "Diego Fernandez Martinez"
-          },
-          {
-            "media_id": 1325860,
-            "xeno_canto": "XC953463",
-            "type": "flight call",
+            "media_id": 1325862,
+            "xeno_canto": "XC931586",
+            "type": "song",
             "country": "France",
             "quality": "A",
-            "seconds": 33,
+            "seconds": 33.0,
             "background_species": 0,
-            "recordist": "Stanislas Wroza"
+            "recordist": "Leconte Michel"
+          },
+          {
+            "media_id": 1325859,
+            "xeno_canto": "XC982396",
+            "type": "call",
+            "country": "France",
+            "quality": "A",
+            "seconds": 45.0,
+            "background_species": 0,
+            "recordist": "Benjamin Drillat"
+          },
+          {
+            "media_id": 1325861,
+            "xeno_canto": "XC942132",
+            "type": "song",
+            "country": "France",
+            "quality": "A",
+            "seconds": 73.0,
+            "background_species": 0,
+            "recordist": "Manuel Oudard"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20,
-        "want": "both"
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 19,
+        "want": "both",
+        "pick": "xeno-canto both, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "A winter pipit of watercress beds, a bird of the mountains in summer. Check the strong eyebrow and the clean underparts."
@@ -645,7 +649,7 @@
             "type": "flight call",
             "country": "Netherlands",
             "quality": "A",
-            "seconds": 32,
+            "seconds": 32.0,
             "background_species": 0,
             "recordist": "Toy Janssen"
           },
@@ -655,24 +659,25 @@
             "type": "flight call",
             "country": "Netherlands",
             "quality": "A",
-            "seconds": 33,
+            "seconds": 33.0,
             "background_species": 0,
             "recordist": "Jan Erik Kikkert"
           },
           {
-            "media_id": 1325833,
-            "xeno_canto": "XC991740",
-            "type": "flight call, song",
-            "country": "Belgium",
+            "media_id": 1325834,
+            "xeno_canto": "XC958045",
+            "type": "flight call",
+            "country": "France",
             "quality": "A",
-            "seconds": 85,
+            "seconds": 32.0,
             "background_species": 0,
-            "recordist": "Chèvremont Fabian"
+            "recordist": "MERCIER Christophe"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
+        "status": "chosen on stored xeno-canto details; listen before use",
         "available": 20,
-        "want": "call"
+        "want": "call",
+        "pick": "xeno-canto call, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "A pipit with a long, thin whistle. Known by its call, which is longer and thinner than any other pipit's."
@@ -769,39 +774,40 @@
         },
         "chosen": [
           {
-            "media_id": 1325256,
-            "xeno_canto": "XC903293",
-            "type": "flight call",
-            "country": "France",
+            "media_id": 1325247,
+            "xeno_canto": "XC1008883",
+            "type": "call",
+            "country": "Spain",
             "quality": "A",
-            "seconds": 34,
+            "seconds": 38.0,
             "background_species": 0,
-            "recordist": "Stanislas Wroza"
+            "recordist": "Jacobo Ramil Millarengo"
           },
           {
-            "media_id": 1325253,
-            "xeno_canto": "XC913257",
-            "type": "alarm call, call",
-            "country": "France",
+            "media_id": 1325246,
+            "xeno_canto": "XC1066313",
+            "type": "call",
+            "country": "Spain",
             "quality": "A",
-            "seconds": 36,
+            "seconds": 82.0,
             "background_species": 0,
-            "recordist": "Martin Billard"
+            "recordist": "Esperanza Poveda"
           },
           {
-            "media_id": 1325251,
-            "xeno_canto": "XC956834",
-            "type": "song",
-            "country": "France",
+            "media_id": 1325264,
+            "xeno_canto": "XC813509",
+            "type": "call",
+            "country": "Kazakhstan",
             "quality": "A",
-            "seconds": 32,
+            "seconds": 33.0,
             "background_species": 0,
-            "recordist": "julien Birard"
+            "recordist": "Peter Boesman"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
+        "status": "chosen on stored xeno-canto details; listen before use",
         "available": 20,
-        "want": "call"
+        "want": "call",
+        "pick": "xeno-canto call, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "It follows cattle, catching the insects they disturb. Several races meet in the area, and a male with a blue head in England is a Continental bird."
@@ -900,37 +906,38 @@
           {
             "media_id": 1350798,
             "xeno_canto": "XC594897",
-            "type": "call, anxiety",
+            "type": "call",
             "country": "United Kingdom",
             "quality": "A",
-            "seconds": 119,
+            "seconds": 119.0,
             "background_species": 0,
             "recordist": "Simon Elliott"
           },
           {
-            "media_id": 1350791,
-            "xeno_canto": "XC1190538",
-            "type": "flight call",
-            "country": "Netherlands",
+            "media_id": 1350794,
+            "xeno_canto": "XC871729",
+            "type": "call",
+            "country": "Norway",
             "quality": "A",
-            "seconds": 3,
+            "seconds": 24.0,
             "background_species": 0,
-            "recordist": "rudolf amersfoort"
+            "recordist": "Stein Ø. Nilsen"
           },
           {
-            "media_id": 1350790,
-            "xeno_canto": "XC1193745",
+            "media_id": 1350793,
+            "xeno_canto": "XC1039252",
             "type": "flight call",
-            "country": "France",
+            "country": "Sweden",
             "quality": "A",
-            "seconds": 9,
+            "seconds": 11.0,
             "background_species": 0,
-            "recordist": "Lucien Hueber"
+            "recordist": "Kasper Wieck"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 32,
-        "want": "call"
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 31,
+        "want": "call",
+        "pick": "xeno-canto call, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "The wagtail of clear streams. The long tail is the longest of any wagtail, and the yellow belly is easily seen when it perches on a rock."
@@ -1035,7 +1042,7 @@
             "type": "call",
             "country": "France",
             "quality": "A",
-            "seconds": 74,
+            "seconds": 74.0,
             "background_species": 0,
             "recordist": "Olivier SWIFT"
           },
@@ -1045,7 +1052,7 @@
             "type": "call",
             "country": "Sweden",
             "quality": "A",
-            "seconds": 33,
+            "seconds": 33.0,
             "background_species": 0,
             "recordist": "Ulf Elman"
           },
@@ -1055,14 +1062,15 @@
             "type": "call",
             "country": "Sweden",
             "quality": "A",
-            "seconds": 33,
+            "seconds": 33.0,
             "background_species": 0,
             "recordist": "Lars Edenius"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
+        "status": "chosen on stored xeno-canto details; listen before use",
         "available": 20,
-        "want": "call"
+        "want": "call",
+        "pick": "xeno-canto call, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "The familiar wagtail of car parks and fields. In spring, many of the \"Pied\" Wagtails you see in England are grey-backed Continental visitors."

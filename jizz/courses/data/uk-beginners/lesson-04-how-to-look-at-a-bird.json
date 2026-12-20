@@ -72,28 +72,39 @@
         },
         "chosen": [
           {
-            "media_id": 1309991,
-            "xeno_canto": "XC1079535",
-            "type": "imitation, song",
-            "country": "Netherlands",
+            "media_id": 1310004,
+            "xeno_canto": "XC962697",
+            "type": "song",
+            "country": "United Kingdom",
             "quality": "A",
-            "seconds": 89.7,
-            "background_species": 0,
-            "recordist": "Jorge Leitão"
+            "seconds": 63.0,
+            "background_species": 3,
+            "recordist": "Lee Alder"
           },
           {
-            "media_id": 1310005,
-            "xeno_canto": "XC946413",
-            "type": "alarm call, call, flight call, song",
-            "country": "Netherlands",
+            "media_id": 1309992,
+            "xeno_canto": "XC1075384",
+            "type": "song",
+            "country": "France",
             "quality": "A",
-            "seconds": 423.5,
-            "background_species": 0,
-            "recordist": "Joost van Bruggen"
+            "seconds": 270.0,
+            "background_species": 1,
+            "recordist": "Olivier SWIFT"
+          },
+          {
+            "media_id": 1310009,
+            "xeno_canto": "XC893246",
+            "type": "song",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 62.0,
+            "background_species": 1,
+            "recordist": "Lars Edenius"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 19
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 19,
+        "pick": "xeno-canto song, United Kingdom, Ireland, France first, quality A, no other birds"
       },
       "note": {
         "en": "The white spots are the tips of new feathers. Over the winter they wear off, and by spring the Starling is glossy and dark."
@@ -147,11 +158,31 @@
         "en": "Woods, parks, gardens and hedges. Scratches around under feeders. In flight you see a lot of white in wing and tail. One of the commonest birds in Britain."
       },
       "sound": {
-        "type": "song",
+        "type": "song and call",
         "describe": {
           "en": "A cheerful rattle that runs downhill and ends with a flourish, from February to July. Its call is a ringing \"pink\"."
         },
         "chosen": [
+          {
+            "media_id": 1326217,
+            "xeno_canto": "XC1079231",
+            "type": "song",
+            "country": "Spain",
+            "quality": "A",
+            "seconds": 47.0,
+            "background_species": 0,
+            "recordist": "Marc Anderson"
+          },
+          {
+            "media_id": 1326228,
+            "xeno_canto": "XC1023759",
+            "type": "call",
+            "country": "Spain",
+            "quality": "A",
+            "seconds": 62.0,
+            "background_species": 0,
+            "recordist": "Paul Driver"
+          },
           {
             "media_id": 1326230,
             "xeno_canto": "XC1013520",
@@ -161,21 +192,12 @@
             "seconds": 76.0,
             "background_species": 0,
             "recordist": "Romuald Mikusek"
-          },
-          {
-            "media_id": 1326214,
-            "xeno_canto": "XC1079234",
-            "type": "song",
-            "country": "Spain",
-            "quality": "A",
-            "seconds": 68.2,
-            "background_species": 0,
-            "recordist": "Marc Anderson"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
+        "status": "chosen on stored xeno-canto details; listen before use",
         "available": 19,
-        "want": "both"
+        "want": "both",
+        "pick": "xeno-canto both, United Kingdom, Ireland, France first, quality A, no other birds"
       },
       "media": {
         "card": [
@@ -234,23 +256,34 @@
             "type": "song",
             "country": "France",
             "quality": "A",
-            "seconds": 37.4,
+            "seconds": 37.0,
             "background_species": 0,
             "recordist": "Benjamin Drillat"
           },
           {
-            "media_id": 1324451,
-            "xeno_canto": "XC1011603",
+            "media_id": 1324465,
+            "xeno_canto": "XC900945",
+            "type": "song",
+            "country": "France",
+            "quality": "A",
+            "seconds": 58.0,
+            "background_species": 0,
+            "recordist": "Martin Billard"
+          },
+          {
+            "media_id": 1324452,
+            "xeno_canto": "XC1011602",
             "type": "song",
             "country": "Sweden",
             "quality": "A",
-            "seconds": 35.4,
+            "seconds": 31.0,
             "background_species": 0,
             "recordist": "Lars Edenius"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto song, United Kingdom, Ireland, France first, quality A, no other birds"
       },
       "dont_confuse": {
         "en": "House Sparrow (week 1): thick bill, and the male has a black bib."
@@ -307,12 +340,22 @@
         },
         "chosen": [
           {
+            "media_id": 1308223,
+            "xeno_canto": "XC1060173",
+            "type": "song",
+            "country": "United Kingdom",
+            "quality": "A",
+            "seconds": 152.0,
+            "background_species": 0,
+            "recordist": "Michał Jezierski"
+          },
+          {
             "media_id": 1308225,
             "xeno_canto": "XC1055856",
             "type": "song",
             "country": "France",
             "quality": "A",
-            "seconds": 62.1,
+            "seconds": 62.0,
             "background_species": 0,
             "recordist": "François Guibert"
           },
@@ -327,8 +370,9 @@
             "recordist": "Marc Anderson"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto song, United Kingdom, Ireland, France first, quality A, no other birds"
       },
       "media": {
         "card": [

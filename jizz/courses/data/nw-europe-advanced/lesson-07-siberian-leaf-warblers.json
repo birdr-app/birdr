@@ -127,7 +127,7 @@
             "type": "call",
             "country": "France",
             "quality": "A",
-            "seconds": 44,
+            "seconds": 44.0,
             "background_species": 0,
             "recordist": "Stanislas Wroza"
           },
@@ -137,7 +137,7 @@
             "type": "call",
             "country": "Estonia",
             "quality": "A",
-            "seconds": 96,
+            "seconds": 96.0,
             "background_species": 0,
             "recordist": "Uku Paal"
           },
@@ -147,14 +147,15 @@
             "type": "call",
             "country": "Portugal",
             "quality": "A",
-            "seconds": 200,
+            "seconds": 200.0,
             "background_species": 0,
             "recordist": "Paweł Malczyk"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20,
-        "want": "call"
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 19,
+        "want": "call",
+        "pick": "xeno-canto call, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "The commonest Siberian bird in autumn: more are seen every year. Listen for the call in a tit flock or in a sycamore in October."
@@ -236,34 +237,25 @@
             "type": "call",
             "country": "China",
             "quality": "A",
-            "seconds": 45,
+            "seconds": 45.0,
             "background_species": 0,
             "recordist": "Bo Shunqi"
           },
           {
-            "media_id": 1298136,
-            "xeno_canto": "XC992673",
-            "type": "song",
+            "media_id": 1298145,
+            "xeno_canto": "XC906347",
+            "type": "call",
             "country": "China",
             "quality": "A",
-            "seconds": 33,
-            "background_species": 0,
-            "recordist": "Feather V"
-          },
-          {
-            "media_id": 1298133,
-            "xeno_canto": "XC1016402",
-            "type": "song",
-            "country": "China",
-            "quality": "A",
-            "seconds": 40,
-            "background_species": 0,
-            "recordist": "Dave Guo"
+            "seconds": 61.0,
+            "background_species": 1,
+            "recordist": "Dave GUO"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
+        "status": "chosen on stored xeno-canto details; listen before use",
         "available": 20,
-        "want": "call"
+        "want": "call",
+        "pick": "xeno-canto call, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "A gem. It often hovers in front of foliage like a miniature hummingbird, and flashes its yellow rump. The size is smaller than a Yellow-browed Warbler and the call is quieter."
@@ -324,19 +316,9 @@
             "type": "call",
             "country": "United Kingdom",
             "quality": "A",
-            "seconds": 49,
+            "seconds": 49.0,
             "background_species": 0,
             "recordist": "Arjun Dutta"
-          },
-          {
-            "media_id": 1298079,
-            "xeno_canto": "XC1060840",
-            "type": "call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 64,
-            "background_species": 0,
-            "recordist": "Julien Birard"
           },
           {
             "media_id": 1298081,
@@ -344,14 +326,25 @@
             "type": "call",
             "country": "Denmark",
             "quality": "A",
-            "seconds": 45,
+            "seconds": 45.0,
             "background_species": 0,
             "recordist": "Jens Kirkeby"
+          },
+          {
+            "media_id": 1298082,
+            "xeno_canto": "XC1051950",
+            "type": "call",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 49.0,
+            "background_species": 0,
+            "recordist": "Erik Wahlgren"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20,
-        "want": "call"
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 19,
+        "want": "call",
+        "pick": "xeno-canto call, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "Hume's is the one you get by call: a rare, dull Yellow-browed look-alike. The call tells you, and a photograph of the wing bars tells the rest."
@@ -424,39 +417,40 @@
         },
         "chosen": [
           {
+            "media_id": 1298976,
+            "xeno_canto": "XC812830",
+            "type": "song",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 57.0,
+            "background_species": 0,
+            "recordist": "Lars Edenius"
+          },
+          {
             "media_id": 1298983,
             "xeno_canto": "XC763589",
             "type": "call",
             "country": "Singapore",
             "quality": "A",
-            "seconds": 33,
+            "seconds": 33.0,
             "background_species": 0,
             "recordist": "Ding Li Yong"
           },
           {
-            "media_id": 1298982,
-            "xeno_canto": "XC785236",
+            "media_id": 1298967,
+            "xeno_canto": "XC1010643",
             "type": "song",
-            "country": "Norway",
+            "country": "Sweden",
             "quality": "A",
-            "seconds": 89,
+            "seconds": 72.0,
             "background_species": 0,
-            "recordist": "Teet Sirotkin"
-          },
-          {
-            "media_id": 1298968,
-            "xeno_canto": "XC929906",
-            "type": "call",
-            "country": "United States",
-            "quality": "A",
-            "seconds": 34,
-            "background_species": 0,
-            "recordist": "Yoann Blanchon"
+            "recordist": "Fredrik Grahn"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
+        "status": "chosen on stored xeno-canto details; listen before use",
         "available": 20,
-        "want": "both"
+        "want": "both",
+        "pick": "xeno-canto both, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "A big, plain leaf warbler for a late September gale. It is a long-distance migrant, wintering in the Philippines and Indonesia."
@@ -531,7 +525,7 @@
         }
       },
       "sound": {
-        "type": "song and call",
+        "type": "call",
         "describe": {
           "en": "A loud, high “chi-wee” and a hurried song that ends with a flourish."
         },
@@ -542,34 +536,35 @@
             "type": "call",
             "country": "China",
             "quality": "A",
-            "seconds": 33,
+            "seconds": 33.0,
             "background_species": 0,
             "recordist": "Peter Boesman"
           },
           {
-            "media_id": 1298843,
-            "xeno_canto": "XC913920",
-            "type": "song",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 38,
+            "media_id": 1298824,
+            "xeno_canto": "XC1075252",
+            "type": "call",
+            "country": "Laos",
+            "quality": "C",
+            "seconds": 48.0,
             "background_species": 0,
-            "recordist": "Lars Edenius"
+            "recordist": "Bram Piot"
           },
           {
-            "media_id": 1298832,
-            "xeno_canto": "XC1009041",
-            "type": "song",
+            "media_id": 1298831,
+            "xeno_canto": "XC1010319",
+            "type": "call",
             "country": "Kazakhstan",
             "quality": "A",
-            "seconds": 97,
+            "seconds": 45.0,
             "background_species": 0,
             "recordist": "Erik Hansson"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
+        "status": "chosen on stored xeno-canto details; listen before use",
         "available": 20,
-        "want": "call"
+        "want": "call",
+        "pick": "xeno-canto call, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "A leaf warbler, with a 'something not quite right' look: a thin wing bar, a pale supercilium and a long bill. Often found by its call."
@@ -625,39 +620,40 @@
         },
         "chosen": [
           {
-            "media_id": 1298245,
-            "xeno_canto": "XC961178",
-            "type": "alarm call",
+            "media_id": 1298242,
+            "xeno_canto": "XC1069399",
+            "type": "call",
             "country": "Thailand",
-            "quality": "A",
-            "seconds": 24,
+            "quality": "B",
+            "seconds": 24.0,
             "background_species": 0,
-            "recordist": "David Darrell-Lambert"
+            "recordist": "Arend Wassink"
           },
           {
-            "media_id": 1298239,
-            "xeno_canto": "XC711682",
-            "type": "subsong",
-            "country": "Laos",
-            "quality": "A",
-            "seconds": 59,
-            "background_species": 0,
-            "recordist": "Bram Piot"
-          },
-          {
-            "media_id": 1298231,
-            "xeno_canto": "XC923571",
-            "type": "song",
+            "media_id": 1298238,
+            "xeno_canto": "XC750628",
+            "type": "call",
             "country": "China",
-            "quality": "A",
-            "seconds": 62,
+            "quality": "B",
+            "seconds": 58.0,
             "background_species": 0,
-            "recordist": "Ding Li Yong"
+            "recordist": "Geoff Carey"
+          },
+          {
+            "media_id": 1298226,
+            "xeno_canto": "XC1071070",
+            "type": "call",
+            "country": "Taiwan",
+            "quality": "B",
+            "seconds": 55.0,
+            "background_species": 0,
+            "recordist": "Chi-Hsuan Shao"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
+        "status": "chosen on stored xeno-canto details; listen before use",
         "available": 20,
-        "want": "call"
+        "want": "call",
+        "pick": "xeno-canto call, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "A skulker: it moves like a mouse in thick scrub, and a view of the bold eyebrow and the heavy legs tells you what it is."
@@ -755,7 +751,7 @@
             "type": "call",
             "country": "Ireland",
             "quality": "A",
-            "seconds": 70,
+            "seconds": 70.0,
             "background_species": 0,
             "recordist": "Paul Kelly"
           },
@@ -765,7 +761,7 @@
             "type": "call",
             "country": "Mongolia",
             "quality": "A",
-            "seconds": 39,
+            "seconds": 39.0,
             "background_species": 0,
             "recordist": "Ding Li Yong"
           },
@@ -775,14 +771,15 @@
             "type": "call",
             "country": "China",
             "quality": "A",
-            "seconds": 40,
+            "seconds": 40.0,
             "background_species": 0,
             "recordist": "Bo Shunqi薄顺奇"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
+        "status": "chosen on stored xeno-canto details; listen before use",
         "available": 20,
-        "want": "call"
+        "want": "call",
+        "pick": "xeno-canto call, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "Even when it hides, the call betrays it. Like a Chiffchaff that has been dipped in tea and has had a stronger eyebrow added."

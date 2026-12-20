@@ -66,34 +66,12 @@
         "en": "Park lakes, reservoirs and gravel pits, all year. Dives for food and bobs up like a cork."
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "Not very vocal; a soft, whistled \"wheeoo\" in the breeding season."
         },
-        "chosen": [
-          {
-            "media_id": 1195388,
-            "xeno_canto": "XC1001514",
-            "type": "call",
-            "country": "United Kingdom",
-            "quality": "B",
-            "seconds": 36.8,
-            "background_species": 0,
-            "recordist": "David Darrell-Lambert"
-          },
-          {
-            "media_id": 1195390,
-            "xeno_canto": "XC736695",
-            "type": "call",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 53.9,
-            "background_species": 0,
-            "recordist": "Alan Dalton"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "media": {
         "card": [
@@ -139,34 +117,12 @@
         "en": "Shallow pools and marshes, mostly in winter. Hides at the edge of the reeds, and takes off straight up when disturbed."
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A short, clear \"krrit\" or \"pip\", like a whistle on a squeaky toy."
         },
-        "chosen": [
-          {
-            "media_id": 1195118,
-            "xeno_canto": "XC698774",
-            "type": "call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 66.4,
-            "background_species": 0,
-            "recordist": "Jack Berteau"
-          },
-          {
-            "media_id": 1195108,
-            "xeno_canto": "XC998356",
-            "type": "call",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 49.4,
-            "background_species": 0,
-            "recordist": "Lars Edenius"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "media": {
         "card": [
@@ -213,34 +169,12 @@
         "en": "Estuaries, wet grassland and flooded fields in winter, in big flocks. Grazes on grass, like a small goose."
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A clear, whistled \"whee-oo\" from a flock, one of the great sounds of winter wetlands."
         },
-        "chosen": [
-          {
-            "media_id": 1194774,
-            "xeno_canto": "XC994797",
-            "type": "call",
-            "country": "United Kingdom",
-            "quality": "B",
-            "seconds": 43.7,
-            "background_species": 0,
-            "recordist": "David Darrell-Lambert"
-          },
-          {
-            "media_id": 1194775,
-            "xeno_canto": "XC994796",
-            "type": "call",
-            "country": "United Kingdom",
-            "quality": "B",
-            "seconds": 34.8,
-            "background_species": 0,
-            "recordist": "David Darrell-Lambert"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "media": {
         "card": [
@@ -287,34 +221,12 @@
         "en": "Lakes and gravel pits, mostly in the south and east. Easy to overlook; a plain grey duck with a smart black rear end."
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A low, rasping \"reb\" or \"kaak\", a bit like a Mallard."
         },
-        "chosen": [
-          {
-            "media_id": 1194731,
-            "xeno_canto": "XC995001",
-            "type": "alarm call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 37.7,
-            "background_species": 0,
-            "recordist": "David Darrell-Lambert"
-          },
-          {
-            "media_id": 1194748,
-            "xeno_canto": "XC323621",
-            "type": "alarm call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 33.9,
-            "background_species": 0,
-            "recordist": "Ashley Fisher"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "media": {
         "card": [
@@ -362,34 +274,12 @@
         "en": "Shallow lakes, flooded fields and marshes. Swims low, with the bill held down, sweeping it through the water."
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A soft, hollow \"took-took\" in the breeding season."
         },
-        "chosen": [
-          {
-            "media_id": 1194729,
-            "xeno_canto": "XC992752",
-            "type": "flight call, nocturnal flight call",
-            "country": "Netherlands",
-            "quality": "A",
-            "seconds": 12.7,
-            "background_species": 0,
-            "recordist": "Joost van Bruggen"
-          },
-          {
-            "media_id": 1194726,
-            "xeno_canto": "XC996356",
-            "type": "call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 10.0,
-            "background_species": 0,
-            "recordist": "David Darrell-Lambert"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 16
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "media": {
         "card": [

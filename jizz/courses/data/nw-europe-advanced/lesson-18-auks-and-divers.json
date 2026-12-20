@@ -119,44 +119,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "At the colony a loud, growling “aaarrr” and a purr."
         },
-        "chosen": [
-          {
-            "media_id": 1220659,
-            "xeno_canto": "XC986509",
-            "type": "call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 33,
-            "background_species": 0,
-            "recordist": "David Darrell-Lambert"
-          },
-          {
-            "media_id": 1220663,
-            "xeno_canto": "XC944246",
-            "type": "call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 45,
-            "background_species": 0,
-            "recordist": "Arjun Dutta"
-          },
-          {
-            "media_id": 1220671,
-            "xeno_canto": "XC734672",
-            "type": "call",
-            "country": "Ireland",
-            "quality": "A",
-            "seconds": 31,
-            "background_species": 0,
-            "recordist": "Irish Wildlife Sounds"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "The cliff-ledge breeder. In summer the face is dark brown, in winter it is white with a thin dark line behind the eye."
@@ -256,44 +224,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "At the colony, a low, growling purr."
         },
-        "chosen": [
-          {
-            "media_id": 1220611,
-            "xeno_canto": "XC611010",
-            "type": "calling club, chick calling, just fledged chick in surf",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 361,
-            "background_species": 0,
-            "recordist": "Rombout de Wijs"
-          },
-          {
-            "media_id": 1220609,
-            "xeno_canto": "XC734707",
-            "type": "call",
-            "country": "Ireland",
-            "quality": "A",
-            "seconds": 72,
-            "background_species": 0,
-            "recordist": "Irish Wildlife Sounds"
-          },
-          {
-            "media_id": 1220608,
-            "xeno_canto": "XC764872",
-            "type": "call",
-            "country": "Spain",
-            "quality": "A",
-            "seconds": 48,
-            "background_species": 0,
-            "recordist": "Sergi Carreras"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "A guillemot's cousin, with the sharper-looking, blunt bill and the black, not brown, upperparts. It cocks its tail when swimming."
@@ -377,44 +313,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "At the burrow a low, growling “arrr”."
         },
-        "chosen": [
-          {
-            "media_id": 1220503,
-            "xeno_canto": "XC318408",
-            "type": "call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 53,
-            "background_species": 0,
-            "recordist": "david m"
-          },
-          {
-            "media_id": 1220495,
-            "xeno_canto": "XC572384",
-            "type": "call, moaning call underground",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 89,
-            "background_species": 0,
-            "recordist": "Simon Elliott"
-          },
-          {
-            "media_id": 1220493,
-            "xeno_canto": "XC611009",
-            "type": "call, calls in burrow, chick in burrow, chick and adult in burrow",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 433,
-            "background_species": 0,
-            "recordist": "Rombout de Wijs"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "Seabird photos show the bright summer Puffin, but a bird seen from land in October is likely to be a dull, grey-faced one. Look at the small size and the stubby bill."
@@ -502,44 +406,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A high, thin, whistling “peeeee”."
         },
-        "chosen": [
-          {
-            "media_id": 1220576,
-            "xeno_canto": "XC664357",
-            "type": "call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 125,
-            "background_species": 0,
-            "recordist": "Anthony McGeehan "
-          },
-          {
-            "media_id": 1220571,
-            "xeno_canto": "XC734751",
-            "type": "call, display",
-            "country": "Ireland",
-            "quality": "A",
-            "seconds": 108,
-            "background_species": 0,
-            "recordist": "Irish Wildlife Sounds"
-          },
-          {
-            "media_id": 1220567,
-            "xeno_canto": "XC795139",
-            "type": "song",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 120,
-            "background_species": 0,
-            "recordist": "Tom Gale"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "A resident of rocky coasts, easy to see from a harbour wall. The white wing patch and red legs are the signs."
@@ -631,44 +503,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A high, trilling, chattering “kree-ee-ee”."
         },
-        "chosen": [
-          {
-            "media_id": 1220632,
-            "xeno_canto": "XC428867",
-            "type": "call",
-            "country": "Norway",
-            "quality": "A",
-            "seconds": 16,
-            "background_species": 0,
-            "recordist": "Jacob Lotz"
-          },
-          {
-            "media_id": 1220627,
-            "xeno_canto": "XC193958",
-            "type": "flight call",
-            "country": "Norway",
-            "quality": "A",
-            "seconds": 66,
-            "background_species": 0,
-            "recordist": "Rob van Bemmelen"
-          },
-          {
-            "media_id": 1220626,
-            "xeno_canto": "XC321238",
-            "type": "call",
-            "country": "Norway",
-            "quality": "A",
-            "seconds": 98,
-            "background_species": 0,
-            "recordist": "Tim de Boer"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 15
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "A tiny seabird that arrives with northerly gales. A wreck can strand dozens inland after a winter storm."
@@ -768,44 +608,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "In flight, a goose-like, rapid “kak-kak-kak”. At the lake, a wailing cry."
         },
-        "chosen": [
-          {
-            "media_id": 1222434,
-            "xeno_canto": "XC803778",
-            "type": "flight call",
-            "country": "Norway",
-            "quality": "A",
-            "seconds": 49,
-            "background_species": 0,
-            "recordist": "Grégoire Chauvot"
-          },
-          {
-            "media_id": 1222437,
-            "xeno_canto": "XC740791",
-            "type": "flight call",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 33,
-            "background_species": 0,
-            "recordist": "Alan Dalton"
-          },
-          {
-            "media_id": 1222435,
-            "xeno_canto": "XC745896",
-            "type": "flight call",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 38,
-            "background_species": 0,
-            "recordist": "Lars Edenius"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "The commonest diver at sea. The thin, upturned bill and the pale, speckled back are the marks."
@@ -905,44 +713,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A rarely heard, loud, mournful wail."
         },
-        "chosen": [
-          {
-            "media_id": 1222458,
-            "xeno_canto": "XC675952",
-            "type": "call",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 32,
-            "background_species": 0,
-            "recordist": "Lars Edenius"
-          },
-          {
-            "media_id": 1222464,
-            "xeno_canto": "XC197897",
-            "type": "call",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 33,
-            "background_species": 3,
-            "recordist": "Patrik Åberg"
-          },
-          {
-            "media_id": 1222451,
-            "xeno_canto": "XC922071",
-            "type": "song",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 116,
-            "background_species": 0,
-            "recordist": "Teet Sirotkin"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "Compare with the other divers in poor light: it is the bird in the middle. The neat black-and-white line between neck and throat is the mark."
@@ -1038,44 +814,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "Silent in winter; a loud, yodelling wail in summer."
         },
-        "chosen": [
-          {
-            "media_id": 1222501,
-            "xeno_canto": "XC488026",
-            "type": "call, tremelo",
-            "country": "Iceland",
-            "quality": "A",
-            "seconds": 46,
-            "background_species": 0,
-            "recordist": "Stanislas Wroza"
-          },
-          {
-            "media_id": 1222494,
-            "xeno_canto": "XC601772",
-            "type": "call",
-            "country": "Canada",
-            "quality": "A",
-            "seconds": 41,
-            "background_species": 0,
-            "recordist": "Peter Ward and Ken Hall"
-          },
-          {
-            "media_id": 1222497,
-            "xeno_canto": "XC579491",
-            "type": "song",
-            "country": "Iceland",
-            "quality": "A",
-            "seconds": 32,
-            "background_species": 0,
-            "recordist": "Panvert Robin"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "The biggest diver, and a bird that dives for minutes. Look for the flat forehead and the heavy bill."
@@ -1133,9 +877,7 @@
     ],
     "review_questions": 3,
     "modes": {
-      "photo": 6,
-      "photo_sound": 3,
-      "sound": 3
+      "photo": 12
     },
     "position": "last step of the lesson"
   },

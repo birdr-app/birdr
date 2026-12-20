@@ -66,34 +66,12 @@
         "en": "Parks, fields, reservoirs and rubbish tips, far from the sea too. In winter it is the gull on the park pond, begging for bread."
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A harsh, grating \"kree-ar\", and a lot of squabbling."
         },
-        "chosen": [
-          {
-            "media_id": 1220919,
-            "xeno_canto": "XC992784",
-            "type": "call",
-            "country": "Belgium",
-            "quality": "A",
-            "seconds": 33.9,
-            "background_species": 0,
-            "recordist": "Kelle Moreau"
-          },
-          {
-            "media_id": 1220929,
-            "xeno_canto": "XC792490",
-            "type": "call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 40.0,
-            "background_species": 0,
-            "recordist": "Simon Elliott"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "The hood is chocolate-brown, not black. It is only worn from spring to late summer."
@@ -141,34 +119,12 @@
         "en": "Playing fields, farmland and coasts, mostly in winter in the south. In Scotland it also breeds on moors and lochs."
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A high, laughing \"kee-ya, kee-ya\", higher than a Herring Gull."
         },
-        "chosen": [
-          {
-            "media_id": 1221241,
-            "xeno_canto": "XC801975",
-            "type": "call",
-            "country": "Netherlands",
-            "quality": "A",
-            "seconds": 42.2,
-            "background_species": 0,
-            "recordist": "guus van duin"
-          },
-          {
-            "media_id": 1221240,
-            "xeno_canto": "XC801979",
-            "type": "call",
-            "country": "Netherlands",
-            "quality": "A",
-            "seconds": 57.1,
-            "background_species": 0,
-            "recordist": "guus van duin"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "Despite its name, it is not the most common gull. That's the Black-headed Gull."
@@ -219,34 +175,12 @@
         "en": "The classic seaside gull, and increasingly in towns too, nesting on roofs. It steals chips from your hand."
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "The long, wailing \"kyow-kyow-kyow\" you hear at every seaside."
         },
-        "chosen": [
-          {
-            "media_id": 1221373,
-            "xeno_canto": "XC953928",
-            "type": "call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 55.9,
-            "background_species": 0,
-            "recordist": "Sonothèque ADVL"
-          },
-          {
-            "media_id": 1221369,
-            "xeno_canto": "XC1025218",
-            "type": "flight call",
-            "country": "Ireland",
-            "quality": "A",
-            "seconds": 38.5,
-            "background_species": 0,
-            "recordist": "Colm Philpott"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "It has declined a lot in Britain, and is now on the red list of birds of conservation concern."
@@ -297,34 +231,12 @@
         "en": "Coasts, reservoirs, landfill sites and city rooftops. Many fly south for the winter; some stay."
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A deeper, hoarser \"kyow\" than a Herring Gull."
         },
-        "chosen": [
-          {
-            "media_id": 1221471,
-            "xeno_canto": "XC281182",
-            "type": "call",
-            "country": "Belgium",
-            "quality": "A",
-            "seconds": 76.4,
-            "background_species": 0,
-            "recordist": "Peter Boesman"
-          },
-          {
-            "media_id": 1221458,
-            "xeno_canto": "XC1023979",
-            "type": "call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 73.5,
-            "background_species": 0,
-            "recordist": "Anthony McGeehan"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "media": {
         "card": [

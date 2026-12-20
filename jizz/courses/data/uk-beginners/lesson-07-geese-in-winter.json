@@ -69,7 +69,7 @@
             "type": "call",
             "country": "United Kingdom",
             "quality": "A",
-            "seconds": 32.7,
+            "seconds": 32.0,
             "background_species": 0,
             "recordist": "David Darrell-Lambert"
           },
@@ -82,10 +82,21 @@
             "seconds": 40.0,
             "background_species": 0,
             "recordist": "Agris Celmins"
+          },
+          {
+            "media_id": 1193902,
+            "xeno_canto": "XC994512",
+            "type": "call",
+            "country": "France",
+            "quality": "A",
+            "seconds": 68.0,
+            "background_species": 0,
+            "recordist": "Grégoire Chauvot"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto call, United Kingdom, Ireland, France first, quality A, no other birds"
       },
       "note": {
         "en": "It is not a winter visitor but a resident, so you can practise on it any time of the year."
@@ -147,23 +158,34 @@
             "type": "call",
             "country": "Sweden",
             "quality": "A",
-            "seconds": 36.6,
+            "seconds": 36.0,
             "background_species": 0,
             "recordist": "Lars Edenius"
           },
           {
-            "media_id": 1193701,
-            "xeno_canto": "XC1031817",
-            "type": "flight call",
-            "country": "France",
+            "media_id": 1193707,
+            "xeno_canto": "XC941845",
+            "type": "call",
+            "country": "Sweden",
             "quality": "A",
-            "seconds": 35.0,
+            "seconds": 72.0,
             "background_species": 0,
-            "recordist": "David Darrell-Lambert"
+            "recordist": "Ulf Elman"
+          },
+          {
+            "media_id": 1193714,
+            "xeno_canto": "XC834778",
+            "type": "call",
+            "country": "United Kingdom",
+            "quality": "A",
+            "seconds": 222.0,
+            "background_species": 3,
+            "recordist": "David Bissett"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 19
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 19,
+        "pick": "xeno-canto call, United Kingdom, Ireland, France first, quality A, no other birds"
       },
       "note": {
         "en": "The farmyard goose is a descendant of the Greylag."
@@ -220,14 +242,24 @@
         },
         "chosen": [
           {
-            "media_id": 1193817,
-            "xeno_canto": "XC1049085",
-            "type": "call, flight call, nocturnal flight call",
+            "media_id": 1193833,
+            "xeno_canto": "XC463606",
+            "type": "call",
+            "country": "Germany",
+            "quality": "A",
+            "seconds": 58.0,
+            "background_species": 0,
+            "recordist": "Jorge Leitão"
+          },
+          {
+            "media_id": 1193826,
+            "xeno_canto": "XC591415",
+            "type": "call",
             "country": "United Kingdom",
             "quality": "A",
-            "seconds": 47.4,
-            "background_species": 0,
-            "recordist": "Mark Pearson"
+            "seconds": 127.0,
+            "background_species": 1,
+            "recordist": "Simon Elliott"
           },
           {
             "media_id": 1193819,
@@ -235,12 +267,14 @@
             "type": "flight call",
             "country": "United Kingdom",
             "quality": "A",
-            "seconds": 36.7,
+            "seconds": 36.0,
             "background_species": 0,
             "recordist": "David Darrell-Lambert"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use"
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto call, United Kingdom, Ireland, France first, quality A, no other birds"
       },
       "note": {
         "en": "Most Pink-footed Geese in Britain breed in Iceland and Greenland, and come here for the winter."
@@ -292,28 +326,39 @@
         },
         "chosen": [
           {
-            "media_id": 1193867,
-            "xeno_canto": "XC589833",
-            "type": "flight call",
-            "country": "Netherlands",
+            "media_id": 1193868,
+            "xeno_canto": "XC511842",
+            "type": "call",
+            "country": "Sweden",
             "quality": "A",
-            "seconds": 37.0,
-            "background_species": 0,
-            "recordist": "Peter Boesman"
+            "seconds": 56.0,
+            "background_species": 2,
+            "recordist": "Patrik Åberg"
           },
           {
-            "media_id": 1193861,
-            "xeno_canto": "XC691722",
-            "type": "flight call, nocturnal flight call",
-            "country": "Netherlands",
+            "media_id": 1193857,
+            "xeno_canto": "XC930164",
+            "type": "call",
+            "country": "Sweden",
             "quality": "A",
-            "seconds": 50.4,
+            "seconds": 110.0,
+            "background_species": 2,
+            "recordist": "Ulf Elman"
+          },
+          {
+            "media_id": 1193869,
+            "xeno_canto": "XC499728",
+            "type": "flight call",
+            "country": "United Kingdom",
+            "quality": "A",
+            "seconds": 45.0,
             "background_species": 0,
-            "recordist": "Joost van Bruggen"
+            "recordist": "Andrew Harrop"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto call, United Kingdom, Ireland, France first, quality A, no other birds"
       },
       "note": {
         "en": "In the Middle Ages people thought these geese grew out of barnacles on driftwood. That is how they got their name."
@@ -375,22 +420,34 @@
             "type": "call",
             "country": "United Kingdom",
             "quality": "A",
-            "seconds": 33.8,
+            "seconds": 33.0,
             "background_species": 0,
             "recordist": "David Darrell-Lambert"
           },
           {
-            "media_id": 1193844,
-            "xeno_canto": "XC994307",
+            "media_id": 1193853,
+            "xeno_canto": "XC973114",
             "type": "call",
             "country": "United Kingdom",
             "quality": "A",
-            "seconds": 36.9,
+            "seconds": 140.0,
             "background_species": 0,
-            "recordist": "David Darrell-Lambert"
+            "recordist": "David Bissett"
+          },
+          {
+            "media_id": 1193840,
+            "xeno_canto": "XC1048432",
+            "type": "call",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 37.0,
+            "background_species": 0,
+            "recordist": "Mats Olsson"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use"
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto call, United Kingdom, Ireland, France first, quality A, no other birds"
       },
       "note": {
         "en": "The dark-bellied birds here come from Siberia. A paler, light-bellied form winters in Ireland and at Lindisfarne; we leave that one for later."

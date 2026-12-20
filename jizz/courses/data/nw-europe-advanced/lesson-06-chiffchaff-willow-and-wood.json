@@ -122,24 +122,24 @@
         },
         "chosen": [
           {
-            "media_id": 1298449,
-            "xeno_canto": "XC994607",
-            "type": "call",
-            "country": "Spain",
-            "quality": "A",
-            "seconds": 35,
-            "background_species": 3,
-            "recordist": "João Tomás"
-          },
-          {
             "media_id": 1298458,
             "xeno_canto": "XC985808",
             "type": "song",
             "country": "Netherlands",
             "quality": "A",
-            "seconds": 73,
+            "seconds": 73.0,
             "background_species": 0,
             "recordist": "Abe Bakker"
+          },
+          {
+            "media_id": 1298449,
+            "xeno_canto": "XC994607",
+            "type": "call",
+            "country": "Spain",
+            "quality": "A",
+            "seconds": 35.0,
+            "background_species": 3,
+            "recordist": "João Tomás"
           },
           {
             "media_id": 1298460,
@@ -147,14 +147,15 @@
             "type": "song",
             "country": "France",
             "quality": "A",
-            "seconds": 127,
+            "seconds": 127.0,
             "background_species": 0,
             "recordist": "Olivier SWIFT"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20,
-        "want": "both"
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 19,
+        "want": "both",
+        "pick": "xeno-canto both, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "The first migrant warbler in spring, and the one you hear in winter in a sewage works in Cornwall. Birds in the east may be Siberian Chiffchaffs, paler and buff, with a very different call."
@@ -251,24 +252,24 @@
         },
         "chosen": [
           {
-            "media_id": 1298389,
-            "xeno_canto": "XC1047057",
-            "type": "call",
-            "country": "Spain",
-            "quality": "A",
-            "seconds": 47,
-            "background_species": 2,
-            "recordist": "João Tomás"
-          },
-          {
             "media_id": 1298398,
             "xeno_canto": "XC1000141",
             "type": "song",
             "country": "United Kingdom",
             "quality": "A",
-            "seconds": 45,
+            "seconds": 45.0,
             "background_species": 0,
             "recordist": "David Pennington"
+          },
+          {
+            "media_id": 1298389,
+            "xeno_canto": "XC1047057",
+            "type": "call",
+            "country": "Spain",
+            "quality": "A",
+            "seconds": 47.0,
+            "background_species": 2,
+            "recordist": "João Tomás"
           },
           {
             "media_id": 1298402,
@@ -276,14 +277,15 @@
             "type": "song",
             "country": "France",
             "quality": "A",
-            "seconds": 49,
+            "seconds": 49.0,
             "background_species": 0,
             "recordist": "Noé Ferrari"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
+        "status": "chosen on stored xeno-canto details; listen before use",
         "available": 20,
-        "want": "both"
+        "want": "both",
+        "pick": "xeno-canto both, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "The commonest bird in a Scandinavian forest in May. Its numbers have fallen heavily in southern England in the last thirty years."
@@ -380,24 +382,24 @@
         },
         "chosen": [
           {
-            "media_id": 1297963,
-            "xeno_canto": "XC997377",
-            "type": "call",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 32,
-            "background_species": 0,
-            "recordist": "Lars Edenius"
-          },
-          {
             "media_id": 1297967,
             "xeno_canto": "XC937151",
             "type": "song",
             "country": "United Kingdom",
             "quality": "A",
-            "seconds": 315,
+            "seconds": 315.0,
             "background_species": 0,
             "recordist": "Arjun Dutta"
+          },
+          {
+            "media_id": 1297963,
+            "xeno_canto": "XC997377",
+            "type": "call",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 32.0,
+            "background_species": 0,
+            "recordist": "Lars Edenius"
           },
           {
             "media_id": 1297969,
@@ -405,14 +407,15 @@
             "type": "song",
             "country": "Germany",
             "quality": "A",
-            "seconds": 37,
+            "seconds": 37.0,
             "background_species": 0,
             "recordist": "W. Agster"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
+        "status": "chosen on stored xeno-canto details; listen before use",
         "available": 20,
-        "want": "both"
+        "want": "both",
+        "pick": "xeno-canto both, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "A wood warbler needs old woods with little undergrowth, and it is declining. The song and the clean white belly are what you look for."
@@ -477,39 +480,40 @@
         },
         "chosen": [
           {
-            "media_id": 1345627,
-            "xeno_canto": "XC1097725",
-            "type": "call",
-            "country": "Portugal",
-            "quality": "A",
-            "seconds": 31,
-            "background_species": 0,
-            "recordist": "Jorge Leitão"
-          },
-          {
             "media_id": 1345637,
             "xeno_canto": "XC1089131",
             "type": "song",
             "country": "Spain",
             "quality": "A",
-            "seconds": 38,
+            "seconds": 38.0,
             "background_species": 0,
             "recordist": "Pere Josa"
           },
           {
-            "media_id": 1345623,
-            "xeno_canto": "XC1103735",
-            "type": "call, song",
-            "country": "Netherlands",
+            "media_id": 1345627,
+            "xeno_canto": "XC1097725",
+            "type": "call",
+            "country": "Portugal",
             "quality": "A",
-            "seconds": 118,
+            "seconds": 31.0,
             "background_species": 0,
-            "recordist": "Joost van Bruggen"
+            "recordist": "Jorge Leitão"
+          },
+          {
+            "media_id": 1345633,
+            "xeno_canto": "XC1089181",
+            "type": "song",
+            "country": "Spain",
+            "quality": "A",
+            "seconds": 88.0,
+            "background_species": 0,
+            "recordist": "Jacobo Ramil Millarengo"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
+        "status": "chosen on stored xeno-canto details; listen before use",
         "available": 20,
-        "want": "both"
+        "want": "both",
+        "pick": "xeno-canto both, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "A bird to identify by ear, not by sight. In Britain a singing bird in April, with a song that does not match a Chiffchaff's, is the one to record."
@@ -574,24 +578,24 @@
         },
         "chosen": [
           {
-            "media_id": 1297979,
-            "xeno_canto": "XC1048995",
-            "type": "call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 43,
-            "background_species": 4,
-            "recordist": "Jack Berteau"
-          },
-          {
             "media_id": 1297992,
             "xeno_canto": "XC919843",
             "type": "song",
             "country": "Germany",
             "quality": "A",
-            "seconds": 73,
+            "seconds": 73.0,
             "background_species": 0,
             "recordist": "Markus Jacobs"
+          },
+          {
+            "media_id": 1297979,
+            "xeno_canto": "XC1048995",
+            "type": "call",
+            "country": "France",
+            "quality": "A",
+            "seconds": 43.0,
+            "background_species": 4,
+            "recordist": "Jack Berteau"
           },
           {
             "media_id": 1297986,
@@ -599,14 +603,15 @@
             "type": "song",
             "country": "France",
             "quality": "A",
-            "seconds": 92,
+            "seconds": 92.0,
             "background_species": 0,
             "recordist": "Chèvremont Fabian"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
+        "status": "chosen on stored xeno-canto details; listen before use",
         "available": 20,
-        "want": "both"
+        "want": "both",
+        "pick": "xeno-canto both, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "A southern bird that, with its pale back and green wing, looks quite different from Willow Warbler. In the UK it is a spring or autumn rarity."
@@ -703,39 +708,40 @@
         },
         "chosen": [
           {
-            "media_id": 1306735,
-            "xeno_canto": "XC520603",
-            "type": "call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 57,
-            "background_species": 0,
-            "recordist": "Tanguy Loïs"
-          },
-          {
             "media_id": 1306733,
             "xeno_canto": "XC569378",
             "type": "song",
             "country": "France",
             "quality": "A",
-            "seconds": 208,
+            "seconds": 208.0,
             "background_species": 0,
             "recordist": "Stanislas Wroza"
           },
           {
-            "media_id": 1306724,
-            "xeno_canto": "XC740238",
+            "media_id": 1306735,
+            "xeno_canto": "XC520603",
             "type": "call",
-            "country": "Sweden",
+            "country": "France",
             "quality": "A",
-            "seconds": 40,
+            "seconds": 57.0,
             "background_species": 0,
-            "recordist": "Lars Edenius"
+            "recordist": "Tanguy Loïs"
+          },
+          {
+            "media_id": 1306720,
+            "xeno_canto": "XC902450",
+            "type": "song",
+            "country": "Norway",
+            "quality": "A",
+            "seconds": 40.0,
+            "background_species": 0,
+            "recordist": "Elias A. Ryberg"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
+        "status": "chosen on stored xeno-canto details; listen before use",
         "available": 20,
-        "want": "both"
+        "want": "both",
+        "pick": "xeno-canto both, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "The smallest bird in Europe, and it often travels with tits in winter. In autumn, a tree-top full of Goldcrests is a good sign that other rarities are about."
@@ -820,39 +826,40 @@
         },
         "chosen": [
           {
-            "media_id": 1306780,
-            "xeno_canto": "XC1058994",
-            "type": "call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 33,
-            "background_species": 0,
-            "recordist": "Arjun Dutta"
-          },
-          {
-            "media_id": 1306789,
-            "xeno_canto": "XC1032044",
+            "media_id": 1306778,
+            "xeno_canto": "XC1075764",
             "type": "song",
-            "country": "Netherlands",
-            "quality": "A",
-            "seconds": 51,
+            "country": "Spain",
+            "quality": "B",
+            "seconds": 41.0,
             "background_species": 0,
-            "recordist": "bert de bruin"
+            "recordist": "Marc Anderson"
           },
           {
-            "media_id": 1306784,
-            "xeno_canto": "XC1051287",
-            "type": "call, flight call, nocturnal flight call",
-            "country": "France",
+            "media_id": 1306786,
+            "xeno_canto": "XC1045423",
+            "type": "call",
+            "country": "Spain",
             "quality": "A",
-            "seconds": 35,
+            "seconds": 57.0,
             "background_species": 0,
-            "recordist": "Thierry THOMAS"
+            "recordist": "Jacobo Ramil Millarengo"
+          },
+          {
+            "media_id": 1306779,
+            "xeno_canto": "XC1075175",
+            "type": "song",
+            "country": "Poland",
+            "quality": "B",
+            "seconds": 133.0,
+            "background_species": 0,
+            "recordist": "Romuald Mikusek"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20,
-        "want": "both"
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 19,
+        "want": "both",
+        "pick": "xeno-canto both, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "Very smart: the face looks painted. In the UK it is a scarce bird of south coast woods and gardens in winter."

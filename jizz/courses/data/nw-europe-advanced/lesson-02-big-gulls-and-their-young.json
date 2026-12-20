@@ -86,44 +86,12 @@
       },
       "where_data": {},
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "Thin, mewing begging calls and the “kee-ow” of the adults."
         },
-        "chosen": [
-          {
-            "media_id": 1343834,
-            "xeno_canto": "XC1025218",
-            "type": "flight call",
-            "country": "Ireland",
-            "quality": "A",
-            "seconds": 38,
-            "background_species": 0,
-            "recordist": "Colm Philpott"
-          },
-          {
-            "media_id": 1343849,
-            "xeno_canto": "XC717834",
-            "type": "flight call",
-            "country": "Ireland",
-            "quality": "A",
-            "seconds": 69,
-            "background_species": 0,
-            "recordist": "Irish Wildlife Sounds"
-          },
-          {
-            "media_id": 1343839,
-            "xeno_canto": "XC928132",
-            "type": "call, duet, song",
-            "country": "France",
-            "quality": "A",
-            "seconds": 44,
-            "background_species": 0,
-            "recordist": "FREDERIC Lionel"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "A first-winter is a lot browner than a first-winter Yellow-legged or Caspian: think of a Herring Gull as a tweed jacket, a Caspian as a white shirt."
@@ -223,44 +191,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A hoarse begging “keeah” and the deeper barking of adults."
         },
-        "chosen": [
-          {
-            "media_id": 1221469,
-            "xeno_canto": "XC326256",
-            "type": "call, flight call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 43,
-            "background_species": 0,
-            "recordist": "david m"
-          },
-          {
-            "media_id": 1221458,
-            "xeno_canto": "XC1023979",
-            "type": "call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 73,
-            "background_species": 0,
-            "recordist": "Anthony McGeehan "
-          },
-          {
-            "media_id": 1221471,
-            "xeno_canto": "XC281182",
-            "type": "call",
-            "country": "Belgium",
-            "quality": "A",
-            "seconds": 76,
-            "background_species": 0,
-            "recordist": "Peter Boesman"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "The inner wing is very dark, and only a thin pale window shows in the inner primaries. A first-winter that looks \"too dark\" for a Herring Gull is usually this species."
@@ -360,44 +296,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A deep “owk, owk” and a low, hoarse begging cry."
         },
-        "chosen": [
-          {
-            "media_id": 1221429,
-            "xeno_canto": "XC875426",
-            "type": "alarm call, call",
-            "country": "Norway",
-            "quality": "A",
-            "seconds": 105,
-            "background_species": 0,
-            "recordist": "Stein Ø. Nilsen"
-          },
-          {
-            "media_id": 1221434,
-            "xeno_canto": "XC749451",
-            "type": "call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 82,
-            "background_species": 2,
-            "recordist": "Jack Berteau"
-          },
-          {
-            "media_id": 1221423,
-            "xeno_canto": "XC994659",
-            "type": "call, song",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 56,
-            "background_species": 5,
-            "recordist": "Johan Södercrantz"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "At a distance it is a big chequered gull. Look for the size and the plain white head, not for streaks: first-winter Herring Gulls are brown and streaky, the great black-back is pale and pied."
@@ -489,44 +393,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A deep, harsh “ow-ow-ow” and a long laughing call, rougher than a Herring Gull."
         },
-        "chosen": [
-          {
-            "media_id": 1221390,
-            "xeno_canto": "XC1034350",
-            "type": "call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 58,
-            "background_species": 0,
-            "recordist": "David Darrell-Lambert"
-          },
-          {
-            "media_id": 1221387,
-            "xeno_canto": "XC1068427",
-            "type": "alarm call, call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 37,
-            "background_species": 0,
-            "recordist": "Lionel FREDERIC"
-          },
-          {
-            "media_id": 1221398,
-            "xeno_canto": "XC903131",
-            "type": "flight call, two birds chasing each other",
-            "country": "France",
-            "quality": "A",
-            "seconds": 40,
-            "background_species": 0,
-            "recordist": "Stanislas Wroza"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "A pale-headed gull in late summer, with a clean head while Herring Gulls are still streaked. The shape is the Herring Gull's, but heavier in the bill and the neck."
@@ -622,44 +494,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A long, nasal “kyow-kyow”, higher and thinner than a Herring Gull."
         },
-        "chosen": [
-          {
-            "media_id": 1221328,
-            "xeno_canto": "XC1015838",
-            "type": "flight call",
-            "country": "Poland",
-            "quality": "A",
-            "seconds": 34,
-            "background_species": 0,
-            "recordist": "Romuald Mikusek"
-          },
-          {
-            "media_id": 1221338,
-            "xeno_canto": "XC641572",
-            "type": "alarm call, call, flight call",
-            "country": "Poland",
-            "quality": "A",
-            "seconds": 41,
-            "background_species": 0,
-            "recordist": "Jacek Betleja"
-          },
-          {
-            "media_id": 1221332,
-            "xeno_canto": "XC1001262",
-            "type": "alarm call, duet, flight call",
-            "country": "Russian Federation",
-            "quality": "A",
-            "seconds": 39,
-            "background_species": 0,
-            "recordist": "Albert Lastukhin"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "It is the one to scan flocks for. Look for the pale, small-headed gull with the dark eye, the thin bill and the long wings. The adult is easy once you see its jizz."
@@ -759,44 +599,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A high, plaintive begging “keeeya”."
         },
-        "chosen": [
-          {
-            "media_id": 1221237,
-            "xeno_canto": "XC813832",
-            "type": "call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 70,
-            "background_species": 0,
-            "recordist": "Alex Lin-Moore"
-          },
-          {
-            "media_id": 1221241,
-            "xeno_canto": "XC801975",
-            "type": "call",
-            "country": "Netherlands",
-            "quality": "A",
-            "seconds": 42,
-            "background_species": 0,
-            "recordist": "guus van duin"
-          },
-          {
-            "media_id": 1221226,
-            "xeno_canto": "XC1080436",
-            "type": "call",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 32,
-            "background_species": 0,
-            "recordist": "Marc Anderson"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "Put it next to a Herring Gull and you will see the size gap. A first-winter Common Gull is easy to recognise by its neat black tail band on an otherwise clean white tail, much cleaner than a Herring Gull's tail."
@@ -852,9 +660,7 @@
     ],
     "review_questions": 3,
     "modes": {
-      "photo": 7,
-      "photo_sound": 4,
-      "sound": 1
+      "photo": 12
     },
     "position": "last step of the lesson"
   },

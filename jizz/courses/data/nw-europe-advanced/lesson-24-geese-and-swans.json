@@ -130,33 +130,34 @@
             "type": "call",
             "country": "United Kingdom",
             "quality": "A",
-            "seconds": 31,
+            "seconds": 31.0,
             "background_species": 0,
             "recordist": "David Darrell-Lambert"
           },
           {
-            "media_id": 1193746,
-            "xeno_canto": "XC996275",
-            "type": "flight call, nocturnal flight call",
-            "country": "Netherlands",
+            "media_id": 1193738,
+            "xeno_canto": "XC1060877",
+            "type": "call",
+            "country": "United States",
             "quality": "A",
-            "seconds": 134,
+            "seconds": 98.0,
             "background_species": 0,
-            "recordist": "Joost van Bruggen"
+            "recordist": "Benjamin Drillat"
           },
           {
-            "media_id": 1193736,
-            "xeno_canto": "XC1073870",
-            "type": "nocturnal flight call",
-            "country": "Belgium",
+            "media_id": 1193746,
+            "xeno_canto": "XC996275",
+            "type": "flight call",
+            "country": "Netherlands",
             "quality": "A",
-            "seconds": 46,
+            "seconds": 134.0,
             "background_species": 0,
-            "recordist": "Astrid Cervantes"
+            "recordist": "Joost van Bruggen"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 18,
+        "pick": "xeno-canto call, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "Flocks of thousands graze on Dutch and German grassland. Juveniles have no white on the face and no black belly bars, so they are harder."
@@ -250,38 +251,39 @@
         },
         "chosen": [
           {
-            "media_id": 1193779,
-            "xeno_canto": "XC944400",
-            "type": "flight call, nocturnal flight call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 36,
-            "background_species": 0,
-            "recordist": "Scott Wotherspoon"
-          },
-          {
-            "media_id": 1193791,
-            "xeno_canto": "XC562286",
-            "type": "flight call",
+            "media_id": 1193777,
+            "xeno_canto": "XC1048695",
+            "type": "call",
             "country": "Sweden",
             "quality": "A",
-            "seconds": 8,
+            "seconds": 54.0,
             "background_species": 0,
-            "recordist": "Lars Edenius"
+            "recordist": "Ulf Elman"
           },
           {
-            "media_id": 1193785,
-            "xeno_canto": "XC511819",
-            "type": "flight call",
-            "country": "Sweden",
+            "media_id": 1193786,
+            "xeno_canto": "XC124505",
+            "type": "call",
+            "country": "Poland",
             "quality": "A",
-            "seconds": 45,
-            "background_species": 0,
-            "recordist": "Patrik Åberg"
+            "seconds": 182.0,
+            "background_species": 3,
+            "recordist": "Jarek Matusiak"
+          },
+          {
+            "media_id": 1193793,
+            "xeno_canto": "XC1049968",
+            "type": "call",
+            "country": "Sweden",
+            "quality": "B",
+            "seconds": 70.0,
+            "background_species": 2,
+            "recordist": "Niclas Backstrom"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto call, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "A rare bird in winter, and a tall, lanky goose with a long bill. The orange band along the bill is longer and brighter than on the Tundra Bean Goose."
@@ -388,33 +390,34 @@
             "type": "call",
             "country": "Germany",
             "quality": "A",
-            "seconds": 38,
+            "seconds": 38.0,
             "background_species": 0,
             "recordist": "brickegickel"
           },
           {
-            "media_id": 1193806,
-            "xeno_canto": "XC855137",
-            "type": "flight call, flock",
-            "country": "Germany",
+            "media_id": 1193798,
+            "xeno_canto": "XC988387",
+            "type": "call",
+            "country": "China",
             "quality": "A",
-            "seconds": 79,
+            "seconds": 75.0,
             "background_species": 0,
-            "recordist": "Jorge Leitão"
+            "recordist": "Peter Boesman"
           },
           {
-            "media_id": 1193812,
-            "xeno_canto": "XC772673",
-            "type": "nocturnal flight call",
-            "country": "Estonia",
+            "media_id": 1193806,
+            "xeno_canto": "XC855137",
+            "type": "flight call",
+            "country": "Germany",
             "quality": "A",
-            "seconds": 31,
+            "seconds": 79.0,
             "background_species": 0,
-            "recordist": "Benoit Paepegaey"
+            "recordist": "Jorge Leitão"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto call, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "A compact grey-brown goose. The bill is the key: black with a thin orange band across."
@@ -520,38 +523,39 @@
         },
         "chosen": [
           {
+            "media_id": 1193833,
+            "xeno_canto": "XC463606",
+            "type": "call",
+            "country": "Germany",
+            "quality": "A",
+            "seconds": 58.0,
+            "background_species": 0,
+            "recordist": "Jorge Leitão"
+          },
+          {
+            "media_id": 1193826,
+            "xeno_canto": "XC591415",
+            "type": "call",
+            "country": "United Kingdom",
+            "quality": "A",
+            "seconds": 127.0,
+            "background_species": 1,
+            "recordist": "Simon Elliott"
+          },
+          {
             "media_id": 1193819,
             "xeno_canto": "XC993252",
             "type": "flight call",
             "country": "United Kingdom",
             "quality": "A",
-            "seconds": 36,
+            "seconds": 36.0,
             "background_species": 0,
             "recordist": "David Darrell-Lambert"
-          },
-          {
-            "media_id": 1193824,
-            "xeno_canto": "XC787561",
-            "type": "flight call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 40,
-            "background_species": 0,
-            "recordist": "Simon Elliott"
-          },
-          {
-            "media_id": 1193828,
-            "xeno_canto": "XC545552",
-            "type": "flight call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 44,
-            "background_species": 0,
-            "recordist": "B Whyte"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto call, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "They roost on estuaries and fly out at dawn in big skeins. The high calls are the sound of autumn in East Anglia."
@@ -616,12 +620,12 @@
         },
         "chosen": [
           {
-            "media_id": 1193760,
-            "xeno_canto": "XC564390",
+            "media_id": 1193758,
+            "xeno_canto": "XC611871",
             "type": "call",
             "country": "Sweden",
             "quality": "A",
-            "seconds": 14,
+            "seconds": 6.0,
             "background_species": 0,
             "recordist": "Lars Edenius"
           },
@@ -631,23 +635,24 @@
             "type": "call",
             "country": "Finland",
             "quality": "A",
-            "seconds": 5,
+            "seconds": 5.0,
             "background_species": 0,
             "recordist": "Tero Linjama"
           },
           {
-            "media_id": 1193757,
-            "xeno_canto": "XC910353",
-            "type": "flight call",
+            "media_id": 1193767,
+            "xeno_canto": "XC981361",
+            "type": "call",
             "country": "Sweden",
-            "quality": "A",
-            "seconds": 22,
-            "background_species": 5,
-            "recordist": "Johan Södercrantz"
+            "quality": "B",
+            "seconds": 16.0,
+            "background_species": 0,
+            "recordist": "Mats Olsson"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto call, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "A bird to look for in every flock of White-fronted Geese. The yellow eye ring and the white blaze that reaches the forehead are the marks."
@@ -741,24 +746,14 @@
         },
         "chosen": [
           {
-            "media_id": 1193938,
-            "xeno_canto": "XC769280",
+            "media_id": 1193941,
+            "xeno_canto": "XC769276",
             "type": "call",
             "country": "Netherlands",
             "quality": "A",
-            "seconds": 8,
+            "seconds": 6.0,
             "background_species": 0,
             "recordist": "Michel Veldt"
-          },
-          {
-            "media_id": 1193943,
-            "xeno_canto": "XC699552",
-            "type": "song",
-            "country": "Switzerland",
-            "quality": "A",
-            "seconds": 10,
-            "background_species": 0,
-            "recordist": "Pascal Christe"
           },
           {
             "media_id": 1193933,
@@ -766,13 +761,24 @@
             "type": "call",
             "country": "United Kingdom",
             "quality": "A",
-            "seconds": 105,
+            "seconds": 105.0,
             "background_species": 3,
             "recordist": "Mark Pearse"
+          },
+          {
+            "media_id": 1193934,
+            "xeno_canto": "XC367386",
+            "type": "call",
+            "country": "Netherlands",
+            "quality": "A",
+            "seconds": 49.0,
+            "background_species": 1,
+            "recordist": "Jacob Bosma"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto call, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "The most colourful goose of the Palearctic. A single bird among a flock of dark-bellied Brent Geese is a classic find."
@@ -878,22 +884,12 @@
         },
         "chosen": [
           {
-            "media_id": 1194095,
-            "xeno_canto": "XC942680",
-            "type": "flight call",
-            "country": "Ireland",
-            "quality": "A",
-            "seconds": 31,
-            "background_species": 0,
-            "recordist": "Paul Kelly"
-          },
-          {
             "media_id": 1194084,
             "xeno_canto": "XC1074257",
             "type": "call",
             "country": "Norway",
             "quality": "A",
-            "seconds": 56,
+            "seconds": 56.0,
             "background_species": 0,
             "recordist": "bert de bruin"
           },
@@ -903,13 +899,24 @@
             "type": "call",
             "country": "Sweden",
             "quality": "A",
-            "seconds": 91,
+            "seconds": 91.0,
             "background_species": 0,
             "recordist": "Thomas Bergman"
+          },
+          {
+            "media_id": 1194098,
+            "xeno_canto": "XC897975",
+            "type": "call",
+            "country": "Japan",
+            "quality": "A",
+            "seconds": 48.0,
+            "background_species": 0,
+            "recordist": "Barry Edmonston"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 19,
+        "pick": "xeno-canto call, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "The wild swan of the north. It holds its neck straight, unlike a Mute Swan's curved neck, and calls constantly."
@@ -1016,9 +1023,19 @@
             "type": "call",
             "country": "Netherlands",
             "quality": "A",
-            "seconds": 36,
+            "seconds": 36.0,
             "background_species": 0,
             "recordist": "Michel Veldt"
+          },
+          {
+            "media_id": 1194065,
+            "xeno_canto": "XC884115",
+            "type": "call",
+            "country": "Japan",
+            "quality": "A",
+            "seconds": 40.0,
+            "background_species": 1,
+            "recordist": "Barry Edmonston"
           },
           {
             "media_id": 1194081,
@@ -1026,23 +1043,14 @@
             "type": "flight call",
             "country": "France",
             "quality": "A",
-            "seconds": 37,
+            "seconds": 37.0,
             "background_species": 0,
             "recordist": "Stanislas Wroza"
-          },
-          {
-            "media_id": 1194076,
-            "xeno_canto": "XC721034",
-            "type": "flight call, nocturnal flight call",
-            "country": "Denmark",
-            "quality": "A",
-            "seconds": 38,
-            "background_species": 0,
-            "recordist": "Lars Mogensen"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto call, United Kingdom, Ireland, Netherlands first, quality A, no other birds"
       },
       "note": {
         "en": "A small swan from the Siberian tundra. Each one has a unique bill pattern, and the Slimbridge researchers have named hundreds of them."
