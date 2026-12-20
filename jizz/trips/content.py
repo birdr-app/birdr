@@ -355,55 +355,47 @@ TRIPS: dict[str, dict] = {
         'countries': ['NO', 'SE', 'FI'],
     },
     # The United States: country trip of the widespread birds (best-month records in at least four of the six lower-48
-    # regions) plus eight region packs by group of states. Draft: photos are unreviewed picks, approve them on /trip-photos.
-    'US': {'name': {'en': 'United States', 'nl': 'Verenigde Staten'}, 'languages': ('en', 'nl'), 'draft': True},
+    # regions) plus eight region packs by group of states. Published: some photos are unreviewed picks, approve them on /trip-photos.
+    'US': {'name': {'en': 'United States', 'nl': 'Verenigde Staten'}, 'languages': ('en', 'nl')},
     'US-NORTHEAST': {
         'name': {'en': 'Northeast', 'nl': 'Noordoosten'},
         'languages': ('en', 'nl'),
         'parent': 'US',
-        'draft': True,
     },
     'US-SOUTHEAST': {
         'name': {'en': 'Southeast and Florida', 'nl': 'Zuidoosten en Florida'},
         'languages': ('en', 'nl'),
         'parent': 'US',
-        'draft': True,
     },
     'US-TEXAS': {
         'name': {'en': 'Texas and the Gulf Coast', 'nl': 'Texas en de Golfkust'},
         'languages': ('en', 'nl'),
         'parent': 'US',
-        'draft': True,
     },
     'US-MIDWEST': {
         'name': {'en': 'Great Lakes and the Plains', 'nl': 'Grote Meren en de Prairies'},
         'languages': ('en', 'nl'),
         'parent': 'US',
-        'draft': True,
     },
     'US-ROCKIES': {
         'name': {'en': 'Rockies and the Southwest', 'nl': 'Rocky Mountains en het Zuidwesten'},
         'languages': ('en', 'nl'),
         'parent': 'US',
-        'draft': True,
     },
     'US-PACIFIC': {
         'name': {'en': 'Pacific coast and Northwest', 'nl': 'Pacifische kust en Noordwesten'},
         'languages': ('en', 'nl'),
         'parent': 'US',
-        'draft': True,
     },
     'US-ALASKA': {
         'name': {'en': 'Alaska', 'nl': 'Alaska'},
         'languages': ('en', 'nl'),
         'parent': 'US',
-        'draft': True,
     },
     'US-HAWAII': {
         'name': {'en': 'Hawaii', 'nl': 'Hawaï'},
         'languages': ('en', 'nl'),
         'parent': 'US',
-        'draft': True,
     },
     # Madagascar: country trip over the classic route plus three packs. Photos are unreviewed picks, approve them on /trip-photos.
     'MG': {'name': {'en': 'Madagascar', 'nl': 'Madagaskar'}, 'languages': ('en', 'nl')},
