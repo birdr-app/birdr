@@ -327,7 +327,8 @@
           }
         ],
         "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "available": 20,
+        "want": "call"
       },
       "media": {
         "card": [
@@ -402,7 +403,8 @@
           }
         ],
         "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "available": 20,
+        "want": "call"
       },
       "note": {
         "en": "In Scotland and Ireland you may meet a grey-and-black Hooded Crow, a close relative. A black crow in a big noisy flock with a bare grey face is a Rook."
@@ -479,7 +481,8 @@
           }
         ],
         "status": "chosen on xeno-canto details; listen before use",
-        "available": 17
+        "available": 17,
+        "want": "call"
       },
       "media": {
         "card": [

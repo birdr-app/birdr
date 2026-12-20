@@ -794,7 +794,9 @@
           }
         ],
         "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "available": 20,
+        "want": "call",
+        "force": true
       },
       "note": {
         "en": "A wader that lives in the wood, and flies in the evening above the treetops. The first Woodcock of the winter flies in on a moonlit night in October."
@@ -1047,7 +1049,8 @@
           }
         ],
         "status": "chosen on xeno-canto details; listen before use",
-        "available": 34
+        "available": 34,
+        "want": "both"
       },
       "note": {
         "en": "Not a single bird: it takes a pair to give the full call, “ke-wick” and “hoo-hoo-hooo”. They usually sit in a tree near a house."

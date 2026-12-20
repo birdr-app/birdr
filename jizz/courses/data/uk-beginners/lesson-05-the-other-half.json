@@ -165,7 +165,8 @@
           }
         ],
         "status": "chosen on xeno-canto details; listen before use",
-        "available": 19
+        "available": 19,
+        "want": "call"
       },
       "dont_confuse": {
         "en": "Dunnock (week 4): slimmer, thin bill, grey head."
@@ -241,7 +242,8 @@
           }
         ],
         "status": "chosen on xeno-canto details; listen before use",
-        "available": 19
+        "available": 19,
+        "want": "both"
       },
       "media": {
         "card": [

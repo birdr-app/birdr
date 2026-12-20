@@ -213,7 +213,7 @@ class CoursesOverviewTestCase(TestCase):
             response = self.client.get(f'/api/courses/{course}/texts/')
             self.assertEqual(response.status_code, 200, course)
             data = response.json()
-            self.assertIn(data['locale'], ('nl', 'en'))
+            self.assertIn(data['locale'], ('nl', 'en', 'fr'))
             for key in ('right', 'wrong', 'next_question', 'bird_n_of', 'back_to_course', 'look_for', 'kicker'):
                 self.assertTrue(data['texts'].get(key), (course, key))
         nl = self.client.get('/api/courses/nl-beginners/texts/').json()

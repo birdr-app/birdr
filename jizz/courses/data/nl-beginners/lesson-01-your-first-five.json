@@ -230,7 +230,8 @@
             "recordist": "Esperanza Poveda"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use"
+        "status": "chosen on xeno-canto details; listen before use",
+        "want": "call"
       },
       "note": {
         "en": "Far fewer than 40 years ago, but still in almost every town.",
@@ -321,7 +322,8 @@
             "recordist": "Jack Berteau"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use"
+        "status": "chosen on xeno-canto details; listen before use",
+        "want": "both"
       },
       "note": {
         "en": "Tip: a broad tie running down between the legs is a male; a thin one that stops halfway is a female.",

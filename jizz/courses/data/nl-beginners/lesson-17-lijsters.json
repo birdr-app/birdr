@@ -237,7 +237,8 @@
           }
         ],
         "status": "chosen on xeno-canto details; listen before use",
-        "available": 19
+        "available": 19,
+        "want": "call"
       },
       "media": {
         "card": [
@@ -308,7 +309,8 @@
           }
         ],
         "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "available": 20,
+        "want": "call"
       },
       "note": {
         "nl": "Op heldere oktobernachten trekken er duizenden over. Daar komen we op terug in een vervolgcursus."

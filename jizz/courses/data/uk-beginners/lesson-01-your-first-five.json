@@ -189,7 +189,8 @@
           }
         ],
         "status": "chosen on xeno-canto details; listen before use",
-        "available": 19
+        "available": 19,
+        "want": "call"
       },
       "note": {
         "en": "There are far fewer than there were 40 years ago, but you can still find them in most towns and villages."
@@ -263,7 +264,8 @@
           }
         ],
         "status": "chosen on xeno-canto details; listen before use",
-        "available": 17
+        "available": 17,
+        "want": "both"
       },
       "note": {
         "en": "Tip: a broad tie running down between the legs is a male; a thin one that stops halfway is a female."

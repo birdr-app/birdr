@@ -156,7 +156,8 @@
           }
         ],
         "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "available": 20,
+        "want": "both"
       },
       "note": {
         "en": "The sound of the countryside in spring. The white trailing edge to the wing and the crest are the marks."
@@ -289,7 +290,8 @@
           }
         ],
         "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "available": 20,
+        "want": "both"
       },
       "note": {
         "en": "A lark of heaths and forest clearings. A short tail and a delicate, stubby look make it clear."
@@ -422,7 +424,8 @@
           }
         ],
         "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "available": 20,
+        "want": "call"
       },
       "note": {
         "en": "A lark of the beach and the saltmarsh. Look for the yellow face and the black mask, even in winter."
@@ -559,7 +562,8 @@
           }
         ],
         "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "available": 20,
+        "want": "call"
       },
       "note": {
         "en": "A snowflake: a flock of Snow Buntings flies up like a flurry of white wings. They are bold and approachable."
@@ -696,7 +700,8 @@
           }
         ],
         "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "available": 20,
+        "want": "call"
       },
       "note": {
         "en": "A shy bird that crouches. It is found by its call, and is often with Snow Buntings or Skylarks."

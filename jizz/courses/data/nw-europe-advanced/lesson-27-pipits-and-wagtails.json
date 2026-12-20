@@ -153,7 +153,8 @@
           }
         ],
         "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "available": 20,
+        "want": "both"
       },
       "note": {
         "en": "The most common small streaky bird of open ground. In October, a stream of Meadow Pipits passes overhead calling."
@@ -281,7 +282,8 @@
           }
         ],
         "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "available": 20,
+        "want": "both"
       },
       "note": {
         "en": "The song flight, up from a treetop and down on stiff wings, is the best mark. In migration it is the call that you hear overhead."
@@ -409,7 +411,8 @@
           }
         ],
         "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "available": 20,
+        "want": "both"
       },
       "note": {
         "en": "A pipit that lives on the shore. A dark, olive-grey pipit on rocks in winter is a Rock Pipit."
@@ -537,7 +540,8 @@
           }
         ],
         "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "available": 20,
+        "want": "both"
       },
       "note": {
         "en": "A winter pipit of watercress beds, a bird of the mountains in summer. Check the strong eyebrow and the clean underparts."
@@ -667,7 +671,8 @@
           }
         ],
         "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "available": 20,
+        "want": "call"
       },
       "note": {
         "en": "A pipit with a long, thin whistle. Known by its call, which is longer and thinner than any other pipit's."
@@ -795,7 +800,8 @@
           }
         ],
         "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "available": 20,
+        "want": "call"
       },
       "note": {
         "en": "It follows cattle, catching the insects they disturb. Several races meet in the area, and a male with a blue head in England is a Continental bird."
@@ -923,7 +929,8 @@
           }
         ],
         "status": "chosen on xeno-canto details; listen before use",
-        "available": 32
+        "available": 32,
+        "want": "call"
       },
       "note": {
         "en": "The wagtail of clear streams. The long tail is the longest of any wagtail, and the yellow belly is easily seen when it perches on a rock."
@@ -1054,7 +1061,8 @@
           }
         ],
         "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "available": 20,
+        "want": "call"
       },
       "note": {
         "en": "The familiar wagtail of car parks and fields. In spring, many of the \"Pied\" Wagtails you see in England are grey-backed Continental visitors."

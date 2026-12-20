@@ -170,7 +170,8 @@
           }
         ],
         "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "available": 20,
+        "want": "both"
       },
       "media": {
         "card": [
@@ -244,7 +245,8 @@
           }
         ],
         "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "available": 20,
+        "want": "call"
       },
       "media": {
         "card": [
@@ -386,7 +388,8 @@
           }
         ],
         "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "available": 20,
+        "want": "call"
       },
       "note": {
         "en": "It is not a real tit but belongs to a family of its own. The nest is a ball of moss, spider webs and feathers."

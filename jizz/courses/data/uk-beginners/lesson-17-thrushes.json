@@ -245,7 +245,8 @@
           }
         ],
         "status": "chosen on xeno-canto details; listen before use",
-        "available": 19
+        "available": 19,
+        "want": "call"
       },
       "media": {
         "card": [
@@ -320,7 +321,8 @@
           }
         ],
         "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "available": 20,
+        "want": "call"
       },
       "media": {
         "card": [
