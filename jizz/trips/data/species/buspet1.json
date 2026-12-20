@@ -1,0 +1,22 @@
+{
+  "code": "buspet1",
+  "name": {
+    "en": "Sahel Bush Sparrow",
+    "nl": "Kleine rotsmus"
+  },
+  "latin": "Gymnoris dentata",
+  "look_for": [
+    {
+      "en": "Male: grey **crown**, rufous eyebrow, creamy **bib**",
+      "nl": "Mannetje: grijze **kruin**, roodbruine wenkbrauwstreep, roomwitte **keel**"
+    },
+    {
+      "en": "Plain sandy-brown above, creamy breast",
+      "nl": "Effen zandbruin boven, roomkleurige borst"
+    },
+    {
+      "en": "Female: browner, with two white **wing** bars",
+      "nl": "Vrouwtje: bruiner met twee witte **vleugelstrepen**"
+    }
+  ]
+}

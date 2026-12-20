@@ -1,0 +1,22 @@
+{
+  "code": "viebar1",
+  "name": {
+    "en": "Vieillot's Barbet",
+    "nl": "Rood-gele baardvogel"
+  },
+  "latin": "Lybius vieilloti",
+  "look_for": [
+    {
+      "en": "Red **head**, red-and-white **breast**",
+      "nl": "Rode **kop**, rood-witte **borst**"
+    },
+    {
+      "en": "Dark brown **back** with a yellow stripe",
+      "nl": "Donkerbruine **rug** met een gele streep"
+    },
+    {
+      "en": "Plump and short-tailed, thick dark **bill**",
+      "nl": "Gedrongen en kortstaartig, dikke donkere **snavel**"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "code": "whbgui1",
+  "name": {
+    "en": "White-breasted Guineafowl",
+    "nl": "Kalkoenparelhoen"
+  },
+  "latin": "Agelastes meleagrides",
+  "look_for": [
+    {
+      "en": "Bare red **head**, white **neck** and breast",
+      "nl": "Kale rode **kop**, witte **hals** en borst"
+    },
+    {
+      "en": "Rest of the body black, finely barred white",
+      "nl": "Rest van het lijf zwart met fijne witte strepen"
+    },
+    {
+      "en": "Walks in groups over the forest floor",
+      "nl": "Loopt in groepen over de bosbodem"
+    }
+  ]
+}

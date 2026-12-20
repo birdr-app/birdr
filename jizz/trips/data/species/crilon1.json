@@ -1,0 +1,22 @@
+{
+  "code": "crilon1",
+  "name": {
+    "en": "Cricket Longtail",
+    "nl": "Krekelprinia"
+  },
+  "latin": "Spiloptila clamans",
+  "look_for": [
+    {
+      "en": "Tiny buffy bird with a pale **eyebrow**",
+      "nl": "Klein roomkleurig vogeltje met een lichte **wenkbrauwstreep**"
+    },
+    {
+      "en": "Long, thin **tail** tipped white, jerked about",
+      "nl": "Lange, dunne **staart** met witte punt, steeds bewegend"
+    },
+    {
+      "en": "Restless groups in thorn scrub, cricket-like call",
+      "nl": "Rusteloze groepjes in doornstruweel, krekelachtige roep"
+    }
+  ]
+}

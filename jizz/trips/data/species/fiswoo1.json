@@ -1,0 +1,22 @@
+{
+  "code": "fiswoo1",
+  "name": {
+    "en": "Fine-spotted Woodpecker",
+    "nl": "Stippelspecht"
+  },
+  "latin": "Campethera punctuligera",
+  "look_for": [
+    {
+      "en": "Male: red **crown** and red **moustache**",
+      "nl": "Mannetje: rode **kruin** en rode **snorstreep**"
+    },
+    {
+      "en": "Female: red only on the rear **crown**",
+      "nl": "Vrouwtje: rood alleen op de achterkant van de **kruin**"
+    },
+    {
+      "en": "Green **back** with fine pale spots",
+      "nl": "Groene **rug** met fijne lichte stippen"
+    }
+  ]
+}

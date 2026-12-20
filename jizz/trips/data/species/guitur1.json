@@ -1,0 +1,22 @@
+{
+  "code": "guitur1",
+  "name": {
+    "en": "Guinea Turaco",
+    "nl": "Groene toerako"
+  },
+  "latin": "Tauraco persa",
+  "look_for": [
+    {
+      "en": "Green turaco with a red **bill**",
+      "nl": "Groene toerako met een rode **snavel**"
+    },
+    {
+      "en": "Rounded green **crest** with no white edge",
+      "nl": "Ronde groene **kuif** zonder witte rand"
+    },
+    {
+      "en": "Red and white patches round the **eye**",
+      "nl": "Rode en witte vlekken rond het **oog**"
+    }
+  ]
+}

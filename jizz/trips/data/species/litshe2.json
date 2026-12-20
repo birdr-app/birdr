@@ -1,0 +1,22 @@
+{
+  "code": "litshe2",
+  "name": {
+    "en": "Boyd's Shearwater",
+    "nl": "Kaapverdische kleine pijlstormvogel"
+  },
+  "latin": "Puffinus boydi",
+  "look_for": [
+    {
+      "en": "Small shearwater, black above and white below",
+      "nl": "Kleine pijlstormvogel, zwart boven en wit onder"
+    },
+    {
+      "en": "Fast, whirring wingbeats with short glides",
+      "nl": "Snelle, ratelende vleugelslagen met korte glijvluchten"
+    },
+    {
+      "en": "Nests on cliffs and islets, ashore at night",
+      "nl": "Broedt op kliffen en eilandjes, 's nachts aan land"
+    }
+  ]
+}

@@ -397,6 +397,44 @@ TRIPS: dict[str, dict] = {
         'languages': ('en', 'nl'),
         'parent': 'US',
     },
+    # West Africa: Mauritania to Nigeria as one trip (a row per country in the trip list), with five packs.
+    # Cabo Verde is a pack but not a row: its birds are not the mainland's. Some photos are unreviewed picks,
+    # see each scope.json and approve them on /trip-photos.
+    'WESTAFRICA': {
+        'name': {'en': 'West Africa', 'nl': 'West-Afrika'},
+        'languages': ('en', 'nl'),
+        'countries': ['MR', 'SN', 'GM', 'GW', 'GN', 'SL', 'LR', 'CI', 'GH', 'TG', 'BJ', 'NG', 'ML', 'BF', 'NE'],
+    },
+    'WESTAFRICA-GAMBIA': {
+        'name': {'en': 'The Gambia and Senegal', 'nl': 'Gambia en Senegal'},
+        'languages': ('en', 'nl'),
+        'parent': 'WESTAFRICA',
+        'countries': ['GM', 'SN'],
+    },
+    'WESTAFRICA-FOREST': {
+        'name': {'en': 'Upper Guinea rainforest', 'nl': 'Regenwoud van Boven-Guinea'},
+        'languages': ('en', 'nl'),
+        'parent': 'WESTAFRICA',
+        'countries': ['GH', 'CI', 'LR', 'SL', 'GN'],
+    },
+    'WESTAFRICA-SAHEL': {
+        'name': {'en': 'Savanna and Sahel', 'nl': 'Savanne en Sahel'},
+        'languages': ('en', 'nl'),
+        'parent': 'WESTAFRICA',
+        'countries': ['ML', 'BF', 'NE', 'NG', 'BJ', 'GH', 'TG', 'SN', 'MR'],
+    },
+    'WESTAFRICA-COAST': {
+        'name': {'en': 'Coastal wetlands and waders', 'nl': 'Kustwetlanden en steltlopers'},
+        'languages': ('en', 'nl'),
+        'parent': 'WESTAFRICA',
+        'countries': ['MR', 'SN', 'GM', 'GW', 'GH', 'TG', 'BJ', 'NG', 'GN', 'SL'],
+    },
+    'WESTAFRICA-CAPEVERDE': {
+        'name': {'en': 'Cabo Verde', 'nl': 'Kaapverdië'},
+        'languages': ('en', 'nl'),
+        'parent': 'WESTAFRICA',
+        'countries': ['CV'],
+    },
     # Madagascar: country trip over the classic route plus three packs. Photos are unreviewed picks, approve them on /trip-photos.
     'MG': {'name': {'en': 'Madagascar', 'nl': 'Madagaskar'}, 'languages': ('en', 'nl')},
     'MG-NORTH': {

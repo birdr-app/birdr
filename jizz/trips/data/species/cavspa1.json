@@ -1,0 +1,22 @@
+{
+  "code": "cavspa1",
+  "name": {
+    "en": "Cape Verde Sparrow",
+    "nl": "Kaapverdische mus"
+  },
+  "latin": "Passer iagoensis",
+  "look_for": [
+    {
+      "en": "Male: black **crown** and eye-stripe, cinnamon face",
+      "nl": "Mannetje: zwarte **kruin** en oogstreep, kaneelkleurig gezicht"
+    },
+    {
+      "en": "Small black **bib** on a pale grey breast",
+      "nl": "Kleine zwarte **bef** op een lichtgrijze borst"
+    },
+    {
+      "en": "Female: grey-brown with a pale eyebrow",
+      "nl": "Vrouwtje: grijsbruin met een lichte wenkbrauwstreep"
+    }
+  ]
+}

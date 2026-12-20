@@ -1,0 +1,22 @@
+{
+  "code": "ahafra2",
+  "name": {
+    "en": "Ahanta Spurfowl",
+    "nl": "Ahantafrankolijn"
+  },
+  "latin": "Pternistis ahantensis",
+  "look_for": [
+    {
+      "en": "Dark brown gamebird, streaked pale below",
+      "nl": "Donkerbruin hoen, onder met lichte strepen"
+    },
+    {
+      "en": "Bright red **legs** against dark brown plumage",
+      "nl": "Felrode **poten** tegen donkerbruin verenkleed"
+    },
+    {
+      "en": "Skulks in thickets, crosses tracks at dawn",
+      "nl": "Sluipt door struikgewas, steekt 's ochtends paden over"
+    }
+  ]
+}

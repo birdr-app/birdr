@@ -1,0 +1,22 @@
+{
+  "code": "combri2",
+  "name": {
+    "en": "Red-tailed Bristlebill",
+    "nl": "Roodstaartblada"
+  },
+  "latin": "Bleda syndactylus",
+  "look_for": [
+    {
+      "en": "Rufous **tail** and **rump** against an olive back",
+      "nl": "Roodbruine **staart** en **stuit** tegen een olijfgroene rug"
+    },
+    {
+      "en": "Bright yellow underparts, red **eye**",
+      "nl": "Felgele onderkant, rood **oog**"
+    },
+    {
+      "en": "Skulks low in the shaded understorey",
+      "nl": "Houdt zich laag op in de schaduwrijke ondergroei"
+    }
+  ]
+}

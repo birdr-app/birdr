@@ -1,0 +1,22 @@
+{
+  "code": "shidro1",
+  "name": {
+    "en": "Shining Drongo",
+    "nl": "Staalglansdrongo"
+  },
+  "latin": "Dicrurus atripennis",
+  "look_for": [
+    {
+      "en": "Glossy black with a short, shallowly forked **tail**",
+      "nl": "Glanzend zwart met een korte, ondiep gevorkte **staart**"
+    },
+    {
+      "en": "Glossier than Velvet-mantled Drongo",
+      "nl": "Glanziger dan de bosdrongo"
+    },
+    {
+      "en": "Keeps to the mid-storey, not the canopy",
+      "nl": "Zit in de middenlaag, niet in het kronendak"
+    }
+  ]
+}

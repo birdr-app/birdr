@@ -1,0 +1,22 @@
+{
+  "code": "blhlap1",
+  "name": {
+    "en": "Black-headed Lapwing",
+    "nl": "Zwartkopkievit"
+  },
+  "latin": "Vanellus tectus",
+  "look_for": [
+    {
+      "en": "Black **crown** with a thin, wispy **crest**",
+      "nl": "Zwarte **kruin** met een dun, ijl **kuifje**"
+    },
+    {
+      "en": "White **forehead** and lower face, red **bill**",
+      "nl": "Wit **voorhoofd** en witte onderwangen, rode **snavel**"
+    },
+    {
+      "en": "Red **legs**; white **tail** with black tip",
+      "nl": "Rode **poten**; witte **staart** met zwarte punt"
+    }
+  ]
+}

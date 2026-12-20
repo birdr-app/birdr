@@ -1,0 +1,59 @@
+{
+  "note": "Cabo Verde: Sal, Boa Vista, Maio, Santiago, Fogo, Sao Nicolau, Sao Vicente, Santo Antao and the islet Raso. Coordinates typed by hand; edit by hand.",
+  "areas": [
+    {
+      "name": "Sal (CV)",
+      "lat": 16.75,
+      "lon": -22.95,
+      "weight": 1
+    },
+    {
+      "name": "Boa Vista (CV)",
+      "lat": 16.1,
+      "lon": -22.8,
+      "weight": 1
+    },
+    {
+      "name": "Maio (CV)",
+      "lat": 15.2,
+      "lon": -23.2,
+      "weight": 1
+    },
+    {
+      "name": "Santiago (CV)",
+      "lat": 15.0,
+      "lon": -23.6,
+      "weight": 1
+    },
+    {
+      "name": "Fogo (CV)",
+      "lat": 14.95,
+      "lon": -24.35,
+      "weight": 1
+    },
+    {
+      "name": "Sao Nicolau (CV)",
+      "lat": 16.6,
+      "lon": -24.3,
+      "weight": 1
+    },
+    {
+      "name": "Raso (CV)",
+      "lat": 16.6,
+      "lon": -24.6,
+      "weight": 1
+    },
+    {
+      "name": "Sao Vicente (CV)",
+      "lat": 16.85,
+      "lon": -25.0,
+      "weight": 1
+    },
+    {
+      "name": "Santo Antao (CV)",
+      "lat": 17.05,
+      "lon": -25.15,
+      "weight": 1
+    }
+  ]
+}

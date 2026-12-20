@@ -1,0 +1,22 @@
+{
+  "code": "noacha1",
+  "name": {
+    "en": "Northern Anteater-Chat",
+    "nl": "Bruine miertapuit"
+  },
+  "latin": "Myrmecocichla aethiops",
+  "look_for": [
+    {
+      "en": "Sooty-brown with an upright stance",
+      "nl": "Roetbruin met een rechte houding"
+    },
+    {
+      "en": "White patch in the **wing** in flight",
+      "nl": "Witte vlek in de **vleugel** in vlucht"
+    },
+    {
+      "en": "Perches on termite mounds and low bushes",
+      "nl": "Zit op termietenheuvels en lage struiken"
+    }
+  ]
+}

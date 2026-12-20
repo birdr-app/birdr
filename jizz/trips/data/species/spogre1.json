@@ -1,0 +1,22 @@
+{
+  "code": "spogre1",
+  "name": {
+    "en": "Spotted Greenbul",
+    "nl": "Gevlekte buulbuul"
+  },
+  "latin": "Ixonotus guttatus",
+  "look_for": [
+    {
+      "en": "White spots on the **wings**, white outer **tail**",
+      "nl": "Witte vlekken op de **vleugels**, witte buitenste **staart**"
+    },
+    {
+      "en": "Small, active flocks in the canopy",
+      "nl": "Kleine, actieve groepjes in het kronendak"
+    },
+    {
+      "en": "Flicks one **wing** out; sharp 'stick' calls",
+      "nl": "Steekt één **vleugel** uit; scherpe 'stick'-roep"
+    }
+  ]
+}

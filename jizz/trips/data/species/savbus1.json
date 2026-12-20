@@ -1,0 +1,22 @@
+{
+  "code": "savbus1",
+  "name": {
+    "en": "Savile's Bustard",
+    "nl": "Sahelkuiftrap"
+  },
+  "latin": "Lophotis savilei",
+  "look_for": [
+    {
+      "en": "Small bustard; male has a black **belly**",
+      "nl": "Kleine trap; mannetje met een zwarte **buik**"
+    },
+    {
+      "en": "Grey **head**, small white **shoulder** strap",
+      "nl": "Grijze **kop** en een witte band op de **schouder**"
+    },
+    {
+      "en": "Freezes or creeps away, rarely flies",
+      "nl": "Verstart of sluipt weg en vliegt zelden"
+    }
+  ]
+}

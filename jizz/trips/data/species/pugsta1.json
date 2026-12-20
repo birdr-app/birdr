@@ -1,0 +1,22 @@
+{
+  "code": "pugsta1",
+  "name": {
+    "en": "Purple Starling",
+    "nl": "Purperglansspreeuw"
+  },
+  "latin": "Lamprotornis purpureus",
+  "look_for": [
+    {
+      "en": "Glossy purple-blue plumage, short **tail**",
+      "nl": "Glanzend paarsblauw verenkleed, korte **staart**"
+    },
+    {
+      "en": "Pale yellow **eye**",
+      "nl": "Lichtgele **iris**"
+    },
+    {
+      "en": "Stocky, often in noisy flocks",
+      "nl": "Gedrongen, vaak in luidruchtige groepen"
+    }
+  ]
+}

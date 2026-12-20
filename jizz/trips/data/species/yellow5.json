@@ -1,0 +1,22 @@
+{
+  "code": "yellow5",
+  "name": {
+    "en": "Blue Malkoha",
+    "nl": "Blauwe malkoha"
+  },
+  "latin": "Ceuthmochares aereus",
+  "look_for": [
+    {
+      "en": "Slim, dark cuckoo with a heavy yellow **bill**",
+      "nl": "Slanke, donkere koekoek met een zware gele **snavel**"
+    },
+    {
+      "en": "Dark blue above, grey on **head** and **belly**",
+      "nl": "Donkerblauw boven, grijs op **kop** en **buik**"
+    },
+    {
+      "en": "Skulks in vine tangles, calls in an accelerating trill",
+      "nl": "Sluipt door lianenwirwar, roept met een versnellende triller"
+    }
+  ]
+}

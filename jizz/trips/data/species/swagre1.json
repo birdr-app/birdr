@@ -1,0 +1,22 @@
+{
+  "code": "swagre1",
+  "name": {
+    "en": "Swamp Greenbul",
+    "nl": "Moerasbuulbuul"
+  },
+  "latin": "Thescelocichla leucopleura",
+  "look_for": [
+    {
+      "en": "Dark grey-green back, pale below",
+      "nl": "Donker grijsgroene rug, bleek eronder"
+    },
+    {
+      "en": "Pale-centred **head** feathers look streaked",
+      "nl": "Lichte veercentra geven de **kop** een gestreept uiterlijk"
+    },
+    {
+      "en": "Long **tail** with white tips on the outer feathers",
+      "nl": "Lange **staart** met witte punten aan de buitenste veren"
+    }
+  ]
+}

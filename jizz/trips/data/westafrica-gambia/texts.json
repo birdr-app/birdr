@@ -1,0 +1,131 @@
+{
+  "country": "WESTAFRICA-GAMBIA",
+  "intro": {
+    "en": "The Gambia is a narrow country along one river, and with the neighbouring parts of Senegal it packs several habitats into a short trip, which makes it the classic first visit to West Africa. Coastal woodland at Kotu, Bijilo, Abuko and Marakissa, creeks and mangrove at Tendaba and Kiang West, the upper river around Georgetown and the Baboon Islands, and the Saloum delta and Niokolo-Koba in Senegal each hold different birds. The dry season from November to April is the best time, and the highlights are Egyptian Plover, African Finfoot, Northern Carmine Bee-eater, the snake-eagles, owls and nightjars. This pack adds 56 species.",
+    "nl": "De Gambia is een smal land langs één rivier, en samen met de aangrenzende delen van Senegal brengt het veel habitats in één korte reis samen, waardoor het de klassieke eerste kennismaking met West-Afrika is. Kustbos bij Kotu, Bijilo, Abuko en Marakissa, kreken en mangrove bij Tendaba en Kiang West, de bovenloop van de rivier rond Georgetown en de Baboon Islands, en de Saloum-delta en Niokolo-Koba in Senegal hebben elk hun eigen vogels. Het droge seizoen van november tot april is de beste tijd, en de hoogtepunten zijn de krokodilwachter, de watertrapper, de noordelijke karmijnrode bijeneter, de slangenarenden, uilen en nachtzwaluwen. Dit pakket voegt 56 soorten toe."
+  },
+  "units": {
+    "river-waterbirds": {
+      "title": {
+        "en": "Waterbirds of the river and creeks",
+        "nl": "Watervogels van rivier en kreken"
+      },
+      "intro": {
+        "en": "Big birds of the river and its creeks, best seen from a boat at Tendaba and Kiang West or upriver near Georgetown. African Darter swims with only its snake-like neck above water, and Yellow-billed Stork has a long yellow bill and pink-washed white plumage, while African Woolly-necked Stork is black with a white neck. Goliath Heron is the largest heron in the world and has a rusty-chestnut head.",
+        "nl": "Grote vogels van de rivier en de kreken, het best te zien vanaf een boot bij Tendaba en Kiang West of stroomopwaarts bij Georgetown. De Afrikaanse slangenhalsvogel zwemt met alleen zijn slangachtige hals boven water, de Afrikaanse nimmerzat heeft een lange gele snavel en roze aangeslagen wit verenkleed, en de wolhalsooievaar is zwart met een witte hals. De reuzenreiger is de grootste reiger ter wereld en heeft een roestbruine kop."
+      }
+    },
+    "secretive-marsh-birds": {
+      "title": {
+        "en": "Secretive marsh and mangrove birds",
+        "nl": "Verborgen vogels van moeras en mangrove"
+      },
+      "intro": {
+        "en": "Birds of reedbeds, mangrove and shaded creek edges that stay out of sight unless you look in the right place. Little Heron and Black Heron fish at the water's edge, and Black Heron shades the water with its wings like an umbrella while it hunts. White-backed Night Heron and African Finfoot sit under overhanging trees on quiet creeks and are best looked for from a boat, and African Swamphen walks over floating plants.",
+        "nl": "Vogels van rietkragen, mangrove en beschaduwde kreekoevers die uit het zicht blijven tenzij je op de juiste plek kijkt. De mangrovereiger en de zwarte reiger vissen aan de waterkant, en de zwarte reiger werpt met zijn vleugels een schaduw over het water terwijl hij jaagt. De witrugkwak en de watertrapper zitten onder overhangende bomen langs rustige kreken en zoek je het best vanaf een boot, en de smaragdpurperkoet loopt over drijvende planten."
+      }
+    },
+    "ducks-geese-and-gamebirds": {
+      "title": {
+        "en": "Ducks, Egyptian Plover and spurfowl",
+        "nl": "Eenden, krokodilwachter en frankolijn"
+      },
+      "intro": {
+        "en": "Spur-winged Goose, Knob-billed Duck and African Pygmy-Goose use pools and flooded ground, and the tiny pygmy-goose sits among water-lilies. Egyptian Plover is a bird of sandbars on big rivers and is best looked for on the upper river. Ahanta Spurfowl is a shy gamebird that is easiest to see on tracks at dawn or dusk.",
+        "nl": "De spoorwiekgans, de Afrikaanse knobbeleend en de Afrikaanse dwergeend gebruiken poelen en overstroomd land, en de piepkleine dwergeend zit tussen waterlelies. De krokodilwachter is een vogel van zandbanken in grote rivieren en zoek je het best langs de bovenloop. De Ahantafrankolijn is een schuw hoen dat je het makkelijkst op paden ziet bij zonsopgang of in de schemering."
+      }
+    },
+    "eagles": {
+      "title": {
+        "en": "Eagles and snake-eagles",
+        "nl": "Arenden en slangenarenden"
+      },
+      "intro": {
+        "en": "African Fish-Eagle is the easy one: white head and chest, chestnut belly, a perch by the water and a ringing call. The two snake-eagles are pale-bellied birds with big yellow eyes and short tails. Beaudouin's has a plain grey-brown chest over a finely barred belly, and Western Banded is smaller, streaked and often sits hidden in trees near water. Wahlberg's Eagle is slim and long-tailed.",
+        "nl": "De Afrikaanse zeearend is de makkelijkste: witte kop en borst, kastanjebruine buik, een zitplek aan het water en een klinkende roep. De twee slangenarenden hebben een lichte buik, grote gele ogen en een korte staart. De Sahelslangenarend heeft een effen grijsbruine borst boven een fijn gebandeerde buik, en de bandstaartslangenarend is kleiner, gestreept en zit vaak verborgen in bomen bij water. Wahlbergs arend is slank en langstaartig."
+      }
+    },
+    "small-raptors": {
+      "title": {
+        "en": "Hawk-eagles, goshawk and falcon",
+        "nl": "Havikarenden, havik en valk"
+      },
+      "intro": {
+        "en": "Four smaller raptors of woodland and savanna. Red-necked Falcon has a chestnut crown and nape and often perches in palms, Gabar Goshawk is a grey hunter with a white rump that watches from bushes, and Long-crested Eagle is dark with a floppy crest and sits upright on posts and dead trees. African Hawk-Eagle is white below with dark wings and often soars over woodland.",
+        "nl": "Vier kleinere roofvogels van bos en savanne. De roodkopvalk heeft een kastanjebruine kruin en nek en zit vaak in palmen, de gabarhavik is een grijze jager met een witte stuit die vanuit struiken uitkijkt, en de Afrikaanse kuifarend is donker met een slap kuifje en zit rechtop op palen en dode bomen. De Afrikaanse havikarend is wit van onder met donkere vleugels en zweeft vaak boven bos."
+      }
+    },
+    "owls-and-nightjars": {
+      "title": {
+        "en": "Owls and nightjars",
+        "nl": "Uilen en nachtzwaluwen"
+      },
+      "intro": {
+        "en": "Birds you meet at dusk or after dark, so a local guide with a torch helps. Northern White-faced Owl and Greyish Eagle-Owl roost in trees and rocks by day, Pearl-spotted Owlet also calls by day, and nightjars sit on tracks where their eyes glow in a torch.",
+        "nl": "Vogels die je in de schemering of na zonsondergang ziet, dus een lokale gids met een zaklamp helpt. De noordelijke witwangdwergooruil en de grijze oehoe slapen overdag in bomen en tussen rotsen, de pareldwerguil roept ook overdag, en nachtzwaluwen zitten op paden waar hun ogen oplichten in een zaklamp."
+      }
+    },
+    "bee-eaters-and-scimitarbill": {
+      "title": {
+        "en": "Bee-eaters and the scimitarbill",
+        "nl": "Bijeneters en de sikkelbek"
+      },
+      "intro": {
+        "en": "Colourful insect hunters of open woodland and river banks. Northern Carmine Bee-eater is large, crimson and blue with a turquoise crown, and in the dry season it is seen mostly upriver and in Senegal. Red-throated Bee-eater nests in colonies in sandy river banks, African Green Bee-eater is small and green with long tail threads, and Black Scimitarbill is a glossy black bird with a curved bill that creeps over branches.",
+        "nl": "Kleurrijke insectenjagers van open bos en rivieroevers. De noordelijke karmijnrode bijeneter is groot, karmijnrood en blauw met een turkooizen kruin, en je ziet hem in het droge seizoen vooral stroomopwaarts en in Senegal. De roodkeelbijeneter broedt in kolonies in zandige rivieroevers, de Afrikaanse kleine groene bijeneter is klein en groen met lange staartdraden, en de zwarte boomhop is een glanzend zwarte vogel met een gebogen snavel die over takken kruipt."
+      }
+    },
+    "woodland-birds": {
+      "title": {
+        "en": "Birds of the coastal woodland",
+        "nl": "Vogels van het kustbos"
+      },
+      "intro": {
+        "en": "Birds of the coastal woodland and gardens at Kotu, Bijilo, Abuko and Marakissa. Violet Turaco and Bruce's Green-Pigeon are fruit eaters of the treetops and are easiest to find at a fruiting fig. Striped Kingfisher is a woodland kingfisher with a streaked chest, Fine-spotted Woodpecker works trunks and termite mounds, and Greater Honeyguide calls from a high perch.",
+        "nl": "Vogels van het kustbos en de tuinen bij Kotu, Bijilo, Abuko en Marakissa. De violette toerako en de waaliaduif eten fruit in de boomtoppen en zijn het makkelijkst te vinden bij een vruchtdragende vijgenboom. De gestreepte ijsvogel is een bosijsvogel met een gestreepte borst, de stippelspecht werkt aan stammen en termietenheuvels, en de grote honingspeurder roept vanaf een hoge zitplek."
+      }
+    },
+    "woodland-passerines": {
+      "title": {
+        "en": "Woodland shrikes, batis and babblers",
+        "nl": "Bosklauwieren, batis en babbelaars"
+      },
+      "intro": {
+        "en": "Small, lively birds of woodland edges, thickets and gardens. White-crested Helmetshrike moves in noisy parties and Brubru is a small black, white and chestnut bird that calls with a long trill. Senegal Batis flits through foliage with a black breast band, Blackcap Babbler chatters in groups, and Oriole Warbler and White-crowned Robin-Chat are easier to hear than to see.",
+        "nl": "Kleine, levendige vogels van bosranden, struikgewas en tuinen. De helmklauwier trekt in luidruchtige groepen rond en de broebroe is een kleine zwart-wit-kastanjebruine vogel met een lange trilroep. De Senegalese vliegenvanger fladdert met een zwarte borstband door het bladerdek, de zwartkapbabbelaar kwebbelt in groepen, en de wielewaalzanger en de schubkruinlawaaimaker hoor je makkelijker dan je ze ziet."
+      }
+    },
+    "warblers-and-sunbird": {
+      "title": {
+        "en": "Warblers, prinia, cisticola and sunbird",
+        "nl": "Zangers, graszanger en honingzuiger"
+      },
+      "intro": {
+        "en": "Small brown birds of grass, scrub and mangrove, where voice is often the best clue. Red-winged Prinia shows bright rufous wings, and Singing Cisticola gives a loud, ringing song from the top of a bush. Western Olivaceous Warbler is a plain grey-brown winter visitor, and Mouse-brown Sunbird keeps to mangrove and creek edges.",
+        "nl": "Kleine bruine vogels van gras, struikgewas en mangrove, waar de stem vaak de beste aanwijzing is. De roodvleugelprinia heeft opvallend roodbruine vleugels en de witbrauwgraszanger zingt luid en klinkend vanaf een struiktop. De westelijke vale spotvogel is een effen grijsbruine wintergast, en de bruine honingzuiger houdt zich op in mangrove en langs kreken."
+      }
+    },
+    "swallows-and-starlings": {
+      "title": {
+        "en": "Swallows and starlings",
+        "nl": "Zwaluwen en spreeuwen"
+      },
+      "intro": {
+        "en": "Fanti Sawwing is dark and glossy with a deeply forked tail and flies low over water and grass. Wire-tailed Swallow has a rufous cap, white underparts and thread-thin tail streamers, and perches on wires. Bronze-tailed Starling is slim and long-tailed, and Chestnut-bellied Starling is glossy above and chestnut below with a pale eye.",
+        "nl": "De Fantikamzwaluw is donker en glanzend met een diep gevorkte staart en vliegt laag over water en gras. De roodkruinzwaluw heeft een roodbruine kruin, een witte onderkant en draadvormige staartpennen, en zit op draden. De bronsstaartglansspreeuw is slank en langstaartig, en de roodbuikglansspreeuw is glanzend boven en kastanjebruin onder met een licht oog."
+      }
+    },
+    "weaver-waxbill-and-sparrow": {
+      "title": {
+        "en": "Buffalo-weaver, waxbill and bush sparrow",
+        "nl": "Buffelwever, astrild en struikmus"
+      },
+      "intro": {
+        "en": "Birds of dry savanna, villages and scrub. White-billed Buffalo-Weaver is black-brown with white flecks, and breeding males have an ivory bill and build huge stick nests. Lavender Waxbill is small and soft blue-grey with a red rump, and Sahel Bush Sparrow is a plain sandy-brown sparrow with a creamy bib.",
+        "nl": "Vogels van droge savanne, dorpen en struikgewas. De witsnavelbuffelwever is zwartbruin met witte vlekjes, en mannetjes in broedkleed hebben een ivoorwitte snavel en bouwen enorme takkennesten. De lavendelastrild is klein en zacht blauwgrijs met een rode stuit, en de kleine rotsmus is een effen zandbruine mus met een roomwitte keel."
+      }
+    }
+  },
+  "groups": {},
+  "species": {}
+}

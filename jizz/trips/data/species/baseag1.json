@@ -1,0 +1,22 @@
+{
+  "code": "baseag1",
+  "name": {
+    "en": "Western Banded Snake-Eagle",
+    "nl": "Bandstaartslangenarend"
+  },
+  "latin": "Circaetus cinerascens",
+  "look_for": [
+    {
+      "en": "Smaller grey-brown snake-eagle, short **tail**",
+      "nl": "Kleinere grijsbruine slangenarend met korte **staart**"
+    },
+    {
+      "en": "Dark-streaked **head** and breast, streaked belly",
+      "nl": "Donker gestreepte **kop** en borst, gestreepte buik"
+    },
+    {
+      "en": "Sits hidden near water, calls kok-kok-kok",
+      "nl": "Zit verborgen bij water en roept kok-kok-kok"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "code": "cavstp1",
+  "name": {
+    "en": "Cape Verde Storm-Petrel",
+    "nl": "Kaapverdisch stormvogeltje"
+  },
+  "latin": "Hydrobates jabejabe",
+  "look_for": [
+    {
+      "en": "Dark storm-petrel with a white band on the **rump**",
+      "nl": "Donker stormvogeltje met een witte band op de **stuit**"
+    },
+    {
+      "en": "Slightly forked **tail**, steady flight",
+      "nl": "Licht gevorkte **staart**, rustige vlucht"
+    },
+    {
+      "en": "Visits its colonies only after dark",
+      "nl": "Bezoekt zijn kolonies alleen na zonsondergang"
+    }
+  ]
+}

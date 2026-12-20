@@ -1,0 +1,83 @@
+{
+  "country": "WESTAFRICA-GAMBIA",
+  "notes": "The Gambia and Senegal: the classic short West African trip. Birds of the Gambia river, the coastal woodland (Kotu, Bijilo, Abuko, Marakissa, Brufut), Tendaba and Kiang West, the Baboon Islands and Georgetown, and the Saloum delta and Niokolo-Koba in Senegal that are not in the country trip: kingfishers, owls, nightjars, raptors, bee-eaters, herons and the river birds (Egyptian Plover, African Finfoot). Hand-picked from eBird's species lists for GM and SN with the model scores as a check. PHOTOS: 44 species had fewer than 4 approved photos on production and got unreviewed picks from the candidate pool (chosen from contact sheets, not approved): afrfin1, afrhae1, afrspo1, ahafra2, baseag1, beasne1, blabab2, blaher1, blsbil1, brgpig1, brubru1, btgsta1, buspet1, chbsta1, egyplo1, fansaw1, fiswoo1, gabgos2, graeao1, grehon2, grnbee1, grpsni1, lavwax, lotnig1, mobsun1, nwfowl1, oriwar2, pesowl1, purswa2, renfal1, rewpri1, sacibi2, senbat1, sincis1, strher1, stwnig1, viotur1, waheag3, wbbwea1, wbnher1, wcrcha1, weowar1, whihel1, wonsto2. Doubtful picks (few usable photos, flight shots, look-alike risk): afrhae1, ahafra2, baseag1, beasne1, blsbil1, brgpig1, btgsta1, buspet1, fansaw1, gabgos2, graeao1, grehon2, lotnig1, mobsun1, rewpri1, senbat1, sincis1, strher1, stwnig1, waheag3, wbbwea1, weowar1. Dropped for lack of usable photos: Pel's Fishing Owl (pefowl1).",
+  "manual": true,
+  "add": [
+    "darter3",
+    "wbbwea1",
+    "blabab2",
+    "viotur1",
+    "lavwax",
+    "witswa1",
+    "strkin1",
+    "affeag1",
+    "fiswoo1",
+    "wcrcha1",
+    "brgpig1",
+    "btgsta1",
+    "chbsta1",
+    "beasne1",
+    "pesowl1",
+    "wonsto2",
+    "yebsto1",
+    "golher1",
+    "rtbeat1",
+    "ncbeat1",
+    "grnbee1",
+    "oriwar2",
+    "whihel1",
+    "stwnig1",
+    "lotnig1",
+    "egyplo1",
+    "afrfin1",
+    "graeao1",
+    "nwfowl1",
+    "mobsun1",
+    "comduc2",
+    "spwgoo1",
+    "afrpyg1",
+    "purswa2",
+    "blaher1",
+    "grpsni1",
+    "wbnher1",
+    "weowar1",
+    "buspet1",
+    "sacibi2",
+    "afrspo1",
+    "strher1",
+    "loceag1",
+    "baseag1",
+    "waheag3",
+    "afrhae1",
+    "ahafra2",
+    "sincis1",
+    "rewpri1",
+    "senbat1",
+    "brubru1",
+    "blsbil1",
+    "grehon2",
+    "gabgos2",
+    "renfal1",
+    "fansaw1"
+  ],
+  "drop": [],
+  "first_day": [],
+  "lookalikes": [
+    {
+      "here": "afrspo1",
+      "home": "eurspo1"
+    },
+    {
+      "here": "witswa1",
+      "home": "barswa"
+    },
+    {
+      "here": "pesowl1",
+      "home": "litowl1"
+    },
+    {
+      "here": "lotnig1",
+      "home": "eurnig1"
+    }
+  ]
+}

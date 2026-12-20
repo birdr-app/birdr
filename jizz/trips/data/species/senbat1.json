@@ -1,0 +1,22 @@
+{
+  "code": "senbat1",
+  "name": {
+    "en": "Senegal Batis",
+    "nl": "Senegalese vliegenvanger"
+  },
+  "latin": "Batis senegalensis",
+  "look_for": [
+    {
+      "en": "Slate-grey **crown** with a long white **eyebrow**",
+      "nl": "Leigrijze **kruin** met een lange witte **wenkbrauwstreep**"
+    },
+    {
+      "en": "Male: black **breast** band; female: rusty band",
+      "nl": "Mannetje: zwarte **borstband**; vrouwtje: roestkleurig"
+    },
+    {
+      "en": "Fluffy black-and-white **rump**, flits through foliage",
+      "nl": "Pluizige zwart-witte **stuit**, fladdert door het bladerdek"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "code": "arabus1",
+  "name": {
+    "en": "Arabian Bustard",
+    "nl": "Arabische trap"
+  },
+  "latin": "Ardeotis arabs",
+  "look_for": [
+    {
+      "en": "Very large sandy-brown bird, grey **neck**",
+      "nl": "Zeer grote zandbruine vogel, grijze **hals**"
+    },
+    {
+      "en": "White underside, chequered **wing** coverts",
+      "nl": "Witte onderkant, geblokte **dekveren**"
+    },
+    {
+      "en": "Walks upright through dry grass and acacia",
+      "nl": "Loopt rechtop door droog gras en acacia's"
+    }
+  ]
+}

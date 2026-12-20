@@ -1,0 +1,22 @@
+{
+  "code": "ruegri1",
+  "name": {
+    "en": "Rüppell's Griffon",
+    "nl": "Rüppells gier"
+  },
+  "latin": "Gyps rueppelli",
+  "look_for": [
+    {
+      "en": "Dark brown, each feather edged pale",
+      "nl": "Donkerbruin, elke veer met een lichte rand"
+    },
+    {
+      "en": "Pale **bill**, bare grey **neck**",
+      "nl": "Lichte **snavel**, kale grijze **hals**"
+    },
+    {
+      "en": "Gathers in groups at carcasses",
+      "nl": "Verzamelt in groepen bij kadavers"
+    }
+  ]
+}

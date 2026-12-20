@@ -1,0 +1,22 @@
+{
+  "code": "scafra2",
+  "name": {
+    "en": "Scaly Spurfowl",
+    "nl": "Geschubde frankolijn"
+  },
+  "latin": "Pternistis squamatus",
+  "look_for": [
+    {
+      "en": "Dark grey-brown, pale scaling on **neck** and belly",
+      "nl": "Donker grijsbruin met lichte schubben op **hals** en buik"
+    },
+    {
+      "en": "Red **legs** below a scaly body",
+      "nl": "Rode **poten** onder een geschubd lijf"
+    },
+    {
+      "en": "Skulks at forest edge and in thickets",
+      "nl": "Sluipt langs bosranden en door struikgewas"
+    }
+  ]
+}

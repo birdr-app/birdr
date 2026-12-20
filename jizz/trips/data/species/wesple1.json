@@ -1,0 +1,22 @@
+{
+  "code": "wesple1",
+  "name": {
+    "en": "Western Plantain-eater",
+    "nl": "Grijze bananeneter"
+  },
+  "latin": "Crinifer piscator",
+  "look_for": [
+    {
+      "en": "Large, streaky grey-brown bird with a shaggy **crest**",
+      "nl": "Grote, gestreepte grijsbruine vogel met een warrige **kuif**"
+    },
+    {
+      "en": "Long dark **tail**, stout yellow **bill**",
+      "nl": "Lange donkere **staart**, stevige gele **snavel**"
+    },
+    {
+      "en": "White flash in the **wing** in flight",
+      "nl": "Witte vlek in de **vleugel** in de vlucht"
+    }
+  ]
+}

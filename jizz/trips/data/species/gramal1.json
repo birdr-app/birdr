@@ -1,0 +1,22 @@
+{
+  "code": "gramal1",
+  "name": {
+    "en": "Blue-billed Malimbe",
+    "nl": "Roodkeelprachtwever"
+  },
+  "latin": "Malimbus nitens",
+  "look_for": [
+    {
+      "en": "Glossy black with a red **throat** patch",
+      "nl": "Glanzend zwart met een rode vlek op de **keel**"
+    },
+    {
+      "en": "Pale blue-grey **bill** and a black vent",
+      "nl": "Lichtblauwgrijze **snavel** en zwarte onderstaart"
+    },
+    {
+      "en": "Low in swampy forest and palms near water",
+      "nl": "Laag in moerasbos en palmen bij water"
+    }
+  ]
+}

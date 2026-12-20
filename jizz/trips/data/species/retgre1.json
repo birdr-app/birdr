@@ -1,0 +1,22 @@
+{
+  "code": "retgre1",
+  "name": {
+    "en": "Red-tailed Greenbul",
+    "nl": "Roodstaartbaardbuulbuul"
+  },
+  "latin": "Criniger calurus",
+  "look_for": [
+    {
+      "en": "Grey **head** and bright white **throat**",
+      "nl": "Grijze **kop** en helderwitte **keel**"
+    },
+    {
+      "en": "Olive back, yellow-green underparts",
+      "nl": "Olijfgroene rug, geelgroene onderkant"
+    },
+    {
+      "en": "Reddish **tail**; calls in mixed flocks",
+      "nl": "Roodachtige **staart**; roept in gemengde groepen"
+    }
+  ]
+}

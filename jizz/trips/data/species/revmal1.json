@@ -1,0 +1,22 @@
+{
+  "code": "revmal1",
+  "name": {
+    "en": "Red-vented Malimbe",
+    "nl": "Schildprachtwever"
+  },
+  "latin": "Malimbus scutatus",
+  "look_for": [
+    {
+      "en": "Red **vent**, black belly; unique among malimbes",
+      "nl": "Rode **onderstaart** bij zwarte buik, uniek onder prachtwevers"
+    },
+    {
+      "en": "Male: red **crown**, nape and **breast**",
+      "nl": "Mannetje: rode **kruin**, nek en **borst**"
+    },
+    {
+      "en": "Female: black head, broad red **breast** patch",
+      "nl": "Vrouwtje: zwarte kop, brede rode vlek op de **borst**"
+    }
+  ]
+}

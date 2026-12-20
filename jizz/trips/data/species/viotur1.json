@@ -1,0 +1,22 @@
+{
+  "code": "viotur1",
+  "name": {
+    "en": "Violet Turaco",
+    "nl": "Violette toerako"
+  },
+  "latin": "Tauraco violaceus",
+  "look_for": [
+    {
+      "en": "Glossy violet-blue **body**",
+      "nl": "Glanzend violetblauw **lijf**"
+    },
+    {
+      "en": "Red **bill**, yellow **forehead**, chestnut crown",
+      "nl": "Rode **snavel**, geel **voorhoofd**, kastanjebruine kruin"
+    },
+    {
+      "en": "Crimson in the **wings** when it flies",
+      "nl": "Karmozijnrood in de **vleugels** tijdens de vlucht"
+    }
+  ]
+}

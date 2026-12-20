@@ -1,0 +1,22 @@
+{
+  "code": "blsbil1",
+  "name": {
+    "en": "Black Scimitarbill",
+    "nl": "Zwarte boomhop"
+  },
+  "latin": "Rhinopomastus aterrimus",
+  "look_for": [
+    {
+      "en": "Glossy black with a long, thin **tail**",
+      "nl": "Glanzend zwart met een lange, dunne **staart**"
+    },
+    {
+      "en": "Long, curved **bill** used to probe bark",
+      "nl": "Lange, gebogen **snavel** om in schors te peuren"
+    },
+    {
+      "en": "Creeps over branches in family parties",
+      "nl": "Kruipt in familiegroepjes over takken"
+    }
+  ]
+}

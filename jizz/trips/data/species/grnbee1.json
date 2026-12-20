@@ -1,0 +1,22 @@
+{
+  "code": "grnbee1",
+  "name": {
+    "en": "African Green Bee-eater",
+    "nl": "Afrikaanse kleine groene bijeneter"
+  },
+  "latin": "Merops viridissimus",
+  "look_for": [
+    {
+      "en": "Small bee-eater, green all over",
+      "nl": "Kleine bijeneter, helemaal groen"
+    },
+    {
+      "en": "Long, thin central **tail** feathers",
+      "nl": "Lange, dunne middelste **staartveren**"
+    },
+    {
+      "en": "Black **eye-stripe**; sallies for insects from low perches",
+      "nl": "Zwarte **oogstreep**; vangt insecten vanaf lage zitplekken"
+    }
+  ]
+}

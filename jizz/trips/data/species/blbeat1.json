@@ -1,0 +1,22 @@
+{
+  "code": "blbeat1",
+  "name": {
+    "en": "Black Bee-eater",
+    "nl": "Zwarte bijeneter"
+  },
+  "latin": "Merops gularis",
+  "look_for": [
+    {
+      "en": "Looks all black; **throat** bright scarlet",
+      "nl": "Lijkt helemaal zwart; felrode **keel**"
+    },
+    {
+      "en": "Blue **forehead** and a bright blue eyebrow",
+      "nl": "Blauw **voorhoofd** en een heldere blauwe wenkbrauwstreep"
+    },
+    {
+      "en": "Blue **rump**, belly and undertail",
+      "nl": "Blauwe **stuit**, buik en onderstaart"
+    }
+  ]
+}
