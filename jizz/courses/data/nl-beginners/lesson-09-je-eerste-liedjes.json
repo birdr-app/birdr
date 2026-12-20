@@ -162,28 +162,39 @@
         },
         "chosen": [
           {
-            "media_id": 1315592,
-            "xeno_canto": "XC1080724",
+            "media_id": 1350817,
+            "xeno_canto": "XC1195816",
             "type": "song",
-            "country": "United Kingdom",
+            "country": "Spain",
             "quality": "A",
-            "seconds": 41.7,
-            "background_species": 0,
-            "recordist": "David Darrell-Lambert"
+            "seconds": 60.0,
+            "background_species": 3,
+            "recordist": "João Ferreira Tomás"
           },
           {
-            "media_id": 1315603,
-            "xeno_canto": "XC1072480",
+            "media_id": 1350810,
+            "xeno_canto": "XC1197140",
             "type": "song",
-            "country": "France",
+            "country": "Greece",
             "quality": "A",
-            "seconds": 37.9,
-            "background_species": 0,
-            "recordist": "Pablo Guillemaud"
+            "seconds": 92.0,
+            "background_species": 2,
+            "recordist": "Walter Wallner"
+          },
+          {
+            "media_id": 1350819,
+            "xeno_canto": "XC1194888",
+            "type": "song",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 85.0,
+            "background_species": 3,
+            "recordist": "Lennart Jeppsson"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 19
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto song, Netherlands, Belgium, Germany first, quality A, no other birds"
       },
       "media": {
         "card": [
