@@ -165,6 +165,11 @@ class CoursesOverviewTestCase(TestCase):
         self.assertIn('name="request_country"', page)
         self.assertIn('action="/site/feedback/"', page)
 
+    def test_english_top_menu_points_to_the_overview(self):
+        page = self.client.get('/site/').content.decode()
+        self.assertIn('<a href="/site/courses/">Bird courses</a>', page)
+        self.assertNotIn('>Bird course</a>', page)
+
     def test_other_languages_go_to_the_english_overview(self):
         response = self.client.get('/nl/site/courses/')
         self.assertEqual(response.status_code, 302)
