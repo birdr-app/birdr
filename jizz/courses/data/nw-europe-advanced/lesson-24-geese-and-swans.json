@@ -261,24 +261,24 @@
             "recordist": "Ulf Elman"
           },
           {
-            "media_id": 1193786,
-            "xeno_canto": "XC124505",
-            "type": "call",
-            "country": "Poland",
-            "quality": "A",
-            "seconds": 182.0,
-            "background_species": 3,
-            "recordist": "Jarek Matusiak"
-          },
-          {
-            "media_id": 1193793,
-            "xeno_canto": "XC1049968",
+            "media_id": 1193776,
+            "xeno_canto": "XC1048696",
             "type": "call",
             "country": "Sweden",
-            "quality": "B",
-            "seconds": 70.0,
-            "background_species": 2,
-            "recordist": "Niclas Backstrom"
+            "quality": "A",
+            "seconds": 93.0,
+            "background_species": 0,
+            "recordist": "Ulf Elman"
+          },
+          {
+            "media_id": 1193775,
+            "xeno_canto": "XC1048834",
+            "type": "call",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 144.0,
+            "background_species": 0,
+            "recordist": "Ulf Elman"
           }
         ],
         "status": "chosen on stored xeno-canto details; listen before use",
@@ -756,24 +756,24 @@
             "recordist": "Michel Veldt"
           },
           {
-            "media_id": 1193933,
-            "xeno_canto": "XC483580",
-            "type": "call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 105.0,
-            "background_species": 3,
-            "recordist": "Mark Pearse"
-          },
-          {
-            "media_id": 1193934,
-            "xeno_canto": "XC367386",
+            "media_id": 1193942,
+            "xeno_canto": "XC769275",
             "type": "call",
             "country": "Netherlands",
             "quality": "A",
-            "seconds": 49.0,
-            "background_species": 1,
-            "recordist": "Jacob Bosma"
+            "seconds": 7.0,
+            "background_species": 0,
+            "recordist": "Michel Veldt"
+          },
+          {
+            "media_id": 1193938,
+            "xeno_canto": "XC769280",
+            "type": "call",
+            "country": "Netherlands",
+            "quality": "A",
+            "seconds": 8.0,
+            "background_species": 0,
+            "recordist": "Michel Veldt"
           }
         ],
         "status": "chosen on stored xeno-canto details; listen before use",
@@ -1028,24 +1028,24 @@
             "recordist": "Michel Veldt"
           },
           {
-            "media_id": 1194065,
-            "xeno_canto": "XC884115",
+            "media_id": 1194067,
+            "xeno_canto": "XC834095",
             "type": "call",
-            "country": "Japan",
+            "country": "Netherlands",
             "quality": "A",
-            "seconds": 40.0,
-            "background_species": 1,
-            "recordist": "Barry Edmonston"
+            "seconds": 50.0,
+            "background_species": 0,
+            "recordist": "Michel Veldt"
           },
           {
-            "media_id": 1194081,
-            "xeno_canto": "XC695836",
-            "type": "flight call",
-            "country": "France",
+            "media_id": 1194068,
+            "xeno_canto": "XC834094",
+            "type": "call",
+            "country": "Netherlands",
             "quality": "A",
-            "seconds": 37.0,
+            "seconds": 77.0,
             "background_species": 0,
-            "recordist": "Stanislas Wroza"
+            "recordist": "Michel Veldt"
           }
         ],
         "status": "chosen on stored xeno-canto details; listen before use",

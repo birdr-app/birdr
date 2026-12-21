@@ -88,6 +88,16 @@
         },
         "chosen": [
           {
+            "media_id": 1312706,
+            "xeno_canto": "XC1079136",
+            "type": "song",
+            "country": "Germany",
+            "quality": "A",
+            "seconds": 87.0,
+            "background_species": 0,
+            "recordist": "Amselforscher"
+          },
+          {
             "media_id": 1312715,
             "xeno_canto": "XC1075814",
             "type": "song",
@@ -98,23 +108,13 @@
             "recordist": "Marc Anderson"
           },
           {
-            "media_id": 1312719,
-            "xeno_canto": "XC1075301",
-            "type": "song",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 134.0,
-            "background_species": 2,
-            "recordist": "Lee Alder"
-          },
-          {
-            "media_id": 1312706,
-            "xeno_canto": "XC1079136",
+            "media_id": 1312709,
+            "xeno_canto": "XC1078115",
             "type": "song",
             "country": "Germany",
             "quality": "A",
-            "seconds": 87.0,
-            "background_species": 1,
+            "seconds": 91.0,
+            "background_species": 0,
             "recordist": "Amselforscher"
           }
         ],
@@ -189,6 +189,16 @@
             "recordist": "Esperanza Poveda"
           },
           {
+            "media_id": 1324531,
+            "xeno_canto": "XC1047611",
+            "type": "call",
+            "country": "Spain",
+            "quality": "A",
+            "seconds": 111.0,
+            "background_species": 0,
+            "recordist": "Esperanza Poveda"
+          },
+          {
             "media_id": 1324519,
             "xeno_canto": "XC1075321",
             "type": "call",
@@ -197,16 +207,6 @@
             "seconds": 110.0,
             "background_species": 1,
             "recordist": "Lee Alder"
-          },
-          {
-            "media_id": 1324529,
-            "xeno_canto": "XC1053149",
-            "type": "call",
-            "country": "Germany",
-            "quality": "A",
-            "seconds": 189.0,
-            "background_species": 1,
-            "recordist": "Johannes Worona"
           }
         ],
         "status": "chosen on stored xeno-canto details; listen before use",
@@ -442,16 +442,6 @@
         },
         "chosen": [
           {
-            "media_id": 1350807,
-            "xeno_canto": "XC1197153",
-            "type": "song",
-            "country": "Greece",
-            "quality": "A",
-            "seconds": 64.0,
-            "background_species": 0,
-            "recordist": "Walter Wallner"
-          },
-          {
             "media_id": 1350806,
             "xeno_canto": "XC1197154",
             "type": "song",
@@ -462,19 +452,29 @@
             "recordist": "Walter Wallner"
           },
           {
-            "media_id": 1350815,
-            "xeno_canto": "XC1196966",
+            "media_id": 1350807,
+            "xeno_canto": "XC1197153",
             "type": "song",
             "country": "Greece",
             "quality": "A",
-            "seconds": 41.0,
+            "seconds": 64.0,
+            "background_species": 0,
+            "recordist": "Walter Wallner"
+          },
+          {
+            "media_id": 1350808,
+            "xeno_canto": "XC1197142",
+            "type": "song",
+            "country": "Greece",
+            "quality": "A",
+            "seconds": 134.0,
             "background_species": 0,
             "recordist": "Walter Wallner"
           }
         ],
         "status": "chosen on stored xeno-canto details; listen before use",
         "available": 20,
-        "pick": "xeno-canto song, hand-picked: quality A, no other birds audible"
+        "pick": "xeno-canto song, United Kingdom, Ireland, France first, quality A, no other birds"
       },
       "note": {
         "en": "Young Robins in summer are brown with pale spots and no orange at all: week 5."
