@@ -730,11 +730,8 @@ def _course_lesson(request, course: str, week: int, slug: str):
 
     birds = []
     for bird in payload['birds']:
-        compare = payload['compare'] if payload['compare'] and payload['compare']['after_species_id'] == bird['species_id'] else None
-        pair = []
-        if compare:
-            by_id = {b['species_id']: b for b in payload['birds']}
-            pair = [by_id[i] for i in compare['species_ids'] if i in by_id]
+        # Comparison blocks shown after this bird's card, each with the photos of the two birds compared.
+        compares = [c for c in payload['compares'] if c['after_species_id'] == bird['species_id'] and len(c['pair']) == 2]
         bold = {m.lower() for line in bird['look_for'] for m in re.findall(r'\*\*(.+?)\*\*', line)}
         words = [
             w for w in payload['words']
@@ -745,8 +742,7 @@ def _course_lesson(request, course: str, week: int, slug: str):
             **bird,
             'look_for_html': [_bold(line) for line in bird['look_for']],
             'words': words,
-            'compare': compare,
-            'pair': pair,
+            'compares': compares,
             'photo': bird['images'][0] if bird['images'] else None,
             'sound_label': labels.get(bird['sound']['type'], labels['other']),
         })

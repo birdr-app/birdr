@@ -689,20 +689,112 @@
       "en": "Both have long wings that project beyond the tail. White-rumped has a white rump and a streaked flank, with a bill with a pale base. Baird's has a buffy, scaly back, a dark rump and a short, black bill, and the legs are always black. The calls differ too: White-rumped squeaks, Baird's trills."
     }
   },
+  "more_compares": [
+    {
+      "after_species_id": 2154,
+      "species_ids": [
+        2154,
+        2141
+      ],
+      "title": {
+        "en": "White-rumped Sandpiper or Curlew Sandpiper?"
+      },
+      "text": {
+        "en": "Both show a white rump and long wings. Curlew Sandpiper is the bigger bird, with a long, clearly down-curved bill, longer legs and (as a juvenile) a peachy-buff breast. White-rumped is smaller, with a short, straight bill that has a pale base, streaks that run down the flanks and wingtips that stick out beyond the tail. The calls differ too: White-rumped gives a thin squeak, “jeet”; Curlew Sandpiper a soft, rippling “chirrup”."
+      }
+    },
+    {
+      "after_species_id": 2158,
+      "species_ids": [
+        2158,
+        2153
+      ],
+      "title": {
+        "en": "Semipalmated Sandpiper or Little Stint?"
+      },
+      "text": {
+        "en": "Little Stint is finer, with a slim, pointed bill. A juvenile has a rusty back with a white “V”, a split pale eyebrow and a sharp “tit” call. Semipalmated is plainer and stockier, with a short, thick bill that looks blunt at the tip, a grey-brown back with no white “V” and a short, hoarse “cherk”. Temminck’s Stint is different again: plain grey-brown, with yellowish legs."
+      }
+    },
+    {
+      "after_species_id": 1979,
+      "species_ids": [
+        1979,
+        1978
+      ],
+      "title": {
+        "en": "American or European Golden Plover?"
+      },
+      "text": {
+        "en": "American Golden Plover is slimmer and longer-legged, with wingtips that reach well beyond the tail and a bold pale eyebrow. Its underwing is grey, while the European Golden Plover has a clean white underwing. The calls differ too: American gives a quick, two-note “ku-wee”, European a plaintive, whistled “tlu-i”."
+      }
+    },
+    {
+      "after_species_id": 2123,
+      "species_ids": [
+        2123,
+        2121
+      ],
+      "title": {
+        "en": "Lesser Yellowlegs or Wood Sandpiper?"
+      },
+      "text": {
+        "en": "Both have yellow legs and a white rump, so check size and shape. Lesser Yellowlegs is bigger and more elegant, with long, bright yellow legs, a long, thin, all-dark bill, a plain face and a grey-brown back with fine pale spots. Wood Sandpiper is smaller and shorter-legged, with a pale eyebrow that runs behind the eye, a golden-spangled back and pale yellow-green legs. Lesser Yellowlegs calls a flat “tew” or “tew-tew”; Wood Sandpiper a quick, high “chiff-iff-iff”."
+      }
+    },
+    {
+      "after_species_id": 2077,
+      "species_ids": [
+        2077,
+        2102
+      ],
+      "title": {
+        "en": "Long-billed Dowitcher or Common Snipe?"
+      },
+      "text": {
+        "en": "Both have a very long, straight bill. A juvenile Long-billed Dowitcher has a dark, plain back with neat rusty edges, a pale eyebrow and no pale stripe over the crown, and it jabs its bill up and down “like a sewing machine”. In flight it shows a white wedge up the back and a white tail barred with black, and it calls a thin “keek”. Common Snipe has a striped head with a pale crown stripe, golden stripes along the back and no white on the back; it zigzags away with a rasping “scaap”."
+      }
+    },
+    {
+      "after_species_id": 2147,
+      "species_ids": [
+        2147,
+        2138
+      ],
+      "title": {
+        "en": "Buff-breasted Sandpiper or Ruff?"
+      },
+      "text": {
+        "en": "Both are scaly, buff waders of short grass. Buff-breasted Sandpiper is smaller and dove-like, with a small round head, a short, fine bill, a big dark eye in a plain buff face, plain buff underparts and bright yellow legs. It shows no white on the rump. A juvenile Ruff is bigger and longer-necked, with a longer bill, and in flight it has a white oval patch on each side of the rump."
+      }
+    },
+    {
+      "after_species_id": 2110,
+      "species_ids": [
+        2110,
+        2112
+      ],
+      "title": {
+        "en": "Wilson’s or Red-necked Phalarope?"
+      },
+      "text": {
+        "en": "Wilson’s is the biggest phalarope, long-legged, with a needle-thin, straight bill. It often walks and wades on mud instead of swimming. A juvenile has a plain brown-grey back with buff edges, a white face with a dark line through the eye, yellowish legs and no wing bar. Red-necked is smaller and swims, spinning on the water; it has a dark smudge behind the eye, a dark back with golden “braces”, grey legs and a clear white wing bar in flight."
+      }
+    }
+  ],
   "quiz": {
-    "questions": 12,
+    "questions": 16,
     "photos_from": "quiz",
     "answers_from": "this lesson",
     "review_from": [
-      28,
-      31,
-      32
+      11,
+      12,
+      13,
+      14
     ],
-    "review_questions": 3,
+    "review_questions": 6,
     "modes": {
-      "photo": 6,
-      "photo_sound": 3,
-      "sound": 3
+      "photo": 16
     },
     "position": "last step of the lesson"
   },

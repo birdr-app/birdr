@@ -292,13 +292,34 @@ def srs_pool(slug: str, keys: list[str], lang: str) -> dict:
     }
 
 
+def _lesson_compares(lesson: dict) -> list[dict]:
+    """The comparison blocks of a lesson: ``compare`` first, then any ``more_compares`` (one or more per bird)."""
+    first = [lesson['compare']] if lesson.get('compare') else []
+    return [*first, *lesson.get('more_compares', [])]
+
+
+def _compare_birds(lesson: dict, lessons: list[dict]) -> dict[int, dict]:
+    """The card of every bird a comparison shows: from this lesson, else from the latest earlier lesson that
+    teaches it (a vagrant is compared with the European bird it is mistaken for, taught weeks before)."""
+    wanted = {sid for compare in _lesson_compares(lesson) for sid in compare.get('species_ids', [])}
+    found = {}
+    for sid in wanted:
+        for other in [lesson, *sorted((l for l in lessons if l['week'] < lesson['week']), key=lambda l: -l['week'])]:
+            bird = next((b for b in other.get('birds', []) if b['species_id'] == sid), None)
+            if bird:
+                found[sid] = bird
+                break
+    return found
+
+
 def lesson_payload(slug: str, week: int, lang: str = 'nl') -> dict:
     lesson_by_week(slug, week)  # raises LessonNotFound
     lessons = effective_lessons(slug)
     lesson = next(l for l in lessons if l['week'] == week)
     weeks = set(lesson.get('quiz', {}).get('review_from') or [])
     review_lessons = [other for other in lessons if other['week'] in weeks]
-    rows = _media_rows(_media_ids([lesson, *review_lessons]))
+    compare_birds = _compare_birds(lesson, lessons)
+    rows = _media_rows(_media_ids([lesson, *review_lessons, {'birds': list(compare_birds.values())}]))
 
     review_birds = []
     seen = {(b['species_id'], text(b.get('plumage'), lang)) for b in lesson.get('birds', [])}
@@ -322,7 +343,21 @@ def lesson_payload(slug: str, week: int, lang: str = 'nl') -> dict:
         for group in lookalike_groups(slug)
     ]
 
-    compare = lesson.get('compare')
+    compares = []
+    for item in _lesson_compares(lesson):
+        pair = []
+        for sid in item.get('species_ids', []):
+            if sid in compare_birds:
+                card = _bird(compare_birds[sid], rows, lang)
+                pair.append({'species_id': sid, 'name': card['name'], 'images': card['images'][:1]})
+        compares.append({
+            'after_species_id': item.get('after_species_id'),
+            'species_ids': item.get('species_ids', []),
+            'title': text(item.get('title'), lang),
+            'text': text(item.get('text'), lang),
+            'pair': pair,
+        })
+    compare = compares[0] if compares else None
     quiz = lesson.get('quiz', {})
     return {
         'course': slug,
@@ -339,12 +374,10 @@ def lesson_payload(slug: str, week: int, lang: str = 'nl') -> dict:
             for w in lesson.get('words', [])
         ],
         'birds': [_bird(b, rows, lang) for b in lesson.get('birds', [])],
-        'compare': {
-            'after_species_id': compare.get('after_species_id'),
-            'species_ids': compare.get('species_ids', []),
-            'title': text(compare.get('title'), lang),
-            'text': text(compare.get('text'), lang),
-        } if compare else None,
+        # `compare` is the first block, as older apps know it; `compares` has every block, with the
+        # photos of the birds shown (also those taught in an earlier lesson).
+        'compare': compare,
+        'compares': compares,
         'quiz': {
             'questions': quiz.get('questions', 8),
             'kind': quiz.get('kind', 'photo'),

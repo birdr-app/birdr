@@ -8,7 +8,7 @@ rounds, calls combined with photos, and a lot of repetition. Forty lessons in ei
 1-4 of every block teach 6-8 cards, lesson 5 is a review (`kind: "review"`, no cards). Lesson 40 is the final
 exam. Ten countries: UK, IE, NL, BE, DE, FR, DK, NO, SE, FI.
 
-- Lesson files: `jizz/courses/data/nw-europe-advanced/lesson-NN-*.json` plus `lookalikes.json` (114 groups).
+- Lesson files: `jizz/courses/data/nw-europe-advanced/lesson-NN-*.json` plus `lookalikes.json` (123 groups).
 - Registered in `jizz/courses/content.py` (`COURSES`); website `/site/advanced-bird-course/`.
 - Photo picker for admins: `/course-photos?course=nw-europe-advanced`.
 - Content only: no code was changed for this step.
@@ -19,7 +19,7 @@ exam. Ten countries: UK, IE, NL, BE, DE, FR, DK, NO, SE, FI.
 
 ## Numbers
 
-- 40 lessons: 32 teaching lessons (240 cards, **231 different species**) and 8 reviews (weeks 5, 10, ..., 35, and
+- 40 lessons: 32 teaching lessons (240 cards, **223 different species**) and 8 reviews (weeks 5, 10, ..., 35, and
   the final exam in week 40).
 - A card is one species in one plumage; the same species returns in another lesson in a different plumage
   (e.g. Herring Gull adult in week 1, first-winter in week 2). **One species appears only once per lesson**
@@ -65,9 +65,9 @@ exam. Ten countries: UK, IE, NL, BE, DE, FR, DK, NO, SE, FI.
 | 32 | Eastern vagrants | autumn | Siberian Accentor (adult), Red-flanked Bluetail (adult female), Richard's Pipit (adult), Olive-backed Pipit (adult), Little Bunting (adult), Rustic Bunting (adult), Red-breasted Flycatcher (adult), Brown Shrike (adult) |
 | 33 | American vagrants | autumn | White-rumped Sandpiper (juvenile), Baird's Sandpiper (juvenile), Buff-breasted Sandpiper (juvenile), American Golden Plover (juvenile), Lesser Yellowlegs (juvenile), Long-billed Dowitcher (juvenile), Semipalmated Sandpiper (juvenile), Wilson's Phalarope (juvenile) |
 | 34 | Southern overshoots and autumn falls | spring | Common Hoopoe (adult), European Bee-eater (adult), Woodchat Shrike (adult), Squacco Heron (adult), Glossy Ibis (adult), Eastern Subalpine Warbler (adult male), Common Rosefinch (adult male), Eurasian Wryneck (adult) |
-| 35 | Review: strays | any | Quiz of weeks 31, 32, 33, 34, 26, 27, 28, 29 |
+| 35 | Review: waders and strays | any | Quiz of weeks 11, 12, 13, 14 (the common waders) and 31, 32, 33, 34 (the rare, eastern and American waders and the other strays); 24 review questions, 16 of them photo-only |
 | 36 | Calls and night migration | autumn | Water Rail (adult), Corncrake (adult), Spotted Crake (adult), Common Quail (adult), Eurasian Nightjar (adult), Eurasian Woodcock (adult), Long-eared Owl (adult), Tawny Owl (adult) |
-| 37 | Bad photos and jizz | any | Eurasian Sparrowhawk (adult), Eurasian Goshawk (adult), Peregrine Falcon (adult), Eurasian Hobby (adult), Merlin (adult), Common Kestrel (adult), Common Cuckoo (adult), Alpine Swift (adult) |
+| 37 | Autumn migration calls | autumn | Yellow-browed Warbler, Richard's Pipit, Meadow Pipit, Western Yellow Wagtail, Lapland Bunting, Snow Bunting, Brambling, Redpoll: all repeats from weeks 7, 27, 28, 32 and 38, taught by their flight and contact calls (`sound.want: "passage"`), photos reused from their home lessons |
 | 38 | Mixed plumages: finches, shrikes and waxwings | winter | Brambling (adult male, non-breeding), Twite (adult), Redpoll (adult), Common Crossbill (adult female), Hawfinch (adult), Bohemian Waxwing (adult), Great Grey Shrike (adult), Red-backed Shrike (adult female) |
 | 39 | Marsh and Willow Tit, woodpeckers and treecreepers | any | Marsh Tit (adult), Willow Tit (adult), Crested Tit (adult), Coal Tit (adult), Lesser Spotted Woodpecker (adult male), Middle Spotted Woodpecker (adult), Black Woodpecker (adult male), Short-toed Treecreeper (adult) |
 | 40 | Final exam | any | Quiz of all 32 teaching weeks |
@@ -83,8 +83,8 @@ geese (female and eclipse rounds), 6 field birds, 7 strays, 8 pro skills.
 - Week 17 has six cards, not seven or eight: four skuas, a juvenile Gannet and a juvenile Kittiwake.
   Weeks 1, 2 and 11 also have six.
 - Block 8 teaches new species in every lesson instead of re-using old ones: week 36 (night and shy birds,
-  mostly sound), week 37 (shape and jizz: hawks, falcons, Cuckoo, Alpine Swift; the "bad photos" idea is in the
-  intro and the quiz expects poor photos), week 38 (the "mixed plumage gauntlet": the female Crossbill and
+  mostly sound), week 37 (autumn migration calls: eight birds already taught in earlier weeks, recognised by the flight calls
+  of birds passing overhead; the quiz is mostly sound), week 38 (the "mixed plumage gauntlet": the female Crossbill and
   female Red-backed Shrike on purpose), week 39 (the "every bird" leftovers: Marsh/Willow Tit, woodpeckers,
   Short-toed Treecreeper). Week 40 is a 40-question exam over all 32 teaching weeks.
 - Siberian Accentor, Pallas's, Hume's, Arctic, Greenish, Radde's and Dusky Warbler are the "Siberian" set;
@@ -116,6 +116,13 @@ the same slot of the previous block; of a review lesson the weeks of its block p
   of that species. Order: photos with a matching `MediaPlumage` label first, then photos that passed review
   (`MediaReview` approved), then the rest. Where a card has a `plumage_filter`, labelled photos of a
   conflicting plumage are left out.
+- **Vagrants and their look-alikes:** weeks 31-33 compare each vagrant with the European bird it is mistaken for
+  (Semipalmated vs Little Stint, American vs European Golden Plover, Bluetail vs Redstart, ...). `compare` is the
+  first block and `more_compares` holds more (same shape: `species_ids`, `after_species_id`, `title`, `text`); a
+  compared bird that is not in the lesson is shown from the latest earlier lesson that teaches it. The counterpart's
+  week must be in the lesson's `quiz.review_from` and a `lookalikes.json` group must hold both ids (a test checks
+  this), so the quiz asks the European bird and offers it as a wrong answer. The mobile app and the web app still
+  show only the first block, and only when both birds are in the lesson; the website shows all of them.
 - **Sounds:** `sound.chosen` holds up to three xeno-canto recordings per bird (one call and one song where
   the bird has both, `sound.type` says which). They were chosen from the recordings in the database using the
   details from the xeno-canto API (type, quality, country, length, background species): quality A first, no

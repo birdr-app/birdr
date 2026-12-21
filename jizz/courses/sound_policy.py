@@ -10,7 +10,7 @@ A lesson file may override the default for one bird with ``"sound": {"want": "so
 
 from __future__ import annotations
 
-WANTS = ('song', 'call', 'both', 'flight', 'none')
+WANTS = ('song', 'call', 'both', 'flight', 'passage', 'none')
 
 # order (taxonomic_order.name_latin, else Species.tax_order) -> default want
 _ORDER_DEFAULT = {

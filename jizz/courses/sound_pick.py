@@ -61,6 +61,13 @@ def _kind_rank(kinds: list[str], want: str) -> int | None:
         if not any(k in _FLIGHT for k in kinds):
             return None
         return 0 if (pure and 'flight call' in kinds) else (1 if all(k in _CALL for k in kinds) else 3)
+    if want == 'passage':
+        # Calls of migrants heard overhead: flight calls first, then the plain calls.
+        rank = _kind_rank(kinds, 'flight')
+        if rank is not None:
+            return rank
+        rank = _kind_rank(kinds, 'call')
+        return None if rank is None else 5 + rank
     if want == 'call':
         if not has_call or has_song:
             # "song, call" recordings are mixed: usable for a call bird only when nothing purer exists

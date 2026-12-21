@@ -86,6 +86,11 @@ class PickTests(SimpleTestCase):
         noisy_first = [rec(1, ['song'], who='a'), rec(3, ['song'], bg=1, who='b'), rec(4, ['song'], bg=1, who='b')]
         self.assertEqual([c['media_id'] for c in choose(noisy_first, 'song', ADV, n=3)], [1, 3, 4])
 
+    def test_passage_prefers_flight_calls_then_plain_calls(self):
+        candidates = [rec(1, ['call']), rec(2, ['flight call']), rec(3, ['call', 'song']), rec(4, ['nocturnal flight call'])]
+        self.assertEqual([c['media_id'] for c in choose(candidates, 'passage', ADV, n=4)], [2, 4, 1, 3])
+        self.assertEqual(want_for_bird({'sound': {'want': 'passage'}}, sp('Anthus pratensis', 'Passeriformes')), 'passage')
+
     def test_one_recordist_is_reused_when_nobody_else_has_any(self):
         candidates = [rec(1, ['song'], who='A'), rec(2, ['song'], who='A')]
         self.assertEqual([c['media_id'] for c in choose(candidates, 'song', ADV)], [1, 2])

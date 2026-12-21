@@ -612,37 +612,6 @@
    ]
   },
   {
-   "name": "hawks",
-   "ids": [
-    2874,
-    2883
-   ]
-  },
-  {
-   "name": "falcons",
-   "ids": [
-    4015,
-    4000,
-    3999,
-    3980
-   ]
-  },
-  {
-   "name": "hawk-shaped birds",
-   "ids": [
-    2874,
-    1137,
-    4000
-   ]
-  },
-  {
-   "name": "swifts",
-   "ids": [
-    1352,
-    1349
-   ]
-  },
-  {
    "name": "pipits",
    "ids": [
     9892,
@@ -937,6 +906,105 @@
     6843,
     9177,
     11186
+   ]
+  },
+  {
+   "name": "yellowlegs, wood and green sandpiper",
+   "ids": [
+    2123,
+    2121,
+    2116
+   ]
+  },
+  {
+   "name": "long-billed waders in summer plumage",
+   "ids": [
+    2077,
+    2071,
+    2072,
+    2136
+   ]
+  },
+  {
+   "name": "Wilson's Phalarope, Wood and Marsh Sandpiper",
+   "ids": [
+    2110,
+    2121,
+    2120
+   ]
+  },
+  {
+   "name": "white-rumped, curlew sandpiper and dunlin",
+   "ids": [
+    2154,
+    2141,
+    2149
+   ]
+  },
+  {
+   "name": "Baird's sandpiper, dunlin and little stint",
+   "ids": [
+    2152,
+    2149,
+    2153
+   ]
+  },
+  {
+   "name": "Terek, common and wood sandpiper",
+   "ids": [
+    2113,
+    2114,
+    2121
+   ]
+  },
+  {
+   "name": "red-flanked bluetail and redstart",
+   "ids": [
+    11186,
+    9203
+   ]
+  },
+  {
+   "name": "little bunting and reed bunting",
+   "ids": [
+    10202,
+    10200
+   ]
+  },
+  {
+   "name": "olive-backed and tree pipit",
+   "ids": [
+    9895,
+    9894
+   ]
+  },
+  {
+   "name": "red-breasted and pied flycatcher",
+   "ids": [
+    9177,
+    9179
+   ]
+  },
+  {
+   "name": "pipits and wagtail passing overhead",
+   "ids": [
+    9872,
+    9892,
+    9862
+   ]
+  },
+  {
+   "name": "buntings passing overhead",
+   "ids": [
+    10164,
+    10160
+   ]
+  },
+  {
+   "name": "finches passing overhead",
+   "ids": [
+    9932,
+    11200
    ]
   }
  ]

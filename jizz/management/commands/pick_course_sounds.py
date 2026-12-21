@@ -34,7 +34,7 @@ def _dump_like(raw: str, data) -> str:
 
 
 def _type_label(want: str) -> str:
-    return {'song': 'song', 'call': 'call', 'flight': 'call', 'both': 'song and call'}.get(want, '')
+    return {'song': 'song', 'call': 'call', 'flight': 'call', 'passage': 'call', 'both': 'song and call'}.get(want, '')
 
 
 def _problems(want: str, picks: list[dict]) -> list[str]:

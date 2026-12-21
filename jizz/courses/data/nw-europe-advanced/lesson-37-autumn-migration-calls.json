@@ -1,0 +1,822 @@
+{
+  "course": "nw-europe-advanced",
+  "week": 37,
+  "slug": "autumn-migration-calls",
+  "part": 8,
+  "kind": "species",
+  "season": "autumn",
+  "minutes": 22,
+  "title": {
+    "en": "Autumn migration calls"
+  },
+  "subtitle": {
+    "en": "Songbirds named by their calls overhead: Yellow-browed Warbler, two pipits, a wagtail, buntings and finches"
+  },
+  "intro": {
+    "en": "From the middle of September to November, millions of songbirds travel along the coasts of the North Sea, most of them at night. Many call to keep in touch, and at dawn the last flocks drop out of the sky. A birder who learns these short calls can name a bird that is fifty metres up, or hidden in a bush, before it ever shows well. The skill is called visible migration, or “vismig”.\n\nThe sounds here are not songs. They are short and plain: a buzz, a rattle, a thin whistle. Learn them one at a time, and learn them in pairs that sound alike: Richard’s and Meadow Pipit, Snow and Lapland Bunting, Brambling and Chaffinch. The photos come second: what you hear overhead is usually no more than a speck.\n\nGo out before sunrise on a clear morning after a cold night, with a light wind from the north or east. Find a spot with a wide sky, such as a headland, a dune or a gap in a wood. Stand still, and count what goes over."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "flight call"
+      },
+      "explain": {
+        "en": "A short call given by a bird as it flies, often to keep in touch with the others in the flock."
+      }
+    },
+    {
+      "term": {
+        "en": "contact call"
+      },
+      "explain": {
+        "en": "A short call that keeps a flock or a pair together, given on the ground or in flight."
+      }
+    },
+    {
+      "term": {
+        "en": "rump"
+      },
+      "explain": {
+        "en": "The lower back, above the tail. Bright white in a Brambling."
+      }
+    },
+    {
+      "term": {
+        "en": "wing bar"
+      },
+      "explain": {
+        "en": "A pale stripe across the wing. A Yellow-browed Warbler has two."
+      }
+    }
+  ],
+  "compare": {
+    "after_species_id": 9892,
+    "species_ids": [
+      9872,
+      9892
+    ],
+    "title": {
+      "en": "Richard’s or Meadow Pipit overhead?"
+    },
+    "text": {
+      "en": "Both are pipits, but the calls could hardly be less alike. A Meadow Pipit gives a thin, weak “tsip” in a quick burst of two or three, and sounds light and hurried. A Richard’s Pipit gives a loud, harsh, drawn-out “shreep”, usually once or twice, and sounds heavy and slow. When a pipit calls like that overhead on an October morning, look up: it is worth a good look."
+    }
+  },
+  "more_compares": [
+    {
+      "after_species_id": 10164,
+      "species_ids": [
+        10164,
+        10160
+      ],
+      "title": {
+        "en": "Snow or Lapland Bunting overhead?"
+      },
+      "text": {
+        "en": "A Lapland Bunting gives a short, dry rattle, “ticky-tick-tick”, often followed by a clear, whistled “tew”. A Snow Bunting gives a softer, rippling trill, “tirrirrip”, and a ringing “peu”, and a flock sounds like tiny bells. If a flock of Snow Buntings flies over, listen for a dry rattle among the ripples: a Lapland Bunting may be with them."
+      }
+    }
+  ],
+  "birds": [
+    {
+      "species_id": 7834,
+      "latin": "Phylloscopus inornatus",
+      "name": {
+        "en": "Yellow-browed Warbler"
+      },
+      "plumage": {
+        "en": "adult"
+      },
+      "look_for": [
+        {
+          "en": "Tiny, with a long, pale **eyebrow** and two clear **wing bars**"
+        },
+        {
+          "en": "Found by ear first, by its **contact call**: a loud, rising “tsu-eest” from a tree or a bush"
+        },
+        {
+          "en": "Often calls from the top of a sycamore, or from a tit flock, in October"
+        }
+      ],
+      "where_when": {
+        "en": "UK, NL, DK, DE, BE, NO, SE: scarce but annual, mostly on the coast from mid-September to early November; best on a morning with an easterly wind. FR, IE, FI: rare. Never breeds here."
+      },
+      "where_data": {},
+      "sound": {
+        "type": "call",
+        "describe": {
+          "en": "A loud, thin, rising “tsoo-eest”, repeated from the canopy."
+        },
+        "chosen": [
+          {
+            "media_id": 1298068,
+            "xeno_canto": "XC1044234",
+            "type": "call",
+            "country": "Russian Federation",
+            "quality": "A",
+            "seconds": 124.0,
+            "background_species": 0,
+            "recordist": "Albert Lastukhin"
+          },
+          {
+            "media_id": 1298063,
+            "xeno_canto": "XC1055765",
+            "type": "call",
+            "country": "France",
+            "quality": "A",
+            "seconds": 44.0,
+            "background_species": 0,
+            "recordist": "Stanislas Wroza"
+          },
+          {
+            "media_id": 1298065,
+            "xeno_canto": "XC1049525",
+            "type": "call",
+            "country": "Estonia",
+            "quality": "A",
+            "seconds": 96.0,
+            "background_species": 0,
+            "recordist": "Uku Paal"
+          }
+        ],
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "want": "passage",
+        "available": 19,
+        "pick": "xeno-canto flight calls first, then plain calls; UK, Ireland, Netherlands first, quality A, no other birds"
+      },
+      "note": {
+        "en": "Most are found by ear: the call carries across a wood long before you see the bird."
+      },
+      "dont_confuse": {
+        "en": "Pallas's Warbler (week 7): smaller still, with a pale crown stripe. Goldcrest (week 6): no eyebrow, and a much thinner “si-si-si”."
+      },
+      "media": {
+        "card": [
+          864318,
+          864302
+        ],
+        "quiz": [
+          864359,
+          864342,
+          864341,
+          864386,
+          864329,
+          864411,
+          864382
+        ]
+      },
+      "photos_from_week": 7
+    },
+    {
+      "species_id": 9872,
+      "latin": "Anthus richardi",
+      "name": {
+        "en": "Richard's Pipit"
+      },
+      "plumage": {
+        "en": "adult"
+      },
+      "look_for": [
+        {
+          "en": "A big, long-legged, upright pipit with a strong bill and a long tail"
+        },
+        {
+          "en": "A loud, harsh **flight call**, “shreep”, that carries a long way"
+        },
+        {
+          "en": "Rises from the grass, climbs high calling, and lands far away"
+        }
+      ],
+      "where_when": {
+        "en": "UK, NL, DE, DK, FR, BE, SE, NO: rare but annual, from late September to October, on coastal fields and dunes. IE, FI: rare. A bird of Siberia that overshoots every autumn."
+      },
+      "where_data": {},
+      "sound": {
+        "type": "call",
+        "describe": {
+          "en": "A loud, harsh, rasping “shreep” or “rrrp”, quite unlike any other pipit."
+        },
+        "chosen": [
+          {
+            "media_id": 1325449,
+            "xeno_canto": "XC862396",
+            "type": "flight call",
+            "country": "France",
+            "quality": "A",
+            "seconds": 3.0,
+            "background_species": 0,
+            "recordist": "Martin Billard"
+          },
+          {
+            "media_id": 1325444,
+            "xeno_canto": "XC947328",
+            "type": "flight call",
+            "country": "France",
+            "quality": "A",
+            "seconds": 13.0,
+            "background_species": 0,
+            "recordist": "Testaert Dominique"
+          },
+          {
+            "media_id": 1325446,
+            "xeno_canto": "XC938255",
+            "type": "flight call",
+            "country": "France",
+            "quality": "A",
+            "seconds": 28.0,
+            "background_species": 0,
+            "recordist": "Stanislas Wroza"
+          }
+        ],
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "want": "passage",
+        "available": 20,
+        "pick": "xeno-canto flight calls first, then plain calls; UK, Ireland, Netherlands first, quality A, no other birds"
+      },
+      "note": {
+        "en": "A classic find on an autumn coast, and most are found by ear: a call like that from overhead makes people look up."
+      },
+      "dont_confuse": {
+        "en": "Meadow Pipit (this week): smaller, with a thin, weak “tsip” and a short tail."
+      },
+      "media": {
+        "card": [
+          1044856,
+          1044776,
+          1044852
+        ],
+        "quiz": [
+          1044920,
+          1044790,
+          1044850,
+          1044845,
+          1044868
+        ]
+      },
+      "photos_from_week": 32
+    },
+    {
+      "species_id": 9892,
+      "latin": "Anthus pratensis",
+      "name": {
+        "en": "Meadow Pipit"
+      },
+      "plumage": {
+        "en": "adult"
+      },
+      "look_for": [
+        {
+          "en": "Brown and streaky, with a thin bill and pink-brown legs"
+        },
+        {
+          "en": "A thin, high **flight call**, “tsip-tsip-tsip”, in short, weak bursts"
+        },
+        {
+          "en": "In October hundreds can pass low overhead in one morning, all going the same way"
+        }
+      ],
+      "where_when": {
+        "en": "UK, IE, NL, BE, DE, FR, DK, SE, FI, NO: common all year; in September and October, northern birds stream south along the coast and over fields at dawn."
+      },
+      "where_data": {},
+      "sound": {
+        "type": "call",
+        "describe": {
+          "en": "A thin, high “tsip-tsip-tsip”, often three notes, weak and hurried."
+        },
+        "chosen": [
+          {
+            "media_id": 1325739,
+            "xeno_canto": "XC912222",
+            "type": "flight call",
+            "country": "United Kingdom",
+            "quality": "A",
+            "seconds": 74.0,
+            "background_species": 0,
+            "recordist": "Lee Alder"
+          },
+          {
+            "media_id": 1325734,
+            "xeno_canto": "XC1043369",
+            "type": "flight call",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 40.0,
+            "background_species": 0,
+            "recordist": "Ulf Elman"
+          },
+          {
+            "media_id": 1325735,
+            "xeno_canto": "XC1035153",
+            "type": "flight call",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 49.0,
+            "background_species": 0,
+            "recordist": "Lars Edenius"
+          }
+        ],
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "want": "passage",
+        "available": 20,
+        "pick": "xeno-canto flight calls first, then plain calls; UK, Ireland, Netherlands first, quality A, no other birds"
+      },
+      "note": {
+        "en": "The commonest bird of visible migration on many coasts. Learn this call, and the rarer ones will stand out."
+      },
+      "dont_confuse": {
+        "en": "Richard’s Pipit (this week): a loud, harsh “shreep”, not a burst of thin notes."
+      },
+      "media": {
+        "card": [
+          1046832,
+          1046850,
+          1046847
+        ],
+        "quiz": [
+          1046958,
+          1046849,
+          1046954,
+          1046848,
+          1046823,
+          1046959,
+          1046800
+        ]
+      },
+      "photos_from_week": 27
+    },
+    {
+      "species_id": 9862,
+      "latin": "Motacilla flava",
+      "name": {
+        "en": "Western Yellow Wagtail"
+      },
+      "plumage": {
+        "en": "adult male"
+      },
+      "look_for": [
+        {
+          "en": "A bright yellow breast and belly, and an olive back"
+        },
+        {
+          "en": "A clear, shrill **flight call**, “tsweep”, from birds passing over"
+        },
+        {
+          "en": "Small flocks head south in the first hours after dawn, calling all the way"
+        }
+      ],
+      "where_when": {
+        "en": "UK, IE, NL, BE, DE, FR, DK, SE, FI, NO: summer visitor from April; the main passage is in August and early September, with a few into October."
+      },
+      "where_data": {},
+      "sound": {
+        "type": "call",
+        "describe": {
+          "en": "A clear, shrill, rising “tsweep”, which carries far."
+        },
+        "chosen": [
+          {
+            "media_id": 1325256,
+            "xeno_canto": "XC903293",
+            "type": "flight call",
+            "country": "France",
+            "quality": "A",
+            "seconds": 34.0,
+            "background_species": 0,
+            "recordist": "Stanislas Wroza"
+          },
+          {
+            "media_id": 1325247,
+            "xeno_canto": "XC1008883",
+            "type": "call",
+            "country": "Spain",
+            "quality": "A",
+            "seconds": 38.0,
+            "background_species": 0,
+            "recordist": "Jacobo Ramil Millarengo"
+          },
+          {
+            "media_id": 1325246,
+            "xeno_canto": "XC1066313",
+            "type": "call",
+            "country": "Spain",
+            "quality": "A",
+            "seconds": 82.0,
+            "background_species": 0,
+            "recordist": "Esperanza Poveda"
+          }
+        ],
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "want": "passage",
+        "available": 20,
+        "pick": "xeno-canto flight calls first, then plain calls; UK, Ireland, Netherlands first, quality A, no other birds"
+      },
+      "note": {
+        "en": "In August a coastal meadow can be full of them. Different races pass: not all have a blue head."
+      },
+      "dont_confuse": {
+        "en": "Grey Wagtail (week 27): a sharp, metallic “tzi-tzit”. White Wagtail (week 27): a ringing “tchizzik”."
+      },
+      "media": {
+        "card": [
+          1043306,
+          1043329,
+          1043308
+        ],
+        "quiz": [
+          1043314,
+          1043355,
+          1043345,
+          1043352,
+          1043322,
+          1043274,
+          1043346
+        ]
+      },
+      "photos_from_week": 27
+    },
+    {
+      "species_id": 10160,
+      "latin": "Calcarius lapponicus",
+      "name": {
+        "en": "Lapland Bunting"
+      },
+      "plumage": {
+        "en": "adult, non-breeding"
+      },
+      "look_for": [
+        {
+          "en": "A rusty nape and a dark-framed cheek, with a pale eyebrow"
+        },
+        {
+          "en": "A short, dry rattle, “ticky-tick-tick”: the **flight call** that gives it away"
+        },
+        {
+          "en": "On the ground it crouches in stubble or on saltmarsh, often with Skylarks or Snow Buntings"
+        }
+      ],
+      "where_when": {
+        "en": "NO, SE, FI: breeds in the Arctic from June. UK, NL, DE, DK: passes in September and October, and a few stay on saltmarsh and coast until March. FR, BE, IE: rare."
+      },
+      "where_data": {},
+      "sound": {
+        "type": "call",
+        "describe": {
+          "en": "A dry rattle, “ticky-tick-tick”, followed by a clear, whistled “tew”."
+        },
+        "chosen": [
+          {
+            "media_id": 1329348,
+            "xeno_canto": "XC1005159",
+            "type": "call",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 49.0,
+            "background_species": 0,
+            "recordist": "Lars Edenius"
+          },
+          {
+            "media_id": 1329346,
+            "xeno_canto": "XC1008930",
+            "type": "call",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 50.0,
+            "background_species": 0,
+            "recordist": "Dag Österlund"
+          }
+        ],
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "want": "passage",
+        "available": 20,
+        "pick": "xeno-canto flight calls first, then plain calls; UK, Ireland, Netherlands first, quality A, no other birds"
+      },
+      "note": {
+        "en": "Most are found by the call when they fly over; on the ground they crouch and are easy to miss."
+      },
+      "dont_confuse": {
+        "en": "Snow Bunting (this week): a soft, rippling trill, not a dry rattle."
+      },
+      "media": {
+        "card": [
+          1074008,
+          1073991,
+          1074023
+        ],
+        "quiz": [
+          1074043,
+          1074032,
+          1074033,
+          1074040,
+          1074037,
+          1073992,
+          1074031,
+          1073999
+        ]
+      },
+      "photos_from_week": 28
+    },
+    {
+      "species_id": 10164,
+      "latin": "Plectrophenax nivalis",
+      "name": {
+        "en": "Snow Bunting"
+      },
+      "plumage": {
+        "en": "adult, non-breeding"
+      },
+      "look_for": [
+        {
+          "en": "A white head and belly, with warm buff on the crown and cheek"
+        },
+        {
+          "en": "Large white wing patches that flash in a flock, and a yellow bill"
+        },
+        {
+          "en": "A rippling, musical **flight call** from flocks going over the dunes and the beach"
+        }
+      ],
+      "where_when": {
+        "en": "UK, NO, SE, FI, DK, NL, DE: first flocks arrive in late September and October, then fairly common to uncommon on shingle, dunes and saltmarshes until March. Breeds in the Scottish Highlands and the Arctic. FR, BE, IE: scarce."
+      },
+      "where_data": {},
+      "sound": {
+        "type": "call",
+        "describe": {
+          "en": "A rippling, whistled “tirrirrip” and a clear, ringing “peu”."
+        },
+        "chosen": [
+          {
+            "media_id": 1329419,
+            "xeno_canto": "XC1072438",
+            "type": "call",
+            "country": "Denmark",
+            "quality": "A",
+            "seconds": 44.0,
+            "background_species": 0,
+            "recordist": "Christian Bøggild"
+          },
+          {
+            "media_id": 1329429,
+            "xeno_canto": "XC487583",
+            "type": "call",
+            "country": "Iceland",
+            "quality": "A",
+            "seconds": 64.0,
+            "background_species": 0,
+            "recordist": "Stanislas Wroza"
+          },
+          {
+            "media_id": 1329430,
+            "xeno_canto": "XC487582",
+            "type": "call",
+            "country": "Iceland",
+            "quality": "A",
+            "seconds": 90.0,
+            "background_species": 0,
+            "recordist": "Stanislas Wroza"
+          }
+        ],
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "want": "passage",
+        "available": 20,
+        "pick": "xeno-canto flight calls first, then plain calls; UK, Ireland, Netherlands first, quality A, no other birds"
+      },
+      "note": {
+        "en": "A flock arrives as a tinkling cloud of white wings: the call often comes before you see them."
+      },
+      "dont_confuse": {
+        "en": "Lapland Bunting (this week): a dry rattle first, then a whistled “tew”."
+      },
+      "media": {
+        "card": [
+          1074571,
+          1074616,
+          1074652
+        ],
+        "quiz": [
+          1074568,
+          1074574,
+          1074556,
+          1074614,
+          1074566,
+          1074604
+        ]
+      },
+      "photos_from_week": 28
+    },
+    {
+      "species_id": 9932,
+      "latin": "Fringilla montifringilla",
+      "name": {
+        "en": "Brambling"
+      },
+      "plumage": {
+        "en": "adult male, non-breeding"
+      },
+      "look_for": [
+        {
+          "en": "Orange breast and shoulder, with a mottled brown-and-black head and back"
+        },
+        {
+          "en": "A bold white **rump** that shows when a flock lifts"
+        },
+        {
+          "en": "Overhead it gives a nasal, hard **contact call**, “tsweek” or “chek”"
+        }
+      ],
+      "where_when": {
+        "en": "UK, NL, BE, DE, FR, DK, SE: arrives from late September and in October, in numbers that vary with the beech mast, and stays until March. NO, FI: breeds in the north from May. IE: scarce."
+      },
+      "where_data": {},
+      "sound": {
+        "type": "call",
+        "describe": {
+          "en": "A nasal, hard “tsweek” or “chek”, often repeated in flight."
+        },
+        "chosen": [
+          {
+            "media_id": 1326270,
+            "xeno_canto": "XC792024",
+            "type": "call",
+            "country": "Netherlands",
+            "quality": "A",
+            "seconds": 124.0,
+            "background_species": 0,
+            "recordist": "Twan Mols"
+          },
+          {
+            "media_id": 1326271,
+            "xeno_canto": "XC743861",
+            "type": "call",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 49.0,
+            "background_species": 0,
+            "recordist": "Lars Edenius"
+          },
+          {
+            "media_id": 1326269,
+            "xeno_canto": "XC796280",
+            "type": "call",
+            "country": "Poland",
+            "quality": "A",
+            "seconds": 74.0,
+            "background_species": 0,
+            "recordist": "Romuald Mikusek"
+          }
+        ],
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "want": "passage",
+        "available": 19,
+        "pick": "xeno-canto flight calls first, then plain calls; UK, Ireland, Netherlands first, quality A, no other birds"
+      },
+      "note": {
+        "en": "The first Bramblings arrive among Chaffinches in October: listen for the harder, nasal call, then look for the white rump."
+      },
+      "dont_confuse": {
+        "en": "Chaffinch (beginners): a clear, short “pink”."
+      },
+      "media": {
+        "card": [
+          1051691,
+          1051689,
+          1051661
+        ],
+        "quiz": [
+          1051572,
+          1051667,
+          1051576,
+          1051645,
+          1051604
+        ]
+      }
+    },
+    {
+      "species_id": 11200,
+      "latin": "Acanthis flammea",
+      "name": {
+        "en": "Redpoll"
+      },
+      "plumage": {
+        "en": "adult"
+      },
+      "look_for": [
+        {
+          "en": "A small, streaky finch with a red forehead and a black chin"
+        },
+        {
+          "en": "A dry, rattling **flight call**, “chet-chet-chet”, from flocks bounding over"
+        },
+        {
+          "en": "When a flock lands it hangs upside down in birches and alders"
+        }
+      ],
+      "where_when": {
+        "en": "UK, IE, NO, SE, FI: fairly common in birch and conifer woods, breeding in the north. NL, BE, DE, DK, FR: passes from late September to November and is uncommon in winter, with many more in irruption years."
+      },
+      "where_data": {},
+      "sound": {
+        "type": "call",
+        "describe": {
+          "en": "A dry, rattling “chet-chet-chet” in flight, with a buzzing trill."
+        },
+        "chosen": [
+          {
+            "media_id": 1328659,
+            "xeno_canto": "XC791647",
+            "type": "flight call",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 12.0,
+            "background_species": 0,
+            "recordist": "Teet Sirotkin"
+          },
+          {
+            "media_id": 1328661,
+            "xeno_canto": "XC710795",
+            "type": "call",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 18.0,
+            "background_species": 0,
+            "recordist": "Lars Edenius"
+          },
+          {
+            "media_id": 1328655,
+            "xeno_canto": "XC107048",
+            "type": "call",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 48.0,
+            "background_species": 0,
+            "recordist": "Patrik Åberg"
+          }
+        ],
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "want": "passage",
+        "available": 78,
+        "pick": "xeno-canto flight calls first, then plain calls; UK, Ireland, Netherlands first, quality A, no other birds"
+      },
+      "note": {
+        "en": "Flocks pass in a bounding line, calling all the time. Years with many birds are called irruption years."
+      },
+      "dont_confuse": {
+        "en": "Siskin (beginners): a clear, rising “tsy-lee”, not a rattle."
+      },
+      "media": {
+        "card": [
+          1069344,
+          1069314,
+          1069312
+        ],
+        "quiz": [
+          1068854,
+          1069131,
+          1069135,
+          1068916,
+          1069341,
+          1069297,
+          1069353,
+          1069309
+        ]
+      }
+    }
+  ],
+  "quiz": {
+    "questions": 14,
+    "photos_from": "quiz",
+    "answers_from": "this lesson",
+    "review_from": [
+      7,
+      27,
+      28
+    ],
+    "review_questions": 4,
+    "modes": {
+      "sound": 7,
+      "photo_sound": 5,
+      "photo": 2
+    },
+    "position": "last step of the lesson"
+  },
+  "outside": {
+    "en": "Choose a clear morning in October and be outside before sunrise, on a coast, a headland or a hill with a wide sky. Stand still for an hour and write down every call that goes over, with the time. How many Meadow Pipits do you hear? Can you pick out one bird that sounds different, such as a Brambling or a Redpoll? Compare with a recording as soon as you get home."
+  },
+  "next": {
+    "en": "Next week: finches, shrikes and waxwings, with a lot of different plumages."
+  },
+  "flow": [
+    "intro",
+    "bird:7834",
+    "bird:9872",
+    "bird:9892",
+    "bird:9862",
+    "bird:10160",
+    "bird:10164",
+    "bird:9932",
+    "bird:11200",
+    "quiz",
+    "done"
+  ]
+}

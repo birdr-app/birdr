@@ -788,11 +788,12 @@
     "photos_from": "quiz",
     "answers_from": "this lesson",
     "review_from": [
+      9,
       29,
       32,
       33
     ],
-    "review_questions": 3,
+    "review_questions": 4,
     "modes": {
       "photo": 6,
       "photo_sound": 3,

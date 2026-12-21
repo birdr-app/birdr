@@ -4,7 +4,7 @@ from django.core.cache import cache
 from django.test import TestCase
 from rest_framework.test import APIClient
 
-from jizz.courses.content import COURSES, course_lessons
+from jizz.courses.content import COURSES, course_lessons, lookalike_groups
 from jizz.models import Species
 from media.models import Media
 
@@ -39,7 +39,7 @@ class CourseContentTestCase(TestCase):
                     sound = bird['sound']
                     if not sound.get('chosen'):
                         self.assertTrue(sound.get('status', '').startswith('no recordings'), label)
-                    self.assertIn(sound.get('want', 'song'), ('song', 'call', 'both', 'flight', 'none'), label)
+                    self.assertIn(sound.get('want', 'song'), ('song', 'call', 'both', 'flight', 'passage', 'none'), label)
                     for line in bird['look_for']:
                         bold.update(re.findall(r'\*\*(.+?)\*\*', line[lang]))
                 for word in lesson.get('words', []):
@@ -112,6 +112,27 @@ class CourseApiTestCase(TestCase):
         self.assertFalse(any(9925 in g for g in week1['lookalikes']))
         week4 = self.client.get('/api/courses/nl-beginners/lessons/4/').data
         self.assertTrue(any({9815, 9925} <= set(g) for g in week4['lookalikes']))  # Huismus and Vink
+
+    def test_compare_blocks_pair_birds_that_are_taught_and_quizzed_together(self):
+        """A comparison may pair a bird of this lesson with one taught earlier (a vagrant with its European
+        counterpart); then the counterpart's lesson must be in the quiz review and the pair must be a lookalike group."""
+        slug = 'nw-europe-advanced'
+        lessons = list(course_lessons(slug))
+        groups = [set(g) for g in lookalike_groups(slug)]
+        for lesson in lessons:
+            for compare in [lesson.get('compare'), *lesson.get('more_compares', [])]:
+                if not compare:
+                    continue
+                where = f"week {lesson['week']} compare {compare['species_ids']}"
+                here = {b['species_id'] for b in lesson['birds']}
+                self.assertIn(compare['after_species_id'], here, where)
+                self.assertGreaterEqual(len(compare['species_ids']), 2, where)
+                self.assertTrue(set(compare['species_ids']) & here, where)
+                for sid in set(compare['species_ids']) - here:
+                    home = [l['week'] for l in lessons if l['week'] < lesson['week'] and any(b['species_id'] == sid for b in l['birds'])]
+                    self.assertTrue(home, f'{where}: {sid} is not taught earlier')
+                    self.assertTrue(set(home) & set(lesson['quiz'].get('review_from', [])), f'{where}: week {home} is not reviewed')
+                    self.assertTrue(any(set(compare['species_ids']) <= g for g in groups), f'{where}: no lookalike group')
 
     def test_unknown_course_or_week_is_404(self):
         self.assertEqual(self.client.get('/api/courses/nope/').status_code, 404)

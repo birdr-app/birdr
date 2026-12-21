@@ -99,15 +99,15 @@
     {% if bird.note %}<p class="bird-note">{{ bird.note }}</p>{% endif %}
     {% if bird.dont_confuse %}<p class="bird-note"><b>{{ ui.dont_confuse }}</b> {{ bird.dont_confuse }}</p>{% endif %}
   </div>
-  {% if bird.compare and bird.pair|length == 2 %}
+  {% for compare in bird.compares %}
   <div class="bird-compare">
-    <h3>{{ bird.compare.title }}</h3>
+    <h3>{{ compare.title }}</h3>
     <div class="pair">
-      {% for b in bird.pair %}<div>{% if b.images %}<img src="{{ b.images.0.url }}" alt="{{ b.name }}" loading="lazy">{% endif %}<span>{{ b.name }}</span></div>{% endfor %}
+      {% for b in compare.pair %}<div>{% if b.images %}<img src="{{ b.images.0.url }}" alt="{{ b.name }}" loading="lazy">{% endif %}<span>{{ b.name }}</span></div>{% endfor %}
     </div>
-    <p>{{ bird.compare.text }}</p>
+    <p>{{ compare.text }}</p>
   </div>
-  {% endif %}
+  {% endfor %}
 </article>
 {% endfor %}
 

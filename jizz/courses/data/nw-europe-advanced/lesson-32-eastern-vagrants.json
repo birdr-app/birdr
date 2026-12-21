@@ -885,20 +885,87 @@
       "en": "Richard's is big, long-legged and upright, with a strong bill and a loud, rasping call. Olive-backed is the size of a Tree Pipit, with a plain olive back and bold black breast streaks and a pale-and-dark spot on the ear coverts. Olive-backed sits in trees, Richard's stays on the ground."
     }
   },
+  "more_compares": [
+    {
+      "after_species_id": 11186,
+      "species_ids": [
+        11186,
+        9203
+      ],
+      "title": {
+        "en": "Red-flanked Bluetail or Common Redstart?"
+      },
+      "text": {
+        "en": "Both flick their tails, so look at the colour. A Redstart’s tail is bright rusty orange. A Red-flanked Bluetail (a female or young bird, which is the one you will find) has a dull, bluish tail, an olive-brown back, a white throat, a pale eye ring and orange only on the flanks. It also holds itself low and bobs its tail down. The call is a short “tic”."
+      }
+    },
+    {
+      "after_species_id": 10202,
+      "species_ids": [
+        10202,
+        10200
+      ],
+      "title": {
+        "en": "Little Bunting or Reed Bunting?"
+      },
+      "text": {
+        "en": "Little Bunting is small and neat, with a short, pointed bill, a bright chestnut cheek and crown edged in black, and a pale ring round the eye. It gives a short, hard “tik”. A Reed Bunting (a female, or a male in winter) is bigger and longer-tailed, with a dark moustache, a duller cheek and a thicker bill; its call is a drawn-out “tseeu”."
+      }
+    },
+    {
+      "after_species_id": 10203,
+      "species_ids": [
+        10203,
+        10202
+      ],
+      "title": {
+        "en": "Rustic or Little Bunting?"
+      },
+      "text": {
+        "en": "Rustic Bunting is the bigger of the two, with a white throat, a chestnut breast band and chestnut streaks down the flanks, a white eyebrow above a dark cheek and a raised, peaked crown. Little Bunting is smaller, with a rusty face and a pale eye ring, and its breast is streaked, not banded. The calls are alike, a short “tik” or “tsip”, so check the plumage."
+      }
+    },
+    {
+      "after_species_id": 9177,
+      "species_ids": [
+        9177,
+        9179
+      ],
+      "title": {
+        "en": "Red-breasted or Pied Flycatcher?"
+      },
+      "text": {
+        "en": "Both are small and brown in autumn, with white in the tail. A Red-breasted Flycatcher has plain wings, a black tail with white patches at its base, a pale eye ring and a pale, almost white throat; it often cocks and flicks its tail. A Pied Flycatcher has a small white patch on the wing and narrow white edges to the tail; it flicks its tail too, but its face looks less pale. Red-breasted rattles “trrt”; Pied calls a sharp “whit”."
+      }
+    },
+    {
+      "after_species_id": 9895,
+      "species_ids": [
+        9895,
+        9894
+      ],
+      "title": {
+        "en": "Olive-backed or Tree Pipit?"
+      },
+      "text": {
+        "en": "Olive-backed is plainer and greener above, with bold black streaks on a clean, buffy-white breast and a distinctive head: a pale spot behind a dark spot on the ear coverts, and a pale eyebrow. It walks calmly, bobbing its tail, and flies up into a tree when flushed. A Tree Pipit is browner and more streaked on the back, with a less clear head pattern. The call is a thin, high “tseep” in the Olive-backed, a buzzing “teez” in the Tree Pipit."
+      }
+    }
+  ],
   "quiz": {
-    "questions": 12,
+    "questions": 16,
     "photos_from": "quiz",
     "answers_from": "this lesson",
     "review_from": [
       27,
-      29,
-      31
+      28,
+      29
     ],
-    "review_questions": 3,
+    "review_questions": 5,
     "modes": {
-      "photo": 6,
-      "photo_sound": 3,
-      "sound": 3
+      "photo": 8,
+      "photo_sound": 4,
+      "sound": 4
     },
     "position": "last step of the lesson"
   },

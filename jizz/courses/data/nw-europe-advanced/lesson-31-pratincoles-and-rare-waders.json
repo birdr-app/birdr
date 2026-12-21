@@ -583,18 +583,59 @@
       "en": "It is all in the underwing. A Collared has a chestnut underwing and a white trailing edge to the inner wing. A Black-winged has a black underwing and no white trailing edge. Both have a forked tail and a white rump, and a cream throat patch. A perched bird is difficult: look at the wing tip, which projects beyond the tail in the Black-winged."
     }
   },
+  "more_compares": [
+    {
+      "after_species_id": 2139,
+      "species_ids": [
+        2139,
+        2149
+      ],
+      "title": {
+        "en": "Broad-billed Sandpiper or Dunlin?"
+      },
+      "text": {
+        "en": "Broad-billed Sandpiper is smaller than a Dunlin, short-legged and low, with a long bill that is broad at the base and bends sharply down at the tip. Its head shows a split eyebrow: a dark line between two pale stripes that fork in front of the eye. A Dunlin is bigger, with a plainer face and a bill that curves gently down along its whole length. Broad-billed calls a short, dry trill."
+      }
+    },
+    {
+      "after_species_id": 2120,
+      "species_ids": [
+        2120,
+        2127
+      ],
+      "title": {
+        "en": "Marsh Sandpiper or Common Greenshank?"
+      },
+      "text": {
+        "en": "Marsh Sandpiper looks like a miniature Greenshank: smaller, slimmer and more delicate, with a needle-thin, straight bill and very long legs that stick out far beyond the tail in flight. A Greenshank is bigger and sturdier, with a thicker, slightly upturned bill. The calls differ: Greenshank shouts a loud, ringing “tew-tew-tew”; Marsh Sandpiper gives a thin, weak “yeup”."
+      }
+    },
+    {
+      "after_species_id": 2113,
+      "species_ids": [
+        2113,
+        2114
+      ],
+      "title": {
+        "en": "Terek or Common Sandpiper?"
+      },
+      "text": {
+        "en": "Both are short-legged and bob their tails. Terek Sandpiper has a long, upturned bill with an orange base, orange-yellow legs, a grey-brown back and a white trailing edge to the wing, and it runs about busily at the water’s edge. Common Sandpiper has a short, straight bill, a white wedge in front of the wing and a bold white wing bar. Terek calls a fluty “du-du-du”; Common Sandpiper a high, ringing “tsee-wee-wee”."
+      }
+    }
+  ],
   "quiz": {
-    "questions": 12,
+    "questions": 14,
     "photos_from": "quiz",
     "answers_from": "this lesson",
     "review_from": [
-      26,
-      28,
-      29
+      11,
+      12,
+      28
     ],
-    "review_questions": 3,
+    "review_questions": 5,
     "modes": {
-      "photo": 6,
+      "photo": 8,
       "photo_sound": 3,
       "sound": 3
     },
