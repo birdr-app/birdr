@@ -1,6 +1,6 @@
 {
   "country": "WESTAFRICA-GAMBIA",
-  "notes": "The Gambia and Senegal: the classic short West African trip. Birds of the Gambia river, the coastal woodland (Kotu, Bijilo, Abuko, Marakissa, Brufut), Tendaba and Kiang West, the Baboon Islands and Georgetown, and the Saloum delta and Niokolo-Koba in Senegal that are not in the country trip: kingfishers, owls, nightjars, raptors, bee-eaters, herons and the river birds (Egyptian Plover, African Finfoot). Hand-picked from eBird's species lists for GM and SN with the model scores as a check. PHOTOS: 44 species had fewer than 4 approved photos on production and got unreviewed picks from the candidate pool (chosen from contact sheets, not approved): afrfin1, afrhae1, afrspo1, ahafra2, baseag1, beasne1, blabab2, blaher1, blsbil1, brgpig1, brubru1, btgsta1, buspet1, chbsta1, egyplo1, fansaw1, fiswoo1, gabgos2, graeao1, grehon2, grnbee1, grpsni1, lavwax, lotnig1, mobsun1, nwfowl1, oriwar2, pesowl1, purswa2, renfal1, rewpri1, sacibi2, senbat1, sincis1, strher1, stwnig1, viotur1, waheag3, wbbwea1, wbnher1, wcrcha1, weowar1, whihel1, wonsto2. Doubtful picks (few usable photos, flight shots, look-alike risk): afrhae1, ahafra2, baseag1, beasne1, blsbil1, brgpig1, btgsta1, buspet1, fansaw1, gabgos2, graeao1, grehon2, lotnig1, mobsun1, rewpri1, senbat1, sincis1, strher1, stwnig1, waheag3, wbbwea1, weowar1. Dropped for lack of usable photos: Pel's Fishing Owl (pefowl1).",
+  "notes": "The Gambia and Senegal: the classic short West African trip. Birds of the Gambia river, the coastal woodland (Kotu, Bijilo, Abuko, Marakissa, Brufut), Tendaba and Kiang West, the Baboon Islands and Georgetown, and the Saloum delta and Niokolo-Koba in Senegal that are not in the country trip: kingfishers, owls, nightjars, raptors, bee-eaters, herons and the river birds (Egyptian Plover, African Finfoot, Pel's Fishing Owl). Hand-picked from eBird's species lists for GM and SN with the model scores as a check. PHOTOS: 45 species had fewer than 4 approved photos on production and got unreviewed picks from the candidate pool (chosen from contact sheets, not approved): afrfin1, afrhae1, afrspo1, ahafra2, baseag1, beasne1, blabab2, blaher1, blsbil1, brgpig1, brubru1, btgsta1, buspet1, chbsta1, egyplo1, fansaw1, fiswoo1, gabgos2, graeao1, grehon2, grnbee1, grpsni1, lavwax, lotnig1, mobsun1, nwfowl1, oriwar2, pefowl1, pesowl1, purswa2, renfal1, rewpri1, sacibi2, senbat1, sincis1, strher1, stwnig1, viotur1, waheag3, wbbwea1, wbnher1, wcrcha1, weowar1, whihel1, wonsto2. Doubtful picks (few usable photos, flight shots, look-alike risk): afrhae1, ahafra2, baseag1, beasne1, blsbil1, brgpig1, btgsta1, buspet1, fansaw1, gabgos2, graeao1, grehon2, lotnig1, mobsun1, rewpri1, senbat1, sincis1, strher1, stwnig1, waheag3, wbbwea1, weowar1.",
   "manual": true,
   "add": [
     "darter3",
@@ -31,6 +31,7 @@
     "egyplo1",
     "afrfin1",
     "graeao1",
+    "pefowl1",
     "nwfowl1",
     "mobsun1",
     "comduc2",
