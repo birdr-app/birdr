@@ -103,10 +103,17 @@ def _best(candidates: list[dict], want: str, countries, taken_recordists: set[st
         if key is not None:
             ranked.append((key, candidate))
     ranked.sort(key=lambda pair: pair[0])
+    if not ranked:
+        return None
+    best = ranked[0][1]
     for _key, candidate in ranked:
         if (candidate.get('recordist') or '') not in taken_recordists:
+            # A new voice is nice, but not at the price of a noisier recording: keep the recordist who has
+            # a clean one (no other birds audible) when the newcomer's recording has other birds behind it.
+            if not best.get('background') and candidate.get('background'):
+                return best
             return candidate
-    return ranked[0][1] if ranked else None  # only one recordist has anything: reuse them
+    return best  # only one recordist has anything: reuse them
 
 
 def choose(candidates: list[dict], want: str, countries: Iterable[str], n: int = PICKS_PER_BIRD) -> list[dict]:
@@ -139,10 +146,20 @@ def choose(candidates: list[dict], want: str, countries: Iterable[str], n: int =
     return chosen
 
 
+def other_background(background, own_latin: str, fallback_count: int = 0) -> int:
+    """Other bird species heard behind a recording: xeno-canto lists the bird itself too when a second
+    one is singing, and that is no problem for a learner."""
+    if not isinstance(background, list):
+        return fallback_count
+    return len([name for name in background if name and name != own_latin])
+
+
 def candidates_for_species(species_id: int) -> list[dict]:
     """Usable xeno-canto recordings of a species with their details (visible, not a duplicate, not held)."""
+    from jizz.models import Species
     from media.models import Media
 
+    own = Species.objects.filter(id=species_id).values_list('name_latin', flat=True).first() or ''
     rows = (
         Media.objects.filter(
             species_id=species_id, type='audio', source='xeno_canto', hide=False,
@@ -158,7 +175,7 @@ def candidates_for_species(species_id: int) -> list[dict]:
             'kinds': m.sound.sound_kinds,
             'quality': m.sound.quality,
             'seconds': m.sound.length_s,
-            'background': m.sound.background_count,
+            'background': other_background(m.sound.background, own, m.sound.background_count),
             'playback': m.sound.playback_used,
             'country': m.sound.country,
             'recordist': m.sound.recordist,

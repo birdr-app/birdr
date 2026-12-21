@@ -2,7 +2,7 @@ from types import SimpleNamespace
 
 from django.test import SimpleTestCase
 
-from jizz.courses.sound_pick import COUNTRY_ORDER, choose, chosen_entry, rank
+from jizz.courses.sound_pick import COUNTRY_ORDER, choose, chosen_entry, rank, other_background
 from jizz.courses.sound_policy import default_want, species_wants_sound, want_for_bird
 from jizz.management.commands.pick_course_sounds import _dump_like
 
@@ -74,6 +74,17 @@ class PickTests(SimpleTestCase):
         candidates = [rec(1, ['song'], who='A'), rec(2, ['song'], who='A'), rec(3, ['song'], who='B', q='B'),
                       rec(4, ['song'], who='C', q='C'), rec(5, ['song'], who='D', q='C')]
         self.assertEqual([c['media_id'] for c in choose(candidates, 'song', ADV)], [1, 3, 4])
+
+    def test_own_species_is_not_background(self):
+        self.assertEqual(other_background(['Erithacus rubecula'], 'Erithacus rubecula', 1), 0)
+        self.assertEqual(other_background(['Erithacus rubecula', 'Parus major'], 'Erithacus rubecula', 2), 1)
+        self.assertEqual(other_background(None, 'Erithacus rubecula', 3), 3)
+
+    def test_a_clean_recording_beats_variety_of_recordists(self):
+        candidates = [rec(1, ['song'], who='a'), rec(2, ['song'], who='a'), rec(3, ['song'], bg=3, who='b')]
+        self.assertEqual([c['media_id'] for c in choose(candidates, 'song', ADV, n=3)], [1, 2, 3])
+        noisy_first = [rec(1, ['song'], who='a'), rec(3, ['song'], bg=1, who='b'), rec(4, ['song'], bg=1, who='b')]
+        self.assertEqual([c['media_id'] for c in choose(noisy_first, 'song', ADV, n=3)], [1, 3, 4])
 
     def test_one_recordist_is_reused_when_nobody_else_has_any(self):
         candidates = [rec(1, ['song'], who='A'), rec(2, ['song'], who='A')]
