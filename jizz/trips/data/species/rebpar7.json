@@ -1,0 +1,22 @@
+{
+  "code": "rebpar7",
+  "name": {
+    "en": "Red-browed Amazon",
+    "nl": "Roodkruinamazone"
+  },
+  "latin": "Amazona rhodocorytha",
+  "look_for": [
+    {
+      "en": "Red **forehead** above yellow lores",
+      "nl": "Rood **voorhoofd** boven gele teugels"
+    },
+    {
+      "en": "Green parrot with a bluish **hindneck**",
+      "nl": "Groene papegaai met blauwig **achterhoofd**"
+    },
+    {
+      "en": "Red patch in the **wing** and tail",
+      "nl": "Rode vlek in **vleugel** en staart"
+    }
+  ]
+}

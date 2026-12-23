@@ -1,0 +1,22 @@
+{
+  "code": "labant1",
+  "name": {
+    "en": "Large-billed Antwren",
+    "nl": "Langsnavelmiersluiper"
+  },
+  "latin": "Herpsilochmus longirostris",
+  "look_for": [
+    {
+      "en": "Long bill, white eyebrow in male",
+      "nl": "Lange snavel, man met witte wenkbrauwstreep"
+    },
+    {
+      "en": "Male grey with black crown, white wingbars",
+      "nl": "Man grijs, zwarte kruin, witte vleugelstrepen"
+    },
+    {
+      "en": "Female has orange-rufous head and breast",
+      "nl": "Vrouw met oranje-roestrode kop en borst"
+    }
+  ]
+}

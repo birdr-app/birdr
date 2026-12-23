@@ -1,0 +1,22 @@
+{
+  "code": "rufcas2",
+  "name": {
+    "en": "Rufous Casiornis",
+    "nl": "Rosse casiornis"
+  },
+  "latin": "Casiornis rufus",
+  "look_for": [
+    {
+      "en": "Bright **rufous** above and on tail",
+      "nl": "Fel **ros** van boven en op de staart"
+    },
+    {
+      "en": "Cinnamon breast, pale yellow **belly**",
+      "nl": "Kaneelkleurige borst, lichtgele **buik**"
+    },
+    {
+      "en": "Pink base to the **bill**; dry woodland",
+      "nl": "Roze basis van de **snavel**; droog bos"
+    }
+  ]
+}

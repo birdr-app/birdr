@@ -1,0 +1,151 @@
+{
+  "note": "Sample areas for GeoModel scores: the busiest eBird hotspots of the regions below. Edit by hand to add or drop places; weight 1 unless a place matters more.",
+  "source": "eBird hotspots (eBird API, Cornell Lab of Ornithology)",
+  "ebird_regions": [
+    "BR-DF",
+    "BR-GO",
+    "BR-MG"
+  ],
+  "areas": [
+    {
+      "name": "RPPN Santuário do Caraça",
+      "lat": -20.0977,
+      "lon": -43.4884,
+      "weight": 1,
+      "loc_id": "L3264211",
+      "region": "BR-MG",
+      "checklists": 2410,
+      "species": 421
+    },
+    {
+      "name": "PARNA da Serra da Canastra",
+      "lat": -20.2061,
+      "lon": -46.6391,
+      "weight": 1,
+      "loc_id": "L933292",
+      "region": "BR-MG",
+      "checklists": 2357,
+      "species": 433
+    },
+    {
+      "name": "Piranga--área geral",
+      "lat": -20.6851,
+      "lon": -43.3009,
+      "weight": 1,
+      "loc_id": "L5827396",
+      "region": "BR-MG",
+      "checklists": 1858,
+      "species": 282
+    },
+    {
+      "name": "Itanhandu--Rua Crispim Bonani Pinto",
+      "lat": -22.3013,
+      "lon": -44.9407,
+      "weight": 1,
+      "loc_id": "L25595940",
+      "region": "BR-MG",
+      "checklists": 1821,
+      "species": 181
+    },
+    {
+      "name": "PARNA do Itatiaia--Estrada Agulhas Negras - MG",
+      "lat": -22.3724,
+      "lon": -44.7486,
+      "weight": 1,
+      "loc_id": "L7444945",
+      "region": "BR-MG",
+      "checklists": 1695,
+      "species": 426
+    },
+    {
+      "name": "Alto Paraíso de Goiás--área urbana",
+      "lat": -14.1421,
+      "lon": -47.5215,
+      "weight": 1,
+      "loc_id": "L11052432",
+      "region": "BR-GO",
+      "checklists": 1486,
+      "species": 280
+    },
+    {
+      "name": "Brasília--Pompílio Marques, Faz. Grotão",
+      "lat": -15.5633,
+      "lon": -47.7716,
+      "weight": 1,
+      "loc_id": "L6987638",
+      "region": "BR-DF",
+      "checklists": 1319,
+      "species": 311
+    },
+    {
+      "name": "PARNA das Emas",
+      "lat": -18.261,
+      "lon": -52.8884,
+      "weight": 1,
+      "loc_id": "L567986",
+      "region": "BR-GO",
+      "checklists": 1115,
+      "species": 412
+    },
+    {
+      "name": "Parque Estadual do Rio Doce",
+      "lat": -19.6841,
+      "lon": -42.559,
+      "weight": 1,
+      "loc_id": "L3181835",
+      "region": "BR-MG",
+      "checklists": 908,
+      "species": 361
+    },
+    {
+      "name": "Brasília--Parque Olhos D'Água",
+      "lat": -15.7455,
+      "lon": -47.8838,
+      "weight": 1,
+      "loc_id": "L3113928",
+      "region": "BR-DF",
+      "checklists": 789,
+      "species": 216
+    },
+    {
+      "name": "Fazenda Água Limpa",
+      "lat": -15.9611,
+      "lon": -47.9443,
+      "weight": 1,
+      "loc_id": "L9816703",
+      "region": "BR-DF",
+      "checklists": 616,
+      "species": 315
+    },
+    {
+      "name": "Goiânia--Reserva Caraíbas",
+      "lat": -16.5648,
+      "lon": -49.2845,
+      "weight": 1,
+      "loc_id": "L9711943",
+      "region": "BR-GO",
+      "checklists": 608,
+      "species": 251
+    },
+    {
+      "name": "Jardim Botânico de Brasília",
+      "lat": -15.8761,
+      "lon": -47.8323,
+      "weight": 1,
+      "loc_id": "L3114185",
+      "region": "BR-DF",
+      "checklists": 469,
+      "species": 273
+    },
+    {
+      "name": "PN de Brasília",
+      "lat": -15.6807,
+      "lon": -47.9783,
+      "weight": 1,
+      "loc_id": "L865779",
+      "region": "BR-DF",
+      "checklists": 453,
+      "species": 344
+    }
+  ]
+}

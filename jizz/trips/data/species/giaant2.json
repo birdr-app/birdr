@@ -1,0 +1,22 @@
+{
+  "code": "giaant2",
+  "name": {
+    "en": "Giant Antshrike",
+    "nl": "Reuzenmierklauwier"
+  },
+  "latin": "Batara cinerea",
+  "look_for": [
+    {
+      "en": "Huge antshrike with a very long **tail**",
+      "nl": "Reusachtige mierklauwier met een zeer lange **staart**"
+    },
+    {
+      "en": "Male barred black and white, shaggy crest",
+      "nl": "Man zwart-wit gebandeerd, met een ruige kuif"
+    },
+    {
+      "en": "Female barred dark brown and rufous",
+      "nl": "Vrouw donkerbruin en ros gebandeerd"
+    }
+  ]
+}

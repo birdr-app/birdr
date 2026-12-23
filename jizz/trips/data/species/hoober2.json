@@ -1,0 +1,22 @@
+{
+  "code": "hoober2",
+  "name": {
+    "en": "Hooded Berryeater",
+    "nl": "Zwart-gele besseneter"
+  },
+  "latin": "Carpornis cucullata",
+  "look_for": [
+    {
+      "en": "Black **hood** above yellow underparts",
+      "nl": "Zwarte **kap** boven gele onderdelen"
+    },
+    {
+      "en": "Fine dark bars on the **belly**",
+      "nl": "Fijne donkere bandering op de **buik**"
+    },
+    {
+      "en": "Female olive hood; sits still and calls",
+      "nl": "Vrouw olijfgroene kap"
+    }
+  ]
+}

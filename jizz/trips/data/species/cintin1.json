@@ -1,0 +1,22 @@
+{
+  "code": "cintin1",
+  "name": {
+    "en": "Cinereous Tinamou",
+    "nl": "Grauwe tinamoe"
+  },
+  "latin": "Crypturellus cinereus",
+  "look_for": [
+    {
+      "en": "Plain dark **brown-grey** all over, no bars",
+      "nl": "Effen donker **bruingrijs**, zonder banden"
+    },
+    {
+      "en": "Faint pale streak behind the **eye**",
+      "nl": "Vage lichte streep achter het **oog**"
+    },
+    {
+      "en": "Walks the forest floor; whistles one clear note",
+      "nl": "Loopt over de bosbodem; fluit één heldere toon"
+    }
+  ]
+}

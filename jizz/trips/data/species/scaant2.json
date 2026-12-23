@@ -1,0 +1,22 @@
+{
+  "code": "scaant2",
+  "name": {
+    "en": "Scaled Antbird",
+    "nl": "Geschubde miervogel"
+  },
+  "latin": "Drymophila squamata",
+  "look_for": [
+    {
+      "en": "Male white below with black **scales**",
+      "nl": "Man wit van onderen met zwarte **schubben**"
+    },
+    {
+      "en": "White **eyebrow** and wingbars",
+      "nl": "Witte **wenkbrauwstreep** en vleugelstrepen"
+    },
+    {
+      "en": "Female buffy and brown, same pattern",
+      "nl": "Vrouw beige en bruin, zelfde patroon"
+    }
+  ]
+}

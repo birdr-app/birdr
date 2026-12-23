@@ -1,0 +1,22 @@
+{
+  "code": "blbthr1",
+  "name": {
+    "en": "Black-billed Thrush",
+    "nl": "Zwartsnavellijster"
+  },
+  "latin": "Turdus ignobilis",
+  "look_for": [
+    {
+      "en": "Plain dull brown with a black **bill**",
+      "nl": "Effen dofbruin met een zwarte **snavel**"
+    },
+    {
+      "en": "Streaked whitish **throat**",
+      "nl": "Gestreepte witachtige **keel**"
+    },
+    {
+      "en": "White **lower belly**; clearings and river edges",
+      "nl": "Witte **onderbuik**; open plekken en rivieroevers"
+    }
+  ]
+}

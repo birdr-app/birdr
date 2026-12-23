@@ -1,0 +1,22 @@
+{
+  "code": "litcuc2",
+  "name": {
+    "en": "Little Cuckoo",
+    "nl": "Kleine eekhoornkoekoek"
+  },
+  "latin": "Coccycua minuta",
+  "look_for": [
+    {
+      "en": "Small, long-tailed cuckoo, warm **chestnut** above",
+      "nl": "Kleine koekoek met lange staart, warm **kastanjebruin**"
+    },
+    {
+      "en": "Chestnut **throat** and breast, grey-brown belly",
+      "nl": "Kastanjebruine **keel** en borst, grijsbruine buik"
+    },
+    {
+      "en": "Creeps in bushes near water; red **eye-ring**",
+      "nl": "Sluipt door struiken bij water; rode **oogring**"
+    }
+  ]
+}

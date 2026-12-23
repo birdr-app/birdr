@@ -1,0 +1,22 @@
+{
+  "code": "bufpar",
+  "name": {
+    "en": "Turquoise-fronted Amazon",
+    "nl": "Blauwvoorhoofdamazone"
+  },
+  "latin": "Amazona aestiva",
+  "look_for": [
+    {
+      "en": "Turquoise **forehead** and yellow face",
+      "nl": "Turkoois **voorhoofd** en geel gezicht"
+    },
+    {
+      "en": "All-black **bill**",
+      "nl": "Geheel zwarte **snavel**"
+    },
+    {
+      "en": "Red patch in the wing, stiff shallow wingbeats",
+      "nl": "Rode vlek in de vleugel, stijve ondiepe vleugelslag"
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "note": "Sample areas for GeoModel scores: the busiest eBird hotspots of the regions below. Edit by hand to add or drop places; weight 1 unless a place matters more.",
+  "source": "eBird hotspots (eBird API, Cornell Lab of Ornithology)",
+  "ebird_regions": [
+    "BR-MT",
+    "BR-MS"
+  ],
+  "areas": [
+    {
+      "name": "Pantanal--Aymara Lodge",
+      "lat": -16.5044,
+      "lon": -56.6752,
+      "weight": 1,
+      "loc_id": "L2514143",
+      "region": "BR-MT",
+      "checklists": 6782,
+      "species": 470
+    },
+    {
+      "name": "Pantanal--Pousada Piuval",
+      "lat": -16.3786,
+      "lon": -56.6208,
+      "weight": 1,
+      "loc_id": "L891932",
+      "region": "BR-MT",
+      "checklists": 6757,
+      "species": 550
+    },
+    {
+      "name": "Pantanal--P. Jofre boat on Rio Cuiabá & tributaries",
+      "lat": -17.2826,
+      "lon": -56.6988,
+      "weight": 1,
+      "loc_id": "L971972",
+      "region": "BR-MT",
+      "checklists": 4046,
+      "species": 455
+    },
+    {
+      "name": "Pantanal--SouthWild Pantanal (ex-Fazenda Santa Tereza)",
+      "lat": -16.7581,
+      "lon": -56.8772,
+      "weight": 1,
+      "loc_id": "L1464769",
+      "region": "BR-MT",
+      "checklists": 3381,
+      "species": 511
+    },
+    {
+      "name": "Aquidauana--Pousada Aguapé",
+      "lat": -20.0956,
+      "lon": -55.9648,
+      "weight": 1,
+      "loc_id": "L2372279",
+      "region": "BR-MS",
+      "checklists": 2930,
+      "species": 404
+    },
+    {
+      "name": "Jardim da Amazônia (Gardens of the Amazon)",
+      "lat": -13.5407,
+      "lon": -56.6315,
+      "weight": 1,
+      "loc_id": "L968651",
+      "region": "BR-MT",
+      "checklists": 2444,
+      "species": 603
+    },
+    {
+      "name": "Pantanal--Pousada Rio Claro",
+      "lat": -16.6207,
+      "lon": -56.7353,
+      "weight": 1,
+      "loc_id": "L2341011",
+      "region": "BR-MT",
+      "checklists": 2430,
+      "species": 466
+    },
+    {
+      "name": "Miranda--Fazenda San Francisco",
+      "lat": -20.0858,
+      "lon": -56.6154,
+      "weight": 1,
+      "loc_id": "L2834843",
+      "region": "BR-MS",
+      "checklists": 1165,
+      "species": 419
+    },
+    {
+      "name": "Refúgio Ecológico Caiman",
+      "lat": -19.9526,
+      "lon": -56.3044,
+      "weight": 1,
+      "loc_id": "L1256234",
+      "region": "BR-MS",
+      "checklists": 1118,
+      "species": 411
+    },
+    {
+      "name": "Aquidauana--Fazenda Barranco Alto",
+      "lat": -19.5772,
+      "lon": -56.1509,
+      "weight": 1,
+      "loc_id": "L2344821",
+      "region": "BR-MS",
+      "checklists": 1003,
+      "species": 386
+    },
+    {
+      "name": "Parque Estadual das Várzeas do Rio Ivinhema",
+      "lat": -22.9249,
+      "lon": -53.6577,
+      "weight": 1,
+      "loc_id": "L3753876",
+      "region": "BR-MS",
+      "checklists": 796,
+      "species": 363
+    },
+    {
+      "name": "Campo Grande--Parque das Nações Indígenas",
+      "lat": -20.4547,
+      "lon": -54.5773,
+      "weight": 1,
+      "loc_id": "L3666801",
+      "region": "BR-MS",
+      "checklists": 683,
+      "species": 259
+    }
+  ]
+}

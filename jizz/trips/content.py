@@ -124,6 +124,37 @@ TRIPS: dict[str, dict] = {
         'parent': 'ZA',
     },
     'KH': {'name': {'en': 'Cambodia', 'nl': 'Cambodja'}, 'languages': ('en', 'nl')},
+    'BR': {'name': {'en': 'Brazil', 'nl': 'Brazilië'}, 'languages': ('en', 'nl')},
+    'BR-ATLANTIC': {
+        'name': {'en': 'Atlantic Forest', 'nl': 'Atlantisch regenwoud'},
+        'languages': ('en', 'nl'),
+        'parent': 'BR',
+    },
+    'BR-PANTANAL': {
+        'name': {'en': 'Pantanal', 'nl': 'Pantanal'},
+        'languages': ('en', 'nl'),
+        'parent': 'BR',
+    },
+    'BR-CERRADO': {
+        'name': {'en': 'Cerrado', 'nl': 'Cerrado'},
+        'languages': ('en', 'nl'),
+        'parent': 'BR',
+    },
+    'BR-AMAZON': {
+        'name': {'en': 'Amazon', 'nl': 'Amazone'},
+        'languages': ('en', 'nl'),
+        'parent': 'BR',
+    },
+    'BR-NORTHEAST': {
+        'name': {'en': 'North-east', 'nl': 'Noordoosten'},
+        'languages': ('en', 'nl'),
+        'parent': 'BR',
+    },
+    'BR-SOUTH': {
+        'name': {'en': 'South', 'nl': 'Zuiden'},
+        'languages': ('en', 'nl'),
+        'parent': 'BR',
+    },
     'CO': {'name': {'en': 'Colombia', 'nl': 'Colombia'}, 'languages': ('en', 'nl')},
     'CO-CARIBBEAN': {
         'name': {'en': 'Caribbean coast and Santa Marta', 'nl': 'Caribische kust en Santa Marta'},

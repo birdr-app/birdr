@@ -1,0 +1,22 @@
+{
+  "code": "camtro1",
+  "name": {
+    "en": "Campo Troupial",
+    "nl": "Oranjevleugeltroepiaal"
+  },
+  "latin": "Icterus jamacaii",
+  "look_for": [
+    {
+      "en": "Vivid orange and black",
+      "nl": "Fel oranje en zwart"
+    },
+    {
+      "en": "Black hood with shaggy throat feathers",
+      "nl": "Zwarte kap met ruige keelveren"
+    },
+    {
+      "en": "Orange nape, white wing patch",
+      "nl": "Oranje nek, witte vleugelvlek"
+    }
+  ]
+}

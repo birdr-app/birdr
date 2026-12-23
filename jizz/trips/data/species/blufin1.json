@@ -1,0 +1,22 @@
+{
+  "code": "blufin1",
+  "name": {
+    "en": "Blue Finch",
+    "nl": "Kobaltgors"
+  },
+  "latin": "Rhopospina caerulescens",
+  "look_for": [
+    {
+      "en": "Male uniform blue-grey",
+      "nl": "Man egaal blauwgrijs"
+    },
+    {
+      "en": "Bright yellow **bill**",
+      "nl": "Opvallend felgele **snavel**"
+    },
+    {
+      "en": "Female brown; highland grassland and burnt ground",
+      "nl": "Vrouw bruin; hoogland en afgebrand grasland"
+    }
+  ]
+}

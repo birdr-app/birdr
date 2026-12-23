@@ -1,0 +1,22 @@
+{
+  "code": "renara1",
+  "name": {
+    "en": "Red-necked Aracari",
+    "nl": "Roodhalsarassari"
+  },
+  "latin": "Pteroglossus bitorquatus",
+  "look_for": [
+    {
+      "en": "Red **nape** and upper back",
+      "nl": "Rode **nek** en bovenrug"
+    },
+    {
+      "en": "Red **breast**, black bar, yellow belly",
+      "nl": "Rode **borst**, zwarte streep, gele buik"
+    },
+    {
+      "en": "Yellow upper **bill**; black tip below",
+      "nl": "Gele boven**snavel**; zwarte punt onder"
+    }
+  ]
+}

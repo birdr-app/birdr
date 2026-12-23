@@ -1,0 +1,22 @@
+{
+  "code": "saftou2",
+  "name": {
+    "en": "Saffron Toucanet",
+    "nl": "Goudtoekan"
+  },
+  "latin": "Pteroglossus bailloni",
+  "look_for": [
+    {
+      "en": "Golden-yellow **face** and underparts",
+      "nl": "Goudgeel **gezicht** en onderdelen"
+    },
+    {
+      "en": "Olive back, red **rump** and eye skin",
+      "nl": "Olijfgroene rug, rode **stuit** en huid rond oog"
+    },
+    {
+      "en": "Greenish **bill** with a red base patch",
+      "nl": "Groenige **snavel** met rode vlek aan de basis"
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "country": "BR-PANTANAL",
+  "intro": {
+    "en": "This pack is for trips to the Pantanal, the huge seasonal wetland in the south-west, along the Transpantaneira or near Miranda. In the dry months, roughly June to October, birds crowd around the last pools and are easy to see from roads, boats and lodge grounds. The pack covers 76 species on top of the Brazil trip.",
+    "nl": "Dit pakket is voor reizen naar de Pantanal, het enorme moerasgebied in het zuidwesten, langs de Transpantaneira of bij Miranda. In de droge maanden, ongeveer juni tot oktober, verzamelen de vogels zich bij de laatste poelen en zie je ze makkelijk vanaf de weg, de boot en het lodgeterrein. Het pakket bevat 76 soorten, bovenop de reis door Brazilië."
+  },
+  "units": {
+    "rheas": {
+      "title": {
+        "en": "Rhea, screamer and other big birds",
+        "nl": "Nandoe, hoenderkoet en meer"
+      },
+      "intro": {
+        "en": "Some of the largest birds of the wetland and its grasslands. The rhea strides through open fields, the screamer calls from treetops and the tinamou whistles from the woodland edge.",
+        "nl": "Enkele van de grootste vogels van het moeras en de graslanden. De nandoe stapt door open velden, de hoenderkoet roept vanuit boomtoppen en de tinamoe fluit langs de bosrand."
+      }
+    },
+    "chachalacas-guans-and-curassows": {
+      "title": {
+        "en": "Guans and curassow",
+        "nl": "Sjakohoenders en hokko"
+      },
+      "intro": {
+        "en": "Big, long-tailed fowl that walk around lodges and climb through fruiting trees, mostly early and late. Throat skin and wing patches tell them apart.",
+        "nl": "Grote hoenders met lange staart die rond lodges lopen en door vruchtbomen klauteren, vooral vroeg en laat. Keelhuid en vleugelvlekken onderscheiden ze."
+      }
+    },
+    "pigeons-and-doves": {
+      "title": {
+        "en": "Doves, nighthawks and potoos",
+        "nl": "Duiven en nachtzwaluwen"
+      },
+      "intro": {
+        "en": "The ground dove runs in dry grass. Nighthawks fly over fields and rivers at dusk, while potoos sit upright on posts and stumps, looking like broken wood.",
+        "nl": "De grondduif rent door droog gras. Nachtzwaluwen vliegen in de schemering boven velden en rivieren, en reuzennachtzwaluwen zitten rechtop op palen, net een stuk hout."
+      }
+    },
+    "finfoots": {
+      "title": {
+        "en": "River terns, plovers and Sungrebe",
+        "nl": "Sterns, pleviertjes en watertrapper"
+      },
+      "intro": {
+        "en": "Take a boat trip. Terns, the skimmer and the plover use sandbanks, the sandpiper feeds along muddy pools and the Sungrebe swims under overhanging branches.",
+        "nl": "Maak een boottocht. Sterns, de schaarbek en de plevier gebruiken zandbanken, de bosruiter zoekt langs modderpoelen en de watertrapper zwemt onder overhangende takken."
+      }
+    },
+    "sunbittern": {
+      "title": {
+        "en": "Sunbittern and storks",
+        "nl": "Zonneral en ooievaars"
+      },
+      "intro": {
+        "en": "The storks stand in the open at shrinking pools. The Sunbittern stalks quietly along shaded streams and shows its sunburst wings when it flies.",
+        "nl": "De ooievaars staan open en bloot bij krimpende poelen. De zonneral sluipt langs beschaduwde beekjes en toont zijn kleurrijke vleugels als hij opvliegt."
+      }
+    },
+    "herons-ibis-and-allies": {
+      "title": {
+        "en": "Herons, ibises and spoonbill",
+        "nl": "Reigers, ibissen en lepelaar"
+      },
+      "intro": {
+        "en": "Check every pool and ditch along the road. Bill shape splits them first; after that, look at head pattern and body colour.",
+        "nl": "Controleer elke poel en sloot langs de weg. De snavelvorm verdeelt ze als eerste; kijk daarna naar koptekening en lichaamskleur."
+      }
+    },
+    "vultures-hawks-and-allies": {
+      "title": {
+        "en": "Hawks of the wetland",
+        "nl": "Roofvogels van het moeras"
+      },
+      "intro": {
+        "en": "Birds of prey sit on fence posts and dead trees beside the water. Note leg length, bill shape and where the white is.",
+        "nl": "Roofvogels zitten op hekpalen en dode bomen langs het water. Let op pootlengte, snavelvorm en waar het wit zit."
+      }
+    },
+    "trogons-and-quetzals": {
+      "title": {
+        "en": "Toucans, trogon and kingfisher",
+        "nl": "Toekans, trogon en ijsvogel"
+      },
+      "intro": {
+        "en": "The toucans are hard to miss at fruiting trees. The trogon sits still in gallery forest, and the tiny kingfisher hides low over shaded water.",
+        "nl": "De toekans zijn bij vruchtbomen niet te missen. De trogon zit stil in galerijbos en de kleine dwergijsvogel verschuilt zich laag boven beschaduwd water."
+      }
+    },
+    "woodpeckers": {
+      "title": {
+        "en": "Macaws, parakeets and woodpeckers",
+        "nl": "Ara's, parkieten en spechten"
+      },
+      "intro": {
+        "en": "The Hyacinth Macaw is the star, often in palms near ranch houses. Parakeets are loud and obvious; for the woodpeckers follow the tapping in gallery forest.",
+        "nl": "De hyacintara is de ster, vaak in palmen bij boerderijen. Parkieten zijn luid en opvallend; voor de spechten volg je het getik in galerijbos."
+      }
+    },
+    "antbirds": {
+      "title": {
+        "en": "An antbird and big woodcreepers",
+        "nl": "Miervogel en grote muisspechten"
+      },
+      "intro": {
+        "en": "The antbird keeps to tangles by water and duets. The two large woodcreepers climb trunks in open woodland and are easy to tell by their bills.",
+        "nl": "De miervogel houdt van kluwens bij water en zingt in duet. De twee grote muisspechten klimmen in open bos tegen stammen en verschillen duidelijk in snavel."
+      }
+    },
+    "ovenbirds": {
+      "title": {
+        "en": "Spinetails, hornero and cacholote",
+        "nl": "Stekelstaarten en ovenvogels"
+      },
+      "intro": {
+        "en": "Brown birds with loud voices and often big stick nests. Look in waterside scrub and note the eyebrow, eye colour, legs and tail length.",
+        "nl": "Bruine vogels met een luide stem en vaak grote takkennesten. Zoek in struiken langs het water en let op wenkbrauw, oogkleur, poten en staartlengte."
+      }
+    },
+    "tyrant-flycatchers-elaenias-tyrannulets-and-allies": {
+      "title": {
+        "en": "Two tiny flycatchers",
+        "nl": "Twee kleine tirannetjes"
+      },
+      "intro": {
+        "en": "Both are small and easy to overlook in waterside bushes and dry thickets. Listen first, then check the head pattern and wing bars.",
+        "nl": "Beide zijn klein en vallen weinig op in oeverstruiken en droog struweel. Luister eerst, kijk dan naar koptekening en vleugelstrepen."
+      }
+    },
+    "tyrant-flycatchers-pewees-kingbirds-and-allies": {
+      "title": {
+        "en": "Flycatchers of pools and woods",
+        "nl": "Tirannen van water en bos"
+      },
+      "intro": {
+        "en": "Several of these sit in the open near water and are easy: red, black and white, or white-headed. The brown and rufous ones stay in thickets and woodland.",
+        "nl": "Een aantal zit open bij het water en is makkelijk: rood, zwart-wit of met witte kop. De bruine en rosse soorten blijven in struweel en bos."
+      }
+    },
+    "jays-magpies-crows-and-ravens": {
+      "title": {
+        "en": "Jays, wrens and marsh songsters",
+        "nl": "Gaaien, winterkoningen en meer"
+      },
+      "intro": {
+        "en": "Jays roam in noisy groups around lodges. Wrens and the donacobius duet from thickets and reeds, and the pipit walks in short grass.",
+        "nl": "Gaaien zwerven in luidruchtige groepen rond de lodges. Winterkoningen en de donacobius zingen duetten uit struiken en riet, en de pieper loopt door kort gras."
+      }
+    },
+    "blackbirds-1": {
+      "title": {
+        "en": "Oropendola, caciques and troupial",
+        "nl": "Oropendola, buidelspreeuw en troepiaal"
+      },
+      "intro": {
+        "en": "Look along gallery forest and around ranch buildings. The bright troupial and the yellow-tailed oropendola stand out; the black species differ in bill and behaviour.",
+        "nl": "Kijk langs galerijbos en rond de boerderijen. De felle troepiaal en de oropendola met gele staart vallen op; de zwarte soorten verschillen in snavel en gedrag."
+      }
+    },
+    "blackbirds-2": {
+      "title": {
+        "en": "Marsh blackbirds and cowbirds",
+        "nl": "Moerastroepialen en koevogels"
+      },
+      "intro": {
+        "en": "Scan the reeds and floating plants for blackbirds, and the ground near cattle for cowbirds and baywings.",
+        "nl": "Speur riet en drijvende planten af naar de moerastroepialen, en de grond bij het vee naar koevogels."
+      }
+    },
+    "tanagers-and-allies": {
+      "title": {
+        "en": "Cardinal, saltator and seedeaters",
+        "nl": "Kardinaal, saltator en dikbekjes"
+      },
+      "intro": {
+        "en": "The Yellow-billed Cardinal is everywhere along the water. Seedeaters cling to tall grass stems; check collar, throat and wing patch on the males.",
+        "nl": "De geelsnavelkardinaal zit overal langs het water. Dikbekjes hangen aan hoge grasstengels; let bij de mannetjes op kraag, keel en vleugelvlek."
+      }
+    }
+  }
+}

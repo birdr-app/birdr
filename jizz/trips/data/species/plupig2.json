@@ -1,0 +1,22 @@
+{
+  "code": "plupig2",
+  "name": {
+    "en": "Plumbeous Pigeon",
+    "nl": "Loodgrijze duif"
+  },
+  "latin": "Patagioenas plumbea",
+  "look_for": [
+    {
+      "en": "Large, plain dark pigeon without white marks",
+      "nl": "Grote, egaal donkere duif zonder wit"
+    },
+    {
+      "en": "Purplish-grey **head** and underparts, brown wings",
+      "nl": "Paarsgrijze **kop** en onderdelen, bruine vleugels"
+    },
+    {
+      "en": "Stays high in the **canopy**, gives rhythmic coos",
+      "nl": "Blijft hoog in de **boomkruinen**, koert ritmisch"
+    }
+  ]
+}

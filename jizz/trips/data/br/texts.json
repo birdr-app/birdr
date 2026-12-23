@@ -1,0 +1,664 @@
+{
+  "country": "BR",
+  "intro": {
+    "en": "Brazil has around 1,900 bird species, spread over the Atlantic Forest, the Amazon, the Pantanal wetlands, the cerrado savanna and the dry northeast. São Paulo and Rio de Janeiro make an easy start, with city parks and coast full of birds all year and many forest birds singing most from September to December. This trip covers 168 species that you can meet there or widely across the country.",
+    "nl": "Brazilië telt zo'n 1900 vogelsoorten, verspreid over het Atlantisch regenwoud, de Amazone, de moerassen van de Pantanal, de cerrado-savanne en het droge noordoosten. São Paulo en Rio de Janeiro zijn een makkelijk begin, met stadsparken en kust die het hele jaar vol vogels zitten en veel bosvogels die van september tot december het meest zingen. Deze reis omvat 168 soorten die je daar of in grote delen van het land kunt tegenkomen."
+  },
+  "groups": {
+    "waterfowl": {
+      "here": {
+        "en": "Four ducks are on this trip, birds of ponds, marshes and coastal lagoons. White-faced Whistling-Duck flocks whistle as they fly, and Brazilian Teal pairs sit quietly on small waters.",
+        "nl": "Deze reis omvat vier eenden, vogels van vijvers, moerassen en kustlagunes. Groepen Witwangfluiteenden fluiten in vlucht, en Amazonetalingen zitten in paren rustig op kleine wateren."
+      }
+    },
+    "chachalacas-guans-and-curassows": {
+      "here": {
+        "en": "Two guans are on this trip, big long-tailed birds of forest and wooded parks. Look up in fruiting trees, especially early in the morning.",
+        "nl": "Deze reis omvat twee sjakohoenders, grote vogels met lange staarten van bos en bosrijke parken. Kijk omhoog in bomen met vruchten, vooral vroeg in de ochtend."
+      }
+    },
+    "pigeons-and-doves": {
+      "here": {
+        "en": "Seven pigeons and doves are on this trip. Picazuro Pigeon, Eared Dove and Ruddy Ground Dove are everyday birds of towns and farmland.",
+        "nl": "Deze reis omvat zeven duiven. Picazuroduif, Geoorde treurduif en Steenduif zijn alledaagse vogels van steden en akkers."
+      }
+    },
+    "cuckoos": {
+      "here": {
+        "en": "Four cuckoos are on this trip. Smooth-billed Ani and Guira Cuckoo travel in noisy groups through open country, and you will soon meet both.",
+        "nl": "Deze reis omvat vier koekoeken. Kleine ani en Guirakoekoek trekken in luidruchtige groepjes door open land, en beide kom je al snel tegen."
+      }
+    },
+    "nightjars": {
+      "here": {
+        "en": "One nightjar is on this trip, the Common Pauraque. It sits on tracks at night, where its eyes shine in a torch beam.",
+        "nl": "Deze reis omvat een nachtzwaluw, de Pauraque. Hij zit 's nachts op paden, waar zijn ogen oplichten in de straal van een zaklamp."
+      }
+    },
+    "swifts": {
+      "here": {
+        "en": "One swift is on this trip, the Sick's Swift. Watch for it over towns and forest, often low in the evening.",
+        "nl": "Deze reis omvat een gierzwaluw, de Sickgierzwaluw. Let op hem boven steden en bos, 's avonds vaak laag."
+      }
+    },
+    "hummingbirds": {
+      "here": {
+        "en": "Six hummingbirds are on this trip. Several of them visit gardens, city parks and sugar-water feeders, so you can see them well on the first days.",
+        "nl": "Deze reis omvat zes kolibries. Meerdere soorten bezoeken tuinen, stadsparken en suikerwatervoeders, dus je kunt ze al op de eerste dagen goed zien."
+      }
+    },
+    "rails-gallinules-and-allies": {
+      "here": {
+        "en": "Four rails and gallinules are on this trip. The American Moorhen swims on open ponds, while the wood-rails and Blackish Rail hide in wet cover and call loudly.",
+        "nl": "Deze reis omvat vier rallen en waterhoenen. Het Amerikaans waterhoen zwemt op open vijvers, de bosrallen en de Rouwral verschuilen zich in natte begroeiing en roepen luid."
+      }
+    },
+    "limpkin": {
+      "here": {
+        "en": "The Limpkin is on this trip, a brown marsh bird that eats apple snails. Its wailing calls carry far across wetlands.",
+        "nl": "De Koerlan zit in deze reis, een bruine moerasvogel die appelslakken eet. Zijn jammerende roep draagt ver over de moerassen."
+      }
+    },
+    "shorebirds": {
+      "here": {
+        "en": "Three waders are on this trip. Southern Lapwing is on almost every lawn and pasture, and Wattled Jacana walks over floating leaves.",
+        "nl": "Deze reis omvat drie steltlopers. De Zuid-Amerikaanse kievit zit op bijna elk grasveld en weiland, en de Leljaçana loopt over drijvende bladeren."
+      }
+    },
+    "gulls-terns-and-skimmers": {
+      "here": {
+        "en": "One gull is on this trip, the Kelp Gull, the big black-backed gull of the southern coasts and harbours.",
+        "nl": "Deze reis omvat een meeuw, de Kelpmeeuw, de grote meeuw met zwarte rug van de zuidelijke kusten en havens."
+      }
+    },
+    "grebes": {
+      "here": {
+        "en": "One grebe is on this trip, the Pied-billed Grebe, a small brown diver of ponds and reservoirs.",
+        "nl": "Deze reis omvat een fuut, de Dikbekfuut, een kleine bruine duiker van vijvers en stuwmeren."
+      }
+    },
+    "frigatebirds-boobies-and-gannets": {
+      "here": {
+        "en": "Two seabirds are on this trip. Magnificent Frigatebirds hang over the bays of Rio, and Brown Boobies dive for fish off rocky coasts and islands.",
+        "nl": "Deze reis omvat twee zeevogels. Amerikaanse fregatvogels hangen boven de baaien van Rio, en Bruine genten duiken naar vis bij rotskusten en eilanden."
+      }
+    },
+    "cormorants-and-anhingas": {
+      "here": {
+        "en": "Two water birds are on this trip. Neotropic Cormorant is common on coasts, rivers and city lakes, and the Anhinga keeps to quiet fresh water.",
+        "nl": "Deze reis omvat twee watervogels. De Bigua-aalscholver is algemeen aan de kust, op rivieren en stadsvijvers, de Amerikaanse slangenhalsvogel houdt van rustig zoet water."
+      }
+    },
+    "herons-ibis-and-allies": {
+      "here": {
+        "en": "Ten herons and ibises are on this trip. Great White Egret and Western Cattle-Egret are easy from day one, and wetlands add Cocoi Heron and tiger-herons.",
+        "nl": "Deze reis omvat tien reigers en ibissen. Grote zilverreiger en Westelijke koereiger zie je vanaf dag een, en moerassen leveren Sokoireiger en tijgerroerdomp op."
+      }
+    },
+    "vultures-hawks-and-allies": {
+      "here": {
+        "en": "Six vultures and hawks are on this trip. American Black Vultures circle over every city, and the Roadside Hawk sits on poles and wires.",
+        "nl": "Deze reis omvat zes gieren en roofvogels. Zwarte gieren cirkelen boven elke stad, en de Wegbuizerd zit op palen en draden."
+      }
+    },
+    "owls": {
+      "here": {
+        "en": "Two owls are on this trip, and you can see both by day. Burrowing Owls stand by their holes in open ground, and the Ferruginous Pygmy-Owl calls from trees.",
+        "nl": "Deze reis omvat twee uilen, die je allebei overdag kunt zien. Holenuilen staan bij hun hol op open grond, en de Braziliaanse dwerguil roept vanuit bomen."
+      }
+    },
+    "kingfishers": {
+      "here": {
+        "en": "Three kingfishers are on this trip. Check perches over rivers and ponds, where the big Ringed Kingfisher is the easiest to spot.",
+        "nl": "Deze reis omvat drie ijsvogels. Kijk op zitposten boven rivieren en vijvers, waar de grote Amerikaanse reuzenijsvogel het makkelijkst opvalt."
+      }
+    },
+    "barbets-and-toucans": {
+      "here": {
+        "en": "Two toucans are on this trip. Listen for croaking calls and scan the treetops of forest edges and large parks.",
+        "nl": "Deze reis omvat twee toekans. Luister naar krakende roepen en zoek de boomtoppen af aan bosranden en in grote parken."
+      }
+    },
+    "woodpeckers": {
+      "here": {
+        "en": "Eight woodpeckers are on this trip, from tiny piculets to the large Lineated Woodpecker. Campo Flickers and White Woodpeckers show well in open country.",
+        "nl": "Deze reis omvat acht spechten, van piepkleine dwergspechten tot de grote Gestreepte helmspecht. Campogrondspecht en Witte specht laten zich in open land goed zien."
+      }
+    },
+    "falcons-and-caracaras": {
+      "here": {
+        "en": "Five falcons and caracaras are on this trip. The Crested Caracara and Yellow-headed Caracara walk along roadsides and pastures.",
+        "nl": "Deze reis omvat vijf valken en caracara's. Kuifcaracara en Geelkopcaracara lopen langs bermen en door weilanden."
+      }
+    },
+    "parrots-parakeets-and-allies": {
+      "here": {
+        "en": "Nine parrots and parakeets are on this trip, one of them a Brazilian endemic. You usually hear their screeching flocks before you see them, also in big cities.",
+        "nl": "Deze reis omvat negen papegaaien en parkieten, waarvan een endemisch in Brazilië. Meestal hoor je de krijsende groepen voor je ze ziet, ook in grote steden."
+      }
+    },
+    "antbirds": {
+      "here": {
+        "en": "Six antbirds are on this trip, one of them a Brazilian endemic. They stay hidden in forest and scrub, so learn to follow calls and movement.",
+        "nl": "Deze reis omvat zes miervogels, waarvan een endemisch in Brazilië. Ze blijven verscholen in bos en struikgewas, dus volg geluid en beweging."
+      }
+    },
+    "woodcreepers": {
+      "here": {
+        "en": "Four woodcreepers are on this trip, brown birds that climb tree trunks. Bill shape and face pattern tell them apart.",
+        "nl": "Deze reis omvat vier muisspechten, bruine vogels die langs boomstammen klimmen. Aan de snavelvorm en de koptekening houd je ze uit elkaar."
+      }
+    },
+    "ovenbirds": {
+      "here": {
+        "en": "Five ovenbirds are on this trip, two of them Brazilian endemics. Rufous Hornero is the one you meet first, on lawns and by its mud nests.",
+        "nl": "Deze reis omvat vijf ovenvogels, waarvan twee endemisch in Brazilië. De Rosse ovenvogel zie je als eerste, op grasvelden en bij zijn lemen nesten."
+      }
+    },
+    "manakins": {
+      "here": {
+        "en": "The Swallow-tailed Manakin is on this trip, a small forest bird. Groups of blue males dance on low branches.",
+        "nl": "De Zwaluwstaartmanakin zit in deze reis, een kleine bosvogel. Groepjes blauwe mannetjes dansen op lage takken."
+      }
+    },
+    "becards-tityras-and-allies": {
+      "here": {
+        "en": "The White-winged Becard is on this trip, a big-headed little bird of woodland edges and gardens.",
+        "nl": "De Witvleugelbekarde zit in deze reis, een klein vogeltje met grote kop van bosranden en tuinen."
+      }
+    },
+    "tyrant-flycatchers-elaenias-tyrannulets-and-allies": {
+      "here": {
+        "en": "Eight small flycatchers of this group are on this trip. Most are green, yellow or brown, so look at the head, wing bars and bill, and listen.",
+        "nl": "Deze reis omvat acht kleine tirannen uit deze groep. De meeste zijn groen, geel of bruin, dus let op kop, vleugelstrepen en snavel, en luister goed."
+      }
+    },
+    "tyrant-flycatchers-pewees-kingbirds-and-allies": {
+      "here": {
+        "en": "Thirteen larger flycatchers are on this trip. Great Kiskadee and Tropical Kingbird are with you from the first day, on wires and treetops.",
+        "nl": "Deze reis omvat dertien grotere tirannen. Grote kiskadie en Tropische koningstiran zie je vanaf de eerste dag, op draden en in boomtoppen."
+      }
+    },
+    "vireos": {
+      "here": {
+        "en": "Three vireos are on this trip. They feed quietly among leaves, so their repeated songs are the best way to find them.",
+        "nl": "Deze reis omvat drie vireo's. Ze foerageren rustig tussen de bladeren, dus hun herhaalde zang is de beste manier om ze te vinden."
+      }
+    },
+    "martins-and-swallows": {
+      "here": {
+        "en": "Four swallows and martins are on this trip. Blue-and-white Swallows nest on city buildings, and Brown-chested Martins often hunt near water.",
+        "nl": "Deze reis omvat vier zwaluwen. Blauw-witte zwaluwen broeden aan gebouwen in de stad, en Bruinborstzwaluwen jagen vaak bij water."
+      }
+    },
+    "wrens": {
+      "here": {
+        "en": "Two wrens are on this trip. Northern House Wren lives around houses, and the endemic Long-billed Wren sings from dense tangles.",
+        "nl": "Deze reis omvat twee winterkoningen. De Huiswinterkoning leeft rond huizen, en de endemische Langsnavelwinterkoning zingt vanuit dicht struikgewas."
+      }
+    },
+    "catbirds-mockingbirds-and-thrashers": {
+      "here": {
+        "en": "The Chalk-browed Mockingbird is on this trip, a long-tailed bird of open country and town edges.",
+        "nl": "De Campospotlijster zit in deze reis, een vogel met een lange staart van open land en stadsranden."
+      }
+    },
+    "thrushes": {
+      "here": {
+        "en": "Four thrushes are on this trip. Rufous-bellied Thrush is Brazil's national bird, and its song starts before dawn in the cities.",
+        "nl": "Deze reis omvat vier lijsters. De Roodbuiklijster is de nationale vogel van Brazilië, en zijn zang klinkt in de steden al voor zonsopkomst."
+      }
+    },
+    "estrildids": {
+      "here": {
+        "en": "The Common Waxbill is on this trip, a tiny red-billed bird introduced from Africa. Small flocks feed in weedy grass.",
+        "nl": "Het Sint-Helenafazantje zit in deze reis, een piepklein vogeltje met rode snavel dat uit Afrika is ingevoerd. Groepjes foerageren in ruig gras."
+      }
+    },
+    "old-world-sparrows": {
+      "here": {
+        "en": "The House Sparrow is on this trip. It was introduced and lives mostly in towns.",
+        "nl": "De Huismus zit in deze reis. Hij is ingevoerd en leeft vooral in steden en dorpen."
+      }
+    },
+    "finches-euphonias-and-allies": {
+      "here": {
+        "en": "Three euphonias are on this trip, small, short-tailed birds that love berries. Males are blue-black and yellow or chestnut.",
+        "nl": "Deze reis omvat drie organisten, kleine vogeltjes met korte staart die dol zijn op bessen. Mannetjes zijn blauwzwart met geel of kastanjebruin."
+      }
+    },
+    "new-world-sparrows": {
+      "here": {
+        "en": "Two American sparrows are on this trip. Rufous-collared Sparrow sings in towns and hills, and Grassland Sparrow in open grass.",
+        "nl": "Deze reis omvat twee Amerikaanse gorzen. De Roodkraaggors zingt in dorpen en heuvels, de Graslandgors in open grasland."
+      }
+    },
+    "blackbirds": {
+      "here": {
+        "en": "Four birds of the blackbird family are on this trip. Shiny Cowbirds and Chopi Blackbirds are black, while the cacique and oriole add red and chestnut.",
+        "nl": "Deze reis omvat vier troepialen. Glanskoevogel en Chopitroepiaal zijn zwart, de buidelspreeuw en de oriool voegen rood en kastanjebruin toe."
+      }
+    },
+    "wood-warblers": {
+      "here": {
+        "en": "Three American warblers are on this trip. All are small and yellow below, in forest, woodland or marsh.",
+        "nl": "Deze reis omvat drie Amerikaanse zangers. Alle drie zijn klein en geel van onderen, in bos, open bos of moeras."
+      }
+    },
+    "tanagers-and-allies": {
+      "here": {
+        "en": "Eighteen tanagers and their relatives are on this trip, three of them Brazilian endemics. Fruit feeders in gardens and lodges are the best places to meet the bright ones.",
+        "nl": "Deze reis omvat achttien tangaren en verwanten, waarvan drie endemisch in Brazilië. Voederplekken met fruit in tuinen en lodges zijn de beste plek voor de bontste soorten."
+      }
+    }
+  },
+  "units": {
+    "waterfowl": {
+      "title": {
+        "en": "Ducks and guans",
+        "nl": "Eenden en sjakohoenders"
+      },
+      "intro": {
+        "en": "Ducks of ponds and marshes, then two big forest birds that walk through the treetops. Look at face pattern, bill and wing colour.",
+        "nl": "Eenden van vijvers en moerassen, daarna twee grote bosvogels die door de boomtoppen lopen. Let op gezicht, snavel en vleugelkleur."
+      }
+    },
+    "pigeons-and-doves": {
+      "title": {
+        "en": "Pigeons and doves",
+        "nl": "Duiven"
+      },
+      "intro": {
+        "en": "From pavement to forest floor. Size, wing markings and the colour of the tail tips sort them out.",
+        "nl": "Van stoep tot bosbodem. Formaat, vleugeltekening en de kleur van de staartpunten helpen je verder."
+      }
+    },
+    "cuckoos": {
+      "title": {
+        "en": "Cuckoos, a nightjar and a swift",
+        "nl": "Koekoeken, nachtzwaluw, gierzwaluw"
+      },
+      "intro": {
+        "en": "Long-tailed cuckoos of scrub and trees, a night bird of dirt tracks and a swift of the open sky. Shape tells you a lot here.",
+        "nl": "Koekoeken met lange staarten uit struiken en bomen, een nachtvogel van zandpaden en een gierzwaluw in de lucht. De vorm zegt hier veel."
+      }
+    },
+    "hummingbirds": {
+      "title": {
+        "en": "Hummingbirds",
+        "nl": "Kolibries"
+      },
+      "intro": {
+        "en": "Watch flowers and feeders. Tail shape, bill colour and the colour of the throat are what to check.",
+        "nl": "Kijk bij bloemen en voeders. Let op staartvorm, snavelkleur en de kleur van de keel."
+      }
+    },
+    "rails-gallinules-and-allies": {
+      "title": {
+        "en": "Moorhen and rails",
+        "nl": "Waterhoen en rallen"
+      },
+      "intro": {
+        "en": "Birds of pond edges, reeds and wet forest. Wait quietly and check bill and leg colour.",
+        "nl": "Vogels van vijverranden, riet en nat bos. Wacht rustig af en let op snavel- en pootkleur."
+      }
+    },
+    "limpkin": {
+      "title": {
+        "en": "Waders and the Limpkin",
+        "nl": "Steltlopers en de Koerlan"
+      },
+      "intro": {
+        "en": "Long legs on lawns, mudflats and marshes. Each of these has a shape of its own.",
+        "nl": "Lange poten op grasvelden, slik en moeras. Elk van deze soorten heeft een eigen silhouet."
+      }
+    },
+    "gulls-terns-and-skimmers": {
+      "title": {
+        "en": "Seabirds and divers",
+        "nl": "Zeevogels en duikers"
+      },
+      "intro": {
+        "en": "Birds of coast, harbour and lake: some soar, some dive, some swim low. Watch the flight shape and how they sit on the water.",
+        "nl": "Vogels van kust, haven en meer: ze zweven, duiken of liggen laag in het water. Let op het vliegbeeld en de houding in het water."
+      }
+    },
+    "herons-ibis-and-allies-1": {
+      "title": {
+        "en": "Ibises and darker herons",
+        "nl": "Ibissen en donkere reigers"
+      },
+      "intro": {
+        "en": "Ibises probe wet fields with curved bills. The herons here are brown or grey and often stand very still.",
+        "nl": "Ibissen prikken met gebogen snavels in natte velden. De reigers hier zijn bruin of grijs en staan vaak doodstil."
+      }
+    },
+    "herons-ibis-and-allies-2": {
+      "title": {
+        "en": "Egrets and pale herons",
+        "nl": "Zilverreigers en lichte reigers"
+      },
+      "intro": {
+        "en": "Mostly white herons, plus two darker ones. Check size, bill colour and leg colour.",
+        "nl": "Vooral witte reigers, plus twee donkerdere. Let op formaat, snavelkleur en pootkleur."
+      }
+    },
+    "vultures-hawks-and-allies": {
+      "title": {
+        "en": "Vultures and hawks",
+        "nl": "Gieren en buizerds"
+      },
+      "intro": {
+        "en": "Look up for soaring birds and along roads for perched hawks. Wing shape, head colour and tail bands are the clues.",
+        "nl": "Kijk omhoog naar zwevende vogels en langs de weg naar buizerds op een paal. Vleugelvorm, kopkleur en staartbanden helpen."
+      }
+    },
+    "owls": {
+      "title": {
+        "en": "Owls, kingfishers and toucans",
+        "nl": "Uilen, ijsvogels en toekans"
+      },
+      "intro": {
+        "en": "Three kinds of birds that all like to perch in view. Check posts, waterside branches and treetops.",
+        "nl": "Drie soorten vogels die graag in het zicht zitten. Kijk op palen, takken aan het water en in boomtoppen."
+      }
+    },
+    "woodpeckers-1": {
+      "title": {
+        "en": "Small and patterned woodpeckers",
+        "nl": "Kleine en bonte spechten"
+      },
+      "intro": {
+        "en": "From a tiny piculet to the all-white-headed White Woodpecker. Look at the head pattern and the underparts.",
+        "nl": "Van piepkleine dwergspecht tot de Witte specht met zijn witte kop. Let op de koptekening en de onderzijde."
+      }
+    },
+    "woodpeckers-2": {
+      "title": {
+        "en": "Crests, a flicker and a piculet",
+        "nl": "Kuifspechten en grondspecht"
+      },
+      "intro": {
+        "en": "Big crested woodpeckers, a flicker that walks on the ground and one very small piculet.",
+        "nl": "Grote spechten met kuif, een grondspecht die over de grond loopt en een heel klein dwergspechtje."
+      }
+    },
+    "falcons-and-caracaras": {
+      "title": {
+        "en": "Caracaras and falcons",
+        "nl": "Caracara's en valken"
+      },
+      "intro": {
+        "en": "Caracaras stroll and scavenge, falcons perch and strike. Face pattern and tail are the things to check.",
+        "nl": "Caracara's lopen rond en zoeken aas, valken zitten op de uitkijk. Let op gezichtstekening en staart."
+      }
+    },
+    "parrots-parakeets-and-allies-1": {
+      "title": {
+        "en": "Parakeets and big parrots",
+        "nl": "Parkieten en grote papegaaien"
+      },
+      "intro": {
+        "en": "Screeching flocks in parks and woodland. Note tail length, wing colour and the head.",
+        "nl": "Krijsende groepen in parken en bos. Let op staartlengte, vleugelkleur en kop."
+      }
+    },
+    "parrots-parakeets-and-allies-2": {
+      "title": {
+        "en": "Macaw, parrotlet and parakeets",
+        "nl": "Ara en kleine parkieten"
+      },
+      "intro": {
+        "en": "Smaller members of the parrot family, from a sparrow-sized parrotlet to a small macaw.",
+        "nl": "Kleinere leden van de papegaaienfamilie, van een muspapegaai zo groot als een mus tot een kleine ara."
+      }
+    },
+    "antbirds": {
+      "title": {
+        "en": "Antshrikes and antwrens",
+        "nl": "Mierklauwieren en miersluipers"
+      },
+      "intro": {
+        "en": "Shy birds of thickets and forest. Males and females often differ, so check the cap, wing spots and underparts.",
+        "nl": "Schuwe vogels van struikgewas en bos. Man en vrouw verschillen vaak, dus let op kruin, vleugelvlekken en onderzijde."
+      }
+    },
+    "woodcreepers": {
+      "title": {
+        "en": "Woodcreepers",
+        "nl": "Muisspechten"
+      },
+      "intro": {
+        "en": "Brown climbers on trunks. Compare the bill first, then eyebrow and streaks.",
+        "nl": "Bruine klimmers op boomstammen. Vergelijk eerst de snavel, dan wenkbrauwstreep en strepen."
+      }
+    },
+    "ovenbirds": {
+      "title": {
+        "en": "Horneros, spinetails and friends",
+        "nl": "Ovenvogels en hun buren"
+      },
+      "intro": {
+        "en": "Horneros and spinetails in brown and rufous, plus a becard and a dancing manakin. Look at cap, wings and tail.",
+        "nl": "Ovenvogels en stekelstaarten in bruin en roestrood, plus een bekarde en een dansende manakin. Let op kruin, vleugels en staart."
+      }
+    },
+    "tyrant-flycatchers-elaenias-tyrannulets-and-allies-1": {
+      "title": {
+        "en": "Flatbills and tody-flycatchers",
+        "nl": "Breedbek- en schoffelsnaveltirannen"
+      },
+      "intro": {
+        "en": "Small, flat-billed flycatchers of trees and forest edge. Eye colour, face pattern and calls separate them.",
+        "nl": "Kleine tirannen met platte snavels in bomen en bosranden. Oogkleur, gezicht en roep onderscheiden ze."
+      }
+    },
+    "tyrant-flycatchers-elaenias-tyrannulets-and-allies-2": {
+      "title": {
+        "en": "Elaenia and other small tyrants",
+        "nl": "Elenia en andere kleine tirannen"
+      },
+      "intro": {
+        "en": "Four small tyrant flycatchers of gardens, scrub and rocks. Watch for crests, wing bars and face spots.",
+        "nl": "Vier kleine tirannen van tuinen, struiken en rotsen. Let op kuif, vleugelstrepen en vlekken op de kop."
+      }
+    },
+    "tyrant-flycatchers-pewees-kingbirds-and-allies-1": {
+      "title": {
+        "en": "Kiskadee, kingbird and others",
+        "nl": "Kiskadie, koningstiran en meer"
+      },
+      "intro": {
+        "en": "Flycatchers that sit in the open or low in cover. Start with the big yellow ones and work down to the small brown ones.",
+        "nl": "Tirannen die open zitten of laag in de begroeiing. Begin met de grote gele en werk toe naar de kleine bruine."
+      }
+    },
+    "tyrant-flycatchers-pewees-kingbirds-and-allies-2": {
+      "title": {
+        "en": "Striped heads and long tails",
+        "nl": "Gestreepte koppen en vorkstaart"
+      },
+      "intro": {
+        "en": "Several of these look alike, with striped heads or streaked bodies. Bill size and voice decide it.",
+        "nl": "Meerdere van deze lijken op elkaar, met gestreepte kop of lijf. Snavelformaat en geluid geven de doorslag."
+      }
+    },
+    "vireos": {
+      "title": {
+        "en": "Vireos and a peppershrike",
+        "nl": "Vireo's en een peperklauwier"
+      },
+      "intro": {
+        "en": "Leaf-searching birds that are easier to hear than to see. Check the head pattern.",
+        "nl": "Vogels die tussen de bladeren zoeken en beter te horen dan te zien zijn. Let op de koptekening."
+      }
+    },
+    "martins-and-swallows": {
+      "title": {
+        "en": "Swallows and martins",
+        "nl": "Zwaluwen"
+      },
+      "intro": {
+        "en": "Scan over water and towns. Breast, throat and underparts differ most.",
+        "nl": "Speur boven water en steden. Borst, keel en onderzijde verschillen het meest."
+      }
+    },
+    "wrens": {
+      "title": {
+        "en": "Wrens and a mockingbird",
+        "nl": "Winterkoningen en een spotlijster"
+      },
+      "intro": {
+        "en": "Loud singers of gardens, scrub and open ground. Eyebrow and tail are worth a look.",
+        "nl": "Luide zangers van tuinen, struiken en open grond. Let op wenkbrauwstreep en staart."
+      }
+    },
+    "thrushes": {
+      "title": {
+        "en": "Thrushes",
+        "nl": "Lijsters"
+      },
+      "intro": {
+        "en": "Thrushes of gardens and forest. Belly colour, head colour and bill colour tell them apart.",
+        "nl": "Lijsters van tuinen en bos. Buikkleur, kopkleur en snavelkleur houden ze uit elkaar."
+      }
+    },
+    "estrildids": {
+      "title": {
+        "en": "Sparrows and euphonias",
+        "nl": "Gorzen, mussen en organisten"
+      },
+      "intro": {
+        "en": "Small birds of streets, grassland and fruiting trees. Look at the head pattern and the underparts.",
+        "nl": "Kleine vogels van straten, grasland en bomen met vruchten. Let op koptekening en onderzijde."
+      }
+    },
+    "blackbirds": {
+      "title": {
+        "en": "Cowbird, cacique and oriole",
+        "nl": "Koevogel en troepialen"
+      },
+      "intro": {
+        "en": "Black birds that travel in groups. Look for a coloured patch and the shape of the bill.",
+        "nl": "Zwarte vogels die in groepen trekken. Zoek een gekleurde vlek en let op de snavelvorm."
+      }
+    },
+    "wood-warblers": {
+      "title": {
+        "en": "Warblers",
+        "nl": "Amerikaanse zangers"
+      },
+      "intro": {
+        "en": "Small yellow-bellied birds. The head pattern is the quickest way to name them.",
+        "nl": "Kleine vogels met een gele buik. Aan de koptekening herken je ze het snelst."
+      }
+    },
+    "tanagers-and-allies-1": {
+      "title": {
+        "en": "Saltators and first tanagers",
+        "nl": "Saltators en eerste tangaren"
+      },
+      "intro": {
+        "en": "Thick-billed saltators and a set of tanagers in quieter colours, from olive to flame-crested.",
+        "nl": "Saltators met dikke snavels en een aantal tangaren in rustige tinten, van olijfgroen tot vuurkuif."
+      }
+    },
+    "tanagers-and-allies-2": {
+      "title": {
+        "en": "Bright tanagers",
+        "nl": "Felgekleurde tangaren"
+      },
+      "intro": {
+        "en": "The colourful ones, from grey-blue garden birds to red and green forest jewels. Check head, back and rump.",
+        "nl": "De kleurige soorten, van grijsblauwe tuinvogels tot rode en groene juwelen uit het bos. Let op kop, rug en stuit."
+      }
+    },
+    "tanagers-and-allies-3": {
+      "title": {
+        "en": "Seed eaters, finches and more",
+        "nl": "Zaadeters, saffraangors en meer"
+      },
+      "intro": {
+        "en": "Small relatives of the tanagers, in grass, gardens and treetops. Bill shape helps you most.",
+        "nl": "Kleine verwanten van de tangaren, in gras, tuinen en boomtoppen. De snavelvorm helpt het meest."
+      }
+    }
+  },
+  "species": {
+    "rubthr1": {
+      "here": {
+        "en": "This is the national bird of Brazil, known there as sabiá-laranjeira.",
+        "nl": "Dit is de nationale vogel van Brazilië, daar bekend als sabiá-laranjeira."
+      }
+    },
+    "resmac2": {
+      "here": {
+        "en": "Birds in the south and east have a pale upper bill; northern birds have a black one.",
+        "nl": "Vogels in het zuiden en oosten hebben een lichte bovensnavel; noordelijke vogels een zwarte."
+      }
+    }
+  },
+  "first_day": {
+    "title": {
+      "en": "Your first day in Brazil",
+      "nl": "Je eerste dag in Brazilië"
+    },
+    "intro": {
+      "en": "Twenty birds you are very likely to meet in São Paulo or Rio de Janeiro: in city parks, gardens, along the waterfront and overhead.",
+      "nl": "Twintig vogels die je in São Paulo of Rio de Janeiro vrijwel zeker tegenkomt: in stadsparken, tuinen, langs het water en in de lucht."
+    }
+  },
+  "endemics": {
+    "why_here": {
+      "en": "Brazil has well over 200 birds that live nowhere else. The Atlantic Forest is cut off from the Amazon by drier country, and it holds many of them, with more in the dry northeast and the central highlands. Nine are on this trip; the regional packs hold many others.",
+      "nl": "Brazilië heeft ruim 200 vogels die nergens anders leven. Het Atlantisch regenwoud is door droger land van de Amazone gescheiden en herbergt er veel van, met nog meer in het droge noordoosten en op de centrale hoogvlakte. Negen zitten in deze reis; de regiopakketten bevatten er nog veel meer."
+    },
+    "where": [
+      {
+        "title": {
+          "en": "Atlantic Forest near Rio and São Paulo",
+          "nl": "Atlantisch regenwoud bij Rio en São Paulo"
+        },
+        "text": {
+          "en": "The coastal mountains hold bright tanagers, parakeets and many shy forest birds. Good places are Itatiaia National Park, the Serra dos Órgãos and the Ubatuba lowlands.",
+          "nl": "De kustbergen herbergen felgekleurde tangaren, parkieten en veel schuwe bosvogels. Goede plekken zijn nationaal park Itatiaia, de Serra dos Órgãos en het laagland bij Ubatuba."
+        }
+      },
+      {
+        "title": {
+          "en": "The dry northeast",
+          "nl": "Het droge noordoosten"
+        },
+        "text": {
+          "en": "The thorny caatinga scrub has its own set of birds. Try the Chapada Diamantina and the area around Canudos.",
+          "nl": "Het doornige caatingastruweel heeft zijn eigen vogels. Probeer de Chapada Diamantina en de omgeving van Canudos."
+        }
+      },
+      {
+        "title": {
+          "en": "Central highlands",
+          "nl": "Centrale hoogvlakte"
+        },
+        "text": {
+          "en": "Savanna, gallery forest and rocky grassland shelter local species. Serra da Canastra and Serra do Cipó are good bases.",
+          "nl": "Savanne, galerijbos en rotsig grasland herbergen lokale soorten. Serra da Canastra en Serra do Cipó zijn goede uitvalsbases."
+        }
+      }
+    ],
+    "families": [],
+    "units": {
+      "endemics-1": {
+        "title": {
+          "en": "Parakeet, wren and thicket birds",
+          "nl": "Parkiet, winterkoning en meer"
+        }
+      },
+      "endemics-2": {
+        "title": {
+          "en": "Tanagers and a tody-flycatcher",
+          "nl": "Tangaren en een schoffelsnavel"
+        }
+      }
+    }
+  }
+}

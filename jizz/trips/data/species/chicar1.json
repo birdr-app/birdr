@@ -1,0 +1,22 @@
+{
+  "code": "chicar1",
+  "name": {
+    "en": "Chimango Caracara",
+    "nl": "Chimango"
+  },
+  "latin": "Daptrius chimango",
+  "look_for": [
+    {
+      "en": "Pale sandy-brown with a dark **back**",
+      "nl": "Licht zandbruin met een donkere **rug**"
+    },
+    {
+      "en": "Bare yellowish-orange skin around the **face**",
+      "nl": "Naakte geeloranje huid rond het **gezicht**"
+    },
+    {
+      "en": "Pale patch near the **wingtips** in flight",
+      "nl": "Lichte vlek bij de **vleugelpunten** in vlucht"
+    }
+  ]
+}

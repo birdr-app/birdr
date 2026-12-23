@@ -1,0 +1,22 @@
+{
+  "code": "scrcow1",
+  "name": {
+    "en": "Screaming Cowbird",
+    "nl": "Roodokselkoevogel"
+  },
+  "latin": "Molothrus rufoaxillaris",
+  "look_for": [
+    {
+      "en": "Glossy black with a short thick **bill**",
+      "nl": "Glanzend zwart met korte dikke **snavel**"
+    },
+    {
+      "en": "Chestnut patch under the **wing**, often hidden",
+      "nl": "Kastanjebruine vlek onder de **vleugel**, vaak verborgen"
+    },
+    {
+      "en": "Harsh screech; usually in pairs or small **groups**",
+      "nl": "Schelle krijs; meestal in paren of **groepjes**"
+    }
+  ]
+}

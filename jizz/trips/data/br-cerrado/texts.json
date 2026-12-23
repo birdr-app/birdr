@@ -1,0 +1,159 @@
+{
+  "country": "BR-CERRADO",
+  "intro": {
+    "en": "The Cerrado is Brazil's central savanna: grassland, twisted trees, palm marshes and forest along streams, with rocky highlands in places like Chapada dos Veadeiros and Serra da Canastra. Many of its birds live nowhere else or only just beyond. The dry months from May to September make travel easy. This pack covers 70 species, on top of the Brazil trip.",
+    "nl": "De Cerrado is de centrale savanne van Brazilië: grasland, kromme bomen, palmmoerassen en bos langs beken, met rotsig hoogland in streken als Chapada dos Veadeiros en Serra da Canastra. Veel van zijn vogels leven nergens anders of net daarbuiten. In de droge maanden van mei tot september reis je het makkelijkst. Dit pakket omvat 70 soorten, bovenop de reis naar Brazilië."
+  },
+  "units": {
+    "tinamous": {
+      "title": {
+        "en": "Tinamous, doves and a merganser",
+        "nl": "Tinamoes, duiven en een zaagbek"
+      },
+      "intro": {
+        "en": "The tinamous hide in grass, so listen for their whistles and watch tracks early in the day. The merganser is a different quest: it lives only on a few clear, rocky rivers.",
+        "nl": "De tinamoes verstoppen zich in het gras, dus luister naar hun gefluit en let vroeg op de dag op zandpaden. De zaagbek is een aparte zoektocht: hij leeft alleen op enkele heldere, rotsige rivieren."
+      }
+    },
+    "hummingbirds": {
+      "title": {
+        "en": "Hummingbirds",
+        "nl": "Kolibries"
+      },
+      "intro": {
+        "en": "Savanna and rocky highlands have their own hummingbirds. Check flowering shrubs, and look at tail shape and head ornaments.",
+        "nl": "Savanne en rotsig hoogland hebben hun eigen kolibries. Kijk bij bloeiende struiken en let op de vorm van de staart en de versiering op de kop."
+      }
+    },
+    "vultures-hawks-and-allies": {
+      "title": {
+        "en": "Hawks, King Vulture and an owl",
+        "nl": "Roofvogels, Koningsgier en een uil"
+      },
+      "intro": {
+        "en": "Scan the open sky and fence posts for these birds of prey. The screech-owl comes out after dark and is often found by its call.",
+        "nl": "Speur de open lucht en de paaltjes af naar deze roofvogels. De schreeuwuil komt na donker tevoorschijn en vind je vaak op zijn roep."
+      }
+    },
+    "puffbirds-and-jacamars": {
+      "title": {
+        "en": "Seriema, puffbird, jacamar, piculet",
+        "nl": "Sierema, baardkoekoek, glansvogel"
+      },
+      "intro": {
+        "en": "Four very different shapes. The seriema strides through the grass, the puffbird and jacamar wait on a perch, and the tiny piculet creeps along twigs.",
+        "nl": "Vier heel verschillende vormen. De sierema stapt door het gras, de baardkoekoek en glansvogel wachten op een uitkijkpost en de piepkleine dwergspecht kruipt over twijgen."
+      }
+    },
+    "parrots-parakeets-and-allies": {
+      "title": {
+        "en": "Parrots and antbirds",
+        "nl": "Papegaaien en miervogels"
+      },
+      "intro": {
+        "en": "Parrots and macaws fly over noisily in the early morning and evening, often near palms and fruiting trees. The antbirds stay low in dry woodland and need patience.",
+        "nl": "Papegaaien en ara's vliegen 's ochtends en 's avonds luidruchtig over, vaak bij palmen en vruchtbomen. De miervogels blijven laag in droog bos en vragen geduld."
+      }
+    },
+    "crescentchests": {
+      "title": {
+        "en": "Crescentchest, ovenbirds, manakin",
+        "nl": "Maansluiper, ovenvogels, manakin"
+      },
+      "intro": {
+        "en": "Birds of thickets, grass and forest along streams. They hide well, so learn to follow a song to its source.",
+        "nl": "Vogels van struikgewas, gras en bos langs beken. Ze verstoppen zich goed, dus volg de zang tot bij de zanger."
+      }
+    },
+    "tyrant-flycatchers-elaenias-tyrannulets-and-allies-1": {
+      "title": {
+        "en": "Small flycatchers of grass and wood",
+        "nl": "Kleine tirannen van gras en bos"
+      },
+      "intro": {
+        "en": "Small, subtle flycatchers from very different places: rocky fields, tall grass, woodland and forest floor. Habitat is your first clue.",
+        "nl": "Kleine, bescheiden tirannen van heel verschillende plekken: rotsvelden, hoog gras, bos en bosbodem. Het leefgebied is je eerste aanwijzing."
+      }
+    },
+    "tyrant-flycatchers-elaenias-tyrannulets-and-allies-2": {
+      "title": {
+        "en": "Elaenias and more small flycatchers",
+        "nl": "Elenia's en andere kleine tirannen"
+      },
+      "intro": {
+        "en": "Elaenias look much alike, so check the crest, the breast colour and above all the call. The other two have a clear home: streams and grassy scrub.",
+        "nl": "Elenia's lijken sterk op elkaar, dus let op de kuif, de borstkleur en vooral de roep. De andere twee hebben een vaste plek: beken en grasstruweel."
+      }
+    },
+    "tyrant-flycatchers-pewees-kingbirds-and-allies-1": {
+      "title": {
+        "en": "Perching flycatchers",
+        "nl": "Tirannen op de uitkijk"
+      },
+      "intro": {
+        "en": "Flycatchers that sit upright and dart out after insects. Look at the head, the rump and any white in the wing.",
+        "nl": "Tirannen die rechtop zitten en uitvliegen achter insecten aan. Let op de kop, de stuit en wit in de vleugel."
+      }
+    },
+    "tyrant-flycatchers-pewees-kingbirds-and-allies-2": {
+      "title": {
+        "en": "Showy tyrants of open country",
+        "nl": "Opvallende tirannen van open land"
+      },
+      "intro": {
+        "en": "Scan grassland and marshy valleys for these. Long or odd-shaped tails make some of them easy to name, even far off.",
+        "nl": "Speur grasland en moerassige dalen af. Door hun lange of vreemd gevormde staart zijn sommige al van ver te herkennen."
+      }
+    },
+    "jays-magpies-crows-and-ravens": {
+      "title": {
+        "en": "Jay, swallow, gnatcatcher and wren",
+        "nl": "Gaai, zwaluw, muggenvanger, winterkoning"
+      },
+      "intro": {
+        "en": "A mixed set from open savanna. The jay comes to you in noisy groups; the gnatcatcher and wren you find in shrubs and grass.",
+        "nl": "Een gemengd stel van de open savanne. De gaai komt in luidruchtige groepjes langs; de muggenvanger en winterkoning vind je in struiken en gras."
+      }
+    },
+    "new-world-sparrows": {
+      "title": {
+        "en": "Warblers, sparrow, marshbird, tanager",
+        "nl": "Zangers, gors, troepiaal en tangare"
+      },
+      "intro": {
+        "en": "Look for the warblers and sparrow on the ground in forest along streams. The marshbird prefers wet grassland.",
+        "nl": "Zoek de zangers en de gors op de grond in bos langs beken. De watertroepiaal houdt van nat grasland."
+      }
+    },
+    "tanagers-and-allies-1": {
+      "title": {
+        "en": "Savanna tanagers",
+        "nl": "Tangaren van de savanne"
+      },
+      "intro": {
+        "en": "Tanagers come in many shapes, from seed-crunchers to insect hunters. Check the face mask, the bill and the colour below.",
+        "nl": "Tangaren zijn er in allerlei vormen, van zaadkrakers tot insectenjagers. Let op het masker, de snavel en de kleur van onderen."
+      }
+    },
+    "tanagers-and-allies-2": {
+      "title": {
+        "en": "Grassland finches and a seedeater",
+        "nl": "Grasgorzen en een dikbekje"
+      },
+      "intro": {
+        "en": "Mostly birds of grass and low shrubs. Burnt ground and seeding grass are good places to check.",
+        "nl": "Vooral vogels van gras en lage struiken. Afgebrande stukken en zaaddragend gras zijn goede plekken."
+      }
+    },
+    "tanagers-and-allies-3": {
+      "title": {
+        "en": "Crested finches and seedeaters",
+        "nl": "Kuifgorzen en dikbekjes"
+      },
+      "intro": {
+        "en": "Small seed-eaters and one forest tanager. In the finches the head pattern of the male gives the name away.",
+        "nl": "Kleine zaadeters en een bostangare. Bij de gorzen verraadt de koptekening van het mannetje de soort."
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "code": "swtman1",
+  "name": {
+    "en": "Swallow-tailed Manakin",
+    "nl": "Zwaluwstaartmanakin"
+  },
+  "latin": "Chiroxiphia caudata",
+  "look_for": [
+    {
+      "en": "Male bright blue with black head, wings",
+      "nl": "Mannetje felblauw met zwarte kop en vleugels"
+    },
+    {
+      "en": "Red **crown** on the male",
+      "nl": "Mannetje met rode **kruin**"
+    },
+    {
+      "en": "Female olive-green with longer central tail feathers",
+      "nl": "Vrouwtje olijfgroen met verlengde middelste staartveren"
+    }
+  ]
+}

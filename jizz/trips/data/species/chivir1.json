@@ -1,0 +1,22 @@
+{
+  "code": "chivir1",
+  "name": {
+    "en": "Chivi Vireo",
+    "nl": "Chivivireo"
+  },
+  "latin": "Vireo chivi",
+  "look_for": [
+    {
+      "en": "White **eyebrow** bordered by dark lines",
+      "nl": "Witte **wenkbrauwstreep** met donkere randen"
+    },
+    {
+      "en": "Grey **crown**, olive back",
+      "nl": "Grijze **kruin**, olijfgroene rug"
+    },
+    {
+      "en": "Whitish below, yellow under the tail",
+      "nl": "Witachtig van onderen, geel onder de staart"
+    }
+  ]
+}

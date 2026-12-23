@@ -1,0 +1,22 @@
+{
+  "code": "grymon1",
+  "name": {
+    "en": "Grey Monjita",
+    "nl": "Grijze monjita"
+  },
+  "latin": "Nengetus cinereus",
+  "look_for": [
+    {
+      "en": "Large, grey above, white throat",
+      "nl": "Groot, grijs boven, witte keel"
+    },
+    {
+      "en": "Black **moustache stripe**, red eye",
+      "nl": "Zwarte **baardstreep**, rood oog"
+    },
+    {
+      "en": "Big white wing patch in flight",
+      "nl": "Grote witte vleugelvlek in vlucht"
+    }
+  ]
+}

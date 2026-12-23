@@ -1,0 +1,22 @@
+{
+  "code": "azstan1",
+  "name": {
+    "en": "Azure-shouldered Tanager",
+    "nl": "Azuurschoudertangare"
+  },
+  "latin": "Thraupis cyanoptera",
+  "look_for": [
+    {
+      "en": "Bright azure **shoulder** patch",
+      "nl": "Felle azuurblauwe **schoudervlek**"
+    },
+    {
+      "en": "Greyish-blue head and body",
+      "nl": "Grijsblauwe kop en lijf"
+    },
+    {
+      "en": "Darker blue wings and tail",
+      "nl": "Donkerder blauwe vleugels en staart"
+    }
+  ]
+}

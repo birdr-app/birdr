@@ -1,0 +1,22 @@
+{
+  "code": "recfin1",
+  "name": {
+    "en": "Red-crested Finch",
+    "nl": "Rode kroongors"
+  },
+  "latin": "Coryphospingus cucullatus",
+  "look_for": [
+    {
+      "en": "Male deep red with bright red **crest**",
+      "nl": "Man dieprood met felrode **kuif**"
+    },
+    {
+      "en": "White ring around the eye",
+      "nl": "Witte ring rond het oog"
+    },
+    {
+      "en": "Female brown with reddish rump",
+      "nl": "Vrouw bruin met roodachtige stuit"
+    }
+  ]
+}

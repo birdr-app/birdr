@@ -1,0 +1,22 @@
+{
+  "code": "grpfin1",
+  "name": {
+    "en": "Great Pampa-Finch",
+    "nl": "Pampagors"
+  },
+  "latin": "Embernagra platensis",
+  "look_for": [
+    {
+      "en": "Large finch with thick orange **bill**",
+      "nl": "Grote gors met dikke oranje **snavel**"
+    },
+    {
+      "en": "Olive back, grey face and breast",
+      "nl": "Olijfgroene rug, grijs gezicht en borst"
+    },
+    {
+      "en": "Long tail, perches atop tall grass",
+      "nl": "Lange staart, zit boven op hoog gras"
+    }
+  ]
+}

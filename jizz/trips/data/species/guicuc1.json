@@ -1,0 +1,22 @@
+{
+  "code": "guicuc1",
+  "name": {
+    "en": "Guira Cuckoo",
+    "nl": "Guirakoekoek"
+  },
+  "latin": "Guira guira",
+  "look_for": [
+    {
+      "en": "Shaggy rufous **crest** and orange **bill**",
+      "nl": "Warrige roestrode **kuif** en oranje **snavel**"
+    },
+    {
+      "en": "Buff-white body with fine dark streaks",
+      "nl": "Vuilwit lijf met fijne donkere strepen"
+    },
+    {
+      "en": "Long tail with black band and white tip",
+      "nl": "Lange staart met zwarte band en witte punt"
+    }
+  ]
+}

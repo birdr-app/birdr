@@ -1,0 +1,22 @@
+{
+  "code": "tabsco1",
+  "name": {
+    "en": "Tawny-bellied Screech-Owl",
+    "nl": "Donkerbruine schreeuwuil"
+  },
+  "latin": "Megascops watsonii",
+  "look_for": [
+    {
+      "en": "Dark brown owl with short **ear tufts**",
+      "nl": "Donkerbruine uil met korte **oorpluimen**"
+    },
+    {
+      "en": "Amber to brown **eyes**, plain dark face",
+      "nl": "Amberkleurige tot bruine **ogen**, egaal donker gezicht"
+    },
+    {
+      "en": "Warmer tawny **belly** with fine dark streaks",
+      "nl": "Warmer geelbruine **buik** met fijne donkere streepjes"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "code": "nacnig1",
+  "name": {
+    "en": "Nacunda Nighthawk",
+    "nl": "Nacundanachtzwaluw"
+  },
+  "latin": "Chordeiles nacunda",
+  "look_for": [
+    {
+      "en": "Large nighthawk with a white **belly**",
+      "nl": "Grote nachtzwaluw met witte **buik**"
+    },
+    {
+      "en": "Broad white band across the **wing**",
+      "nl": "Brede witte band over de **vleugel**"
+    },
+    {
+      "en": "Often flies in **flocks** before dark",
+      "nl": "Vliegt vaak in **groepen** vóór het donker"
+    }
+  ]
+}

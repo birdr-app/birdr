@@ -1,0 +1,22 @@
+{
+  "code": "sunpar1",
+  "name": {
+    "en": "Sun Parakeet",
+    "nl": "Zonparkiet"
+  },
+  "latin": "Aratinga solstitialis",
+  "look_for": [
+    {
+      "en": "Bright yellow and **orange** body",
+      "nl": "Felgeel en **oranje** lijf"
+    },
+    {
+      "en": "Green **wings** with blue flight feathers",
+      "nl": "Groene **vleugels** met blauwe pennen"
+    },
+    {
+      "en": "Black **bill**, long pointed tail",
+      "nl": "Zwarte **snavel**, lange spitse staart"
+    }
+  ]
+}

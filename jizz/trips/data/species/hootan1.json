@@ -1,0 +1,22 @@
+{
+  "code": "hootan1",
+  "name": {
+    "en": "Hooded Tanager",
+    "nl": "Kaptangare"
+  },
+  "latin": "Nemosia pileata",
+  "look_for": [
+    {
+      "en": "Male: black hood, yellow eye",
+      "nl": "Man: zwarte kap, geel oog"
+    },
+    {
+      "en": "Blue-grey back, white underparts",
+      "nl": "Blauwgrijze rug, witte onderdelen"
+    },
+    {
+      "en": "Female lacks the hood; treetops",
+      "nl": "Vrouw zonder kap; boomkruinen"
+    }
+  ]
+}

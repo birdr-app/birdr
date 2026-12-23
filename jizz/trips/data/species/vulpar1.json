@@ -1,0 +1,22 @@
+{
+  "code": "vulpar1",
+  "name": {
+    "en": "Vulturine Parrot",
+    "nl": "Gierpapegaai"
+  },
+  "latin": "Pyrilia vulturina",
+  "look_for": [
+    {
+      "en": "Bare black **head**, like a small vulture",
+      "nl": "Kale zwarte **kop**, als van een kleine gier"
+    },
+    {
+      "en": "Broad yellow **collar** behind the black head",
+      "nl": "Brede gele **kraag** achter de zwarte kop"
+    },
+    {
+      "en": "Red **shoulder** and underwing flash in flight",
+      "nl": "Rode **schouder** en ondervleugel flitsen in vlucht"
+    }
+  ]
+}

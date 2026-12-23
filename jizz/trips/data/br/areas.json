@@ -1,0 +1,37 @@
+{
+  "note": "Where a visitor on a normal 2 to 3 week trip goes, for GeoModel scores (trip_prep_geoscore). `packs` is the route mix; `areas` are the entry cities, São Paulo and Rio de Janeiro, so town birds count for the first day. Edit by hand.",
+  "packs": {
+    "BR-ATLANTIC": 3,
+    "BR-PANTANAL": 2,
+    "BR-AMAZON": 2,
+    "BR-CERRADO": 1,
+    "BR-NORTHEAST": 1,
+    "BR-SOUTH": 1
+  },
+  "areas": [
+    {
+      "name": "São Paulo (Parque Ibirapuera)",
+      "lat": -23.5874,
+      "lon": -46.6576,
+      "weight": 1.0
+    },
+    {
+      "name": "São Paulo (USP campus)",
+      "lat": -23.5587,
+      "lon": -46.7318,
+      "weight": 0.5
+    },
+    {
+      "name": "Rio de Janeiro (Jardim Botânico)",
+      "lat": -22.9674,
+      "lon": -43.2249,
+      "weight": 1.0
+    },
+    {
+      "name": "Rio de Janeiro (Marapendi lagoon)",
+      "lat": -23.0123,
+      "lon": -43.365,
+      "weight": 0.5
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "code": "sanpar2",
+  "name": {
+    "en": "Santarem Parakeet",
+    "nl": "Santaremparkiet"
+  },
+  "latin": "Pyrrhura amazonum",
+  "look_for": [
+    {
+      "en": "Pale scaled **breast** on a green parakeet",
+      "nl": "Licht geschubde **borst** bij een groene parkiet"
+    },
+    {
+      "en": "Maroon **belly** patch and tail",
+      "nl": "Wijnrode **buikvlek** en staart"
+    },
+    {
+      "en": "Blue flight feathers; fast, screeching **flocks**",
+      "nl": "Blauwe vleugelpennen; snelle, krijsende **groepjes**"
+    }
+  ]
+}

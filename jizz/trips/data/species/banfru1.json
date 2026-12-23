@@ -1,0 +1,22 @@
+{
+  "code": "banfru1",
+  "name": {
+    "en": "Bare-necked Fruitcrow",
+    "nl": "Kaalnekvruchtenkraai"
+  },
+  "latin": "Gymnoderus foetidus",
+  "look_for": [
+    {
+      "en": "Black with bare bluish-white **neck** skin",
+      "nl": "Zwart met kale blauwwitte **halshuid**"
+    },
+    {
+      "en": "Silvery grey **wings** flash in flight",
+      "nl": "Zilvergrijze **vleugels** flitsen in vlucht"
+    },
+    {
+      "en": "Rowing flight high over rivers and **várzea**",
+      "nl": "Roeiende vlucht hoog boven rivieren en **várzea**"
+    }
+  ]
+}

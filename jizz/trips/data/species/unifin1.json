@@ -1,0 +1,22 @@
+{
+  "code": "unifin1",
+  "name": {
+    "en": "Uniform Finch",
+    "nl": "Grijze musgors"
+  },
+  "latin": "Haplospiza unicolor",
+  "look_for": [
+    {
+      "en": "Male plain dark grey all over",
+      "nl": "Man helemaal effen donkergrijs"
+    },
+    {
+      "en": "Female brown with streaked underparts",
+      "nl": "Vrouw bruin met gestreepte onderdelen"
+    },
+    {
+      "en": "Pointed conical **bill**, often in bamboo",
+      "nl": "Spitse kegelvormige **snavel**, vaak in bamboe"
+    }
+  ]
+}

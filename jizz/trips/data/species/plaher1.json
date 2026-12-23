@@ -1,0 +1,22 @@
+{
+  "code": "plaher1",
+  "name": {
+    "en": "Planalto Hermit",
+    "nl": "Brilheremietkolibrie"
+  },
+  "latin": "Phaethornis pretrei",
+  "look_for": [
+    {
+      "en": "Long curved **bill**, red below",
+      "nl": "Lange gebogen **snavel**, van onderen rood"
+    },
+    {
+      "en": "Cinnamon underparts, dark **mask** with pale stripes",
+      "nl": "Kaneelkleurige onderzijde, donker **masker** met lichte strepen"
+    },
+    {
+      "en": "Long white-tipped central **tail** feathers",
+      "nl": "Lange middelste **staartveren** met witte punt"
+    }
+  ]
+}

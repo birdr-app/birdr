@@ -1,0 +1,22 @@
+{
+  "code": "picpig2",
+  "name": {
+    "en": "Picazuro Pigeon",
+    "nl": "Picazuroduif"
+  },
+  "latin": "Patagioenas picazuro",
+  "look_for": [
+    {
+      "en": "White **wing band**, very clear in flight",
+      "nl": "Witte **vleugelstreep**, in vlucht heel duidelijk"
+    },
+    {
+      "en": "Silvery scales on the back of the neck",
+      "nl": "Zilverkleurige schubben in de nek"
+    },
+    {
+      "en": "Big pigeon with red **eye-ring**",
+      "nl": "Grote duif met rode **oogring**"
+    }
+  ]
+}

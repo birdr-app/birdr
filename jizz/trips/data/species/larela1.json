@@ -1,0 +1,22 @@
+{
+  "code": "larela1",
+  "name": {
+    "en": "Large Elaenia",
+    "nl": "Grote elenia"
+  },
+  "latin": "Elaenia spectabilis",
+  "look_for": [
+    {
+      "en": "Big elaenia with little or no crest",
+      "nl": "Grote elenia, nauwelijks een kuif"
+    },
+    {
+      "en": "Often three pale **wingbars**",
+      "nl": "Vaak drie lichte **vleugelstrepen**"
+    },
+    {
+      "en": "Grey breast, yellow belly",
+      "nl": "Grijze borst, gele buik"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "code": "sharpb1",
+  "name": {
+    "en": "Sharpbill",
+    "nl": "Scherpsnavel"
+  },
+  "latin": "Oxyruncus cristatus",
+  "look_for": [
+    {
+      "en": "Straight, sharply pointed **bill**",
+      "nl": "Rechte, scherp gepunte **snavel**"
+    },
+    {
+      "en": "Spotted yellowish **underparts**, scaled face",
+      "nl": "Gevlekte geelachtige **onderdelen**, geschubd gezicht"
+    },
+    {
+      "en": "Olive back; long trilling song from canopy",
+      "nl": "Olijfgroene rug"
+    }
+  ]
+}

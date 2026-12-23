@@ -1,0 +1,22 @@
+{
+  "code": "palspi1",
+  "name": {
+    "en": "Pallid Spinetail",
+    "nl": "Vale stekelstaart"
+  },
+  "latin": "Cranioleuca pallida",
+  "look_for": [
+    {
+      "en": "Rufous **crown**, pale greyish face",
+      "nl": "Roestrode **kruin**, licht grijzig gezicht"
+    },
+    {
+      "en": "Rufous wings and long pointed tail",
+      "nl": "Roestrode vleugels en lange spitse staart"
+    },
+    {
+      "en": "Creeps along mossy branches in mountain forest",
+      "nl": "Kruipt langs bemoste takken in bergbos"
+    }
+  ]
+}

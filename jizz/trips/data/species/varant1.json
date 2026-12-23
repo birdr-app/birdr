@@ -1,0 +1,22 @@
+{
+  "code": "varant1",
+  "name": {
+    "en": "Variable Antshrike",
+    "nl": "Grijskapmierklauwier"
+  },
+  "latin": "Thamnophilus caerulescens",
+  "look_for": [
+    {
+      "en": "Male grey below with black **crown**",
+      "nl": "Mannetje grijs van onderen, zwarte **kruin**"
+    },
+    {
+      "en": "White-spotted black **wings** and tail tip",
+      "nl": "Zwarte **vleugels** en staartpunt met witte vlekken"
+    },
+    {
+      "en": "Female brown with buffy-rufous **belly**",
+      "nl": "Vrouwtje bruin met roestgele **buik**"
+    }
+  ]
+}

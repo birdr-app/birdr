@@ -1,0 +1,22 @@
+{
+  "code": "masgna1",
+  "name": {
+    "en": "Masked Gnatcatcher",
+    "nl": "Maskermuggenvanger"
+  },
+  "latin": "Polioptila dumicola",
+  "look_for": [
+    {
+      "en": "Male has a black **mask**",
+      "nl": "Man met zwart **masker**"
+    },
+    {
+      "en": "Blue-grey above, pale below, white outer tail",
+      "nl": "Blauwgrijs boven, licht onder, witte staartzijden"
+    },
+    {
+      "en": "Small, restless, long tail often cocked",
+      "nl": "Klein, onrustig, lange staart vaak opgewipt"
+    }
+  ]
+}

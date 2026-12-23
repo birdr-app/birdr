@@ -1,0 +1,22 @@
+{
+  "code": "schpar1",
+  "name": {
+    "en": "Scaly-headed Parrot",
+    "nl": "Maximiliaanmargrietje"
+  },
+  "latin": "Pionus maximiliani",
+  "look_for": [
+    {
+      "en": "Stocky parrot with a short **tail**",
+      "nl": "Gedrongen papegaai met een korte **staart**"
+    },
+    {
+      "en": "Dusky, scaly head with pale eye-ring",
+      "nl": "Donkere, geschubde kop met lichte oogring"
+    },
+    {
+      "en": "Red under the tail, yellowish **bill**",
+      "nl": "Rood onder de staart, geelachtige **snavel**"
+    }
+  ]
+}

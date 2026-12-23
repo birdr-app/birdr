@@ -1,0 +1,22 @@
+{
+  "code": "pabtre1",
+  "name": {
+    "en": "Pale-browed Treehunter",
+    "nl": "Wenkbrauwboomjager"
+  },
+  "latin": "Cichlocolaptes leucophrus",
+  "look_for": [
+    {
+      "en": "Pale **eyebrow** on a dark head",
+      "nl": "Lichte **wenkbrauwstreep** op een donkere kop"
+    },
+    {
+      "en": "Streaked underparts, heavy **bill**",
+      "nl": "Gestreepte onderdelen, zware **snavel**"
+    },
+    {
+      "en": "Searches bromeliads and dead leaves high up",
+      "nl": "Doorzoekt hoog bromelia's en dode bladeren"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "code": "cacpar1",
+  "name": {
+    "en": "Cactus Parakeet",
+    "nl": "Cactusparkiet"
+  },
+  "latin": "Eupsittula cactorum",
+  "look_for": [
+    {
+      "en": "Brown throat and breast, orange **belly**",
+      "nl": "Bruine keel en borst, oranje **buik**"
+    },
+    {
+      "en": "White ring around the eye",
+      "nl": "Witte ring rond het oog"
+    },
+    {
+      "en": "Small noisy flocks in dry scrub",
+      "nl": "Kleine luidruchtige groepen in droog struweel"
+    }
+  ]
+}

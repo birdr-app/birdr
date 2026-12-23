@@ -1,0 +1,22 @@
+{
+  "code": "sabher1",
+  "name": {
+    "en": "Saw-billed Hermit",
+    "nl": "Zaagsnavelheremietkolibrie"
+  },
+  "latin": "Ramphodon naevius",
+  "look_for": [
+    {
+      "en": "Large hermit with a nearly straight **bill**",
+      "nl": "Grote heremietkolibrie met een bijna rechte **snavel**"
+    },
+    {
+      "en": "Heavily streaked underparts, rusty **throat** stripe",
+      "nl": "Sterk gestreepte onderdelen, roestkleurige **keelstreep**"
+    },
+    {
+      "en": "Buff **eyebrow** above a dark mask",
+      "nl": "Beige **wenkbrauwstreep** boven een donker masker"
+    }
+  ]
+}

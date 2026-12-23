@@ -1,0 +1,22 @@
+{
+  "code": "higela3",
+  "name": {
+    "en": "Small-headed Elaenia",
+    "nl": "Parana-elenia"
+  },
+  "latin": "Elaenia sordida",
+  "look_for": [
+    {
+      "en": "Small round head, no real **crest**",
+      "nl": "Kleine ronde kop, geen echte **kuif**"
+    },
+    {
+      "en": "Larger and longer-tailed than other elaenias nearby",
+      "nl": "Groter en langstaartiger dan de meeste elenia's"
+    },
+    {
+      "en": "Olive-brown, short bill, forest edges",
+      "nl": "Olijfbruin, korte snavel, bosranden"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "code": "indmac1",
+  "name": {
+    "en": "Indigo Macaw",
+    "nl": "Indigoara"
+  },
+  "latin": "Anodorhynchus leari",
+  "look_for": [
+    {
+      "en": "Large blue macaw with very long tail",
+      "nl": "Grote blauwe ara met zeer lange staart"
+    },
+    {
+      "en": "Yellow patch beside the huge **bill**",
+      "nl": "Gele vlek naast de enorme **snavel**"
+    },
+    {
+      "en": "Roosts in red sandstone cliffs",
+      "nl": "Slaapt in rode zandsteenkliffen"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "code": "somhum1",
+  "name": {
+    "en": "Sombre Hummingbird",
+    "nl": "Sombere kolibrie"
+  },
+  "latin": "Eupetomena cirrochloris",
+  "look_for": [
+    {
+      "en": "Dull dark green above, plain grey below",
+      "nl": "Dof donkergroen van boven, effen grijs van onderen"
+    },
+    {
+      "en": "Small white spot behind the **eye**",
+      "nl": "Klein wit vlekje achter het **oog**"
+    },
+    {
+      "en": "Long, rounded dark **tail**",
+      "nl": "Lange, afgeronde donkere **staart**"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "code": "squant1",
+  "name": {
+    "en": "Squamate Antbird",
+    "nl": "Schubbenmiervogel"
+  },
+  "latin": "Myrmoderus squamosus",
+  "look_for": [
+    {
+      "en": "Male black **throat**, scaled black-and-white underparts",
+      "nl": "Man zwarte **keel**, zwart-wit geschubde onderdelen"
+    },
+    {
+      "en": "Rufous-brown back, white wing spots",
+      "nl": "Roodbruine rug, witte vleugelvlekken"
+    },
+    {
+      "en": "Female white **throat**, fewer scales",
+      "nl": "Vrouw witte **keel**, minder schubben"
+    }
+  ]
+}

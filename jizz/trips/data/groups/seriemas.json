@@ -1,0 +1,18 @@
+{
+  "slug": "seriemas",
+  "about": {
+    "en": "Large, long-legged, long-tailed birds that walk through grassland and savanna, hunting insects, lizards and snakes. They are grey-brown with a strong hooked bill and rarely fly. You often hear their far-carrying, yelping duets before you see them.",
+    "nl": "Grote vogels met lange poten en een lange staart die door grasland en savanne stappen, op jacht naar insecten, hagedissen en slangen. Ze zijn grijsbruin met een stevige haaksnavel en vliegen zelden. Vaak hoor je hun ver dragende, keffende duetten voordat je ze ziet."
+  },
+  "false_friends": [
+    {
+      "if_known": [
+        "bustards"
+      ],
+      "text": {
+        "en": "Seriemas walk in open country like bustards, but they are unrelated. They have a hooked bill, a long tail and often perch in trees to sing or sleep.",
+        "nl": "Sierema's stappen door open land als trappen, maar zijn niet verwant. Ze hebben een haaksnavel en een lange staart en zitten vaak in bomen om te zingen of te slapen."
+      }
+    }
+  ]
+}

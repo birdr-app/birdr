@@ -1,0 +1,22 @@
+{
+  "code": "sucant1",
+  "name": {
+    "en": "Such's Antthrush",
+    "nl": "Cryptische mierlijster"
+  },
+  "latin": "Chamaeza meruloides",
+  "look_for": [
+    {
+      "en": "Dark streaks all over pale **underparts**",
+      "nl": "Donkere strepen over de lichte **onderdelen**"
+    },
+    {
+      "en": "Pale stripe behind the **eye**",
+      "nl": "Lichte streep achter het **oog**"
+    },
+    {
+      "en": "Walks on the forest floor, long rising song",
+      "nl": "Loopt over de bosbodem, lange oplopende zang"
+    }
+  ]
+}

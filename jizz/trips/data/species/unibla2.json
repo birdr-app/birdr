@@ -1,0 +1,22 @@
+{
+  "code": "unibla2",
+  "name": {
+    "en": "Unicoloured Blackbird",
+    "nl": "Moerastroepiaal"
+  },
+  "latin": "Agelasticus cyanopus",
+  "look_for": [
+    {
+      "en": "Male plain black with a slender **bill**",
+      "nl": "Man effen zwart met slanke **snavel**"
+    },
+    {
+      "en": "Female with streaked back, yellowish **below**",
+      "nl": "Vrouw met gestreepte rug, gelig van **onderen**"
+    },
+    {
+      "en": "Clambers in marsh **vegetation**",
+      "nl": "Klautert door moeras**planten**"
+    }
+  ]
+}

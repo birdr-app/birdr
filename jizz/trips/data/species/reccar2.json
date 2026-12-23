@@ -1,0 +1,22 @@
+{
+  "code": "reccar2",
+  "name": {
+    "en": "Red-cowled Cardinal",
+    "nl": "Dominicanerkardinaal"
+  },
+  "latin": "Paroaria dominicana",
+  "look_for": [
+    {
+      "en": "Bright red head and **bib**",
+      "nl": "Felrode kop en **bef**"
+    },
+    {
+      "en": "Grey back, clean white underparts",
+      "nl": "Grijze rug, helderwitte onderdelen"
+    },
+    {
+      "en": "Feeds on the ground, also in towns",
+      "nl": "Foerageert op de grond, ook in dorpen"
+    }
+  ]
+}

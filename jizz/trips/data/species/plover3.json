@@ -1,0 +1,22 @@
+{
+  "code": "plover3",
+  "name": {
+    "en": "Green-crowned Plovercrest",
+    "nl": "Groenkroonkoketkolibrie"
+  },
+  "latin": "Stephanoxis lalandi",
+  "look_for": [
+    {
+      "en": "Male long wispy black **crest**, green crown",
+      "nl": "Man met lange, dunne zwarte **kuif**, groene kruin"
+    },
+    {
+      "en": "Violet stripe down the middle of the underparts",
+      "nl": "Violette streep midden over de onderkant"
+    },
+    {
+      "en": "Female grey below, white spot behind **eye**",
+      "nl": "Vrouw grijs van onderen, witte vlek achter **oog**"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "model": "BirdNET GeoModel v3.0.4 (Apache-2.0, birdnet-team/geomodel)",
+  "model_version": "v3.0.4",
+  "likely_threshold": 0.5,
+  "ebird_filter": true,
+  "month_score": "mean of the 4 BirdNET weeks of the month",
+  "generated": "2026-12-23",
+  "regions": {
+    "BR": {
+      "areas": 86,
+      "species": 1412
+    },
+    "BR-ATLANTIC": {
+      "areas": 14,
+      "species": 671
+    },
+    "BR-PANTANAL": {
+      "areas": 12,
+      "species": 719
+    },
+    "BR-CERRADO": {
+      "areas": 14,
+      "species": 718
+    },
+    "BR-AMAZON": {
+      "areas": 14,
+      "species": 943
+    },
+    "BR-NORTHEAST": {
+      "areas": 14,
+      "species": 668
+    },
+    "BR-SOUTH": {
+      "areas": 14,
+      "species": 674
+    }
+  }
+}

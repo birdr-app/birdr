@@ -1,0 +1,22 @@
+{
+  "code": "ocrant1",
+  "name": {
+    "en": "Ochre-rumped Antbird",
+    "nl": "Okerstuitmiervogel"
+  },
+  "latin": "Drymophila ochropyga",
+  "look_for": [
+    {
+      "en": "Black-and-white streaked breast, long white **eyebrow**",
+      "nl": "Zwart-wit gestreepte borst, lange witte **wenkbrauwstreep**"
+    },
+    {
+      "en": "Ochre **rump** and flanks",
+      "nl": "Okerkleurige **stuit** en flanken"
+    },
+    {
+      "en": "Skulks in **bamboo**, long tail",
+      "nl": "Sluipt door **bamboe**, lange staart"
+    }
+  ]
+}

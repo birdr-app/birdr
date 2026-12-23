@@ -1,0 +1,22 @@
+{
+  "code": "gowpar2",
+  "name": {
+    "en": "Golden-winged Parakeet",
+    "nl": "Oranjevleugelparkiet"
+  },
+  "latin": "Brotogeris chrysoptera",
+  "look_for": [
+    {
+      "en": "Orange patch on the folded **wing**",
+      "nl": "Oranje vlek op de gevouwen **vleugel**"
+    },
+    {
+      "en": "Small green parakeet with a short **tail**",
+      "nl": "Kleine groene parkiet met korte **staart**"
+    },
+    {
+      "en": "Tiny orange spot on the **chin**",
+      "nl": "Klein oranje vlekje op de **kin**"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "code": "hareag1",
+  "name": {
+    "en": "Harpy Eagle",
+    "nl": "Harpij"
+  },
+  "latin": "Harpia harpyja",
+  "look_for": [
+    {
+      "en": "Huge; grey head with a split **crest**",
+      "nl": "Enorm; grijze kop met een gespleten **kuif**"
+    },
+    {
+      "en": "Black **breast band** above a white belly",
+      "nl": "Zwarte **borstband** boven een witte buik"
+    },
+    {
+      "en": "Massive yellow **legs**, broad rounded wings",
+      "nl": "Zeer zware gele **poten**, brede ronde vleugels"
+    }
+  ]
+}

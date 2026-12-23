@@ -1,0 +1,19 @@
+{
+  "slug": "rheas",
+  "about": {
+    "en": "Very large flightless birds with long bare legs, a long neck, a small head and a loose, shaggy grey-brown body. They walk through open grassland and farmland, alone or in groups, grazing and picking at insects. When alarmed they run fast, often zigzagging with one wing raised.",
+    "nl": "Zeer grote loopvogels die niet kunnen vliegen, met lange kale poten, een lange hals, een kleine kop en een los, ruig grijsbruin verenkleed. Ze lopen alleen of in groepen door open grasland en akkers en eten planten en insecten. Bij onraad rennen ze hard weg, vaak zigzaggend met één vleugel omhoog."
+  },
+  "false_friends": [
+    {
+      "if_known": [
+        "ostriches",
+        "cassowaries-and-emu"
+      ],
+      "text": {
+        "en": "Rheas look like small ostriches or emus, but they are a separate family from South America. They are lower, grey-brown in both sexes and have three toes.",
+        "nl": "Nandoes lijken op kleine struisvogels of emoes, maar zijn een aparte Zuid-Amerikaanse familie. Ze zijn lager, bij beide geslachten grijsbruin en hebben drie tenen."
+      }
+    }
+  ]
+}

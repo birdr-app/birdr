@@ -1,0 +1,22 @@
+{
+  "code": "gresch2",
+  "name": {
+    "en": "Greenish Schiffornis",
+    "nl": "Groene schiffornis"
+  },
+  "latin": "Schiffornis virescens",
+  "look_for": [
+    {
+      "en": "Plain olive-brown with rufous **wings** and tail",
+      "nl": "Effen olijfbruin met rosse **vleugels** en staart"
+    },
+    {
+      "en": "Pale ring around the **eye**",
+      "nl": "Lichte ring om het **oog**"
+    },
+    {
+      "en": "Sits upright low down, whistled song",
+      "nl": "Zit rechtop en laag, fluitende zang"
+    }
+  ]
+}

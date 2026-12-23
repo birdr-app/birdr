@@ -1,0 +1,152 @@
+{
+  "note": "Sample areas for GeoModel scores: the busiest eBird hotspots of the regions below. Edit by hand to add or drop places; weight 1 unless a place matters more.",
+  "source": "eBird hotspots (eBird API, Cornell Lab of Ornithology)",
+  "ebird_regions": [
+    "BR-PE",
+    "BR-AL",
+    "BR-BA",
+    "BR-CE"
+  ],
+  "areas": [
+    {
+      "name": "Potengi--Sítio Pau Preto",
+      "lat": -7.0855,
+      "lon": -40.0839,
+      "weight": 1,
+      "loc_id": "L3622395",
+      "region": "BR-CE",
+      "checklists": 1952,
+      "species": 273
+    },
+    {
+      "name": "RPPN Serra Bonita (acesso restrito)",
+      "lat": -15.392,
+      "lon": -39.5644,
+      "weight": 1,
+      "loc_id": "L2434754",
+      "region": "BR-BA",
+      "checklists": 1805,
+      "species": 438
+    },
+    {
+      "name": "Porto Seguro--RPPN Estação Veracel",
+      "lat": -16.3876,
+      "lon": -39.1698,
+      "weight": 1,
+      "loc_id": "L2862063",
+      "region": "BR-BA",
+      "checklists": 1755,
+      "species": 425
+    },
+    {
+      "name": "Quixadá--Hotel Pedra dos Ventos",
+      "lat": -5.0742,
+      "lon": -39.0394,
+      "weight": 1,
+      "loc_id": "L2601348",
+      "region": "BR-CE",
+      "checklists": 1659,
+      "species": 261
+    },
+    {
+      "name": "Pousada Trijunção",
+      "lat": -14.8191,
+      "lon": -45.9769,
+      "weight": 1,
+      "loc_id": "L8016667",
+      "region": "BR-BA",
+      "checklists": 1535,
+      "species": 325
+    },
+    {
+      "name": "RPPN Pedra D'Antas",
+      "lat": -8.6963,
+      "lon": -35.8592,
+      "weight": 1,
+      "loc_id": "L3628125",
+      "region": "BR-PE",
+      "checklists": 1177,
+      "species": 267
+    },
+    {
+      "name": "PN de Boa Nova--Mata do Charme (Mata da Alcione)",
+      "lat": -14.4132,
+      "lon": -40.1356,
+      "weight": 1,
+      "loc_id": "L4568726",
+      "region": "BR-BA",
+      "checklists": 1167,
+      "species": 445
+    },
+    {
+      "name": "Estação Biológica de Canudos (Lear's Macaw reserve)",
+      "lat": -9.9441,
+      "lon": -39.0205,
+      "weight": 1,
+      "loc_id": "L3503584",
+      "region": "BR-BA",
+      "checklists": 1146,
+      "species": 294
+    },
+    {
+      "name": "Privê Haras de Aldeia",
+      "lat": -7.9059,
+      "lon": -35.0728,
+      "weight": 1,
+      "loc_id": "L16487691",
+      "region": "BR-PE",
+      "checklists": 1004,
+      "species": 204
+    },
+    {
+      "name": "Barbalha--Arajara Park",
+      "lat": -7.3329,
+      "lon": -39.4104,
+      "weight": 1,
+      "loc_id": "L3951239",
+      "region": "BR-CE",
+      "checklists": 748,
+      "species": 204
+    },
+    {
+      "name": "Boa Nova--Lajedo dos Beija-Flores",
+      "lat": -14.3297,
+      "lon": -40.2153,
+      "weight": 1,
+      "loc_id": "L3072567",
+      "region": "BR-BA",
+      "checklists": 722,
+      "species": 330
+    },
+    {
+      "name": "Guaramiranga--Refugio do Periquito Cara Suja (acesso restrito/restricted access)",
+      "lat": -4.2295,
+      "lon": -38.9594,
+      "weight": 1,
+      "loc_id": "L15619357",
+      "region": "BR-CE",
+      "checklists": 655,
+      "species": 197
+    },
+    {
+      "name": "Parque Estadual do Cocó",
+      "lat": -3.7501,
+      "lon": -38.4869,
+      "weight": 1,
+      "loc_id": "L3913790",
+      "region": "BR-CE",
+      "checklists": 573,
+      "species": 160
+    },
+    {
+      "name": "ESEC Murici--Mata da Fazenda Bananeiras",
+      "lat": -9.2254,
+      "lon": -35.8796,
+      "weight": 1,
+      "loc_id": "L3295476",
+      "region": "BR-AL",
+      "checklists": 559,
+      "species": 272
+    }
+  ]
+}

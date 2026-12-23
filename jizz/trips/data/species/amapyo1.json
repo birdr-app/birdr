@@ -1,0 +1,22 @@
+{
+  "code": "amapyo1",
+  "name": {
+    "en": "Amazonian Pygmy-Owl",
+    "nl": "Amazonedwerguil"
+  },
+  "latin": "Glaucidium hardyi",
+  "look_for": [
+    {
+      "en": "Tiny, round-headed owl with yellow **eyes**",
+      "nl": "Piepklein uiltje met ronde kop en gele **ogen**"
+    },
+    {
+      "en": "Grey-brown **crown** with fine white dots",
+      "nl": "Grijsbruine **kruin** met fijne witte stippen"
+    },
+    {
+      "en": "False eyes on the **nape**; calls from canopy",
+      "nl": "Schijnogen op de **nek**; roept uit het kronendak"
+    }
+  ]
+}
