@@ -1,0 +1,119 @@
+{
+  "note": "Places on a normal trip through France (Camargue and Mediterranean, Alps, Pyrenees, Atlantic coasts, forests, Corsica), for GeoModel scores (trip_prep_geoscore). Coordinates typed by hand.",
+  "areas": [
+    {
+      "name": "Paris basin",
+      "lat": 48.6,
+      "lon": 2.5,
+      "weight": 1
+    },
+    {
+      "name": "Baie de Somme",
+      "lat": 50.2,
+      "lon": 1.6,
+      "weight": 1
+    },
+    {
+      "name": "Brittany coast",
+      "lat": 48.8,
+      "lon": -3.45,
+      "weight": 1
+    },
+    {
+      "name": "Loire valley",
+      "lat": 47.4,
+      "lon": 0.7,
+      "weight": 1
+    },
+    {
+      "name": "Lac du Der",
+      "lat": 48.57,
+      "lon": 4.75,
+      "weight": 1
+    },
+    {
+      "name": "Burgundy",
+      "lat": 47.2,
+      "lon": 4.2,
+      "weight": 1
+    },
+    {
+      "name": "Dombes",
+      "lat": 46.0,
+      "lon": 5.0,
+      "weight": 1
+    },
+    {
+      "name": "Marais Poitevin",
+      "lat": 46.35,
+      "lon": -0.7,
+      "weight": 1
+    },
+    {
+      "name": "Arcachon",
+      "lat": 44.65,
+      "lon": -1.1,
+      "weight": 1
+    },
+    {
+      "name": "Dordogne",
+      "lat": 44.9,
+      "lon": 1.2,
+      "weight": 1
+    },
+    {
+      "name": "Camargue",
+      "lat": 43.5,
+      "lon": 4.55,
+      "weight": 1
+    },
+    {
+      "name": "La Crau",
+      "lat": 43.6,
+      "lon": 4.85,
+      "weight": 1
+    },
+    {
+      "name": "Languedoc coast",
+      "lat": 43.2,
+      "lon": 3.1,
+      "weight": 1
+    },
+    {
+      "name": "Provence hills",
+      "lat": 43.8,
+      "lon": 5.6,
+      "weight": 1
+    },
+    {
+      "name": "Cévennes",
+      "lat": 44.2,
+      "lon": 3.6,
+      "weight": 1
+    },
+    {
+      "name": "French Alps",
+      "lat": 45.0,
+      "lon": 6.4,
+      "weight": 1
+    },
+    {
+      "name": "Central Pyrenees",
+      "lat": 42.85,
+      "lon": -0.1,
+      "weight": 1
+    },
+    {
+      "name": "Vosges",
+      "lat": 48.05,
+      "lon": 7.0,
+      "weight": 1
+    },
+    {
+      "name": "Corsica",
+      "lat": 42.15,
+      "lon": 9.1,
+      "weight": 1
+    }
+  ]
+}

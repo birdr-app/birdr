@@ -304,6 +304,9 @@ TRIPS: dict[str, dict] = {
         'languages': ('en', 'nl'),
         'countries': ['GB', 'IE'],
     },
+    # Some photos are unreviewed picks: see each scope.json and approve them on /trip-photos.
+    'FR': {'name': {'en': 'France', 'nl': 'Frankrijk'}, 'languages': ('en', 'nl')},
+    'IS': {'name': {'en': 'Iceland', 'nl': 'IJsland'}, 'languages': ('en', 'nl')},
     # South-eastern Europe: one trip over 11 countries (a row per country in the trip list), with three packs.
     # Some photos are unreviewed picks: see each scope.json and approve them on /trip-photos.
     'SEEUROPE': {

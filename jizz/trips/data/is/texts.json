@@ -1,0 +1,296 @@
+{
+  "country": "IS",
+  "intro": {
+    "en": "Iceland has few species but huge numbers: seabird cliffs, lakes full of ducks and moorland ringing with waders. This trip covers 76 species. Come from May to July for breeding birds and long light.",
+    "nl": "IJsland heeft weinig soorten maar enorme aantallen: vogelkliffen, meren vol eenden en heidevelden vol roepende steltlopers. Deze reis omvat 76 soorten. Kom van mei tot en met juli voor de broedvogels en het lange licht."
+  },
+  "groups": {
+    "waterfowl": {
+      "here": {
+        "en": "Ducks, geese and a swan are a highlight. Mývatn is the best single place, and Eiders are on almost every shore.",
+        "nl": "Eenden, ganzen en een zwaan zijn een hoogtepunt. Mývatn is de beste plek en eiders zie je op bijna elke kust."
+      }
+    },
+    "grouse-quail-and-allies": {
+      "here": {
+        "en": "Rock Ptarmigan is the only one. Look on moors and lava, where it sits very still.",
+        "nl": "Het alpensneeuwhoen is de enige soort. Zoek op hei en lava, waar het doodstil blijft zitten."
+      }
+    },
+    "shorebirds": {
+      "here": {
+        "en": "Waders are the soundtrack of summer. Golden Plover, Whimbrel and Snipe are along nearly every road.",
+        "nl": "Steltlopers zijn het geluid van de zomer. Goudplevier, regenwulp en watersnip zie je langs bijna elke weg."
+      }
+    },
+    "skuas-and-jaegers": {
+      "here": {
+        "en": "Arctic Skua is widespread near the coast. Great Skua is easiest on the southern sand plains.",
+        "nl": "De kleine jager komt overal langs de kust voor. De grote jager vind je het makkelijkst op de zandvlakten in het zuiden."
+      }
+    },
+    "alcids": {
+      "here": {
+        "en": "Huge colonies on sea cliffs, with Atlantic Puffin as the favourite. Come between May and early August.",
+        "nl": "Enorme kolonies op de zeekliffen, met de papegaaiduiker als publiekslieveling. Kom tussen mei en begin augustus."
+      }
+    },
+    "gulls-terns-and-skimmers": {
+      "here": {
+        "en": "Gulls are everywhere by the sea, and Arctic Terns breed in loud colonies.",
+        "nl": "Meeuwen zijn overal aan zee en noordse sterns broeden in luidruchtige kolonies."
+      }
+    },
+    "grebes": {
+      "here": {
+        "en": "Slavonian Grebe is the only grebe, on shallow lakes such as Mývatn.",
+        "nl": "De kuifduiker is de enige fuutachtige, op ondiepe meren zoals Mývatn."
+      }
+    },
+    "loons": {
+      "here": {
+        "en": "Red-throated Divers are common on pools. Great Northern Diver breeds here, which it does almost nowhere else in Europe.",
+        "nl": "Roodkeelduikers zijn algemeen op plassen. De ijsduiker broedt hier, wat hij in Europa bijna nergens anders doet."
+      }
+    },
+    "storm-petrels": {
+      "here": {
+        "en": "Both breed in the Westman Islands and come ashore only at night.",
+        "nl": "Beide broeden op de Westman-eilanden en komen alleen 's nachts aan land."
+      }
+    },
+    "petrels-shearwaters-and-diving-petrels": {
+      "here": {
+        "en": "Northern Fulmar is on cliffs all around the island. Manx Shearwater is mostly seen in the south.",
+        "nl": "De noordse stormvogel zit op kliffen rond het hele eiland. De noordse pijlstormvogel zie je vooral in het zuiden."
+      }
+    },
+    "frigatebirds-boobies-and-gannets": {
+      "here": {
+        "en": "Northern Gannets breed on a few stacks and fish all around the coast.",
+        "nl": "Jan-van-genten broeden op enkele rotspilaren en vissen rond de hele kust."
+      }
+    },
+    "cormorants-and-anhingas": {
+      "here": {
+        "en": "Great Cormorant and Shag are mainly birds of the west, around Breiðafjörður.",
+        "nl": "Aalscholver en kuifaalscholver zijn vooral vogels van het westen, rond de Breiðafjörður."
+      }
+    },
+    "vultures-hawks-and-allies": {
+      "here": {
+        "en": "White-tailed Eagle is the only large bird of prey, mostly in the west.",
+        "nl": "De zeearend is de enige grote roofvogel, vooral in het westen."
+      }
+    },
+    "owls": {
+      "here": {
+        "en": "Short-eared Owl hunts by day in the long summer light.",
+        "nl": "De velduil jaagt overdag in het lange zomerlicht."
+      }
+    },
+    "falcons-and-caracaras": {
+      "here": {
+        "en": "Merlin and Gyrfalcon are the two falcons. Both take some searching.",
+        "nl": "Smelleken en giervalk zijn de twee valken. Voor beide moet je even zoeken."
+      }
+    },
+    "jays-magpies-crows-and-ravens": {
+      "here": {
+        "en": "Common Raven is the only member of the family you will normally meet.",
+        "nl": "De raaf is de enige kraaiachtige die je normaal gesproken tegenkomt."
+      }
+    },
+    "kinglets": {
+      "here": {
+        "en": "Goldcrest is a recent settler in planted conifers.",
+        "nl": "De goudhaan heeft zich pas kort geleden in de aangeplante naaldbomen gevestigd."
+      }
+    },
+    "wrens": {
+      "here": {
+        "en": "The Icelandic wren is larger and darker than those further south.",
+        "nl": "De IJslandse winterkoning is groter en donkerder dan die verder naar het zuiden."
+      }
+    },
+    "starlings-and-mynas": {
+      "here": {
+        "en": "Common Starling lives mainly in and around Reykjavík.",
+        "nl": "De spreeuw leeft vooral in en rond Reykjavík."
+      }
+    },
+    "thrushes": {
+      "here": {
+        "en": "Redwing sings in towns and birch scrub. Blackbird is a newer arrival in the south-west.",
+        "nl": "De koperwiek zingt in dorpen en berkenstruweel. De merel is een nieuwkomer in het zuidwesten."
+      }
+    },
+    "old-world-flycatchers": {
+      "here": {
+        "en": "Northern Wheatear flits over lava fields and stony ground.",
+        "nl": "De tapuit schiet heen en weer over lavavelden en stenige grond."
+      }
+    },
+    "wagtails-and-pipits": {
+      "here": {
+        "en": "Meadow Pipit and White Wagtail are common on farms and moors.",
+        "nl": "Graspieper en witte kwikstaart zijn algemeen bij boerderijen en op de hei."
+      }
+    },
+    "finches-euphonias-and-allies": {
+      "here": {
+        "en": "Redpoll is the finch of birch woods and gardens.",
+        "nl": "De barmsijs is de vink van berkenbossen en tuinen."
+      }
+    },
+    "longspurs-and-snow-buntings": {
+      "here": {
+        "en": "Snow Bunting breeds widely in rocky places.",
+        "nl": "De sneeuwgors broedt op veel rotsige plekken."
+      }
+    }
+  },
+  "units": {
+    "geese-and-swan": {
+      "title": {
+        "en": "Geese and a swan",
+        "nl": "Ganzen en een zwaan"
+      },
+      "intro": {
+        "en": "Geese fill the fields in spring and autumn, and Whooper Swans call from lakes all summer. Look at bill and leg colour to split the grey geese.",
+        "nl": "In voor- en najaar staan de velden vol ganzen en de hele zomer roepen wilde zwanen op de meren. Let op de kleur van snavel en poten om de grijze ganzen uit elkaar te houden."
+      }
+    },
+    "dabbling-and-diving-ducks": {
+      "title": {
+        "en": "Lake ducks",
+        "nl": "Eenden op de meren"
+      },
+      "intro": {
+        "en": "Mývatn and the lowland lakes hold dense numbers of ducks. Check head pattern and flank colour on the males.",
+        "nl": "Op Mývatn en de laaglandmeren zitten veel eenden bij elkaar. Let bij de mannetjes op de koptekening en de kleur van de flank."
+      }
+    },
+    "sea-ducks-and-sawbills": {
+      "title": {
+        "en": "Sea ducks and sawbills",
+        "nl": "Zee-eenden en zaagbekken"
+      },
+      "intro": {
+        "en": "Eiders line the coast. Barrow's Goldeneye and Harlequin Duck are the birds many visitors come for: try Mývatn and the fast Laxá river.",
+        "nl": "Langs de kust liggen overal eiders. Voor de IJslandse brilduiker en de harlekijneend komen veel vogelaars: probeer Mývatn en de snelstromende Laxá."
+      }
+    },
+    "divers-grebe-ptarmigan": {
+      "title": {
+        "en": "Divers, grebe and moorland birds",
+        "nl": "Duikers, fuut en heivogels"
+      },
+      "intro": {
+        "en": "Red-throated Divers breed on small pools and Great Northern Divers on larger lakes. On the moors watch for ptarmigan, Merlin and Short-eared Owl.",
+        "nl": "Roodkeelduikers broeden op kleine plassen en ijsduikers op grotere meren. Kijk op de hei uit naar alpensneeuwhoen, smelleken en velduil."
+      }
+    },
+    "breeding-waders": {
+      "title": {
+        "en": "Meadow and shore waders",
+        "nl": "Steltlopers van wei en kust"
+      },
+      "intro": {
+        "en": "Waders are everywhere in the Icelandic summer. Golden Plover, Whimbrel and drumming Snipe make the sound of the countryside.",
+        "nl": "In de IJslandse zomer zijn steltlopers overal. Goudplevier, regenwulp en de blatende watersnip bepalen het geluid van het platteland."
+      }
+    },
+    "northern-waders": {
+      "title": {
+        "en": "Northern waders",
+        "nl": "Noordelijke steltlopers"
+      },
+      "intro": {
+        "en": "Red-necked Phalaropes spin on pools. Knot, Sanderling and Turnstone stop on western shores in May on their way to Greenland and Canada.",
+        "nl": "Grauwe franjepoten draaien rondjes op plasjes. Kanoet, drieteenstrandloper en steenloper pauzeren in mei op westelijke kusten, op weg naar Groenland en Canada."
+      }
+    },
+    "alcids-and-skuas": {
+      "title": {
+        "en": "Cliff auks and skuas",
+        "nl": "Alken en jagers"
+      },
+      "intro": {
+        "en": "Látrabjarg and the Westman Islands are the places for auks. Skuas patrol the colonies and chase other birds for their fish.",
+        "nl": "Látrabjarg en de Westman-eilanden zijn de plekken voor alken. Jagers patrouilleren langs de kolonies en jagen andere vogels hun vis af."
+      }
+    },
+    "smaller-gulls-and-tern": {
+      "title": {
+        "en": "Smaller gulls and tern",
+        "nl": "Kleine meeuwen en stern"
+      },
+      "intro": {
+        "en": "Arctic Terns defend their nests fiercely. Kittiwakes crowd the cliffs, with clean black wingtips.",
+        "nl": "Noordse sterns verdedigen hun nest fel. Drieteenmeeuwen zitten dicht opeen op de kliffen en hebben egaal zwarte vleugelpunten."
+      }
+    },
+    "large-gulls": {
+      "title": {
+        "en": "Large gulls",
+        "nl": "Grote meeuwen"
+      },
+      "intro": {
+        "en": "Glaucous and Iceland Gulls have white wingtips. Size and bill shape tell them apart. Iceland Gull is a winter visitor here and is scarce in summer.",
+        "nl": "Grote en kleine burgemeester hebben witte vleugelpunten. Aan grootte en snavelvorm houd je ze uit elkaar. De kleine burgemeester is hier een wintergast en in de zomer schaars."
+      }
+    },
+    "seabirds": {
+      "title": {
+        "en": "Seabirds",
+        "nl": "Zeevogels"
+      },
+      "intro": {
+        "en": "Fulmars glide along most cliffs and gannets dive offshore. For shearwaters and storm-petrels, head to the Westman Islands.",
+        "nl": "Noordse stormvogels zweven langs de meeste kliffen en jan-van-genten duiken voor de kust. Voor pijlstormvogels en stormvogeltjes ga je naar de Westman-eilanden."
+      }
+    },
+    "raptors-and-raven": {
+      "title": {
+        "en": "Eagle, Gyrfalcon and Raven",
+        "nl": "Zeearend, giervalk en raaf"
+      },
+      "intro": {
+        "en": "White-tailed Eagles live mostly in the west. The Gyrfalcon once featured on Iceland's coat of arms; scan cliffs in ptarmigan country.",
+        "nl": "Zeearenden leven vooral in het westen. De giervalk stond ooit in het wapen van IJsland; speur kliffen af in gebieden met sneeuwhoenders."
+      }
+    },
+    "songbirds-of-open-ground": {
+      "title": {
+        "en": "Songbirds of moor and birch",
+        "nl": "Zangvogels van hei en berken"
+      },
+      "intro": {
+        "en": "Few songbirds breed here, so each one is easy to learn. Snow Buntings sing from boulders and lava.",
+        "nl": "Hier broeden maar weinig zangvogels, dus je leert ze snel. Sneeuwgorzen zingen vanaf keien en lava."
+      }
+    },
+    "garden-birds": {
+      "title": {
+        "en": "Town and garden birds",
+        "nl": "Vogels van stad en tuin"
+      },
+      "intro": {
+        "en": "Reykjavík's gardens and the young conifer woods hold Redwing, Blackbird, Starling, Wren and Goldcrest.",
+        "nl": "In de tuinen van Reykjavík en de jonge naaldbosjes zitten koperwiek, merel, spreeuw, winterkoning en goudhaan."
+      }
+    }
+  },
+  "species": {},
+  "first_day": {
+    "title": {
+      "en": "Your first day in Iceland",
+      "nl": "Je eerste dag in IJsland"
+    },
+    "intro": {
+      "en": "Twenty birds you are likely to meet straight away, along the road from the airport, in Reykjavík and on the first stretch of coast.",
+      "nl": "Twintig vogels die je waarschijnlijk meteen tegenkomt: langs de weg vanaf het vliegveld, in Reykjavík en op het eerste stuk kust."
+    }
+  }
+}
