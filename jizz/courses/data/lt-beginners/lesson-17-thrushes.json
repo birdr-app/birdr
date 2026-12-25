@@ -1,0 +1,567 @@
+{
+  "course": "lt-beginners",
+  "week": 17,
+  "slug": "thrushes",
+  "part": 2,
+  "kind": "species",
+  "season": "any",
+  "minutes": 12,
+  "title": {
+    "lt": "Strazdai",
+    "en": "Thrushes"
+  },
+  "subtitle": {
+    "lt": "Penki giminaičiai ir jų giesmės",
+    "en": "Five relatives and their songs"
+  },
+  "intro": {
+    "lt": "Strazdai panašūs forma, bet skiriasi dėmėmis ir balsu. Juodąjį strazdą jau pažįsti. Lietuvoje dar gyvena strazdas giesmininkas, smilginis, baltabruvis ir amalinis.\n\nRudenį jie lesa šermukšnių uogas, todėl ieškok jų medžiuose.",
+    "en": "Thrushes share a shape but differ in spots and voice. You already know the Blackbird. Lithuania also has the Song Thrush, Fieldfare, Redwing and Mistle Thrush.\n\nIn autumn they strip rowan berries, so look in the trees."
+  },
+  "words": [
+    {
+      "term": {
+        "lt": "pasparnis",
+        "en": "underwing"
+      },
+      "explain": {
+        "lt": "Sparno apačia.",
+        "en": "The underside of the wing."
+      }
+    },
+    {
+      "term": {
+        "lt": "antakis",
+        "en": "eyebrow"
+      },
+      "explain": {
+        "lt": "Šviesi juostelė virš akies.",
+        "en": "A pale stripe above the eye."
+      }
+    }
+  ],
+  "words_shown": "inline: bold on the bird cards, with the explanation under the look-for lines",
+  "birds": [
+    {
+      "species_id": 8861,
+      "ebird_code": "eurbla",
+      "latin": "Turdus merula",
+      "name": {
+        "lt": "Juodasis strazdas",
+        "en": "Blackbird"
+      },
+      "plumage": {
+        "lt": "suaugęs patinas",
+        "en": "adult male"
+      },
+      "look_for": [
+        {
+          "lt": "Juodas, geltonu snapu",
+          "en": "Black with a yellow bill"
+        },
+        {
+          "lt": "Ilga uodega",
+          "en": "Long tail"
+        },
+        {
+          "lt": "Šokuoja ir ieško sliekų",
+          "en": "Hops and pulls worms"
+        }
+      ],
+      "where_when": {
+        "lt": "Miškuose ir parkuose, daugiausia kovo-spalio mėnesiais.",
+        "en": "Woods and parks, mostly March to October."
+      },
+      "media": {
+        "card": [
+          948633,
+          948763,
+          948689
+        ],
+        "quiz": [
+          948691,
+          948653,
+          948651,
+          948750,
+          948770,
+          948769,
+          948634
+        ]
+      },
+      "media_from": {
+        "course": "nl-beginners",
+        "week": 1
+      },
+      "sound": {
+        "type": "song",
+        "pick": "xeno-canto song, Netherlands, Belgium, Germany first, quality A, no other birds",
+        "available": 20,
+        "chosen": [
+          {
+            "media_id": 1312706,
+            "xeno_canto": "XC1079136",
+            "type": "song",
+            "country": "Germany",
+            "quality": "A",
+            "seconds": 87.0,
+            "background_species": 0,
+            "recordist": "Amselforscher"
+          },
+          {
+            "media_id": 1312715,
+            "xeno_canto": "XC1075814",
+            "type": "song",
+            "country": "Spain",
+            "quality": "A",
+            "seconds": 51.0,
+            "background_species": 0,
+            "recordist": "Marc Anderson"
+          },
+          {
+            "media_id": 1312709,
+            "xeno_canto": "XC1078115",
+            "type": "song",
+            "country": "Germany",
+            "quality": "A",
+            "seconds": 91.0,
+            "background_species": 0,
+            "recordist": "Amselforscher"
+          }
+        ],
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "describe": {
+          "lt": "Lėtos, fleitiškos frazės.",
+          "en": "Slow, fluting phrases."
+        }
+      },
+      "photos_from_week": 1
+    },
+    {
+      "species_id": 8855,
+      "ebird_code": "sonthr1",
+      "latin": "Turdus philomelos",
+      "name": {
+        "lt": "Strazdas giesmininkas",
+        "en": "Song Thrush"
+      },
+      "plumage": {
+        "lt": "suaugęs paukštis",
+        "en": "adult"
+      },
+      "look_for": [
+        {
+          "lt": "Ruda nugara, šviesi krūtinė su strėlės formos dėmėmis",
+          "en": "Brown above, pale below with arrow-shaped spots"
+        },
+        {
+          "lt": "Rausvai gelsvas **pasparnis**",
+          "en": "Warm orange **underwing**"
+        },
+        {
+          "lt": "Mažesnis už juodąjį strazdą",
+          "en": "Smaller than a Blackbird"
+        }
+      ],
+      "where_when": {
+        "lt": "Miškuose ir parkuose nuo balandžio iki spalio.",
+        "en": "Woods and parks from April to October."
+      },
+      "media": {
+        "card": [
+          947943,
+          947991,
+          948031
+        ],
+        "quiz": [
+          947940,
+          948025,
+          948009,
+          948036,
+          948002,
+          947934,
+          948019,
+          947939
+        ]
+      },
+      "media_from": {
+        "course": "nl-beginners",
+        "week": 17
+      },
+      "sound": {
+        "type": "song",
+        "chosen": [
+          {
+            "media_id": 1312614,
+            "xeno_canto": "XC1040843",
+            "type": "song",
+            "country": "France",
+            "quality": "A",
+            "seconds": 147.0,
+            "background_species": 0,
+            "recordist": "Jack Berteau"
+          },
+          {
+            "media_id": 1312624,
+            "xeno_canto": "XC1009822",
+            "type": "song",
+            "country": "France",
+            "quality": "A",
+            "seconds": 208.0,
+            "background_species": 0,
+            "recordist": "Olivier SWIFT"
+          },
+          {
+            "media_id": 1312617,
+            "xeno_canto": "XC1019089",
+            "type": "song",
+            "country": "United Kingdom",
+            "quality": "A",
+            "seconds": 31.0,
+            "background_species": 0,
+            "recordist": "Filippo Ceccolini"
+          }
+        ],
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto song, Netherlands, Belgium, Germany first, quality A, no other birds",
+        "describe": {
+          "lt": "Kiekvieną frazę pakartoja du ar tris kartus.",
+          "en": "Repeats each phrase two or three times."
+        }
+      },
+      "dont_confuse": {
+        "lt": "Amalinis strazdas: stambesnis, apvaliomis dėmėmis, baltu pasparniu.",
+        "en": "Mistle Thrush: bigger, round spots, white underwing."
+      }
+    },
+    {
+      "species_id": 8929,
+      "ebird_code": "fieldf",
+      "latin": "Turdus pilaris",
+      "name": {
+        "lt": "Smilginis strazdas",
+        "en": "Fieldfare"
+      },
+      "plumage": {
+        "lt": "suaugęs paukštis",
+        "en": "adult"
+      },
+      "look_for": [
+        {
+          "lt": "Pilka galva ir antuodegis",
+          "en": "Grey head and rump"
+        },
+        {
+          "lt": "Kaštoninė nugara",
+          "en": "Chestnut back"
+        },
+        {
+          "lt": "Gelsva, dėmėta krūtinė",
+          "en": "Ochre, spotted breast"
+        }
+      ],
+      "where_when": {
+        "lt": "Parkuose ir pamiškėse ištisus metus, žiemą būriais prie šermukšnių.",
+        "en": "Parks and forest edges all year; winter flocks on rowans."
+      },
+      "media": {
+        "card": [
+          956122,
+          956235,
+          956093
+        ],
+        "quiz": [
+          956114,
+          956215,
+          956095,
+          956180,
+          956112,
+          956218,
+          956252,
+          956151,
+          956146,
+          956118
+        ]
+      },
+      "media_from": {
+        "course": "nl-beginners",
+        "week": 17
+      },
+      "sound": {
+        "type": "call",
+        "chosen": [
+          {
+            "media_id": 1313861,
+            "xeno_canto": "XC972709",
+            "type": "call",
+            "country": "Germany",
+            "quality": "A",
+            "seconds": 58.0,
+            "background_species": 0,
+            "recordist": "Beatrix Saadi-Varchmin"
+          },
+          {
+            "media_id": 1313878,
+            "xeno_canto": "XC670308",
+            "type": "call",
+            "country": "Norway",
+            "quality": "A",
+            "seconds": 33.0,
+            "background_species": 0,
+            "recordist": "Frode Falkenberg"
+          },
+          {
+            "media_id": 1313866,
+            "xeno_canto": "XC902525",
+            "type": "call",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 36.0,
+            "background_species": 0,
+            "recordist": "Lars Edenius"
+          }
+        ],
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 19,
+        "want": "call",
+        "pick": "xeno-canto call, Netherlands, Belgium, Germany first, quality A, no other birds",
+        "describe": {
+          "lt": "Šiurkštus „čak-čak-čak“.",
+          "en": "A harsh \"chack-chack-chack\"."
+        }
+      }
+    },
+    {
+      "species_id": 8859,
+      "ebird_code": "redwin",
+      "latin": "Turdus iliacus",
+      "name": {
+        "lt": "Baltabruvis strazdas",
+        "en": "Redwing"
+      },
+      "plumage": {
+        "lt": "suaugęs paukštis",
+        "en": "adult"
+      },
+      "look_for": [
+        {
+          "lt": "Aiškus kreminis **antakis**",
+          "en": "Clear creamy **eyebrow**"
+        },
+        {
+          "lt": "Rausvai rudi šonai ir **pasparnis**",
+          "en": "Rusty-red flanks and **underwing**"
+        },
+        {
+          "lt": "Mažiausias iš strazdų",
+          "en": "The smallest of the thrushes"
+        }
+      ],
+      "where_when": {
+        "lt": "Peri vietomis; dažniausias per migraciją, kovą-balandį ir spalį.",
+        "en": "Breeds locally; mostly seen on passage, March–April and October."
+      },
+      "media": {
+        "card": [
+          948385,
+          948408,
+          948429
+        ],
+        "quiz": [
+          948400,
+          948289,
+          948395,
+          948398,
+          948382,
+          948372,
+          948277
+        ]
+      },
+      "media_from": {
+        "course": "nl-beginners",
+        "week": 17
+      },
+      "sound": {
+        "type": "call",
+        "chosen": [
+          {
+            "media_id": 1312681,
+            "xeno_canto": "XC819680",
+            "type": "call",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 34.0,
+            "background_species": 0,
+            "recordist": "Lars Edenius"
+          },
+          {
+            "media_id": 1312673,
+            "xeno_canto": "XC956129",
+            "type": "call",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 98.0,
+            "background_species": 0,
+            "recordist": "Ulf Elman"
+          },
+          {
+            "media_id": 1312678,
+            "xeno_canto": "XC900500",
+            "type": "call",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 86.0,
+            "background_species": 0,
+            "recordist": "Lars Edenius"
+          }
+        ],
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "want": "call",
+        "pick": "xeno-canto call, Netherlands, Belgium, Germany first, quality A, no other birds",
+        "describe": {
+          "lt": "Plonas, tylus „syyp“, ypač naktį skrendant.",
+          "en": "A thin \"seep\", especially at night in flight."
+        }
+      }
+    },
+    {
+      "species_id": 8854,
+      "ebird_code": "misthr1",
+      "latin": "Turdus viscivorus",
+      "name": {
+        "lt": "Amalinis strazdas",
+        "en": "Mistle Thrush"
+      },
+      "plumage": {
+        "lt": "suaugęs paukštis",
+        "en": "adult"
+      },
+      "look_for": [
+        {
+          "lt": "Didžiausias strazdas, pilkai rudas",
+          "en": "The biggest thrush, grey-brown"
+        },
+        {
+          "lt": "Apvalios dėmės visoje apačioje",
+          "en": "Round spots all over the underparts"
+        },
+        {
+          "lt": "Baltas **pasparnis** ir uodegos kampai",
+          "en": "White **underwing** and tail corners"
+        }
+      ],
+      "where_when": {
+        "lt": "Pušynuose peri; matomas nuo kovo iki spalio.",
+        "en": "Breeds in pine woods; March to October."
+      },
+      "media": {
+        "card": [
+          947875,
+          947737,
+          947738
+        ],
+        "quiz": [
+          947742,
+          947827,
+          947839,
+          947760,
+          947746,
+          947753,
+          947765
+        ]
+      },
+      "media_from": {
+        "course": "nl-beginners",
+        "week": 17
+      },
+      "sound": {
+        "type": "song",
+        "chosen": [
+          {
+            "media_id": 1312604,
+            "xeno_canto": "XC879652",
+            "type": "song",
+            "country": "Denmark",
+            "quality": "A",
+            "seconds": 62.0,
+            "background_species": 0,
+            "recordist": "Christian Vemmelund Helligsø"
+          },
+          {
+            "media_id": 1312594,
+            "xeno_canto": "XC986909",
+            "type": "song",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 33.0,
+            "background_species": 0,
+            "recordist": "Lars Edenius"
+          },
+          {
+            "media_id": 1312587,
+            "xeno_canto": "XC1041651",
+            "type": "song",
+            "country": "China",
+            "quality": "A",
+            "seconds": 134.0,
+            "background_species": 0,
+            "recordist": "Geoff Carey"
+          }
+        ],
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto song, Netherlands, Belgium, Germany first, quality A, no other birds",
+        "describe": {
+          "lt": "Garsi, gaili, trumpomis frazėmis giesmė iš medžio viršūnės.",
+          "en": "A loud, wild song in short phrases from a treetop."
+        }
+      }
+    }
+  ],
+  "compare": {
+    "after_species_id": 8854,
+    "species_ids": [
+      8855,
+      8854
+    ],
+    "title": {
+      "lt": "Giesmininkas ar amalinis?",
+      "en": "Song or Mistle Thrush?"
+    },
+    "text": {
+      "lt": "Amalinis stambesnis, pilkesnis, apvaliomis dėmėmis ir baltu pasparniu. Giesmininkas rudas, dėmės strėlės formos, pasparnis gelsvas.",
+      "en": "The Mistle Thrush is bigger and greyer, with round spots and white underwing. The Song Thrush is browner, with arrow-shaped spots and buff underwing."
+    }
+  },
+  "quiz": {
+    "questions": 8,
+    "photos_from": "quiz",
+    "answers_from": "this lesson",
+    "review_from": [
+      15,
+      16
+    ],
+    "review_questions": 2,
+    "position": "last step of the lesson"
+  },
+  "outside": {
+    "lt": "Pavasarį klausykis giesmininko: ar girdi, kaip jis kartoja frazes? Rudenį žiūrėk į šermukšnius.",
+    "en": "In spring listen to a Song Thrush repeat itself. In autumn watch the rowans."
+  },
+  "outside_shown": "on the done screen, after the quiz",
+  "next": {
+    "lt": "Kitą savaitę: tilvikai.",
+    "en": "Next week: waders."
+  },
+  "flow": [
+    "intro",
+    "bird:8861",
+    "bird:8855",
+    "bird:8929",
+    "bird:8859",
+    "bird:8854",
+    "quiz",
+    "done"
+  ]
+}

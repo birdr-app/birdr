@@ -1,0 +1,497 @@
+{
+  "course": "lt-beginners",
+  "week": 4,
+  "slug": "how-to-look-at-a-bird",
+  "part": 1,
+  "kind": "species",
+  "season": "any",
+  "minutes": 12,
+  "title": {
+    "lt": "Kaip žiūrėti į paukštį",
+    "en": "How to look at a bird"
+  },
+  "subtitle": {
+    "lt": "Keturi paukščiai ir aiški apžiūros tvarka",
+    "en": "Four birds and a fixed order of looking"
+  },
+  "intro": {
+    "lt": "Šiandien atsisėskime ant suoliuko prie krūmų. Paukštelis šmurkšteli į šakas, ir jo nebėra. Paukštis dažnai sėdi vos kelias sekundes, todėl patyrę stebėtojai žiūri tam tikra tvarka.\n\nPirmiausia dydis ir forma: mažesnis už žvirblį, didumo sulig strazdu ar didesnis? Apvalus ar lieknas, ilga ar trumpa uodega? Tada snapas: storas sėklėms ar plonas vabzdžiams? Tik po to spalvos ir raštai. Ir galiausiai elgsena: šokuoja, vaikšto, mosuoja uodega?\n\nTreniruojamės su keturiais paukščiais. Kiekvieno požymiai išdėstyti ta pačia tvarka.",
+    "en": "Today we sit on a bench by a hedge. A small bird darts into the bushes and is gone. Birds often sit still only for a few seconds, so experienced birders look in a fixed order.\n\nFirst size and shape: smaller than a sparrow, the size of a thrush or bigger? Round or slim, long or short tail? Then the bill: thick for seeds or thin for insects? Only then colours and markings. And finally behaviour: does it hop, walk, wag its tail?\n\nWe practise with four birds. The things to look for are listed in that order."
+  },
+  "words": [
+    {
+      "term": {
+        "lt": "mantija",
+        "en": "mantle"
+      },
+      "explain": {
+        "lt": "Viršutinė nugaros dalis tarp sparnų.",
+        "en": "The upper back, between the wings."
+      }
+    },
+    {
+      "term": {
+        "lt": "gerklė",
+        "en": "throat"
+      },
+      "explain": {
+        "lt": "Kaklo priekis žemiau snapo.",
+        "en": "The front of the neck, below the bill."
+      }
+    },
+    {
+      "term": {
+        "lt": "dėmė",
+        "en": "spot"
+      },
+      "explain": {
+        "lt": "Ryškus skirtingos spalvos plotelis.",
+        "en": "A clear patch of a different colour."
+      }
+    }
+  ],
+  "words_shown": "inline: bold on the bird cards, with the explanation under the look-for lines",
+  "birds": [
+    {
+      "species_id": 8649,
+      "ebird_code": "eursta",
+      "latin": "Sturnus vulgaris",
+      "name": {
+        "lt": "Varnėnas",
+        "en": "Starling"
+      },
+      "plumage": {
+        "lt": "suaugęs paukštis, taškuotas žiemą arba blizgantis vasarą",
+        "en": "adult, speckled in winter or glossy in summer"
+      },
+      "look_for": [
+        {
+          "lt": "Trumpas ir stambus, trumpa uodega",
+          "en": "Short and stocky with a short tail"
+        },
+        {
+          "lt": "Ilgas smailus snapas, vasarą geltonas",
+          "en": "Long pointed bill, yellow in summer"
+        },
+        {
+          "lt": "Vasarą blizgantis žalsvai violetinis, žiemą baltais taškais",
+          "en": "Glossy green-purple in summer, white-spotted in winter"
+        }
+      ],
+      "where_when": {
+        "lt": "Nuo kovo iki spalio visur: pievose, soduose, prie inkilų. Vaikšto po žolę badydamas snapu; rudenį dideli pulkai nakvoja nendrynuose.",
+        "en": "From March to October everywhere: meadows, gardens, nest boxes. Walks across grass probing with its bill; in autumn large flocks roost in reeds."
+      },
+      "media": {
+        "card": [
+          927179,
+          927131,
+          927214
+        ],
+        "quiz": [
+          927138,
+          927124,
+          927220,
+          927136,
+          927125,
+          927133,
+          927132,
+          927148
+        ]
+      },
+      "media_from": {
+        "course": "nl-beginners",
+        "week": 4
+      },
+      "sound": {
+        "type": "song",
+        "chosen": [
+          {
+            "media_id": 1309992,
+            "xeno_canto": "XC1075384",
+            "type": "song",
+            "country": "France",
+            "quality": "A",
+            "seconds": 270.0,
+            "background_species": 1,
+            "recordist": "Olivier SWIFT"
+          },
+          {
+            "media_id": 1310004,
+            "xeno_canto": "XC962697",
+            "type": "song",
+            "country": "United Kingdom",
+            "quality": "A",
+            "seconds": 63.0,
+            "background_species": 3,
+            "recordist": "Lee Alder"
+          },
+          {
+            "media_id": 1310009,
+            "xeno_canto": "XC893246",
+            "type": "song",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 62.0,
+            "background_species": 1,
+            "recordist": "Lars Edenius"
+          }
+        ],
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 19,
+        "pick": "xeno-canto song, Netherlands, Belgium, Germany first, quality A, no other birds",
+        "describe": {
+          "lt": "Margas čiulbėjimas su spragsėjimais, švilpesiais ir pamėgdžiojimais.",
+          "en": "A jumble of clicks, whistles and imitations."
+        }
+      },
+      "note": {
+        "lt": "Varnėnas pranašauja pavasarį: Lietuvoje įprasta jam iškelti inkilą.",
+        "en": "The Starling heralds spring: putting up starling boxes is a Lithuanian custom."
+      },
+      "dont_confuse": {
+        "lt": "Juodasis strazdas: ilgesne uodega, šokuoja, o ne vaikšto.",
+        "en": "Blackbird: longer tail, hops instead of walking."
+      }
+    },
+    {
+      "species_id": 9925,
+      "ebird_code": "comcha",
+      "latin": "Fringilla coelebs",
+      "name": {
+        "lt": "Paprastasis kikilis",
+        "en": "Chaffinch"
+      },
+      "plumage": {
+        "lt": "suaugęs patinas",
+        "en": "adult male"
+      },
+      "look_for": [
+        {
+          "lt": "Žvirblio dydžio, ilgesne uodega",
+          "en": "Sparrow-sized with a longer tail"
+        },
+        {
+          "lt": "Trumpas storas snapas: sėklalesys",
+          "en": "Short thick bill: a seed eater"
+        },
+        {
+          "lt": "Melsvai pilka galva, rausva krūtinė, ruda **mantija**",
+          "en": "Blue-grey head, pinkish breast, brown **mantle**"
+        }
+      ],
+      "where_when": {
+        "lt": "Miškuose, parkuose ir soduose nuo kovo iki spalio; vienas gausiausių Lietuvos paukščių. Skrendant matyti daug balto sparnuose.",
+        "en": "Forests, parks and gardens from March to October; one of the most numerous birds in Lithuania. Shows lots of white in the wing in flight."
+      },
+      "media": {
+        "card": [
+          1050532,
+          1050520,
+          1050514
+        ],
+        "quiz": [
+          1050644,
+          1050504,
+          1050481,
+          1050596,
+          1050586,
+          1050486,
+          1050551,
+          1050554,
+          1050523,
+          1050544
+        ]
+      },
+      "media_from": {
+        "course": "nl-beginners",
+        "week": 4
+      },
+      "sound": {
+        "type": "song and call",
+        "chosen": [
+          {
+            "media_id": 1326217,
+            "xeno_canto": "XC1079231",
+            "type": "song",
+            "country": "Spain",
+            "quality": "A",
+            "seconds": 47.0,
+            "background_species": 0,
+            "recordist": "Marc Anderson"
+          },
+          {
+            "media_id": 1326228,
+            "xeno_canto": "XC1023759",
+            "type": "call",
+            "country": "Spain",
+            "quality": "A",
+            "seconds": 62.0,
+            "background_species": 0,
+            "recordist": "Paul Driver"
+          },
+          {
+            "media_id": 1326230,
+            "xeno_canto": "XC1013520",
+            "type": "song",
+            "country": "Poland",
+            "quality": "A",
+            "seconds": 76.0,
+            "background_species": 0,
+            "recordist": "Romuald Mikusek"
+          }
+        ],
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 19,
+        "want": "both",
+        "pick": "xeno-canto both, Netherlands, Belgium, Germany first, quality A, no other birds",
+        "describe": {
+          "lt": "Linksma, žemyn riedanti giesmelė, kurios pabaigoje užraitas. Šauksmas yra skambus „pink“.",
+          "en": "A cheerful song tumbling downwards, ending in a flourish. Call a clear \"pink\"."
+        }
+      },
+      "note": {
+        "lt": "Patelė daug blankesnė: 5 savaitė.",
+        "en": "The female is much plainer: week 5."
+      }
+    },
+    {
+      "species_id": 9838,
+      "ebird_code": "eutspa",
+      "latin": "Passer montanus",
+      "name": {
+        "lt": "Karklažvirblis",
+        "en": "Tree Sparrow"
+      },
+      "plumage": {
+        "lt": "suaugęs paukštis",
+        "en": "adult"
+      },
+      "look_for": [
+        {
+          "lt": "Žvirblis, kiek mažesnis už naminį",
+          "en": "A sparrow, a little smaller than a House Sparrow"
+        },
+        {
+          "lt": "Kaštoninis visas viršugalvis",
+          "en": "All-chestnut crown"
+        },
+        {
+          "lt": "Ant balto skruosto juoda **dėmė**, maža juoda **gerklė**",
+          "en": "A black **spot** on the white cheek, small black **throat**"
+        }
+      ],
+      "where_when": {
+        "lt": "Sodybose, soduose ir krūmuose ištisus metus, dažnai mišriuose būriuose prie lesyklų.",
+        "en": "Farmyards, gardens and scrub all year, often in mixed flocks at feeders."
+      },
+      "media": {
+        "card": [
+          1040563,
+          1040517,
+          1040507
+        ],
+        "quiz": [
+          1040516,
+          1040536,
+          1040526,
+          1040650,
+          1040627,
+          1040588,
+          1040546,
+          1040656
+        ]
+      },
+      "sound": {
+        "type": "call",
+        "chosen": [
+          {
+            "media_id": 1324868,
+            "xeno_canto": "XC814640",
+            "type": "call",
+            "country": "Estonia",
+            "quality": "A",
+            "seconds": 59.0,
+            "background_species": 0,
+            "recordist": "Uku Paal"
+          },
+          {
+            "media_id": 1324873,
+            "xeno_canto": "XC721996",
+            "type": "call",
+            "country": "Spain",
+            "quality": "A",
+            "seconds": 109.0,
+            "background_species": 0,
+            "recordist": "SonoNatura"
+          },
+          {
+            "media_id": 1324871,
+            "xeno_canto": "XC770222",
+            "type": "call",
+            "country": "Hungary",
+            "quality": "A",
+            "seconds": 479.0,
+            "background_species": 0,
+            "recordist": "Michel Veldt"
+          }
+        ],
+        "want": "call",
+        "describe": {
+          "lt": "Aukštesnis ir sausesnis čirškimas nei naminio žvirblio, skrendant „tek, tek“.",
+          "en": "A higher, drier chirp than the House Sparrow, with a \"tek, tek\" in flight."
+        },
+        "available": 20,
+        "pick": "xeno-canto call, Lithuania, Latvia, Poland first, quality A, no other birds",
+        "status": "chosen on stored xeno-canto details; listen before use"
+      },
+      "note": {
+        "lt": "Patinas ir patelė atrodo vienodai, kitaip nei naminio žvirblio.",
+        "en": "Male and female look alike, unlike the House Sparrow."
+      },
+      "dont_confuse": {
+        "lt": "Naminis žvirblis patinas: pilkas viršugalvis, didelis juodas pagurklis, be dėmės skruoste.",
+        "en": "Male House Sparrow: grey crown, large black bib, no cheek spot."
+      }
+    },
+    {
+      "species_id": 9078,
+      "ebird_code": "eurrob1",
+      "latin": "Erithacus rubecula",
+      "name": {
+        "lt": "Liepsnelė",
+        "en": "Robin"
+      },
+      "plumage": {
+        "lt": "suaugęs paukštis",
+        "en": "adult"
+      },
+      "look_for": [
+        {
+          "lt": "Mažas, apvalus, ilgomis kojomis",
+          "en": "Small, round, long-legged"
+        },
+        {
+          "lt": "Plonas snapas: vabzdžiaėdis",
+          "en": "Thin bill: an insect eater"
+        },
+        {
+          "lt": "Oranžinis veidas ir **gerklė** su pilka juosta aplink",
+          "en": "Orange face and **throat** framed by grey"
+        }
+      ],
+      "where_when": {
+        "lt": "Miškuose, parkuose ir soduose nuo balandžio iki spalio; kai kurios peržiemoja. Laikosi žemai, po krūmais.",
+        "en": "Woods, parks and gardens from April to October; a few stay the winter. Keeps low, under bushes."
+      },
+      "media": {
+        "card": [
+          970534,
+          970437,
+          970540
+        ],
+        "quiz": [
+          970472,
+          970448,
+          970505,
+          970594,
+          970600
+        ]
+      },
+      "media_from": {
+        "course": "nl-beginners",
+        "week": 1
+      },
+      "sound": {
+        "type": "song",
+        "pick": "xeno-canto song, Netherlands, Belgium, Germany first, quality A, no other birds",
+        "available": 20,
+        "chosen": [
+          {
+            "media_id": 1350806,
+            "xeno_canto": "XC1197154",
+            "type": "song",
+            "country": "Greece",
+            "quality": "A",
+            "seconds": 36.0,
+            "background_species": 0,
+            "recordist": "Walter Wallner"
+          },
+          {
+            "media_id": 1350807,
+            "xeno_canto": "XC1197153",
+            "type": "song",
+            "country": "Greece",
+            "quality": "A",
+            "seconds": 64.0,
+            "background_species": 0,
+            "recordist": "Walter Wallner"
+          },
+          {
+            "media_id": 1350808,
+            "xeno_canto": "XC1197142",
+            "type": "song",
+            "country": "Greece",
+            "quality": "A",
+            "seconds": 134.0,
+            "background_species": 0,
+            "recordist": "Walter Wallner"
+          }
+        ],
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "describe": {
+          "lt": "Ilgesinga, raibuliuojanti giesmė, ypač auštant ir temstant.",
+          "en": "A wistful, rippling song, especially at dawn and dusk."
+        }
+      },
+      "note": {
+        "lt": "Jauni paukščiai rudi ir dėmėti, be oranžinės spalvos.",
+        "en": "Young birds are brown and spotted, with no orange."
+      }
+    }
+  ],
+  "compare": {
+    "after_species_id": 9838,
+    "species_ids": [
+      9815,
+      9838
+    ],
+    "title": {
+      "lt": "Naminis žvirblis ar karklažvirblis?",
+      "en": "House Sparrow or Tree Sparrow?"
+    },
+    "text": {
+      "lt": "Pažiūrėk į galvą. Naminio žvirblio patino viršugalvis pilkas. Karklažvirblio visas kaštoninis ir ant balto skruosto yra juoda dėmė.",
+      "en": "Check the head. A male House Sparrow has a grey crown. A Tree Sparrow has an all-chestnut crown and a black spot on its white cheek."
+    }
+  },
+  "quiz": {
+    "questions": 8,
+    "photos_from": "quiz",
+    "answers_from": "this lesson",
+    "review_from": [
+      2,
+      3
+    ],
+    "review_questions": 2,
+    "position": "last step of the lesson"
+  },
+  "outside": {
+    "lt": "Išsirink paukštį, kurio iš karto neatpažįsti, ir pereik keturis žingsnius: dydis ir forma, snapas, spalvos, elgsena. Pažiūrėk, ar varnėnai pievoje vaikšto, ar šokuoja.",
+    "en": "Pick a bird you don't recognise at once and go through the four steps: size and shape, bill, colours, behaviour. Do Starlings on the grass walk or hop?"
+  },
+  "outside_shown": "on the done screen, after the quiz",
+  "next": {
+    "lt": "Kitą savaitę: antroji pusė. Patelės ir jaunikliai.",
+    "en": "Next week: the other half. Females and young birds."
+  },
+  "flow": [
+    "intro",
+    "bird:8649",
+    "bird:9925",
+    "bird:9838",
+    "bird:9078",
+    "quiz",
+    "done"
+  ]
+}

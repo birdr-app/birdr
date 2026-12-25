@@ -1,0 +1,557 @@
+{
+  "course": "lt-beginners",
+  "week": 13,
+  "slug": "in-the-woods",
+  "part": 2,
+  "kind": "species",
+  "season": "any",
+  "minutes": 12,
+  "title": {
+    "lt": "Miške",
+    "en": "In the woods"
+  },
+  "subtitle": {
+    "lt": "Penki miško gyventojai",
+    "en": "Five birds of the forest"
+  },
+  "intro": {
+    "lt": "Trečdalį Lietuvos dengia miškai. Jame paukščius dažniau išgirsi nei pamatysi: kalimą į medį, garsų šūksnį, tylų spiegimą eglės viršūnėje.\n\nVisi šios pamokos paukščiai pas mus gyvena ištisus metus, todėl jų gali ieškoti ir žiemą.",
+    "en": "Forests cover about a third of Lithuania. In them you hear birds more often than you see them: drumming, a loud call, a tiny squeak at the top of a spruce.\n\nAll the birds in this lesson live here all year, so you can look for them in winter too."
+  },
+  "words": [
+    {
+      "term": {
+        "lt": "pauodegys",
+        "en": "undertail"
+      },
+      "explain": {
+        "lt": "Apačios dalis po uodega.",
+        "en": "The feathers under the tail."
+      }
+    },
+    {
+      "term": {
+        "lt": "kepurė",
+        "en": "cap"
+      },
+      "explain": {
+        "lt": "Ryškiai nuspalvintas viršugalvis.",
+        "en": "A coloured patch on top of the head."
+      }
+    }
+  ],
+  "words_shown": "inline: bold on the bird cards, with the explanation under the look-for lines",
+  "birds": [
+    {
+      "species_id": 3813,
+      "ebird_code": "grswoo",
+      "latin": "Dendrocopos major",
+      "name": {
+        "lt": "Didysis margasis genys",
+        "en": "Great Spotted Woodpecker"
+      },
+      "plumage": {
+        "lt": "suaugęs paukštis",
+        "en": "adult"
+      },
+      "look_for": [
+        {
+          "lt": "Juodas ir baltas, didelės baltos pečių dėmės",
+          "en": "Black and white with big white shoulder patches"
+        },
+        {
+          "lt": "Ryškiai raudonas **pauodegys**",
+          "en": "Bright red **undertail**"
+        },
+        {
+          "lt": "Lipa kamienu aukštyn atsiremdamas uodega",
+          "en": "Climbs up trunks propped on its tail"
+        }
+      ],
+      "where_when": {
+        "lt": "Visuose miškuose ir parkuose ištisus metus; žiemą lanko lesyklas.",
+        "en": "All woods and parks all year; visits feeders in winter."
+      },
+      "media": {
+        "card": [
+          529631,
+          529558
+        ],
+        "quiz": [
+          529610,
+          529599,
+          529526,
+          529576,
+          529513,
+          529556,
+          529502
+        ]
+      },
+      "media_from": {
+        "course": "nl-beginners",
+        "week": 13
+      },
+      "sound": {
+        "type": "call",
+        "chosen": [
+          {
+            "media_id": 1239989,
+            "xeno_canto": "XC1025975",
+            "type": "call",
+            "country": "Spain",
+            "quality": "A",
+            "seconds": 54.0,
+            "background_species": 0,
+            "recordist": "SonoNatura"
+          },
+          {
+            "media_id": 1239975,
+            "xeno_canto": "XC1079930",
+            "type": "call",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 39.0,
+            "background_species": 0,
+            "recordist": "Marc Anderson"
+          },
+          {
+            "media_id": 1239982,
+            "xeno_canto": "XC1053218",
+            "type": "call",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 45.0,
+            "background_species": 0,
+            "recordist": "Lennart Jeppsson"
+          }
+        ],
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 19,
+        "pick": "xeno-canto call, Netherlands, Belgium, Germany first, quality A, no other birds",
+        "describe": {
+          "lt": "Aštrus „kik“ ir trumpas būgnijimas pavasarį.",
+          "en": "A sharp \"kick\" and short drumming in spring."
+        }
+      }
+    },
+    {
+      "species_id": 3918,
+      "ebird_code": "blawoo1",
+      "latin": "Dryocopus martius",
+      "name": {
+        "lt": "Juodoji meleta",
+        "en": "Black Woodpecker"
+      },
+      "plumage": {
+        "lt": "suaugęs patinas",
+        "en": "adult male"
+      },
+      "look_for": [
+        {
+          "lt": "Visas juodas, varnos dydžio",
+          "en": "All black, crow-sized"
+        },
+        {
+          "lt": "Raudona **kepurė**",
+          "en": "A red **cap**"
+        },
+        {
+          "lt": "Dramblio kaulo spalvos snapas",
+          "en": "Ivory-coloured bill"
+        }
+      ],
+      "where_when": {
+        "lt": "Brandžiuose miškuose ištisus metus; kala didelius ovalius lizdo drevių.",
+        "en": "Mature forests all year; chisels large oval nest holes."
+      },
+      "media": {
+        "card": [
+          540677,
+          540686,
+          540776
+        ],
+        "quiz": [
+          540755,
+          540718,
+          540779,
+          540743,
+          540750,
+          540829,
+          540732
+        ]
+      },
+      "media_from": {
+        "course": "nw-europe-advanced",
+        "week": 39
+      },
+      "sound": {
+        "type": "call",
+        "chosen": [
+          {
+            "media_id": 1241237,
+            "xeno_canto": "XC937534",
+            "type": "call",
+            "country": "Estonia",
+            "quality": "A",
+            "seconds": 47.0,
+            "background_species": 0,
+            "recordist": "Uku Paal"
+          },
+          {
+            "media_id": 1241239,
+            "xeno_canto": "XC922070",
+            "type": "call",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 38.0,
+            "background_species": 0,
+            "recordist": "Teet Sirotkin"
+          },
+          {
+            "media_id": 1241245,
+            "xeno_canto": "XC902134",
+            "type": "call",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 54.0,
+            "background_species": 0,
+            "recordist": "Ulf Elman"
+          }
+        ],
+        "want": "call",
+        "describe": {
+          "lt": "Ilgas gailus „kliū-kliū“ ir skrendant „krri-krri“.",
+          "en": "A plaintive \"klee-oo\" and a rolling \"kri-kri\" in flight."
+        },
+        "available": 20,
+        "pick": "xeno-canto call, Lithuania, Latvia, Poland first, quality A, no other birds",
+        "status": "chosen on stored xeno-canto details; listen before use"
+      }
+    },
+    {
+      "species_id": 6914,
+      "ebird_code": "eurjay1",
+      "latin": "Garrulus glandarius",
+      "name": {
+        "lt": "Kėkštas",
+        "en": "Jay"
+      },
+      "plumage": {
+        "lt": "suaugęs paukštis",
+        "en": "adult"
+      },
+      "look_for": [
+        {
+          "lt": "Rausvai rudas, juodi „ūsai“",
+          "en": "Pinkish-brown with black \"moustache\""
+        },
+        {
+          "lt": "Mėlyna su juodais dryžiais sparno dėmė",
+          "en": "Blue, black-barred wing patch"
+        },
+        {
+          "lt": "Baltas antuodegis skrendant",
+          "en": "White rump in flight"
+        }
+      ],
+      "where_when": {
+        "lt": "Miškuose ir parkuose ištisus metus; rudenį slepia giles.",
+        "en": "Woods and parks all year; hoards acorns in autumn."
+      },
+      "media": {
+        "card": [
+          782723,
+          782811,
+          782827
+        ],
+        "quiz": [
+          782740,
+          782714,
+          782829,
+          782828,
+          782796,
+          782778,
+          782732
+        ]
+      },
+      "media_from": {
+        "course": "nl-beginners",
+        "week": 13
+      },
+      "sound": {
+        "type": "call",
+        "chosen": [
+          {
+            "media_id": 1284927,
+            "xeno_canto": "XC1075821",
+            "type": "call",
+            "country": "Spain",
+            "quality": "A",
+            "seconds": 36.0,
+            "background_species": 0,
+            "recordist": "Marc Anderson"
+          },
+          {
+            "media_id": 1284929,
+            "xeno_canto": "XC1063204",
+            "type": "call",
+            "country": "Spain",
+            "quality": "A",
+            "seconds": 40.0,
+            "background_species": 0,
+            "recordist": "Jacobo Ramil Millarengo"
+          },
+          {
+            "media_id": 1284941,
+            "xeno_canto": "XC932631",
+            "type": "call",
+            "country": "Taiwan",
+            "quality": "A",
+            "seconds": 39.0,
+            "background_species": 0,
+            "recordist": "Chi-Hsuan Shao"
+          }
+        ],
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "want": "call",
+        "pick": "xeno-canto call, Netherlands, Belgium, Germany first, quality A, no other birds",
+        "describe": {
+          "lt": "Šiurkštus, garsus riksmas, pavojaus signalas miškui.",
+          "en": "A harsh, loud screech: the forest's alarm."
+        }
+      }
+    },
+    {
+      "species_id": 8474,
+      "ebird_code": "eurnut2",
+      "latin": "Sitta europaea",
+      "name": {
+        "lt": "Bukutis",
+        "en": "Nuthatch"
+      },
+      "plumage": {
+        "lt": "suaugęs paukštis",
+        "en": "adult"
+      },
+      "look_for": [
+        {
+          "lt": "Melsvai pilka nugara, oranžiška apačia",
+          "en": "Blue-grey above, orange below"
+        },
+        {
+          "lt": "Juoda juosta per akį, tarsi **kaukė**",
+          "en": "A black stripe through the eye, like a **mask**"
+        },
+        {
+          "lt": "Lipa kamienu žemyn galva",
+          "en": "Climbs down trunks head first"
+        }
+      ],
+      "where_when": {
+        "lt": "Lapuočių ir mišriuose miškuose, senuose parkuose ištisus metus.",
+        "en": "Broadleaved and mixed woods and old parks all year."
+      },
+      "media": {
+        "card": [
+          911352,
+          911317,
+          911336
+        ],
+        "quiz": [
+          911337,
+          911316,
+          911401,
+          911322,
+          911360,
+          911358,
+          911459
+        ]
+      },
+      "media_from": {
+        "course": "nl-beginners",
+        "week": 13
+      },
+      "sound": {
+        "type": "song and call",
+        "chosen": [
+          {
+            "media_id": 1307303,
+            "xeno_canto": "XC897670",
+            "type": "song",
+            "country": "Spain",
+            "quality": "A",
+            "seconds": 43.0,
+            "background_species": 0,
+            "recordist": "Jacobo Ramil Millarengo"
+          },
+          {
+            "media_id": 1307305,
+            "xeno_canto": "XC883622",
+            "type": "call",
+            "country": "Spain",
+            "quality": "A",
+            "seconds": 41.0,
+            "background_species": 0,
+            "recordist": "SonoNatura"
+          },
+          {
+            "media_id": 1307299,
+            "xeno_canto": "XC956100",
+            "type": "song",
+            "country": "Spain",
+            "quality": "A",
+            "seconds": 129.0,
+            "background_species": 0,
+            "recordist": "Jacobo Ramil Millarengo"
+          }
+        ],
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "want": "both",
+        "pick": "xeno-canto both, Netherlands, Belgium, Germany first, quality A, no other birds",
+        "describe": {
+          "lt": "Skambus „tvit, tvit, tvit“ ir švilpimas.",
+          "en": "A ringing \"twit, twit\" and clear whistles."
+        }
+      }
+    },
+    {
+      "species_id": 8443,
+      "ebird_code": "goldcr1",
+      "latin": "Regulus regulus",
+      "name": {
+        "lt": "Paprastasis nykštukas",
+        "en": "Goldcrest"
+      },
+      "plumage": {
+        "lt": "suaugęs paukštis",
+        "en": "adult"
+      },
+      "look_for": [
+        {
+          "lt": "Mažiausias Lietuvos paukštis",
+          "en": "The smallest bird in Lithuania"
+        },
+        {
+          "lt": "Geltona **kepurė** su juodais kraštais",
+          "en": "A yellow **cap** edged black"
+        },
+        {
+          "lt": "Žalsvas su baltomis sparno juostomis",
+          "en": "Greenish with white wing bars"
+        }
+      ],
+      "where_when": {
+        "lt": "Eglynuose ištisus metus; žiemą laikosi su zylėmis.",
+        "en": "Spruce woods all year; joins tit flocks in winter."
+      },
+      "media": {
+        "card": [
+          907522,
+          907536,
+          907527
+        ],
+        "quiz": [
+          907570,
+          907612,
+          907553,
+          907600,
+          907541,
+          907556
+        ]
+      },
+      "media_from": {
+        "course": "nw-europe-advanced",
+        "week": 6
+      },
+      "sound": {
+        "type": "song",
+        "chosen": [
+          {
+            "media_id": 1306732,
+            "xeno_canto": "XC637106",
+            "type": "song",
+            "country": "Poland",
+            "quality": "A",
+            "seconds": 94.0,
+            "background_species": 0,
+            "recordist": "Marcin Urbański"
+          },
+          {
+            "media_id": 1306728,
+            "xeno_canto": "XC661535",
+            "type": "song",
+            "country": "Estonia",
+            "quality": "A",
+            "seconds": 91.0,
+            "background_species": 0,
+            "recordist": "Uku Paal"
+          },
+          {
+            "media_id": 1306722,
+            "xeno_canto": "XC831497",
+            "type": "song",
+            "country": "Portugal",
+            "quality": "A",
+            "seconds": 49.0,
+            "background_species": 0,
+            "recordist": "Mats Rellmar"
+          }
+        ],
+        "describe": {
+          "lt": "Labai aukštas „si-si-si“, kurio ne visi girdi.",
+          "en": "A very high \"see-see-see\" that not everyone can hear."
+        },
+        "available": 20,
+        "pick": "xeno-canto song, Lithuania, Latvia, Poland first, quality A, no other birds",
+        "status": "chosen on stored xeno-canto details; listen before use"
+      }
+    }
+  ],
+  "compare": {
+    "after_species_id": 3918,
+    "species_ids": [
+      3813,
+      3918
+    ],
+    "title": {
+      "lt": "Margoji ar juodoji?",
+      "en": "Great Spotted or Black Woodpecker?"
+    },
+    "text": {
+      "lt": "Didysis margasis genys juodas ir baltas. Juodoji meleta visa juoda, beveik varnos dydžio, su raudona kepure.",
+      "en": "The Great Spotted Woodpecker is black and white. The Black Woodpecker is all black, nearly crow-sized, with a red cap."
+    }
+  },
+  "quiz": {
+    "questions": 10,
+    "photos_from": "quiz",
+    "answers_from": "this lesson",
+    "review_from": [
+      11,
+      12
+    ],
+    "review_questions": 3,
+    "position": "last step of the lesson"
+  },
+  "outside": {
+    "lt": "Miške sustok ir klausykis būgnijimo. Kamienuose ieškok drevių: ar jos apvalios ar pailgos?",
+    "en": "Stop in a forest and listen for drumming. Look for holes: round or oval?"
+  },
+  "outside_shown": "on the done screen, after the quiz",
+  "next": {
+    "lt": "Kitą savaitę: nendrės ir šlapžemės.",
+    "en": "Next week: reeds and wetlands."
+  },
+  "flow": [
+    "intro",
+    "bird:3813",
+    "bird:3918",
+    "bird:6914",
+    "bird:8474",
+    "bird:8443",
+    "quiz",
+    "done"
+  ]
+}

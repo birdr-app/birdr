@@ -31,6 +31,22 @@ COURSES = {
         'subtitle': {'en': 'A course for beginners: one short lesson a week'},
         'languages': ('en',),
     },
+    'lt-beginners': {
+        'title': {'lt': 'Lietuvos paukščiai', 'en': 'Birds of Lithuania'},
+        'subtitle': {
+            'lt': 'Kursas pradedantiesiems: kas savaitę po trumpą pamoką',
+            'en': 'A course for beginners: one short lesson a week',
+        },
+        'languages': ('lt', 'en'),
+    },
+    # The English edition of the Lithuanian course. Every text of the lt-beginners files has an English
+    # version already, so it needs no overlay folder: it shows the same lessons in English.
+    'lt-beginners-en': {
+        'title': {'en': 'Birds of Lithuania'},
+        'subtitle': {'en': 'A course for beginners: one short lesson a week'},
+        'languages': ('en',),
+        'translation_of': 'lt-beginners',
+    },
     'nw-europe-advanced': {
         'title': {'en': 'Advanced birding: North-West Europe'},
         'subtitle': {'en': 'Gulls, warblers, waders, seabirds, female ducks and strays, with lots of repetition'},

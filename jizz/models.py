@@ -216,6 +216,7 @@ class SpeciesGroup(models.Model):
     name_it = models.CharField(max_length=200, blank=True, default='')
     name_pt_br = models.CharField(max_length=200, blank=True, default='')
     name_ja = models.CharField(max_length=200, blank=True, default='')
+    name_lt = models.CharField(max_length=200, blank=True, default='')
     sort_order = models.PositiveIntegerField(db_index=True, default=0)
     description_en = models.TextField(blank=True, default='')
     description_nl = models.TextField(blank=True, default='')

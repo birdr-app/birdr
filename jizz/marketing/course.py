@@ -1,7 +1,8 @@
 """The beginners bird courses on the website: an overview and one page per lesson.
 
 Each course is written in one language and has its own pages (Dutch: /site/vogelcursus/,
-British English: /site/bird-course/, advanced: /site/advanced-bird-course/ and its Dutch edition
+British English: /site/bird-course/, Lithuanian: /site/pauksciu-kursas/ and its English edition
+/site/lithuania-bird-course/, advanced: /site/advanced-bird-course/ and its Dutch edition
 /site/gevorderde-vogelcursus/, French edition /site/cours-ornithologie-avance/). The texts around the lessons are in ``SITES``.
 """
 
@@ -25,6 +26,8 @@ from jizz.marketing.pages import SITE_HOME, base_context, canonical_origin, dump
 COURSE = 'nl-beginners'
 LOCALE = 'nl'
 UK_COURSE = 'uk-beginners'
+LT_COURSE = 'lt-beginners'
+LT_COURSE_EN = 'lt-beginners-en'
 ADVANCED_COURSE = 'nw-europe-advanced'
 ADVANCED_COURSE_NL = 'nw-europe-advanced-nl'
 ADVANCED_COURSE_FR = 'nw-europe-advanced-fr'
@@ -69,6 +72,25 @@ BETA_TEXTS = {
         'name': 'Naam',
         'email': 'E-mail',
         'optional': 'optioneel',
+    },
+    'lt': {
+        'badge': 'Early Beta Preview',
+        'title': 'Šis kursas dar kuriamas',
+        'body': (
+            'Matai ankstyvą peržiūrą. Pamokos ir viktorinos veikia, bet kursas dar nebaigtas: '
+            'nuotraukas dar reikia atrinkti ir patikrinti, todėl kai kurios gali būti prastos arba rodyti ne tą apdarą. '
+            'Tekstai ir pamokos dar keisis.'
+        ),
+        'cta': 'Ką manai?',
+        'intro': 'Džiaugiamės, kad išbandai! Papasakok, kas patinka, ko trūksta ar kas neveikia.',
+        'placeholder': 'Tavo atsiliepimas…',
+        'send': 'Siųsti atsiliepimą',
+        'thanks': 'Ačiū. Perskaitome kiekvieną žinutę.',
+        'missing': 'Parašyk trumpą žinutę.',
+        'email_error': 'Šis el. pašto adresas atrodo neteisingas.',
+        'name': 'Vardas',
+        'email': 'El. paštas',
+        'optional': 'neprivaloma',
     },
     'fr': {
         'badge': 'Early Beta Preview',
@@ -255,6 +277,92 @@ SITES = {
             'next_lesson': 'On to the next lesson',
             'no_questions': 'There are no quiz questions for this lesson yet.',
         },
+    },
+    LT_COURSE: {
+        'locale': 'lt',
+        'index_name': 'marketing-course-lt',
+        'lesson_name': 'marketing-course-lt-lesson',
+        'ui': {
+            'beta': _beta_ui('lt', 'Beginners course, Lithuania, Lithuanian (early beta preview)'),
+            'index_title': 'Paukščių kursas pradedantiesiems: pažink Lietuvos paukščius | Motmot',
+            'index_description': (
+                'Nemokamas internetinis paukščių pažinimo kursas pradedantiesiems: per dvidešimt trumpų pamokų išmoksi '
+                'atpažinti Lietuvos paukščius, nuo zylės kieme iki gervės pelkėje. Su nuotraukomis, garsais ir viktorina.'
+            ),
+            'crumb_course': 'Paukščių kursas',
+            'crumb_lesson': '{week} pamoka',
+            'syllabus_name': '{week} pamoka: {title}',
+            'lesson_title': '{week} pamoka: {title} | Paukščių kursas | Motmot',
+            'lesson_description': '{subtitle}. {week} pamoka iš nemokamo Motmot paukščių kurso pradedantiesiems, su nuotraukomis, garsais ir viktorina.',
+            'h1': 'Lietuvos paukščiai: kursas pradedantiesiems',
+            'lead': (
+                'Per dvidešimt trumpų pamokų išmok atpažinti Lietuvos paukščius. Pradėsi nuo zylės ir strazdo savo kieme, '
+                'o baigsi gervėmis ir gandrais šlapžemėse. Kiekviena pamoka trunka apie dešimt minučių, su nuotraukomis, '
+                'garsais ir viktorina. Nemokamai ir be paskyros.'
+            ),
+            'start': 'Pradėti 1 pamoką',
+            'how_title': 'Kaip vyksta pamoka',
+            'steps': [
+                ('Įžanga', 'Kur esame ir ką sužinosi: kiemas, tvenkinys, pieva.'),
+                ('Paukštis po paukščio', 'Trys dalykai, į kuriuos verta žiūrėti, nuotrauka ir balsas.'),
+                ('Viktorina', 'Tik pabaigoje: ar atskirsi paukščius, net panašius?'),
+                ('Į lauką', 'Maža užduotis ateinančiai savaitei.'),
+            ],
+            'all_title': 'Visos pamokos',
+            'all_lead': 'Po vieną pamoką per savaitę, savo tempu. Tavo pažanga išsaugoma šioje naršyklėje.',
+            'parts': [(1, '1 dalis: pagrindai'), (11, '2 dalis: buveinės')],
+            'birds_count': 'Paukščių: {n}',
+            'minutes_short': '{n} min.',
+            'kicker': 'Paukščių kursas · {week} pamoka · {minutes} min.',
+            'today': 'Šiandien paukščių: {n}',
+            'anchor': 'paukstis',
+            'to_quiz': 'Į viktoriną',
+            'photo_by': 'Nuotrauka:',
+            'unknown': 'nežinomas',
+            'bird_word': 'Paukštis',
+            'of_word': 'iš',
+            'look_for': 'Kaip atpažinti',
+            'where_when': 'Kur ir kada',
+            'recording': 'Įrašas:',
+            'dont_confuse': 'Nesupainiok:',
+            'quiz': 'Viktorina',
+            'quiz_questions': 'Klausimų: {n}',
+            'quiz_sound_only': ', tik garsai',
+            'quiz_with_review': ', su keliais paukščiais iš ankstesnių pamokų',
+            'quiz_tail': '. Tavo atsakymai lieka šioje naršyklėje.',
+            'quiz_start': 'Pradėti viktoriną',
+            'outside': 'Šią savaitę lauke',
+            'lessons_nav': 'Pamokos',
+            'prev': '← {week} pamoka',
+            'all_lessons': 'Visos pamokos',
+            'next': '{week} pamoka →',
+            'sound_label': {'song': 'Giesmė', 'call': 'Šūksnis', 'other': 'Garsas'},
+        },
+        'js': {
+            'done_line': 'Baigta · teisingų atsakymų: {score} iš {total}',
+            'continue': 'Tęsti: {week} pamoka',
+            'progress': 'Baigta pamokų: {done} iš {total}',
+            'question_n_of': '{n} klausimas iš {total}',
+            'review': ' · kartojimas',
+            'which_see': 'Koks čia paukštis?',
+            'which_hear': 'Kokį paukštį girdi?',
+            'right': 'Taip, tai {name}.',
+            'wrong': 'Tai buvo {name}.',
+            'next_question': 'Kitas klausimas',
+            'see_score': 'Pamatyti rezultatą',
+            'good': 'Puiku! {week} pamoka baigta.',
+            'try_again': '{week} pamoka baigta. Dar kartą peržiūrėk paukščius, kuriuos suklydai, ir pabandyk iš naujo.',
+            'again': 'Viktorina dar kartą',
+            'next_lesson': 'Į kitą pamoką',
+            'no_questions': 'Šiai pamokai dar nėra viktorinos klausimų.',
+        },
+    },
+    LT_COURSE_EN: {
+        'locale': 'en',
+        'index_name': 'marketing-course-lt-en',
+        'lesson_name': 'marketing-course-lt-en-lesson',
+        'ui': None,
+        'js': None,
     },
     ADVANCED_COURSE: {
         'locale': 'en',
@@ -579,6 +687,28 @@ SITES = {
     },
 }
 
+# The English edition of the Lithuanian course says what the British course says, about Lithuania.
+SITES[LT_COURSE_EN]['js'] = SITES[UK_COURSE]['js']
+SITES[LT_COURSE_EN]['ui'] = {
+    **SITES[UK_COURSE]['ui'],
+    'beta': _beta_ui('en', 'Beginners course, Lithuania, English (early beta preview)'),
+    'index_title': 'Bird course for beginners: learn the birds of Lithuania | Motmot',
+    'index_description': (
+        'Free online bird course for beginners: learn to recognise the birds of Lithuania in twenty short '
+        'lessons, from the Great Tit in your garden to the cranes on the bogs. With photos, sounds and a quiz.'
+    ),
+    'h1': 'Birds of Lithuania: a bird course for beginners',
+    'lead': (
+        'Learn to recognise the birds of Lithuania in twenty short lessons. You start with the tits and the '
+        'Blackbird near your home and finish with cranes and storks in the wetlands. Each lesson takes about ten '
+        'minutes, with photos, sounds and a quiz. Free, and no account needed.'
+    ),
+    'steps': [
+        ('Introduction', 'Where we are and what you will learn: the garden, the pond, the meadow.'),
+        *SITES[UK_COURSE]['ui']['steps'][1:],
+    ],
+}
+
 
 def _fmt(template: str, **values) -> str:
     return template.format(**values)
@@ -834,6 +964,26 @@ def course_lesson_uk(request, week: int, slug: str):
 
 
 @require_GET
+def course_index_lt(request):
+    return _course_index(request, LT_COURSE)
+
+
+@require_GET
+def course_lesson_lt(request, week: int, slug: str):
+    return _course_lesson(request, LT_COURSE, week, slug)
+
+
+@require_GET
+def course_index_lt_en(request):
+    return _course_index(request, LT_COURSE_EN)
+
+
+@require_GET
+def course_lesson_lt_en(request, week: int, slug: str):
+    return _course_lesson(request, LT_COURSE_EN, week, slug)
+
+
+@require_GET
 def course_index_advanced(request):
     return _course_index(request, ADVANCED_COURSE)
 
@@ -882,6 +1032,8 @@ def course_practice_advanced_fr(request):
 COURSE_OVERVIEW = [
     (COURSE, 'Beginners', 'Netherlands', 'Dutch'),
     (UK_COURSE, 'Beginners', 'United Kingdom', 'English'),
+    (LT_COURSE, 'Beginners', 'Lithuania', 'Lithuanian'),
+    (LT_COURSE_EN, 'Beginners', 'Lithuania', 'English'),
     (ADVANCED_COURSE, 'Advanced', 'North-West Europe', 'English'),
     (ADVANCED_COURSE_NL, 'Advanced', 'North-West Europe', 'Dutch'),
     (ADVANCED_COURSE_FR, 'Advanced', 'North-West Europe', 'French'),
@@ -926,7 +1078,7 @@ def courses_overview(request):
         title='Bird courses by country and language | Motmot',
         description=(
             'Free bird identification courses from Motmot: beginners and advanced courses for the Netherlands, '
-            'the United Kingdom and North-West Europe, in English, Dutch and French. Ask for a course in your country or language.'
+            'the United Kingdom, Lithuania and North-West Europe, in English, Dutch, French and Lithuanian. Ask for a course in your country or language.'
         ),
         path=COURSES_PATH,
         breadcrumbs=[('Home', SITE_HOME), ('Courses', COURSES_PATH)],
@@ -994,6 +1146,34 @@ APP_COURSE_TEXTS = {
         'opens_after': 'Opens after lesson {n}',
         'step_n_of': 'Step {n} of {total}',
         'unlock_hint': 'A lesson opens when you have done the one before.',
+    },
+    'lt': {
+        'bird_n_of': '{n} paukštis iš {total}',
+        'start_birds': 'Pradėti nuo 1 paukščio',
+        'back': 'Atgal',
+        'next_bird': 'Kitas paukštis',
+        'listen': 'Klausyti',
+        'listen_to': 'Klausyti: {name}',
+        'lesson_done': '{week} pamoka baigta',
+        'back_to_course': 'Atgal į kursą',
+        'finish_lesson': 'Baigti pamoką',
+        'lesson_load_error': 'Nepavyko įkelti pamokos.',
+        'course_load_error': 'Nepavyko įkelti kurso.',
+        'retry': 'Bandyti dar kartą',
+        'lessons_done': 'Baigta pamokų: {done} iš {total}',
+        'practice_button': 'Treniruotis',
+        'loading': 'Įkeliama…',
+        'none_due': 'Šiuo metu nėra ką kartoti. Sugrįžk vėliau arba peržiūrėk pamoką.',
+        'due_count': 'Paukščių pakartoti: {n}',
+        'which_both': 'Koks čia paukštis?',
+        'next_lesson_button': 'Kita pamoka',
+        'here_start': 'Pradėk čia',
+        'start_lesson': 'Pradėti pamoką',
+        'course_complete': 'Baigei visą kursą!',
+        'repeat_hint': 'Pamokas gali kartoti kada tik nori.',
+        'opens_after': 'Atsirakins po {n} pamokos',
+        'step_n_of': '{n} žingsnis iš {total}',
+        'unlock_hint': 'Pamoka atsirakina, kai baigi ankstesnę.',
     },
     'fr': {
         'bird_n_of': 'Oiseau {n} sur {total}',

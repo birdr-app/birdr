@@ -1,0 +1,597 @@
+{
+  "course": "lt-beginners",
+  "week": 11,
+  "slug": "fields-and-farmland",
+  "part": 2,
+  "kind": "species",
+  "season": "spring",
+  "minutes": 12,
+  "title": {
+    "lt": "Laukai ir pievos",
+    "en": "Fields and meadows"
+  },
+  "subtitle": {
+    "lt": "Šeši kaimo paukščiai",
+    "en": "Six birds of the countryside"
+  },
+  "intro": {
+    "lt": "Lietuvos kaimas pavasarį pilnas paukščių: virš laukų gieda vieversys, pievose šaukia pempės, sodybose kalena gandrai. Baltasis gandras yra Lietuvos nacionalinis paukštis, o kovo 25-oji, Gandrinės, sutampa su jo sugrįžimu.\n\nDaugumą šios pamokos paukščių geriausia stebėti nuo balandžio iki liepos.",
+    "en": "In spring the Lithuanian countryside is full of birds: larks sing over fields, lapwings shout in meadows and storks clatter at farmsteads. The White Stork is Lithuania's national bird, and 25 March, Gandrinės, is the day of its return.\n\nMost birds in this lesson are best watched from April to July."
+  },
+  "words": [
+    {
+      "term": {
+        "lt": "kuodas",
+        "en": "crest"
+      },
+      "explain": {
+        "lt": "Pailgos plunksnos ant galvos.",
+        "en": "Long feathers on the head."
+      }
+    },
+    {
+      "term": {
+        "lt": "antuodegis",
+        "en": "rump"
+      },
+      "explain": {
+        "lt": "Nugaros apačia virš uodegos.",
+        "en": "The lower back above the tail."
+      }
+    }
+  ],
+  "words_shown": "inline: bold on the bird cards, with the explanation under the look-for lines",
+  "birds": [
+    {
+      "species_id": 2509,
+      "ebird_code": "whisto1",
+      "latin": "Ciconia ciconia",
+      "name": {
+        "lt": "Baltasis gandras",
+        "en": "White Stork"
+      },
+      "plumage": {
+        "lt": "suaugęs paukštis",
+        "en": "adult"
+      },
+      "look_for": [
+        {
+          "lt": "Didelis, baltas su juodais sparnų galais",
+          "en": "Large and white with black flight feathers"
+        },
+        {
+          "lt": "Ilgas raudonas snapas ir raudonos kojos",
+          "en": "Long red bill and red legs"
+        },
+        {
+          "lt": "Skrenda ištiesęs kaklą",
+          "en": "Flies with its neck outstretched"
+        }
+      ],
+      "where_when": {
+        "lt": "Sodybose ir pievose nuo kovo pabaigos iki rugpjūčio pabaigos; lizdai ant stulpų, stogų ir medžių. Lietuvoje jų labai daug.",
+        "en": "Farms and meadows from late March to late August; nests on poles, roofs and trees. Very common in Lithuania."
+      },
+      "media": {
+        "card": [
+          378785,
+          378844,
+          378870
+        ],
+        "quiz": [
+          378779,
+          378853,
+          378845,
+          378791,
+          378847,
+          378820,
+          378818,
+          378806,
+          378797,
+          378777,
+          378775,
+          378940,
+          378866,
+          378863
+        ]
+      },
+      "media_from": {
+        "course": "nl-beginners",
+        "week": 19
+      },
+      "sound": {
+        "type": "",
+        "chosen": [],
+        "describe": {
+          "lt": "Gandrai nedainuoja: jie kalena snapais.",
+          "en": "Storks don't sing: they clatter their bills."
+        },
+        "status": "no recordings: not a bird you tell apart by voice"
+      }
+    },
+    {
+      "species_id": 1997,
+      "ebird_code": "norlap",
+      "latin": "Vanellus vanellus",
+      "name": {
+        "lt": "Paprastoji pempė",
+        "en": "Lapwing"
+      },
+      "plumage": {
+        "lt": "suaugęs paukštis",
+        "en": "adult"
+      },
+      "look_for": [
+        {
+          "lt": "Ilgas plonas **kuodas**",
+          "en": "A long thin **crest**"
+        },
+        {
+          "lt": "Iš viršaus tamsiai žalsvas, apačia balta, juoda krūtinė",
+          "en": "Dark green above, white below, black breast"
+        },
+        {
+          "lt": "Platūs apvalūs sparnai, skraido vartydamasis",
+          "en": "Broad rounded wings, tumbling flight"
+        }
+      ],
+      "where_when": {
+        "lt": "Drėgnose pievose ir laukuose nuo kovo; kartais dideli pulkai rudenį.",
+        "en": "Damp meadows and fields from March; sometimes big flocks in autumn."
+      },
+      "media": {
+        "card": [
+          310184,
+          310160,
+          310189
+        ],
+        "quiz": [
+          310165,
+          310267,
+          310262,
+          310287,
+          310244,
+          310227,
+          310152
+        ]
+      },
+      "media_from": {
+        "course": "nl-beginners",
+        "week": 11
+      },
+      "sound": {
+        "type": "",
+        "chosen": [],
+        "describe": {
+          "lt": "Skambus „gyvi, gyvi“.",
+          "en": "A shrill \"pee-wit\"."
+        },
+        "status": "no recordings: not a bird you tell apart by voice"
+      }
+    },
+    {
+      "species_id": 7249,
+      "ebird_code": "skylar",
+      "latin": "Alauda arvensis",
+      "name": {
+        "lt": "Dirvinis vieversys",
+        "en": "Skylark"
+      },
+      "plumage": {
+        "lt": "suaugęs paukštis",
+        "en": "adult"
+      },
+      "look_for": [
+        {
+          "lt": "Ruda, dryžuota, maža su trumpu **kuodu**",
+          "en": "Small, brown, streaked, with a short **crest**"
+        },
+        {
+          "lt": "Gieda pakibęs ore virš lauko",
+          "en": "Sings hanging in the air above a field"
+        },
+        {
+          "lt": "Balti uodegos kraštai",
+          "en": "White edges to the tail"
+        }
+      ],
+      "where_when": {
+        "lt": "Atviruose laukuose nuo kovo iki spalio.",
+        "en": "Open fields from March to October."
+      },
+      "media": {
+        "card": [
+          817216,
+          817168,
+          817178
+        ],
+        "quiz": [
+          817210,
+          817189,
+          817111,
+          817112,
+          817176,
+          817209,
+          817132,
+          817172
+        ]
+      },
+      "media_from": {
+        "course": "nl-beginners",
+        "week": 11
+      },
+      "sound": {
+        "type": "song",
+        "chosen": [
+          {
+            "media_id": 1289585,
+            "xeno_canto": "XC982881",
+            "type": "song",
+            "country": "Germany",
+            "quality": "A",
+            "seconds": 597.0,
+            "background_species": 0,
+            "recordist": "Beatrix Saadi-Varchmin"
+          },
+          {
+            "media_id": 1289583,
+            "xeno_canto": "XC996436",
+            "type": "song",
+            "country": "Spain",
+            "quality": "A",
+            "seconds": 149.0,
+            "background_species": 0,
+            "recordist": "Jordi Calvet"
+          },
+          {
+            "media_id": 1289582,
+            "xeno_canto": "XC1002306",
+            "type": "song",
+            "country": "Mongolia",
+            "quality": "A",
+            "seconds": 38.0,
+            "background_species": 0,
+            "recordist": "Ding Li Yong"
+          }
+        ],
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 18,
+        "pick": "xeno-canto song, Netherlands, Belgium, Germany first, quality A, no other birds",
+        "describe": {
+          "lt": "Nenutrūkstama, čiurlenanti giesmė iš aukštai.",
+          "en": "A non-stop, bubbling song from high up."
+        }
+      },
+      "note": {
+        "lt": "Pavasario pranašas liaudies dainose.",
+        "en": "A herald of spring in folk songs."
+      }
+    },
+    {
+      "species_id": 10180,
+      "ebird_code": "yellow2",
+      "latin": "Emberiza citrinella",
+      "name": {
+        "lt": "Geltonoji starta",
+        "en": "Yellowhammer"
+      },
+      "plumage": {
+        "lt": "suaugęs patinas",
+        "en": "adult male"
+      },
+      "look_for": [
+        {
+          "lt": "Ryškiai geltona galva ir pilvas",
+          "en": "Bright yellow head and belly"
+        },
+        {
+          "lt": "Rudas dryžuotas kūnas",
+          "en": "Brown streaked body"
+        },
+        {
+          "lt": "Rausvai rudas **antuodegis**",
+          "en": "Reddish-brown **rump**"
+        }
+      ],
+      "where_when": {
+        "lt": "Krūmų ir medžių juostose prie laukų ištisus metus; žiemą būreliais prie sodybų.",
+        "en": "Hedges and trees beside fields all year; winter flocks near farms."
+      },
+      "media": {
+        "card": [
+          1076839,
+          1076810,
+          1076785
+        ],
+        "quiz": [
+          1076822,
+          1076815,
+          1076808,
+          1076806,
+          1076799,
+          1076833
+        ]
+      },
+      "media_from": {
+        "course": "uk-beginners",
+        "week": 11
+      },
+      "sound": {
+        "type": "song",
+        "chosen": [
+          {
+            "media_id": 1329695,
+            "xeno_canto": "XC957093",
+            "type": "song",
+            "country": "Poland",
+            "quality": "A",
+            "seconds": 31.0,
+            "background_species": 0,
+            "recordist": "Jarek Matusiak"
+          },
+          {
+            "media_id": 1329689,
+            "xeno_canto": "XC1008258",
+            "type": "song",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 80.0,
+            "background_species": 0,
+            "recordist": "SonoNatura"
+          },
+          {
+            "media_id": 1329698,
+            "xeno_canto": "XC918129",
+            "type": "song",
+            "country": "Spain",
+            "quality": "A",
+            "seconds": 55.0,
+            "background_species": 0,
+            "recordist": "Jacobo Ramil Millarengo"
+          }
+        ],
+        "describe": {
+          "lt": "„Ci-ci-ci-ci-cyy“: greitos natos ir ilgas galas.",
+          "en": "\"Little bit of bread and no cheese\": quick notes and a long last one."
+        },
+        "available": 19,
+        "pick": "xeno-canto song, Lithuania, Latvia, Poland first, quality A, no other birds",
+        "status": "chosen on stored xeno-canto details; listen before use"
+      }
+    },
+    {
+      "species_id": 1781,
+      "ebird_code": "corcra",
+      "latin": "Crex crex",
+      "name": {
+        "lt": "Griežlė",
+        "en": "Corncrake"
+      },
+      "plumage": {
+        "lt": "suaugęs paukštis",
+        "en": "adult"
+      },
+      "look_for": [
+        {
+          "lt": "Panašus į vištaitę, rusvai pilkas",
+          "en": "Like a small brown hen with grey face"
+        },
+        {
+          "lt": "Rudi sparnai ryškiai matomi skrendant",
+          "en": "Chestnut wings that show in flight"
+        },
+        {
+          "lt": "Beveik visada slepiasi žolėje",
+          "en": "Nearly always hidden in the grass"
+        }
+      ],
+      "where_when": {
+        "lt": "Drėgnose pievose nuo gegužės; girdima vakare ir naktį. Saugoma, nes nukentėjo nuo ankstyvo šienavimo.",
+        "en": "Damp meadows from May; heard at dusk and at night. Protected, as early mowing harms it."
+      },
+      "media": {
+        "card": [
+          285526,
+          285623,
+          285532
+        ],
+        "quiz": [
+          285669,
+          285525,
+          285625,
+          285563,
+          285518,
+          285535,
+          285603,
+          285635
+        ]
+      },
+      "media_from": {
+        "course": "nw-europe-advanced",
+        "week": 36
+      },
+      "sound": {
+        "type": "song",
+        "chosen": [
+          {
+            "media_id": 1215315,
+            "xeno_canto": "XC1018378",
+            "type": "song",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 31.0,
+            "background_species": 0,
+            "recordist": "Kasper Wieck"
+          },
+          {
+            "media_id": 1215326,
+            "xeno_canto": "XC915433",
+            "type": "song",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 32.0,
+            "background_species": 0,
+            "recordist": "Lars Edenius"
+          },
+          {
+            "media_id": 1215327,
+            "xeno_canto": "XC913783",
+            "type": "song",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 47.0,
+            "background_species": 0,
+            "recordist": "Niclas Backstrom"
+          }
+        ],
+        "describe": {
+          "lt": "Sausas „grež, grež“, lyg braukiant per šukas, visą naktį.",
+          "en": "A dry \"crex, crex\", like a finger along a comb, all night."
+        },
+        "available": 20,
+        "pick": "xeno-canto song, Lithuania, Latvia, Poland first, quality A, no other birds",
+        "status": "chosen on stored xeno-canto details; listen before use"
+      },
+      "note": {
+        "lt": "Lietuviškas vardas griežlė kilo iš jos balso.",
+        "en": "Its Lithuanian name, griežlė, comes from that rasping voice."
+      }
+    },
+    {
+      "species_id": 6840,
+      "ebird_code": "rebshr1",
+      "latin": "Lanius collurio",
+      "name": {
+        "lt": "Paprastoji medšarkė",
+        "en": "Red-backed Shrike"
+      },
+      "plumage": {
+        "lt": "suaugęs patinas",
+        "en": "adult male"
+      },
+      "look_for": [
+        {
+          "lt": "Pilka galva su juoda akių „kauke“",
+          "en": "Grey head with a black mask"
+        },
+        {
+          "lt": "Rausvai ruda nugara ir rožinė krūtinė",
+          "en": "Chestnut back and pinkish breast"
+        },
+        {
+          "lt": "Tupi krūmo viršūnėje ir dairosi",
+          "en": "Perches on top of a bush, scanning"
+        }
+      ],
+      "where_when": {
+        "lt": "Krūmuotose pievose ir pamiškėse nuo gegužės iki rugpjūčio; grobį sumaigo ant spyglių.",
+        "en": "Bushy meadows and forest edges from May to August; impales prey on thorns."
+      },
+      "media": {
+        "card": [
+          772680,
+          772701,
+          772687
+        ],
+        "quiz": [
+          772717,
+          772694,
+          772715,
+          772690,
+          772700,
+          772682,
+          772677,
+          772678
+        ]
+      },
+      "sound": {
+        "type": "song",
+        "chosen": [
+          {
+            "media_id": 1283664,
+            "xeno_canto": "XC904308",
+            "type": "song",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 87.0,
+            "background_species": 0,
+            "recordist": "Ulf Elman"
+          },
+          {
+            "media_id": 1283676,
+            "xeno_canto": "XC799948",
+            "type": "song",
+            "country": "Germany",
+            "quality": "A",
+            "seconds": 96.0,
+            "background_species": 0,
+            "recordist": "Franck Hollander"
+          },
+          {
+            "media_id": 1283667,
+            "xeno_canto": "XC826542",
+            "type": "song",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 48.0,
+            "background_species": 0,
+            "recordist": "Esperanza Poveda"
+          }
+        ],
+        "describe": {
+          "lt": "Tylus, margas čiulbėjimas ir šaižus „čak“.",
+          "en": "A quiet, mixed warble and a harsh \"chak\"."
+        },
+        "available": 20,
+        "pick": "xeno-canto song, Lithuania, Latvia, Poland first, quality A, no other birds",
+        "status": "chosen on stored xeno-canto details; listen before use"
+      }
+    }
+  ],
+  "compare": {
+    "after_species_id": 10180,
+    "species_ids": [
+      7249,
+      10180
+    ],
+    "title": {
+      "lt": "Vieversys ar starta?",
+      "en": "Skylark or Yellowhammer?"
+    },
+    "text": {
+      "lt": "Abu rudi iš nugaros. Vieversys gieda ore ir turi trumpą kuodą. Starta geltona, gieda nuo krūmo ir turi rausvą antuodegį.",
+      "en": "Both are brown from behind. The lark sings in the air and has a crest. The Yellowhammer is yellow, sings from a bush and has a reddish rump."
+    }
+  },
+  "quiz": {
+    "questions": 8,
+    "photos_from": "quiz",
+    "answers_from": "this lesson",
+    "review_from": [
+      8,
+      9
+    ],
+    "review_questions": 2,
+    "position": "last step of the lesson"
+  },
+  "outside": {
+    "lt": "Važiuodamas per kaimą suskaičiuok gandrų lizdus. Vakare išeik į pievą ir klausykis: ar girdi griežlę?",
+    "en": "Count stork nests along a country road. Go to a meadow in the evening and listen: can you hear a Corncrake?"
+  },
+  "outside_shown": "on the done screen, after the quiz",
+  "next": {
+    "lt": "Kitą savaitę: plėšrūnai.",
+    "en": "Next week: birds of prey."
+  },
+  "flow": [
+    "intro",
+    "bird:2509",
+    "bird:1997",
+    "bird:7249",
+    "bird:10180",
+    "bird:1781",
+    "bird:6840",
+    "quiz",
+    "done"
+  ]
+}

@@ -38,7 +38,7 @@ location ~ ^/$ { proxy_pass http://jizz; }   # marketing home
 regex (one server block for motmot.club, birdr.pro and their www hosts) reads:
 
 ```nginx
-location ~ ^/(nl|es|pt-BR|ja|jp|it|de|fr|site|g|s|admin|flocks|data|open|updates|staff|api|auth|token|country|robots\.txt|sitemap(-[a-z]+)?\.xml)(/|$) {
+location ~ ^/(nl|es|pt-BR|ja|lt|jp|it|de|fr|site|g|s|admin|flocks|data|open|updates|staff|api|auth|token|country|robots\.txt|sitemap(-[a-z]+)?\.xml)(/|$) {
 ```
 
 **Legacy page paths (to apply, November 2026):** the website used to live without `/site/` (`/birds/<slug>/`,

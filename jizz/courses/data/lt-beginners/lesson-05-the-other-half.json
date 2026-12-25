@@ -1,0 +1,515 @@
+{
+  "course": "lt-beginners",
+  "week": 5,
+  "slug": "the-other-half",
+  "part": 1,
+  "kind": "species",
+  "season": "any",
+  "minutes": 12,
+  "title": {
+    "lt": "Antroji pusė",
+    "en": "The other half"
+  },
+  "subtitle": {
+    "lt": "Patelės ir jaunikliai",
+    "en": "Females and young birds"
+  },
+  "intro": {
+    "lt": "Iki šiol daug kur matėme patinus. Bet pusė paukščių yra patelės, o vasarą daug ir jauniklių, kurie atrodo visai kitaip. Šiandien susipažinsi su penkiomis „antromis pusėmis“: juodojo strazdo, naminio žvirblio, kikilio ir didžiosios anties patelėmis bei jauna gulbe nebyle.\n\nPagrindinė taisyklė: žiūrėk į formą, snapą ir elgseną. Jie nesikeičia. Tada ieškok smulkmenų: baltų juostų sparne, galvos rašto, snapo spalvos.\n\nViktorinoje bus dešimt klausimų.",
+    "en": "So far we have mostly seen males. But half of all birds are females, and in summer there are many young birds that look quite different. Today you meet five of these \"other halves\": female Blackbird, House Sparrow, Chaffinch and Mallard, and a young Mute Swan.\n\nThe rule: look at shape, bill and behaviour. Those don't change. Then look for details: wing bars, head pattern, bill colour.\n\nThe quiz has ten questions."
+  },
+  "words": [
+    {
+      "term": {
+        "lt": "antakis",
+        "en": "eyebrow"
+      },
+      "explain": {
+        "lt": "Šviesi juostelė virš akies.",
+        "en": "A pale stripe above the eye."
+      }
+    },
+    {
+      "term": {
+        "lt": "sparno juostos",
+        "en": "wing bars"
+      },
+      "explain": {
+        "lt": "Šviesūs dryžiai skersai sparno.",
+        "en": "Pale stripes across the wing."
+      }
+    }
+  ],
+  "words_shown": "inline: bold on the bird cards, with the explanation under the look-for lines",
+  "birds": [
+    {
+      "species_id": 8861,
+      "ebird_code": "eurbla",
+      "latin": "Turdus merula",
+      "name": {
+        "lt": "Juodasis strazdas",
+        "en": "Blackbird"
+      },
+      "plumage": {
+        "lt": "suaugusi patelė",
+        "en": "adult female"
+      },
+      "look_for": [
+        {
+          "lt": "Ta pati forma kaip patino, ta pati ilga uodega",
+          "en": "The same shape as the male, the same long tail"
+        },
+        {
+          "lt": "Visa tamsiai ruda, ne juoda",
+          "en": "Dark brown all over, not black"
+        },
+        {
+          "lt": "Šviesesnė, taškuota gerklė ir krūtinė",
+          "en": "Paler, streaked throat and breast"
+        }
+      ],
+      "where_when": {
+        "lt": "Ten pat, kur patinai: soduose, parkuose, miškuose. Lizdas žemai krūmuose.",
+        "en": "Same places as the male: gardens, parks, woods. Nests low in bushes."
+      },
+      "media": {
+        "card": [
+          948679,
+          948639,
+          948771
+        ],
+        "quiz": [
+          948658,
+          948738,
+          948707,
+          948659,
+          948710,
+          948657,
+          948782
+        ]
+      },
+      "media_from": {
+        "course": "nl-beginners",
+        "week": 5
+      },
+      "sound": {
+        "type": "song",
+        "chosen": [
+          {
+            "media_id": 1312706,
+            "xeno_canto": "XC1079136",
+            "type": "song",
+            "country": "Germany",
+            "quality": "A",
+            "seconds": 87.0,
+            "background_species": 0,
+            "recordist": "Amselforscher"
+          },
+          {
+            "media_id": 1312715,
+            "xeno_canto": "XC1075814",
+            "type": "song",
+            "country": "Spain",
+            "quality": "A",
+            "seconds": 51.0,
+            "background_species": 0,
+            "recordist": "Marc Anderson"
+          },
+          {
+            "media_id": 1312709,
+            "xeno_canto": "XC1078115",
+            "type": "song",
+            "country": "Germany",
+            "quality": "A",
+            "seconds": 91.0,
+            "background_species": 0,
+            "recordist": "Amselforscher"
+          }
+        ],
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto song, Netherlands, Belgium, Germany first, quality A, no other birds",
+        "describe": {
+          "lt": "Patelė negieda, bet garsiai „čiak“, kai sunerimsta.",
+          "en": "The female does not sing but gives a loud \"chak\" when alarmed."
+        }
+      },
+      "dont_confuse": {
+        "lt": "Strazdas giesmininkas: šviesiu pilvu su aiškiomis dėmėmis.",
+        "en": "Song Thrush: pale belly with clear spots."
+      }
+    },
+    {
+      "species_id": 9815,
+      "ebird_code": "houspa",
+      "latin": "Passer domesticus",
+      "name": {
+        "lt": "Naminis žvirblis",
+        "en": "House Sparrow"
+      },
+      "plumage": {
+        "lt": "patelė",
+        "en": "female"
+      },
+      "look_for": [
+        {
+          "lt": "Žvirblio forma, be juodo pagurklio",
+          "en": "Sparrow shape, no black bib"
+        },
+        {
+          "lt": "Rusva su šviesiu **antakiu** už akies",
+          "en": "Brownish with a pale **eyebrow** behind the eye"
+        },
+        {
+          "lt": "Juodai rudais dryžiais nugara",
+          "en": "Back streaked black and brown"
+        }
+      ],
+      "where_when": {
+        "lt": "Būreliuose su patinais, prie namų.",
+        "en": "In groups with the males, around houses."
+      },
+      "media": {
+        "card": [
+          1037920,
+          1038014,
+          1037897
+        ],
+        "quiz": [
+          1037908,
+          1037961,
+          1037866,
+          1037932,
+          1038008,
+          1037935
+        ]
+      },
+      "media_from": {
+        "course": "nl-beginners",
+        "week": 5
+      },
+      "sound": {
+        "type": "call",
+        "chosen": [
+          {
+            "media_id": 1324533,
+            "xeno_canto": "XC1047608",
+            "type": "call",
+            "country": "Spain",
+            "quality": "A",
+            "seconds": 69.0,
+            "background_species": 0,
+            "recordist": "Esperanza Poveda"
+          },
+          {
+            "media_id": 1324531,
+            "xeno_canto": "XC1047611",
+            "type": "call",
+            "country": "Spain",
+            "quality": "A",
+            "seconds": 111.0,
+            "background_species": 0,
+            "recordist": "Esperanza Poveda"
+          },
+          {
+            "media_id": 1324529,
+            "xeno_canto": "XC1053149",
+            "type": "call",
+            "country": "Germany",
+            "quality": "A",
+            "seconds": 189.0,
+            "background_species": 1,
+            "recordist": "Johannes Worona"
+          }
+        ],
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 19,
+        "want": "call",
+        "pick": "xeno-canto call, Netherlands, Belgium, Germany first, quality A, no other birds",
+        "describe": {
+          "lt": "Tas pats čirškimas kaip patino.",
+          "en": "The same chirping as the male."
+        }
+      }
+    },
+    {
+      "species_id": 9925,
+      "ebird_code": "comcha",
+      "latin": "Fringilla coelebs",
+      "name": {
+        "lt": "Paprastasis kikilis",
+        "en": "Chaffinch"
+      },
+      "plumage": {
+        "lt": "patelė",
+        "en": "female"
+      },
+      "look_for": [
+        {
+          "lt": "Kikilio forma, ilga uodega",
+          "en": "Chaffinch shape, long tail"
+        },
+        {
+          "lt": "Blanki rusvai alyvinė, be rausvos spalvos",
+          "en": "Dull olive-brown, no pink"
+        },
+        {
+          "lt": "Dvi baltos **sparno juostos**",
+          "en": "Two white **wing bars**"
+        }
+      ],
+      "where_when": {
+        "lt": "Miškuose ir soduose nuo kovo iki spalio.",
+        "en": "Forests and gardens from March to October."
+      },
+      "media": {
+        "card": [
+          1050585,
+          1050634,
+          1050623
+        ],
+        "quiz": [
+          1050490,
+          1050618,
+          1050575,
+          1050628
+        ]
+      },
+      "media_from": {
+        "course": "nl-beginners",
+        "week": 5
+      },
+      "sound": {
+        "type": "song and call",
+        "chosen": [
+          {
+            "media_id": 1326217,
+            "xeno_canto": "XC1079231",
+            "type": "song",
+            "country": "Spain",
+            "quality": "A",
+            "seconds": 47.0,
+            "background_species": 0,
+            "recordist": "Marc Anderson"
+          },
+          {
+            "media_id": 1326228,
+            "xeno_canto": "XC1023759",
+            "type": "call",
+            "country": "Spain",
+            "quality": "A",
+            "seconds": 62.0,
+            "background_species": 0,
+            "recordist": "Paul Driver"
+          },
+          {
+            "media_id": 1326230,
+            "xeno_canto": "XC1013520",
+            "type": "song",
+            "country": "Poland",
+            "quality": "A",
+            "seconds": 76.0,
+            "background_species": 0,
+            "recordist": "Romuald Mikusek"
+          }
+        ],
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 19,
+        "want": "both",
+        "pick": "xeno-canto both, Netherlands, Belgium, Germany first, quality A, no other birds",
+        "describe": {
+          "lt": "Patelė negieda; šauksmas „pink“ toks pat.",
+          "en": "The female does not sing; the \"pink\" call is the same."
+        }
+      },
+      "dont_confuse": {
+        "lt": "Naminio žvirblio patelė: dryžuota nugara, be baltų sparno juostų per visą sparną.",
+        "en": "Female House Sparrow: streaked back, weaker wing bars."
+      }
+    },
+    {
+      "species_id": 165,
+      "ebird_code": "mallar3",
+      "latin": "Anas platyrhynchos",
+      "name": {
+        "lt": "Didžioji antis",
+        "en": "Mallard"
+      },
+      "plumage": {
+        "lt": "patelė",
+        "en": "female"
+      },
+      "look_for": [
+        {
+          "lt": "Margai ruda, nuo galvos iki uodegos",
+          "en": "Mottled brown all over"
+        },
+        {
+          "lt": "Tamsi juostelė per akį ir šviesus **antakis**",
+          "en": "A dark eye-stripe and a pale **eyebrow**"
+        },
+        {
+          "lt": "Oranžiškas snapas su tamsia viršūne",
+          "en": "Orange bill with a dark top"
+        }
+      ],
+      "where_when": {
+        "lt": "Ten pat, kur patinai. Pavasarį peri žemėje, dažnai netoli vandens.",
+        "en": "Where the males are. In spring nests on the ground, often near water."
+      },
+      "media": {
+        "card": [
+          1345995,
+          1345994,
+          130414
+        ],
+        "quiz": [
+          1345987,
+          1345988,
+          1345984,
+          1345985,
+          1345986,
+          1345980
+        ]
+      },
+      "sound": {
+        "type": "",
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
+      },
+      "dont_confuse": {
+        "lt": "Kitų ančių patelės: ieškok mėlyno veidrodėlio.",
+        "en": "Other female ducks: look for the blue speculum."
+      }
+    },
+    {
+      "species_id": 93,
+      "ebird_code": "mutswa",
+      "latin": "Cygnus olor",
+      "name": {
+        "lt": "Gulbė nebylė",
+        "en": "Mute Swan"
+      },
+      "plumage": {
+        "lt": "jauniklis, pilkšvai rudas",
+        "en": "juvenile, grey-brown"
+      },
+      "look_for": [
+        {
+          "lt": "Didelis kaip gulbė, bet pilkai rudas",
+          "en": "Swan-sized but grey-brown"
+        },
+        {
+          "lt": "Pilkšvas snapas be oranžinės spalvos",
+          "en": "Greyish bill, no orange"
+        },
+        {
+          "lt": "Plaukia kartu su baltais tėvais",
+          "en": "Swims with its white parents"
+        }
+      ],
+      "where_when": {
+        "lt": "Vasarą ir rudenį ant ežerų; pirmą žiemą pradeda baltėti.",
+        "en": "On lakes in summer and autumn; starts turning white in its first winter."
+      },
+      "media": {
+        "card": [
+          119674,
+          119635
+        ],
+        "quiz": [
+          119674,
+          119635
+        ]
+      },
+      "sound": {
+        "type": "call",
+        "chosen": [
+          {
+            "media_id": 1193991,
+            "xeno_canto": "XC793056",
+            "type": "call",
+            "country": "France",
+            "quality": "A",
+            "seconds": 154.0,
+            "background_species": 0,
+            "recordist": "Stanislas Wroza"
+          },
+          {
+            "media_id": 1193999,
+            "xeno_canto": "XC656394",
+            "type": "call",
+            "country": "United Kingdom",
+            "quality": "A",
+            "seconds": 46.0,
+            "background_species": 0,
+            "recordist": "Guy Kirwan"
+          },
+          {
+            "media_id": 1193988,
+            "xeno_canto": "XC989045",
+            "type": "call",
+            "country": "United Kingdom",
+            "quality": "A",
+            "seconds": 48.0,
+            "background_species": 0,
+            "recordist": "David Darrell-Lambert"
+          }
+        ],
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto call, Netherlands, Belgium, Germany first, quality A, no other birds",
+        "describe": {
+          "lt": "Šnypščia ar tyliai cypsi; suaugusios dažniausiai tyli.",
+          "en": "Hisses or gives soft peeps; adults are mostly silent."
+        }
+      },
+      "needs_photos": true
+    }
+  ],
+  "compare": {
+    "after_species_id": 9925,
+    "species_ids": [
+      9815,
+      9925
+    ],
+    "title": {
+      "lt": "Žvirblė ar kikilė?",
+      "en": "Female sparrow or female Chaffinch?"
+    },
+    "text": {
+      "lt": "Žvirblio patelės nugara dryžuota ir ruda, sparnas be ryškių baltų juostų. Kikilės nugara lygi, o sparne dvi baltos juostos.",
+      "en": "The female sparrow has a streaked brown back and no strong wing bars. The female Chaffinch has a plain back and two white wing bars."
+    }
+  },
+  "quiz": {
+    "questions": 10,
+    "photos_from": "quiz",
+    "answers_from": "this lesson",
+    "review_from": [
+      3,
+      4
+    ],
+    "review_questions": 3,
+    "position": "last step of the lesson"
+  },
+  "outside": {
+    "lt": "Ieškok juodojo strazdo patelės ir didžiosios anties patelės. Ar jas pažintum be patino šalia?",
+    "en": "Look for a female Blackbird and a female Mallard. Could you tell them without the male beside them?"
+  },
+  "outside_shown": "on the done screen, after the quiz",
+  "next": {
+    "lt": "Kitą savaitę: kirai.",
+    "en": "Next week: gulls."
+  },
+  "flow": [
+    "intro",
+    "bird:8861",
+    "bird:9815",
+    "bird:9925",
+    "bird:165",
+    "bird:93",
+    "quiz",
+    "done"
+  ]
+}

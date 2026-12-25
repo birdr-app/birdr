@@ -12,6 +12,7 @@ export interface SpeciesGroup {
   name_it?: string
   name_pt_br?: string
   name_ja?: string
+  name_lt?: string
   count: number
 }
 

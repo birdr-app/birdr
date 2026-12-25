@@ -19,6 +19,7 @@ const catalogLoaders: Record<string, () => Promise<{ default: Catalog }>> = {
   it: () => import('../locales/it.json'),
   'pt-BR': () => import('../locales/pt-BR.json'),
   ja: () => import('../locales/ja.json'),
+  lt: () => import('../locales/lt.json'),
 };
 
 const RETRY_INTERVAL_MS = 15000;

@@ -1,0 +1,581 @@
+{
+  "course": "lt-beginners",
+  "week": 3,
+  "slug": "pigeons-and-crows",
+  "part": 1,
+  "kind": "species",
+  "season": "any",
+  "minutes": 12,
+  "title": {
+    "lt": "Karveliai ir varniniai",
+    "en": "Pigeons and crows"
+  },
+  "subtitle": {
+    "lt": "Šeši dideli miesto ir kaimo paukščiai",
+    "en": "Six big birds of town and country"
+  },
+  "intro": {
+    "lt": "Šie paukščiai dideli, triukšmingi ir matomi visur, todėl lengva juos praleisti pro akis. Šiandien pažvelk atidžiau: du karveliai ir keturi varniniai.\n\nLietuvoje mieste dažniausia varna yra pilkoji, su pilku kūnu, ne visai juoda. Juoda ir didžiausia yra kranklys. Keršulis ir naminis karvelis skiriasi balta dėme ant kaklo.\n\nViktorinoje bus dešimt klausimų.",
+    "en": "These birds are big, noisy and everywhere, which makes them easy to overlook. Look closer today: two pigeons and four members of the crow family.\n\nThe common town crow in Lithuania is the Hooded Crow, grey-bodied, not all black. The all-black giant is the Raven. The Woodpigeon and the town pigeon differ in a white mark on the neck.\n\nThe quiz has ten questions."
+  },
+  "words": [
+    {
+      "term": {
+        "lt": "pakaušis",
+        "en": "nape"
+      },
+      "explain": {
+        "lt": "Užpakalinė galvos dalis.",
+        "en": "The back of the head."
+      }
+    },
+    {
+      "term": {
+        "lt": "sparno juosta",
+        "en": "wing bar"
+      },
+      "explain": {
+        "lt": "Šviesus ar tamsus dryžis skersai sparno.",
+        "en": "A pale or dark stripe across the wing."
+      }
+    }
+  ],
+  "words_shown": "inline: bold on the bird cards, with the explanation under the look-for lines",
+  "birds": [
+    {
+      "species_id": 579,
+      "ebird_code": "cowpig1",
+      "latin": "Columba palumbus",
+      "name": {
+        "lt": "Keršulis",
+        "en": "Woodpigeon"
+      },
+      "plumage": {
+        "lt": "suaugęs paukštis",
+        "en": "adult"
+      },
+      "look_for": [
+        {
+          "lt": "Didelis, pilkas, su rausva krūtine",
+          "en": "Large and grey with a pinkish breast"
+        },
+        {
+          "lt": "Balta dėmė kaklo šone",
+          "en": "A white patch on the side of the neck"
+        },
+        {
+          "lt": "Skrendant matyti plati balta **sparno juosta**",
+          "en": "A broad white **wing bar** shows in flight"
+        }
+      ],
+      "where_when": {
+        "lt": "Miškuose, parkuose ir sodybose nuo kovo iki spalio; dalis peržiemoja.",
+        "en": "Woods, parks and farmland from March to October; some stay the winter."
+      },
+      "media": {
+        "card": [
+          176009,
+          175908,
+          175911
+        ],
+        "quiz": [
+          175896,
+          175981,
+          175957,
+          175948,
+          175887,
+          176004,
+          175861
+        ]
+      },
+      "media_from": {
+        "course": "nl-beginners",
+        "week": 3
+      },
+      "sound": {
+        "type": "",
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
+      }
+    },
+    {
+      "species_id": 571,
+      "ebird_code": "rocpig",
+      "latin": "Columba livia",
+      "name": {
+        "lt": "Naminis karvelis",
+        "en": "Feral Pigeon"
+      },
+      "plumage": {
+        "lt": "miesto karvelis, įvairių spalvų",
+        "en": "town pigeon, any colour"
+      },
+      "look_for": [
+        {
+          "lt": "Mažesnis už keršulį, be baltos dėmės kakle",
+          "en": "Smaller than a Woodpigeon, no white on the neck"
+        },
+        {
+          "lt": "Įvairių spalvų: pilkas, margas, rudas",
+          "en": "Any colour: grey, chequered, brown"
+        },
+        {
+          "lt": "Dažnai dvi tamsios **sparno juostos**",
+          "en": "Often two dark **wing bars**"
+        }
+      ],
+      "where_when": {
+        "lt": "Miestų aikštėse, stotyse ir ant pastatų, ištisus metus.",
+        "en": "Town squares, stations and buildings, all year."
+      },
+      "media": {
+        "card": [
+          174908,
+          174808,
+          174871
+        ],
+        "quiz": [
+          174912,
+          174928,
+          174880,
+          174809,
+          174832,
+          174865,
+          174826
+        ]
+      },
+      "media_from": {
+        "course": "nl-beginners",
+        "week": 3
+      },
+      "sound": {
+        "type": "",
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
+      },
+      "note": {
+        "lt": "Jis kilęs iš uolinio karvelio, kuris buvo prijaukintas prieš tūkstančius metų.",
+        "en": "It descends from the wild Rock Dove, tamed thousands of years ago."
+      }
+    },
+    {
+      "species_id": 6986,
+      "ebird_code": "hoocro1",
+      "latin": "Corvus cornix",
+      "name": {
+        "lt": "Pilkoji varna",
+        "en": "Hooded Crow"
+      },
+      "plumage": {
+        "lt": "suaugęs paukštis",
+        "en": "adult"
+      },
+      "look_for": [
+        {
+          "lt": "Pilkas kūnas, juoda galva, sparnai ir uodega",
+          "en": "Grey body with black head, wings and tail"
+        },
+        {
+          "lt": "Juodas priekis tarsi prijuostė ant krūtinės",
+          "en": "A black front like a bib on the breast"
+        },
+        {
+          "lt": "Stiprus juodas snapas",
+          "en": "A strong black bill"
+        }
+      ],
+      "where_when": {
+        "lt": "Miestuose, soduose ir laukuose ištisus metus; žiemą daugiau, nes atskrenda šiauriniai paukščiai.",
+        "en": "Towns, gardens and fields all year; more in winter as northern birds arrive."
+      },
+      "media": {
+        "card": [
+          790491,
+          790572,
+          790486
+        ],
+        "quiz": [
+          790545,
+          790530,
+          790506,
+          790470,
+          790469,
+          790559,
+          790590
+        ]
+      },
+      "sound": {
+        "type": "call",
+        "chosen": [
+          {
+            "media_id": 1286109,
+            "xeno_canto": "XC1072661",
+            "type": "call",
+            "country": "Germany",
+            "quality": "A",
+            "seconds": 31.0,
+            "background_species": 0,
+            "recordist": "Johannes Worona"
+          },
+          {
+            "media_id": 1286117,
+            "xeno_canto": "XC1051028",
+            "type": "call",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 31.0,
+            "background_species": 0,
+            "recordist": "Ulf Elman"
+          },
+          {
+            "media_id": 1286101,
+            "xeno_canto": "XC1079819",
+            "type": "call",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 85.0,
+            "background_species": 0,
+            "recordist": "Marc Anderson"
+          }
+        ],
+        "want": "call",
+        "describe": {
+          "lt": "Užkimęs, ilgas „kra, kra“.",
+          "en": "A harsh, drawn-out \"kraa, kraa\"."
+        },
+        "available": 20,
+        "pick": "xeno-canto call, Lithuania, Latvia, Poland first, quality A, no other birds",
+        "status": "chosen on stored xeno-canto details; listen before use"
+      },
+      "note": {
+        "lt": "Vakarų Europoje vietoj jos gyvena juodoji varna, visa juoda. Lietuvoje beveik visos varnos yra pilkosios.",
+        "en": "Western Europe has the all-black Carrion Crow instead. In Lithuania nearly every crow is hooded."
+      },
+      "dont_confuse": {
+        "lt": "Kranklys: daug didesnis, visas juodas.",
+        "en": "Raven: much bigger and black all over."
+      }
+    },
+    {
+      "species_id": 6942,
+      "ebird_code": "eurmag1",
+      "latin": "Pica pica",
+      "name": {
+        "lt": "Šarka",
+        "en": "Magpie"
+      },
+      "plumage": {
+        "lt": "suaugęs paukštis",
+        "en": "adult"
+      },
+      "look_for": [
+        {
+          "lt": "Juoda ir balta, su labai ilga uodega",
+          "en": "Black and white with a very long tail"
+        },
+        {
+          "lt": "Uodega blizga žaliai ir violetiniai",
+          "en": "Tail shines green and purple"
+        },
+        {
+          "lt": "Baltas pilvas ir pečiai",
+          "en": "White belly and shoulders"
+        }
+      ],
+      "where_when": {
+        "lt": "Sodybose, parkuose ir krūmuose ištisus metus.",
+        "en": "Gardens, parks and scrub all year."
+      },
+      "media": {
+        "card": [
+          786048,
+          786032,
+          786043
+        ],
+        "quiz": [
+          786044,
+          786146,
+          786144,
+          786151,
+          786081,
+          786073,
+          786177
+        ]
+      },
+      "media_from": {
+        "course": "nl-beginners",
+        "week": 3
+      },
+      "sound": {
+        "type": "call",
+        "pick": "xeno-canto call, Netherlands, Belgium, Germany first, quality A, no other birds",
+        "available": 20,
+        "chosen": [
+          {
+            "media_id": 1285377,
+            "xeno_canto": "XC1038902",
+            "type": "call",
+            "country": "Germany",
+            "quality": "A",
+            "seconds": 185.0,
+            "background_species": 0,
+            "recordist": "Frank Holzapfel"
+          },
+          {
+            "media_id": 1285374,
+            "xeno_canto": "XC1055218",
+            "type": "call",
+            "country": "France",
+            "quality": "A",
+            "seconds": 124.0,
+            "background_species": 0,
+            "recordist": "Stanislas Wroza"
+          },
+          {
+            "media_id": 1285372,
+            "xeno_canto": "XC1059919",
+            "type": "call",
+            "country": "United Kingdom",
+            "quality": "A",
+            "seconds": 31.0,
+            "background_species": 0,
+            "recordist": "Mark Plummer"
+          }
+        ],
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "want": "call"
+      }
+    },
+    {
+      "species_id": 6956,
+      "ebird_code": "eurjac",
+      "latin": "Coloeus monedula",
+      "name": {
+        "lt": "Kuosa",
+        "en": "Jackdaw"
+      },
+      "plumage": {
+        "lt": "suaugęs paukštis",
+        "en": "adult"
+      },
+      "look_for": [
+        {
+          "lt": "Mažas, tamsus varninis",
+          "en": "A small, dark crow"
+        },
+        {
+          "lt": "Sidabriškai pilkas **pakaušis**",
+          "en": "Silvery-grey **nape**"
+        },
+        {
+          "lt": "Šviesios akys",
+          "en": "Pale eyes"
+        }
+      ],
+      "where_when": {
+        "lt": "Miestuose, bažnyčių bokštuose ir senuose medžiuose; žiemą susirenka į didelius būrius su kovais.",
+        "en": "Towns, church towers and old trees; in winter big flocks with Rooks."
+      },
+      "media": {
+        "card": [
+          787749,
+          787750,
+          787762
+        ],
+        "quiz": [
+          787770,
+          787739,
+          787830,
+          787721,
+          787834,
+          787818,
+          787796,
+          787831,
+          787748
+        ]
+      },
+      "media_from": {
+        "course": "nl-beginners",
+        "week": 3
+      },
+      "sound": {
+        "type": "call",
+        "pick": "xeno-canto call, Netherlands, Belgium, Germany first, quality A, no other birds",
+        "available": 17,
+        "chosen": [
+          {
+            "media_id": 1285620,
+            "xeno_canto": "XC770931",
+            "type": "call",
+            "country": "Netherlands",
+            "quality": "A",
+            "seconds": 83.0,
+            "background_species": 0,
+            "recordist": "Michel Veldt"
+          },
+          {
+            "media_id": 1285605,
+            "xeno_canto": "XC894175",
+            "type": "call",
+            "country": "United Kingdom",
+            "quality": "A",
+            "seconds": 31.0,
+            "background_species": 0,
+            "recordist": "Simon Elliott"
+          },
+          {
+            "media_id": 1285604,
+            "xeno_canto": "XC959254",
+            "type": "call",
+            "country": "Spain",
+            "quality": "A",
+            "seconds": 86.0,
+            "background_species": 0,
+            "recordist": "João Tomás"
+          }
+        ],
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "want": "call"
+      }
+    },
+    {
+      "species_id": 7001,
+      "ebird_code": "comrav",
+      "latin": "Corvus corax",
+      "name": {
+        "lt": "Kranklys",
+        "en": "Raven"
+      },
+      "plumage": {
+        "lt": "suaugęs paukštis",
+        "en": "adult"
+      },
+      "look_for": [
+        {
+          "lt": "Didžiulis, visas juodas, blizgantis",
+          "en": "Huge, all black and glossy"
+        },
+        {
+          "lt": "Labai storas snapas ir „barzda“ gerklėje",
+          "en": "Massive bill and shaggy throat feathers"
+        },
+        {
+          "lt": "Skrendant matyti pleišto formos uodega",
+          "en": "A wedge-shaped tail in flight"
+        }
+      ],
+      "where_when": {
+        "lt": "Miškuose ir atvirose vietose ištisus metus; lizdą suka labai anksti, dar žiemos pabaigoje.",
+        "en": "Forests and open country all year; nests very early, at the end of winter."
+      },
+      "media": {
+        "card": [
+          792801,
+          792754,
+          792690
+        ],
+        "quiz": [
+          792730,
+          792687,
+          792701,
+          792785,
+          792689,
+          792677
+        ]
+      },
+      "sound": {
+        "type": "call",
+        "chosen": [
+          {
+            "media_id": 1286360,
+            "xeno_canto": "XC1053960",
+            "type": "call",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 37.0,
+            "background_species": 0,
+            "recordist": "Lars Edenius"
+          },
+          {
+            "media_id": 1286370,
+            "xeno_canto": "XC1007177",
+            "type": "call",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 43.0,
+            "background_species": 0,
+            "recordist": "Esperanza Poveda"
+          },
+          {
+            "media_id": 1286373,
+            "xeno_canto": "XC998537",
+            "type": "call",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 57.0,
+            "background_species": 0,
+            "recordist": "Ulf Elman"
+          }
+        ],
+        "want": "call",
+        "describe": {
+          "lt": "Gilus, skambus „kronk, kronk“, girdimas iš toli.",
+          "en": "A deep, ringing \"krok, krok\" that carries a long way."
+        },
+        "available": 20,
+        "pick": "xeno-canto call, Lithuania, Latvia, Poland first, quality A, no other birds",
+        "status": "chosen on stored xeno-canto details; listen before use"
+      },
+      "dont_confuse": {
+        "lt": "Pilkoji varna: mažesnė ir pilku kūnu.",
+        "en": "Hooded Crow: smaller, with a grey body."
+      }
+    }
+  ],
+  "compare": {
+    "after_species_id": 7001,
+    "species_ids": [
+      6986,
+      7001
+    ],
+    "title": {
+      "lt": "Pilkoji varna ar kranklys?",
+      "en": "Hooded Crow or Raven?"
+    },
+    "text": {
+      "lt": "Spalva viską pasako: varnos kūnas pilkas, kranklio visas juodas. Kranklys be to beveik dvigubai stambesnis, o jo uodega skrendant pleišto formos.",
+      "en": "Colour tells them apart: the crow has a grey body, the Raven is all black. The Raven is also much bigger, with a wedge-shaped tail."
+    }
+  },
+  "quiz": {
+    "questions": 10,
+    "photos_from": "quiz",
+    "answers_from": "this lesson",
+    "review_from": [
+      1,
+      2
+    ],
+    "review_questions": 3,
+    "position": "last step of the lesson"
+  },
+  "outside": {
+    "lt": "Suskaičiuok, kiek rūšių varninių pamatysi per vieną pasivaikščiojimą. Ar yra bent viena varna be pilko kūno?",
+    "en": "How many kinds of crow can you find on one walk? Is any of them without a grey body?"
+  },
+  "outside_shown": "on the done screen, after the quiz",
+  "next": {
+    "lt": "Kitą savaitę: kaip žiūrėti į paukštį.",
+    "en": "Next week: how to look at a bird."
+  },
+  "flow": [
+    "intro",
+    "bird:579",
+    "bird:571",
+    "bird:6986",
+    "bird:6942",
+    "bird:6956",
+    "bird:7001",
+    "quiz",
+    "done"
+  ]
+}

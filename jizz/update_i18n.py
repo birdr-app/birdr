@@ -30,6 +30,7 @@ LOCALE_NAMES = {
     'it': 'Italian',
     'pt-BR': 'Brazilian Portuguese',
     'ja': 'Japanese',
+    'lt': 'Lithuanian',
 }
 
 

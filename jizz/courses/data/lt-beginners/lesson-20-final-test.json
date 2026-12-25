@@ -1,0 +1,64 @@
+{
+  "course": "lt-beginners",
+  "week": 20,
+  "slug": "final-test",
+  "part": 2,
+  "kind": "review",
+  "season": "any",
+  "minutes": 15,
+  "title": {
+    "lt": "Baigiamasis testas",
+    "en": "Final test"
+  },
+  "subtitle": {
+    "lt": "Visi kurso paukščiai",
+    "en": "All the birds of the course"
+  },
+  "intro": {
+    "lt": "Devyniolika pamokų, apie devyniasdešimt paukščių. Šiandien parodyk, ką išmokai. Dvidešimt klausimų iš viso kurso. Sėkmės!",
+    "en": "Nineteen lessons and about ninety birds. Today show what you learned: twenty questions from the whole course. Good luck!"
+  },
+  "words": [],
+  "birds": [],
+  "quiz": {
+    "questions": 20,
+    "photos_from": "quiz",
+    "answers_from": "lessons 1-19",
+    "review_from": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "review_questions": 20,
+    "position": "last step of the lesson"
+  },
+  "outside": {
+    "lt": "Paskutinis uždavinys: suplanuok pasivaikščiojimą į Žuvintą, Nemuno deltą ar Kuršių neriją ir užsirašyk, ką pamatei.",
+    "en": "Last task: plan a trip to Žuvintas, the Nemunas delta or the Curonian Spit and write down what you see."
+  },
+  "next": {
+    "lt": "Sveikiname, kursas baigtas!",
+    "en": "Congratulations, you have finished the course!"
+  },
+  "flow": [
+    "intro",
+    "quiz",
+    "done"
+  ]
+}

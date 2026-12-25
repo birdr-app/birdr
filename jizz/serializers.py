@@ -247,6 +247,7 @@ class SpeciesGroupListSerializer(serializers.ModelSerializer):
             'name_it',
             'name_pt_br',
             'name_ja',
+            'name_lt',
             'count',
         )
 

@@ -9,6 +9,7 @@ export const SPECIES_GROUP_NAME_FIELDS = [
   'name_it',
   'name_pt_br',
   'name_ja',
+  'name_lt',
 ] as const;
 
 export type SpeciesGroupNameField = (typeof SPECIES_GROUP_NAME_FIELDS)[number];
@@ -22,6 +23,7 @@ const NAME_FIELD_BY_LOCALE: Record<string, SpeciesGroupNameField> = {
   it: 'name_it',
   'pt-BR': 'name_pt_br',
   ja: 'name_ja',
+  lt: 'name_lt',
 };
 
 export type SpeciesGroupNames = {
@@ -33,6 +35,7 @@ export type SpeciesGroupNames = {
   name_it?: string;
   name_pt_br?: string;
   name_ja?: string;
+  name_lt?: string;
   species_group?: string;
 };
 

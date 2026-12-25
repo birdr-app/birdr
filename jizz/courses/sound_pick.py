@@ -22,6 +22,7 @@ _EUROPE = (
 COUNTRY_ORDER = {
     'nl-beginners': ('Netherlands', 'Belgium', 'Germany', 'France', 'Denmark', 'United Kingdom', 'Luxembourg'),
     'uk-beginners': ('United Kingdom', 'Ireland', 'France', 'Netherlands', 'Belgium', 'Germany', 'Denmark'),
+    'lt-beginners': ('Lithuania', 'Latvia', 'Poland', 'Estonia', 'Belarus', 'Germany', 'Sweden', 'Finland'),
     'nw-europe-advanced': ('United Kingdom', 'Ireland', 'Netherlands', 'Belgium', 'Germany', 'France',
                            'Denmark', 'Norway', 'Sweden', 'Finland'),
 }

@@ -14,7 +14,7 @@ from django.utils.safestring import mark_safe
 from jizz.app_languages import APP_LANGUAGES, normalize_app_language
 
 DEFAULT_LOCALE = 'en'
-MARKETING_LOCALES = ('en', 'nl', 'es', 'fr', 'de', 'it', 'pt-BR', 'ja')
+MARKETING_LOCALES = ('en', 'nl', 'es', 'fr', 'de', 'it', 'pt-BR', 'ja', 'lt')
 # Languages Google may index. The other languages stay available to visitors, but they are
 # noindex and left out of the sitemaps and hreflang: motmot.club is a new domain with
 # ~200K machine-translated URLs, and Google indexed ~25K of them and then stopped showing
@@ -31,6 +31,7 @@ LOCALE_LABELS = {
     'it': 'Italiano',
     'pt-BR': 'Português (Brasil)',
     'ja': '日本語',
+    'lt': 'Lietuvių',
 }
 OG_LOCALES = {
     'en': 'en_US',
@@ -41,6 +42,7 @@ OG_LOCALES = {
     'it': 'it_IT',
     'pt-BR': 'pt_BR',
     'ja': 'ja_JP',
+    'lt': 'lt_LT',
 }
 STORE_BADGE = {
     'en': ('en-us', 'en_us', 'en'),
@@ -51,6 +53,7 @@ STORE_BADGE = {
     'it': ('it-it', 'it_it', 'it'),
     'pt-BR': ('pt-br', 'pt_br', 'pt_br'),
     'ja': ('ja-jp', 'ja_jp', 'ja'),
+    'lt': ('en-us', 'en_us', 'lt'),
 }
 HTML_LANG = {
     'en': 'en',
@@ -61,6 +64,7 @@ HTML_LANG = {
     'it': 'it',
     'pt-BR': 'pt-BR',
     'ja': 'ja',
+    'lt': 'lt',
 }
 
 assert frozenset(MARKETING_LOCALES) == APP_LANGUAGES

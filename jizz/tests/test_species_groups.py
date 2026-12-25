@@ -110,15 +110,16 @@ class SpeciesGroupUtilTests(SimpleTestCase):
         ]
 
         def fake_translate(names, language):
-            suffix = 'it' if language == 'it' else 'ja'
+            suffix = language
             self.assertTrue(all(name in ('Shorebirds', 'Waterfowl') for name in names))
             return {name: f'{name}-{suffix}' for name in names}
 
         filled = apply_missing_translations(rows, translate_names=fake_translate)
-        self.assertEqual(filled, ['it', 'ja'])
+        self.assertEqual(filled, ['it', 'ja', 'lt'])
         self.assertEqual(rows[0]['name_es'], 'Aves limícolas')
         self.assertEqual(rows[0]['name_it'], 'Shorebirds-it')
         self.assertEqual(rows[0]['name_ja'], 'Shorebirds-ja')
+        self.assertEqual(rows[0]['name_lt'], 'Shorebirds-lt')
 
     def test_group_name_for_locale_falls_back_to_english(self):
         row = {

@@ -1,0 +1,579 @@
+{
+  "course": "lt-beginners",
+  "week": 7,
+  "slug": "geese-and-swans-on-passage",
+  "part": 1,
+  "kind": "species",
+  "season": "spring",
+  "minutes": 12,
+  "title": {
+    "lt": "Žąsys ir gulbės per migraciją",
+    "en": "Geese and swans on passage"
+  },
+  "subtitle": {
+    "lt": "Penki didieji pavasario keliautojai",
+    "en": "Five big spring travellers"
+  },
+  "intro": {
+    "lt": "Kovą ir balandį virš Lietuvos traukia tūkstančiai žąsų. Nemuno deltos užliejamose pievose ir prie Žuvinto ežero jos sustoja pasilsėti. Rudenį jos grįžta.\n\nŽąsį pažinti padeda trys dalykai: galvos raštas, snapo spalva ir kojos. Pilkosios žąsys labai panašios, o berniklė ir gulbė giesmininkė atpažįstamos iš karto. Klausykis: skrendančios žąsys ir gulbės nuolat šūkauja.",
+    "en": "In March and April thousands of geese stream over Lithuania. They rest on the flooded meadows of the Nemunas delta and around Lake Žuvintas. In autumn they come back.\n\nThree things help with geese: head pattern, bill colour and legs. The grey geese look very alike, while the Barnacle Goose and Whooper Swan are obvious. Listen: geese and swans call all the time in flight."
+  },
+  "words": [
+    {
+      "term": {
+        "lt": "kakta",
+        "en": "forehead"
+      },
+      "explain": {
+        "lt": "Galvos priekis virš snapo.",
+        "en": "The front of the head, above the bill."
+      }
+    },
+    {
+      "term": {
+        "lt": "pasturgalis",
+        "en": "vent"
+      },
+      "explain": {
+        "lt": "Pauodegio sritis po uodega.",
+        "en": "The area under the tail."
+      }
+    }
+  ],
+  "words_shown": "inline: bold on the bird cards, with the explanation under the look-for lines",
+  "birds": [
+    {
+      "species_id": 77,
+      "ebird_code": "gragoo",
+      "latin": "Anser anser",
+      "name": {
+        "lt": "Pilkoji žąsis",
+        "en": "Greylag Goose"
+      },
+      "plumage": {
+        "lt": "suaugęs paukštis",
+        "en": "adult"
+      },
+      "look_for": [
+        {
+          "lt": "Didelė, pilka, stambiu kūnu",
+          "en": "Large, grey and heavy"
+        },
+        {
+          "lt": "Storas oranžiškai rausvas snapas",
+          "en": "Thick orange-pink bill"
+        },
+        {
+          "lt": "Rausvos kojos",
+          "en": "Pink legs"
+        }
+      ],
+      "where_when": {
+        "lt": "Peri nedaug kur, dažniau matoma per migraciją ant užliejamų pievų.",
+        "en": "Breeds in a few places; more often seen on passage on flooded meadows."
+      },
+      "media": {
+        "card": [
+          116906,
+          117008
+        ],
+        "quiz": [
+          116998,
+          116952,
+          116985,
+          116960,
+          117032,
+          116963,
+          117021,
+          117012,
+          116991,
+          116984,
+          116936
+        ]
+      },
+      "media_from": {
+        "course": "nl-beginners",
+        "week": 7
+      },
+      "sound": {
+        "type": "call",
+        "chosen": [
+          {
+            "media_id": 1193698,
+            "xeno_canto": "XC1037394",
+            "type": "call",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 36.0,
+            "background_species": 0,
+            "recordist": "Lars Edenius"
+          },
+          {
+            "media_id": 1193707,
+            "xeno_canto": "XC941845",
+            "type": "call",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 72.0,
+            "background_species": 0,
+            "recordist": "Ulf Elman"
+          },
+          {
+            "media_id": 1193709,
+            "xeno_canto": "XC931021",
+            "type": "call",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 80.0,
+            "background_species": 0,
+            "recordist": "Ulf Elman"
+          }
+        ],
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 19,
+        "pick": "xeno-canto call, Netherlands, Belgium, Germany first, quality A, no other birds",
+        "describe": {
+          "lt": "Garsus gagenimas, panašus į kaimo žąsų.",
+          "en": "Loud honking, much like farmyard geese."
+        }
+      },
+      "note": {
+        "lt": "Kaimo žąsys kilusios iš pilkųjų.",
+        "en": "Farm geese descend from the Greylag."
+      }
+    },
+    {
+      "species_id": 79,
+      "ebird_code": "gwfgoo",
+      "latin": "Anser albifrons",
+      "name": {
+        "lt": "Baltakaktė žąsis",
+        "en": "White-fronted Goose"
+      },
+      "plumage": {
+        "lt": "suaugęs paukštis",
+        "en": "adult"
+      },
+      "look_for": [
+        {
+          "lt": "Balta **kakta** aplink snapą",
+          "en": "White **forehead** around the bill"
+        },
+        {
+          "lt": "Juodi skersiniai dryžiai ant pilvo",
+          "en": "Black bars across the belly"
+        },
+        {
+          "lt": "Oranžinės kojos ir rausvas snapas",
+          "en": "Orange legs and pink bill"
+        }
+      ],
+      "where_when": {
+        "lt": "Pavasarį gausiausia žąsų Nemuno deltoje: tūkstančiai maitinasi užliejamose pievose.",
+        "en": "The most numerous spring goose in the Nemunas delta: thousands feed on the floods."
+      },
+      "media": {
+        "card": [
+          117329,
+          117315,
+          117313
+        ],
+        "quiz": [
+          117400,
+          117392,
+          117377,
+          117366,
+          117358,
+          117348,
+          117321,
+          117338
+        ]
+      },
+      "media_from": {
+        "course": "nl-beginners",
+        "week": 7
+      },
+      "sound": {
+        "type": "call",
+        "chosen": [
+          {
+            "media_id": 1193748,
+            "xeno_canto": "XC989209",
+            "type": "call",
+            "country": "United Kingdom",
+            "quality": "A",
+            "seconds": 31.0,
+            "background_species": 0,
+            "recordist": "David Darrell-Lambert"
+          },
+          {
+            "media_id": 1193738,
+            "xeno_canto": "XC1060877",
+            "type": "call",
+            "country": "United States",
+            "quality": "A",
+            "seconds": 98.0,
+            "background_species": 0,
+            "recordist": "Benjamin Drillat"
+          },
+          {
+            "media_id": 1193746,
+            "xeno_canto": "XC996275",
+            "type": "flight call",
+            "country": "Netherlands",
+            "quality": "A",
+            "seconds": 134.0,
+            "background_species": 0,
+            "recordist": "Joost van Bruggen"
+          }
+        ],
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 18,
+        "pick": "xeno-canto call, Netherlands, Belgium, Germany first, quality A, no other birds",
+        "describe": {
+          "lt": "Aukšti, juokiantys šūksniai, lyg šunelių skalijimas.",
+          "en": "High, laughing calls, almost yapping."
+        }
+      },
+      "dont_confuse": {
+        "lt": "Pilkoji žąsis: be baltos kaktos, stambesnė.",
+        "en": "Greylag: no white forehead, bulkier."
+      }
+    },
+    {
+      "species_id": 82,
+      "ebird_code": "tunbeg1",
+      "latin": "Anser serrirostris",
+      "name": {
+        "lt": "Tundrinė žąsis",
+        "en": "Tundra Bean Goose"
+      },
+      "plumage": {
+        "lt": "suaugęs paukštis",
+        "en": "adult"
+      },
+      "look_for": [
+        {
+          "lt": "Tamsi galva ir kaklas",
+          "en": "Dark head and neck"
+        },
+        {
+          "lt": "Juodas snapas su oranžine juostele",
+          "en": "Black bill with an orange band"
+        },
+        {
+          "lt": "Oranžinės kojos ir tamsi nugara",
+          "en": "Orange legs and a dark back"
+        }
+      ],
+      "where_when": {
+        "lt": "Per migraciją laukuose, dažnai kartu su baltakaktėmis.",
+        "en": "On fields on passage, often with White-fronted Geese."
+      },
+      "media": {
+        "card": [
+          117838,
+          117856,
+          117767
+        ],
+        "quiz": [
+          117783,
+          117851,
+          117776,
+          117800,
+          117768,
+          117818,
+          117809,
+          117784
+        ]
+      },
+      "media_from": {
+        "course": "nw-europe-advanced",
+        "week": 24
+      },
+      "sound": {
+        "type": "call",
+        "chosen": [
+          {
+            "media_id": 1193802,
+            "xeno_canto": "XC951544",
+            "type": "call",
+            "country": "Germany",
+            "quality": "A",
+            "seconds": 38.0,
+            "background_species": 0,
+            "recordist": "brickegickel"
+          },
+          {
+            "media_id": 1193798,
+            "xeno_canto": "XC988387",
+            "type": "call",
+            "country": "China",
+            "quality": "A",
+            "seconds": 75.0,
+            "background_species": 0,
+            "recordist": "Peter Boesman"
+          },
+          {
+            "media_id": 1193799,
+            "xeno_canto": "XC975446",
+            "type": "flight call",
+            "country": "Poland",
+            "quality": "A",
+            "seconds": 48.0,
+            "background_species": 0,
+            "recordist": "Sławomir Karpicki"
+          }
+        ],
+        "describe": {
+          "lt": "Gilus „ang-ank“, tylesnis nei pilkosios.",
+          "en": "A deep \"ung-ank\", quieter than the Greylag."
+        },
+        "available": 20,
+        "pick": "xeno-canto call, Lithuania, Latvia, Poland first, quality A, no other birds",
+        "status": "chosen on stored xeno-canto details; listen before use"
+      },
+      "dont_confuse": {
+        "lt": "Baltakaktė: balta kakta, rausvas snapas.",
+        "en": "White-fronted: white forehead, pink bill."
+      }
+    },
+    {
+      "species_id": 85,
+      "ebird_code": "bargoo",
+      "latin": "Branta leucopsis",
+      "name": {
+        "lt": "Baltaskruostė berniklė",
+        "en": "Barnacle Goose"
+      },
+      "plumage": {
+        "lt": "suaugęs paukštis",
+        "en": "adult"
+      },
+      "look_for": [
+        {
+          "lt": "Balta galva su juodu viršugalviu",
+          "en": "White face with a black crown"
+        },
+        {
+          "lt": "Juodas kaklas ir krūtinė",
+          "en": "Black neck and breast"
+        },
+        {
+          "lt": "Melsvai pilka nugara su dryžiais, baltas pilvas ir **pasturgalis**",
+          "en": "Blue-grey barred back, white belly and **vent**"
+        }
+      ],
+      "where_when": {
+        "lt": "Migruoja per pajūrį ir Nemuno deltą, daugiausia balandį-gegužę ir rudenį.",
+        "en": "Passes over the coast and the Nemunas delta, mostly April–May and in autumn."
+      },
+      "media": {
+        "card": [
+          118299,
+          118303,
+          118328
+        ],
+        "quiz": [
+          118352,
+          118363,
+          118378,
+          118351,
+          118344,
+          118343,
+          118340,
+          118339,
+          118316
+        ]
+      },
+      "media_from": {
+        "course": "nl-beginners",
+        "week": 7
+      },
+      "sound": {
+        "type": "call",
+        "chosen": [
+          {
+            "media_id": 1193868,
+            "xeno_canto": "XC511842",
+            "type": "call",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 56.0,
+            "background_species": 2,
+            "recordist": "Patrik Åberg"
+          },
+          {
+            "media_id": 1193857,
+            "xeno_canto": "XC930164",
+            "type": "call",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 110.0,
+            "background_species": 2,
+            "recordist": "Ulf Elman"
+          },
+          {
+            "media_id": 1193867,
+            "xeno_canto": "XC589833",
+            "type": "flight call",
+            "country": "Netherlands",
+            "quality": "A",
+            "seconds": 37.0,
+            "background_species": 0,
+            "recordist": "Peter Boesman"
+          }
+        ],
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto call, Netherlands, Belgium, Germany first, quality A, no other birds",
+        "describe": {
+          "lt": "Trumpi, staigūs „gak“, tarsi mažas šunelis.",
+          "en": "Short, sharp barks, like a small dog."
+        }
+      }
+    },
+    {
+      "species_id": 98,
+      "ebird_code": "whoswa",
+      "latin": "Cygnus cygnus",
+      "name": {
+        "lt": "Gulbė giesmininkė",
+        "en": "Whooper Swan"
+      },
+      "plumage": {
+        "lt": "suaugęs paukštis",
+        "en": "adult"
+      },
+      "look_for": [
+        {
+          "lt": "Didelė balta gulbė, laiko kaklą stačiai",
+          "en": "Big white swan holding its neck upright"
+        },
+        {
+          "lt": "Geltonas snapas su juodu galu, geltona spalva nueina į smailą",
+          "en": "Yellow bill with a black tip, the yellow ending in a point"
+        },
+        {
+          "lt": "Tiesi **kakta**, be gumburėlio",
+          "en": "Straight **forehead**, no knob"
+        }
+      ],
+      "where_when": {
+        "lt": "Pastaraisiais dešimtmečiais vis dažniau peri Lietuvos tvenkiniuose ir pelkėse; matoma ir per migraciją bei žiemą.",
+        "en": "Has spread to breed on Lithuanian ponds and wetlands in recent decades; also on passage and in winter."
+      },
+      "media": {
+        "card": [
+          120550,
+          120618,
+          120607
+        ],
+        "quiz": [
+          120662,
+          120648,
+          120534,
+          120530,
+          120651,
+          120564,
+          120643
+        ]
+      },
+      "media_from": {
+        "course": "nw-europe-advanced",
+        "week": 24
+      },
+      "sound": {
+        "type": "call",
+        "chosen": [
+          {
+            "media_id": 1194092,
+            "xeno_canto": "XC989694",
+            "type": "call",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 91.0,
+            "background_species": 0,
+            "recordist": "Thomas Bergman"
+          },
+          {
+            "media_id": 1194098,
+            "xeno_canto": "XC897975",
+            "type": "call",
+            "country": "Japan",
+            "quality": "A",
+            "seconds": 48.0,
+            "background_species": 0,
+            "recordist": "Barry Edmonston"
+          },
+          {
+            "media_id": 1194084,
+            "xeno_canto": "XC1074257",
+            "type": "call",
+            "country": "Norway",
+            "quality": "A",
+            "seconds": 56.0,
+            "background_species": 0,
+            "recordist": "bert de bruin"
+          }
+        ],
+        "describe": {
+          "lt": "Skambūs, trimituojantys šūksniai.",
+          "en": "Loud, bugling calls."
+        },
+        "available": 19,
+        "pick": "xeno-canto call, Lithuania, Latvia, Poland first, quality A, no other birds",
+        "status": "chosen on stored xeno-canto details; listen before use"
+      },
+      "dont_confuse": {
+        "lt": "Gulbė nebylė: oranžinis snapas ir S formos kaklas.",
+        "en": "Mute Swan: orange bill and S-shaped neck."
+      }
+    }
+  ],
+  "compare": {
+    "after_species_id": 82,
+    "species_ids": [
+      77,
+      82
+    ],
+    "title": {
+      "lt": "Pilkoji ar tundrinė žąsis?",
+      "en": "Greylag or Tundra Bean Goose?"
+    },
+    "text": {
+      "lt": "Pilkoji turi vienspalvį rausvai oranžinį snapą ir rausvas kojas. Tundrinė tamsesnė, snapas juodas su oranžine juosta, kojos oranžinės.",
+      "en": "The Greylag has a plain orange-pink bill and pink legs. The Tundra Bean Goose is darker, with a black-and-orange bill and orange legs."
+    }
+  },
+  "quiz": {
+    "questions": 8,
+    "photos_from": "quiz",
+    "answers_from": "this lesson",
+    "review_from": [
+      5,
+      6
+    ],
+    "review_questions": 2,
+    "position": "last step of the lesson"
+  },
+  "outside": {
+    "lt": "Išgirdęs „gagenimą“ pakelk akis. Ar pulkas skrenda V forma? Ar kaklai ilgi, ar trumpi? Jei nuvažiuosi į Nemuno deltą, sustok prie užlietų pievų.",
+    "en": "When you hear geese, look up. Are they flying in a V? Long or short necks? If you go to the Nemunas delta, stop by the flooded meadows."
+  },
+  "outside_shown": "on the done screen, after the quiz",
+  "next": {
+    "lt": "Kitą savaitę: ančių patinai.",
+    "en": "Next week: male ducks."
+  },
+  "flow": [
+    "intro",
+    "bird:77",
+    "bird:79",
+    "bird:82",
+    "bird:85",
+    "bird:98",
+    "quiz",
+    "done"
+  ]
+}

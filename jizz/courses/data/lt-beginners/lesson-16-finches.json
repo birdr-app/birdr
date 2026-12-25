@@ -1,0 +1,578 @@
+{
+  "course": "lt-beginners",
+  "week": 16,
+  "slug": "finches",
+  "part": 2,
+  "kind": "species",
+  "season": "any",
+  "minutes": 12,
+  "title": {
+    "lt": "Kikiliniai",
+    "en": "Finches"
+  },
+  "subtitle": {
+    "lt": "Penki sėklalesiai",
+    "en": "Five seed eaters"
+  },
+  "intro": {
+    "lt": "Kikiliniai paukščiai turi storus sėklų aižymui skirtus snapus. Žiemą juos gerai matyti prie lesyklų ir alksnių. Šiandien penki, visi ryškūs.\n\nJuodagalvė sniegena žiemą atrodo kaip raudonas obuoliukas ant šakos.",
+    "en": "Finches have thick bills for cracking seeds. In winter they are easy to watch at feeders and alders. Five today, all colourful.\n\nIn winter a Bullfinch looks like a red apple on a branch."
+  },
+  "words": [
+    {
+      "term": {
+        "lt": "pauodegys",
+        "en": "undertail"
+      },
+      "explain": {
+        "lt": "Apačios dalis po uodega.",
+        "en": "The feathers under the tail."
+      }
+    },
+    {
+      "term": {
+        "lt": "veidas",
+        "en": "face"
+      },
+      "explain": {
+        "lt": "Galvos priekis aplink snapą.",
+        "en": "The front of the head around the bill."
+      }
+    }
+  ],
+  "words_shown": "inline: bold on the bird cards, with the explanation under the look-for lines",
+  "birds": [
+    {
+      "species_id": 10072,
+      "ebird_code": "eurgre1",
+      "latin": "Chloris chloris",
+      "name": {
+        "lt": "Žaliukė",
+        "en": "Greenfinch"
+      },
+      "plumage": {
+        "lt": "suaugęs patinas",
+        "en": "adult male"
+      },
+      "look_for": [
+        {
+          "lt": "Žalsvai geltonas",
+          "en": "Olive green"
+        },
+        {
+          "lt": "Geltona juosta sparne ir uodegoje",
+          "en": "Yellow flashes in wing and tail"
+        },
+        {
+          "lt": "Storas šviesus snapas",
+          "en": "Thick pale bill"
+        }
+      ],
+      "where_when": {
+        "lt": "Soduose ir krūmuose ištisus metus.",
+        "en": "Gardens and scrub all year."
+      },
+      "media": {
+        "card": [
+          1064700,
+          1064678,
+          1064732
+        ],
+        "quiz": [
+          1064730,
+          1064717,
+          1064718,
+          1064727,
+          1064680,
+          1064726,
+          1064722,
+          1064729,
+          1064739,
+          1064736,
+          1064705
+        ]
+      },
+      "media_from": {
+        "course": "nl-beginners",
+        "week": 16
+      },
+      "sound": {
+        "type": "song",
+        "chosen": [
+          {
+            "media_id": 1328025,
+            "xeno_canto": "XC798295",
+            "type": "song",
+            "country": "France",
+            "quality": "A",
+            "seconds": 90.0,
+            "background_species": 0,
+            "recordist": "Dominique Guillerme"
+          },
+          {
+            "media_id": 1328017,
+            "xeno_canto": "XC1047734",
+            "type": "song",
+            "country": "France",
+            "quality": "A",
+            "seconds": 95.0,
+            "background_species": 0,
+            "recordist": "Jack Berteau"
+          },
+          {
+            "media_id": 1328034,
+            "xeno_canto": "XC707029",
+            "type": "song",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 37.0,
+            "background_species": 0,
+            "recordist": "Lars Edenius"
+          }
+        ],
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto song, Netherlands, Belgium, Germany first, quality A, no other birds",
+        "describe": {
+          "lt": "Trelės ir traškus „džžž“.",
+          "en": "Trills and a wheezy \"dzhree\"."
+        }
+      }
+    },
+    {
+      "species_id": 10129,
+      "ebird_code": "eurgol",
+      "latin": "Carduelis carduelis",
+      "name": {
+        "lt": "Dagilis",
+        "en": "Goldfinch"
+      },
+      "plumage": {
+        "lt": "suaugęs paukštis",
+        "en": "adult"
+      },
+      "look_for": [
+        {
+          "lt": "Raudonas **veidas**",
+          "en": "Red **face**"
+        },
+        {
+          "lt": "Geltona plati juosta sparne",
+          "en": "Broad yellow wing bar"
+        },
+        {
+          "lt": "Ruda nugara, balta apačia",
+          "en": "Brown back, white below"
+        }
+      ],
+      "where_when": {
+        "lt": "Soduose, piktžolynuose ir parkuose ištisus metus; lesa usnių ir varnalėšų sėklas.",
+        "en": "Gardens, weedy ground and parks all year; eats thistle and burdock seeds."
+      },
+      "media": {
+        "card": [
+          1070188,
+          1070151,
+          1070140
+        ],
+        "quiz": [
+          1070187,
+          1070283,
+          1070209,
+          1070139,
+          1070256,
+          1070184,
+          1070205,
+          1070237,
+          1070148,
+          1070293
+        ]
+      },
+      "media_from": {
+        "course": "nl-beginners",
+        "week": 16
+      },
+      "sound": {
+        "type": "song",
+        "chosen": [
+          {
+            "media_id": 1328833,
+            "xeno_canto": "XC819266",
+            "type": "song",
+            "country": "France",
+            "quality": "A",
+            "seconds": 46.0,
+            "background_species": 0,
+            "recordist": "Alain Malengreau"
+          },
+          {
+            "media_id": 1328836,
+            "xeno_canto": "XC810580",
+            "type": "song",
+            "country": "France",
+            "quality": "A",
+            "seconds": 94.0,
+            "background_species": 0,
+            "recordist": "Dominique Guillerme"
+          },
+          {
+            "media_id": 1328840,
+            "xeno_canto": "XC797484",
+            "type": "song",
+            "country": "France",
+            "quality": "A",
+            "seconds": 94.0,
+            "background_species": 0,
+            "recordist": "Grégoire Chauvot"
+          }
+        ],
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto song, Netherlands, Belgium, Germany first, quality A, no other birds",
+        "describe": {
+          "lt": "Skambus, linksmas „tik-lit“ čiulbėjimas.",
+          "en": "A liquid, tinkling \"tik-lit\" twitter."
+        }
+      }
+    },
+    {
+      "species_id": 10141,
+      "ebird_code": "eursis",
+      "latin": "Spinus spinus",
+      "name": {
+        "lt": "Alksninukas",
+        "en": "Siskin"
+      },
+      "plumage": {
+        "lt": "suaugęs patinas",
+        "en": "adult male"
+      },
+      "look_for": [
+        {
+          "lt": "Mažas, žalsvai geltonas, dryžuotais šonais",
+          "en": "Small, yellow-green with streaked flanks"
+        },
+        {
+          "lt": "Juoda viršugalvio dėmė",
+          "en": "Black crown"
+        },
+        {
+          "lt": "Geltonos juostos sparne, smailus snapas",
+          "en": "Yellow wing bars and a pointed bill"
+        }
+      ],
+      "where_when": {
+        "lt": "Eglynuose peri; rudenį ir žiemą būriai alksniuose ir beržuose.",
+        "en": "Breeds in spruce woods; winter flocks in alders and birches."
+      },
+      "media": {
+        "card": [
+          1071674,
+          1071634,
+          1071749
+        ],
+        "quiz": [
+          1071623,
+          1071651,
+          1071765,
+          1071631,
+          1071710,
+          1071669,
+          1071748,
+          1071757,
+          1071673,
+          1071676,
+          1071692,
+          1071639,
+          1071635
+        ]
+      },
+      "media_from": {
+        "course": "nl-beginners",
+        "week": 16
+      },
+      "sound": {
+        "type": "song",
+        "chosen": [
+          {
+            "media_id": 1329054,
+            "xeno_canto": "XC628008",
+            "type": "song",
+            "country": "Spain",
+            "quality": "A",
+            "seconds": 73.0,
+            "background_species": 0,
+            "recordist": "Marcel Gil Velasco"
+          },
+          {
+            "media_id": 1329047,
+            "xeno_canto": "XC702167",
+            "type": "song",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 31.0,
+            "background_species": 0,
+            "recordist": "Lars Edenius"
+          },
+          {
+            "media_id": 1329036,
+            "xeno_canto": "XC980283",
+            "type": "song",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 43.0,
+            "background_species": 0,
+            "recordist": "Lars Edenius"
+          }
+        ],
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto song, Netherlands, Belgium, Germany first, quality A, no other birds",
+        "describe": {
+          "lt": "Gailus „tylii“ ir čiurlenimas.",
+          "en": "A plaintive \"tsy-zee\" and twittering."
+        }
+      }
+    },
+    {
+      "species_id": 10051,
+      "ebird_code": "eurbul",
+      "latin": "Pyrrhula pyrrhula",
+      "name": {
+        "lt": "Juodagalvė sniegena",
+        "en": "Bullfinch"
+      },
+      "plumage": {
+        "lt": "suaugęs patinas",
+        "en": "adult male"
+      },
+      "look_for": [
+        {
+          "lt": "Juoda kepurė ir storas snapas",
+          "en": "Black cap and stubby bill"
+        },
+        {
+          "lt": "Ryškiai raudona krūtinė",
+          "en": "Bright red breast"
+        },
+        {
+          "lt": "Baltas **pauodegys** ir antuodegis",
+          "en": "White **undertail** and rump"
+        }
+      ],
+      "where_when": {
+        "lt": "Eglynuose ištisus metus; žiemą dažniau matomas soduose ir parkuose.",
+        "en": "Spruce woods all year; easier to see in gardens and parks in winter."
+      },
+      "media": {
+        "card": [
+          1062074,
+          1062158,
+          1062166
+        ],
+        "quiz": [
+          1062046,
+          1062049,
+          1062073,
+          1062072,
+          1062173,
+          1062034,
+          1062152,
+          1062076,
+          1062159,
+          1062099
+        ]
+      },
+      "media_from": {
+        "course": "nl-beginners",
+        "week": 16
+      },
+      "sound": {
+        "type": "call",
+        "chosen": [
+          {
+            "media_id": 1327686,
+            "xeno_canto": "XC704729",
+            "type": "call",
+            "country": "France",
+            "quality": "A",
+            "seconds": 33.0,
+            "background_species": 0,
+            "recordist": "Dominique Guillerme"
+          },
+          {
+            "media_id": 1327690,
+            "xeno_canto": "XC637393",
+            "type": "call",
+            "country": "France",
+            "quality": "A",
+            "seconds": 230.0,
+            "background_species": 0,
+            "recordist": "Stanislas Wroza"
+          },
+          {
+            "media_id": 1327693,
+            "xeno_canto": "XC613587",
+            "type": "call",
+            "country": "Estonia",
+            "quality": "A",
+            "seconds": 70.0,
+            "background_species": 0,
+            "recordist": "Uku Paal"
+          }
+        ],
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "want": "call",
+        "pick": "xeno-canto call, Netherlands, Belgium, Germany first, quality A, no other birds",
+        "describe": {
+          "lt": "Švelnus, liūdnas „diu“.",
+          "en": "A soft, piping \"deu\"."
+        }
+      },
+      "dont_confuse": {
+        "lt": "Kikilis: melsva galva ir baltos sparnų juostos.",
+        "en": "Chaffinch: blue-grey head and white wing bars."
+      }
+    },
+    {
+      "species_id": 10116,
+      "ebird_code": "eurlin1",
+      "latin": "Linaria cannabina",
+      "name": {
+        "lt": "Paprastasis čivylis",
+        "en": "Linnet"
+      },
+      "plumage": {
+        "lt": "suaugęs patinas, vasarą",
+        "en": "adult male, summer"
+      },
+      "look_for": [
+        {
+          "lt": "Raudona dėmė kaktoje ir krūtinėje",
+          "en": "Red patch on forehead and breast"
+        },
+        {
+          "lt": "Ruda nugara",
+          "en": "Chestnut back"
+        },
+        {
+          "lt": "Plonokas pilkas snapas",
+          "en": "Small grey bill"
+        }
+      ],
+      "where_when": {
+        "lt": "Krūmais apaugusiuose laukuose ir pamiškėse nuo balandžio iki spalio.",
+        "en": "Scrubby fields and edges from April to October."
+      },
+      "media": {
+        "card": [
+          1068708,
+          1068700,
+          1068717
+        ],
+        "quiz": [
+          1068702,
+          1068675,
+          1068713,
+          1068737,
+          1068676,
+          1068720,
+          1068716,
+          1068714
+        ]
+      },
+      "media_from": {
+        "course": "nl-beginners",
+        "week": 16
+      },
+      "sound": {
+        "type": "song",
+        "chosen": [
+          {
+            "media_id": 1328621,
+            "xeno_canto": "XC793053",
+            "type": "song",
+            "country": "France",
+            "quality": "A",
+            "seconds": 34.0,
+            "background_species": 0,
+            "recordist": "Stanislas Wroza"
+          },
+          {
+            "media_id": 1328618,
+            "xeno_canto": "XC892912",
+            "type": "song",
+            "country": "Portugal",
+            "quality": "A",
+            "seconds": 244.0,
+            "background_species": 0,
+            "recordist": "Jorge Leitão"
+          },
+          {
+            "media_id": 1328614,
+            "xeno_canto": "XC917311",
+            "type": "song",
+            "country": "Ireland",
+            "quality": "A",
+            "seconds": 43.0,
+            "background_species": 0,
+            "recordist": "Paul Kelly"
+          }
+        ],
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 19,
+        "pick": "xeno-canto song, Netherlands, Belgium, Germany first, quality A, no other birds",
+        "describe": {
+          "lt": "Malonus čiulbėjimas su traškėjimais.",
+          "en": "A sweet twittering with rattles."
+        }
+      }
+    }
+  ],
+  "compare": {
+    "after_species_id": 10141,
+    "species_ids": [
+      10072,
+      10141
+    ],
+    "title": {
+      "lt": "Žaliukė ar alksninukas?",
+      "en": "Greenfinch or Siskin?"
+    },
+    "text": {
+      "lt": "Žaliukė stambi, storasnapė, beveik be dryžių. Alksninukas mažas, plonu snapu, šonai dryžuoti, patinas su juoda kepure.",
+      "en": "The Greenfinch is heavy, thick-billed and hardly streaked. The Siskin is small with a fine bill, streaked flanks and, in the male, a black cap."
+    }
+  },
+  "quiz": {
+    "questions": 10,
+    "photos_from": "quiz",
+    "answers_from": "this lesson",
+    "review_from": [
+      14,
+      15
+    ],
+    "review_questions": 3,
+    "position": "last step of the lesson"
+  },
+  "outside": {
+    "lt": "Pakabink lesyklą su saulėgrąžomis ir pasižiūrėk, kas atskrenda. Ar kikiliniai pešasi?",
+    "en": "Put out a feeder with sunflower seeds and see who comes. Do the finches squabble?"
+  },
+  "outside_shown": "on the done screen, after the quiz",
+  "next": {
+    "lt": "Kitą savaitę: strazdai.",
+    "en": "Next week: thrushes."
+  },
+  "flow": [
+    "intro",
+    "bird:10072",
+    "bird:10129",
+    "bird:10141",
+    "bird:10051",
+    "bird:10116",
+    "quiz",
+    "done"
+  ]
+}
