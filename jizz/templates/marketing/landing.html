@@ -11,10 +11,9 @@
       <p class="lead">{{ supporting }}</p>
       <div id="get-the-app" class="cta-row">
         {% include "marketing/_store_badges.html" %}
-        {% include "marketing/_support_btn.html" %}
+        <a class="web-link" href="/play">{% mt "Or play a quiz in the browser" %}</a>
       </div>
-      {% include "marketing/_support_goal.html" with hide_button=True %}
-      <p><a class="web-link" href="/play">{% mt "Or play a quiz in the browser" %}</a></p>
+      {% include "marketing/_support_goal.html" %}
     </div>
     <div class="hero-stage">
       {% mt "Motmot quiz: a photo of a Whooping Motmot, with Trinidad Motmot marked as the wrong answer and Whooping Motmot as the correct one" as alt %}{% include "marketing/mockups/_shot.html" with shot="quiz-motmot" alt=alt eager=True %}
