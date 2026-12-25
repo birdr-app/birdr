@@ -1,0 +1,51 @@
+{
+  "country": "CAUCASUS-WETLANDS",
+  "notes": "Black Sea and Caspian coasts, lakes and fishponds, Batumi raptor migration. Hand-picked. Photos picked from unreviewed candidates, approve on /trip-photos: Spur-winged Lapwing, Armenian Gull, Yelkouan Shearwater. Doubts: Armenian Gull: Identity doubtful: separation from Yellow-legged/Caspian Gull relies on bill band and mantle shade; check before publishing; Yelkouan Shearwater: Manx/Balearic look-alike cannot be excluded from photos.",
+  "manual": true,
+  "add": [
+    "grwpel1",
+    "dalpel1",
+    "pygcor2",
+    "litbit1",
+    "bcnher",
+    "squher1",
+    "purher1",
+    "gloibi",
+    "eurspo1",
+    "grefla3",
+    "rudshe",
+    "whhduc1",
+    "martea1",
+    "ferduc",
+    "recpoc",
+    "purswa3",
+    "armgul1",
+    "casgul2",
+    "slbgul1",
+    "gubter2",
+    "whiter2",
+    "whwter",
+    "colpra",
+    "bkwsti",
+    "pieavo1",
+    "kenplo1",
+    "spwlap1",
+    "whtlap1",
+    "marsan",
+    "citwag",
+    "mouwar1",
+    "bearee1",
+    "padwar1",
+    "palhar1",
+    "whteag",
+    "euhbuz1",
+    "levshe1"
+  ],
+  "drop": [],
+  "lookalikes": [
+    {
+      "here": "armgul1",
+      "home": "euhgul1"
+    }
+  ]
+}

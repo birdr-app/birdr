@@ -483,6 +483,36 @@ TRIPS: dict[str, dict] = {
         'languages': ('en', 'nl'),
         'parent': 'MG',
     },
+    # The Caucasus: Armenia, Georgia and Azerbaijan as one trip, with four packs.
+    'CAUCASUS': {
+        'name': {'en': 'Caucasus', 'nl': 'Kaukasus'},
+        'languages': ('en', 'nl'),
+        'countries': ['AM', 'GE', 'AZ'],
+    },
+    'CAUCASUS-HIGH': {
+        'name': {'en': 'High Caucasus', 'nl': 'Hoge Kaukasus'},
+        'languages': ('en', 'nl'),
+        'parent': 'CAUCASUS',
+        'countries': ['AM', 'GE', 'AZ'],
+    },
+    'CAUCASUS-FOREST': {
+        'name': {'en': 'Caucasus forests', 'nl': 'Bossen van de Kaukasus'},
+        'languages': ('en', 'nl'),
+        'parent': 'CAUCASUS',
+        'countries': ['AM', 'GE', 'AZ'],
+    },
+    'CAUCASUS-STEPPE': {
+        'name': {'en': 'Steppe, semi-desert and gorges', 'nl': 'Steppe, halfwoestijn en kloven'},
+        'languages': ('en', 'nl'),
+        'parent': 'CAUCASUS',
+        'countries': ['AM', 'GE', 'AZ'],
+    },
+    'CAUCASUS-WETLANDS': {
+        'name': {'en': 'Batumi, coasts and wetlands', 'nl': 'Batumi, kusten en moerassen'},
+        'languages': ('en', 'nl'),
+        'parent': 'CAUCASUS',
+        'countries': ['AM', 'GE', 'AZ'],
+    },
 }
 
 LANGUAGES = ('en', 'nl')

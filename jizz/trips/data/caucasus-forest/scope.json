@@ -1,0 +1,50 @@
+{
+  "country": "CAUCASUS-FOREST",
+  "notes": "Beech, oak and Hyrcanian forest. Hand-picked. Photos picked from unreviewed candidates, approve on /trip-photos: Levant Sparrowhawk, Caspian Tit, Krüper's Nuthatch, Semicollared Flycatcher. Doubts: Levant Sparrowhawk: Identity risk: Shikra and Eurasian Sparrowhawk pollution (GBIF set dropped entirely). 426950/954/960/990 worth an expert check; Caspian Tit: Only 17 candidates; 802260 has a small photographer watermark; Semicollared Flycatcher: Identity doubtful: Collared/Pied look-alikes; picks rest on half-collar and median-covert bar. Males only. Expert check advised.",
+  "manual": true,
+  "add": [
+    "grnwar1",
+    "semfly1",
+    "rebfly",
+    "krunut1",
+    "castit2",
+    "miswoo1",
+    "leswoo1",
+    "blawoo1",
+    "eurtre1",
+    "eurbul",
+    "redcro",
+    "tawowl1",
+    "eurwoo",
+    "norgos1",
+    "leseag1",
+    "blasto1",
+    "hawfin",
+    "stodov1",
+    "goldcr1",
+    "levspa1"
+  ],
+  "drop": [],
+  "lookalikes": [
+    {
+      "here": "semfly1",
+      "home": "eupfly1"
+    },
+    {
+      "here": "krunut1",
+      "home": "eurnut2"
+    },
+    {
+      "here": "grnwar1",
+      "home": "woowar"
+    },
+    {
+      "here": "castit2",
+      "home": "martit2"
+    },
+    {
+      "here": "levspa1",
+      "home": "eurspa1"
+    }
+  ]
+}

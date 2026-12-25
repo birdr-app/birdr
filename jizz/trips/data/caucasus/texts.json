@@ -1,0 +1,524 @@
+{
+  "country": "CAUCASUS",
+  "intro": {
+    "en": "Armenia, Georgia and Azerbaijan sit between the Black Sea and the Caspian, with high mountains, forests, steppe and semi-desert close together. This trip holds the 123 birds you meet in towns, farmland, woods and by water. Four regions add more: the high Caucasus, the forests, the steppe and the coasts and wetlands.",
+    "nl": "Armenië, Georgië en Azerbeidzjan liggen tussen de Zwarte Zee en de Kaspische Zee, met hoge bergen, bossen, steppe en halfwoestijn dicht bij elkaar. Deze reis bevat de 123 vogels die je in steden, op akkers, in bossen en aan het water ziet. Vier regio’s voegen er meer toe: de hoge Kaukasus, de bossen, de steppe en de kusten en moerassen."
+  },
+  "groups": {
+    "waterfowl": {
+      "here": {
+        "en": "Six ducks, best seen on lakes and fishponds in winter and on passage.",
+        "nl": "Zes eenden, het best te zien op meren en visvijvers in de winter en tijdens de trek."
+      }
+    },
+    "grouse-quail-and-allies": {
+      "here": {
+        "en": "The Quail is heard in summer from hayfields and cereals, rarely seen.",
+        "nl": "De kwartel hoor je ’s zomers uit hooiland en graan, maar zie je zelden."
+      }
+    },
+    "pigeons-and-doves": {
+      "here": {
+        "en": "Four pigeons; Collared Dove is in every village and Turtle Dove is a summer visitor.",
+        "nl": "Vier duiven; de Turkse tortel zit in elk dorp en de zomertortel is een zomergast."
+      }
+    },
+    "cuckoos": {
+      "here": {
+        "en": "The Cuckoo calls in spring and early summer.",
+        "nl": "De koekoek roept in het voorjaar en de vroege zomer."
+      }
+    },
+    "nightjars": {
+      "here": {
+        "en": "Listen for the Nightjar’s churring at dusk on dry slopes.",
+        "nl": "Luister in de schemering naar de ratelende nachtzwaluw op droge hellingen."
+      }
+    },
+    "swifts": {
+      "here": {
+        "en": "Common and Alpine Swifts fly over towns and gorges from spring to autumn.",
+        "nl": "Gierzwaluw en alpengierzwaluw vliegen van voorjaar tot najaar boven steden en kloven."
+      }
+    },
+    "rails-gallinules-and-allies": {
+      "here": {
+        "en": "Three rails on ponds and marshes.",
+        "nl": "Drie rallen op vijvers en in moerassen."
+      }
+    },
+    "shorebirds": {
+      "here": {
+        "en": "Eleven waders, many of them on migration along lakes and fishponds.",
+        "nl": "Elf steltlopers, waarvan veel op de trek langs meren en visvijvers."
+      }
+    },
+    "gulls-terns-and-skimmers": {
+      "here": {
+        "en": "Black-headed Gull and Common Tern are the two you meet inland.",
+        "nl": "Kokmeeuw en visdief zijn de twee die je in het binnenland ziet."
+      }
+    },
+    "grebes": {
+      "here": {
+        "en": "Two grebes on lakes and reservoirs.",
+        "nl": "Twee futen op meren en stuwmeren."
+      }
+    },
+    "storks": {
+      "here": {
+        "en": "White Stork nests in villages, for instance in the Ararat and Alazani valleys.",
+        "nl": "De ooievaar nestelt in dorpen, bijvoorbeeld in de Araratvallei en de Alazanivallei."
+      }
+    },
+    "cormorants-and-anhingas": {
+      "here": {
+        "en": "Great Cormorant, common on Lake Sevan and the coasts.",
+        "nl": "De aalscholver, algemeen op het Sevanmeer en aan de kusten."
+      }
+    },
+    "herons-ibis-and-allies": {
+      "here": {
+        "en": "Three herons at fishponds and wetlands.",
+        "nl": "Drie reigers bij visvijvers en moerassen."
+      }
+    },
+    "vultures-hawks-and-allies": {
+      "here": {
+        "en": "Eight raptors; the region lies on a major migration route.",
+        "nl": "Acht roofvogels; de regio ligt op een grote trekroute."
+      }
+    },
+    "owls": {
+      "here": {
+        "en": "Scops Owl calls on summer nights in villages; Little Owl sits on ruins and rocks.",
+        "nl": "De dwergooruil roept op zomernachten in dorpen; de steenuil zit op ruïnes en rotsen."
+      }
+    },
+    "hoopoes": {
+      "here": {
+        "en": "Common on open ground with old trees or walls.",
+        "nl": "Algemeen op open terrein met oude bomen of muren."
+      }
+    },
+    "bee-eaters": {
+      "here": {
+        "en": "Summer flocks call overhead near sandy banks.",
+        "nl": "’s Zomers roepen groepjes hoog in de lucht bij zandwanden."
+      }
+    },
+    "kingfishers": {
+      "here": {
+        "en": "Along rivers and fishponds.",
+        "nl": "Langs rivieren en visvijvers."
+      }
+    },
+    "rollers-and-allies": {
+      "here": {
+        "en": "A summer bird of open lowlands, often on wires.",
+        "nl": "Een zomervogel van het open laagland, vaak op draden."
+      }
+    },
+    "woodpeckers": {
+      "here": {
+        "en": "Syrian Woodpecker is the one in gardens and orchards.",
+        "nl": "De Syrische bonte specht is die van tuinen en boomgaarden."
+      }
+    },
+    "falcons-and-caracaras": {
+      "here": {
+        "en": "Kestrel is everywhere; Hobby and Peregrine take more searching.",
+        "nl": "De torenvalk zit overal; boomvalk en slechtvalk moet je meer zoeken."
+      }
+    },
+    "old-world-orioles": {
+      "here": {
+        "en": "In poplars and riverside woods in summer.",
+        "nl": "’s Zomers in populieren en rivierbos."
+      }
+    },
+    "shrikes": {
+      "here": {
+        "en": "Red-backed Shrike is common on bushy farmland.",
+        "nl": "De grauwe klauwier is algemeen op akkerland met struiken."
+      }
+    },
+    "jays-magpies-crows-and-ravens": {
+      "here": {
+        "en": "The grey and black Hooded Crow is the common crow here.",
+        "nl": "De bonte kraai is hier de gewone kraai."
+      }
+    },
+    "tits-chickadees-and-titmice": {
+      "here": {
+        "en": "Three tits of woods and gardens.",
+        "nl": "Drie mezen van bos en tuin."
+      }
+    },
+    "larks": {
+      "here": {
+        "en": "Crested Lark along roads, Skylark in fields, Woodlark at woodland edges.",
+        "nl": "Kuifleeuwerik langs wegen, veldleeuwerik op akkers, boomleeuwerik aan bosranden."
+      }
+    },
+    "reed-warblers-and-allies": {
+      "here": {
+        "en": "Reedbeds hold the two reed warblers; the olivaceous warbler prefers bushes and orchards.",
+        "nl": "In het riet zitten de twee karekieten; de vale spotvogel houdt van struiken en boomgaarden."
+      }
+    },
+    "martins-and-swallows": {
+      "here": {
+        "en": "Barn Swallow and House Martin nest in villages, Sand Martin in river banks.",
+        "nl": "Boeren- en huiszwaluw nestelen in dorpen, de oeverzwaluw in rivieroevers."
+      }
+    },
+    "leaf-warblers": {
+      "here": {
+        "en": "Chiffchaff breeds in woods; Willow Warbler passes through.",
+        "nl": "De tjiftjaf broedt in bossen; de fitis trekt door."
+      }
+    },
+    "bush-warblers-and-allies": {
+      "here": {
+        "en": "A loud burst of song from wet thickets gives it away.",
+        "nl": "Een luide zanguitbarsting uit natte struwelen verraadt hem."
+      }
+    },
+    "long-tailed-tits-and-bushtit": {
+      "here": {
+        "en": "In woods and parks.",
+        "nl": "In bossen en parken."
+      }
+    },
+    "sylviid-warblers": {
+      "here": {
+        "en": "Three warblers of scrub and woodland.",
+        "nl": "Drie grasmussen van struweel en bos."
+      }
+    },
+    "nuthatches": {
+      "here": {
+        "en": "In mature woodland.",
+        "nl": "In oud bos."
+      }
+    },
+    "wrens": {
+      "here": {
+        "en": "Common along streams and in woods.",
+        "nl": "Algemeen langs beken en in bossen."
+      }
+    },
+    "starlings-and-mynas": {
+      "here": {
+        "en": "Flocks on farmland and in towns.",
+        "nl": "Groepen op akkers en in steden."
+      }
+    },
+    "thrushes": {
+      "here": {
+        "en": "Three thrushes of gardens and woods.",
+        "nl": "Drie lijsters van tuinen en bossen."
+      }
+    },
+    "old-world-flycatchers": {
+      "here": {
+        "en": "Nine birds, from the Robin in shady woods to the Wheatear on bare slopes.",
+        "nl": "Negen vogels, van de roodborst in schaduwrijk bos tot de tapuit op kale hellingen."
+      }
+    },
+    "accentors": {
+      "here": {
+        "en": "Dunnocks breed in mountain scrub and come lower in winter.",
+        "nl": "Heggenmussen broeden in bergstruweel en komen ’s winters lager."
+      }
+    },
+    "old-world-sparrows": {
+      "here": {
+        "en": "Spanish Sparrow nests in colonies in the lowlands.",
+        "nl": "De Spaanse mus broedt in kolonies in het laagland."
+      }
+    },
+    "wagtails-and-pipits": {
+      "here": {
+        "en": "Grey Wagtail on mountain streams, White Wagtail almost everywhere.",
+        "nl": "Grote gele kwikstaart op bergbeken, witte kwikstaart bijna overal."
+      }
+    },
+    "finches-euphonias-and-allies": {
+      "here": {
+        "en": "Five finches of gardens, fields and woods.",
+        "nl": "Vijf vinken van tuinen, akkers en bossen."
+      }
+    },
+    "old-world-buntings": {
+      "here": {
+        "en": "Six buntings; Corn Bunting and Black-headed Bunting sing all over farmland in summer.",
+        "nl": "Zes gorzen; grauwe gors en zwartkopgors zingen ’s zomers overal op akkerland."
+      }
+    }
+  },
+  "units": {
+    "waterfowl": {
+      "title": {
+        "en": "Ducks and a quail",
+        "nl": "Eenden en een kwartel"
+      },
+      "intro": {
+        "en": "Ducks are most numerous in winter and on passage, on lakes and fishponds. The Quail is a tiny gamebird you hear calling from crops in summer.",
+        "nl": "Eenden zijn het talrijkst in de winter en tijdens de trek, op meren en visvijvers. De kwartel is een klein hoentje dat je ’s zomers uit de akkers hoort roepen."
+      }
+    },
+    "pigeons-and-doves": {
+      "title": {
+        "en": "Pigeons and doves",
+        "nl": "Duiven"
+      },
+      "intro": {
+        "en": "Look at the neck and wing: a dark half collar, white patches or a scaly back each point to one species.",
+        "nl": "Let op nek en vleugel: een donkere halve halsband, witte vlekken of een geschubde rug wijzen elk op een soort."
+      }
+    },
+    "cuckoos": {
+      "title": {
+        "en": "Swifts, cuckoo and nightjar",
+        "nl": "Gierzwaluwen, koekoek en nachtzwaluw"
+      },
+      "intro": {
+        "en": "Swifts race over towns, the Cuckoo calls from woodland edges and the Nightjar churrs after dusk on dry, open ground.",
+        "nl": "Gierzwaluwen jagen boven de steden, de koekoek roept langs bosranden en de nachtzwaluw ratelt na zonsondergang op droge, open grond."
+      }
+    },
+    "rails-gallinules-and-allies": {
+      "title": {
+        "en": "Coot, Moorhen and Water Rail",
+        "nl": "Meerkoet, waterhoen en waterral"
+      },
+      "intro": {
+        "en": "Coot and Moorhen swim in the open. The Water Rail hides in reeds and gives itself away with pig-like squeals.",
+        "nl": "Meerkoet en waterhoen zwemmen in het open water. De waterral zit verscholen in het riet en verraadt zich met varkensachtig gegil."
+      }
+    },
+    "shorebirds-1": {
+      "title": {
+        "en": "Plovers, snipe and sandpipers",
+        "nl": "Plevieren, snip en ruiters"
+      },
+      "intro": {
+        "en": "Check muddy edges of lakes, fishponds and rivers. Bill length and the pattern of the head and breast separate these six.",
+        "nl": "Kijk op de modderranden van meren, visvijvers en rivieren. Snavellengte en de tekening van kop en borst onderscheiden deze zes."
+      }
+    },
+    "shorebirds-2": {
+      "title": {
+        "en": "Waders on passage",
+        "nl": "Steltlopers op doortocht"
+      },
+      "intro": {
+        "en": "These mostly stop on migration. Compare leg colour and size: red, green or yellow legs, and a tiny Little Stint.",
+        "nl": "Deze soorten komen vooral op de trek langs. Vergelijk pootkleur en grootte: rode, groene of gele poten, en een piepkleine kleine strandloper."
+      }
+    },
+    "gulls-terns-and-skimmers": {
+      "title": {
+        "en": "Gull, tern and grebes",
+        "nl": "Meeuw, stern en futen"
+      },
+      "intro": {
+        "en": "Birds of open water. Grebes dive, terns plunge and hover, and gulls pick from the surface.",
+        "nl": "Vogels van open water. Futen duiken, sterns bidden en stoten en meeuwen pikken van het oppervlak."
+      }
+    },
+    "storks": {
+      "title": {
+        "en": "Herons, stork and cormorant",
+        "nl": "Reigers, ooievaar en aalscholver"
+      },
+      "intro": {
+        "en": "Large waterbirds. Judge size and bill colour, and see whether the neck is stretched out or folded in flight.",
+        "nl": "Grote watervogels. Let op grootte en snavelkleur, en of de hals in de vlucht gestrekt of ingetrokken is."
+      }
+    },
+    "vultures-hawks-and-allies-1": {
+      "title": {
+        "en": "Harrier, eagles and buzzard",
+        "nl": "Kiekendief, arenden en buizerd"
+      },
+      "intro": {
+        "en": "Scan the sky from late morning. Wing shape, head colour and the underwing pattern tell these four apart.",
+        "nl": "Speur vanaf het eind van de ochtend de lucht af. Vleugelvorm, kopkleur en ondervleugeltekening onderscheiden deze vier."
+      }
+    },
+    "vultures-hawks-and-allies-2": {
+      "title": {
+        "en": "Buzzard, kite, hawk and harrier",
+        "nl": "Buizerd, wouw, sperwer en kiekendief"
+      },
+      "intro": {
+        "en": "Look at the tail: forked in the kite, long in the sparrowhawk and harrier, short and fanned in the buzzard.",
+        "nl": "Kijk naar de staart: gevorkt bij de wouw, lang bij sperwer en kiekendief, kort en gespreid bij de buizerd."
+      }
+    },
+    "owls": {
+      "title": {
+        "en": "Bright birds and small owls",
+        "nl": "Kleurrijke vogels en kleine uilen"
+      },
+      "intro": {
+        "en": "Bee-eater, Roller, Hoopoe and Kingfisher are easy to name. Little Owl sits out by day; Scops Owl only gives its single note at night.",
+        "nl": "Bijeneter, scharrelaar, hop en ijsvogel zijn makkelijk te herkennen. De steenuil zit overdag in het zicht; de dwergooruil laat alleen ’s nachts zijn ene toon horen."
+      }
+    },
+    "woodpeckers": {
+      "title": {
+        "en": "Woodpeckers and Wryneck",
+        "nl": "Spechten en draaihals"
+      },
+      "intro": {
+        "en": "Great Spotted and Syrian Woodpecker are very alike: check the face pattern and the colour under the tail.",
+        "nl": "Grote bonte en Syrische bonte specht lijken sterk op elkaar: let op de koptekening en de kleur onder de staart."
+      }
+    },
+    "falcons-and-caracaras": {
+      "title": {
+        "en": "Shrikes, falcons and oriole",
+        "nl": "Klauwieren, valken en wielewaal"
+      },
+      "intro": {
+        "en": "Shrikes perch on wires and bush tops. Falcons have pointed wings. The Oriole is heard in tall poplars long before you see it.",
+        "nl": "Klauwieren zitten op draden en struiktoppen. Valken hebben puntige vleugels. De wielewaal hoor je in hoge populieren lang voordat je hem ziet."
+      }
+    },
+    "jays-magpies-crows-and-ravens": {
+      "title": {
+        "en": "Crows, magpie and jay",
+        "nl": "Kraaien, ekster en gaai"
+      },
+      "intro": {
+        "en": "Black and grey birds of towns and fields. The Raven is much the largest, with a wedge-shaped tail.",
+        "nl": "Zwarte en grijze vogels van steden en akkers. De raaf is veruit de grootste, met een wigvormige staart."
+      }
+    },
+    "tits-chickadees-and-titmice": {
+      "title": {
+        "en": "Larks and tits",
+        "nl": "Leeuweriken en mezen"
+      },
+      "intro": {
+        "en": "Larks walk on open ground and sing in flight; look for a crest or white trailing edge. Tits are told by head pattern.",
+        "nl": "Leeuweriken lopen op open grond en zingen in de vlucht; let op een kuif of witte achterrand. Mezen herken je aan de koptekening."
+      }
+    },
+    "reed-warblers-and-allies": {
+      "title": {
+        "en": "Swallows and reed warblers",
+        "nl": "Zwaluwen en rietzangers"
+      },
+      "intro": {
+        "en": "Three swallows over water and villages, and three brown warblers that are easiest to tell by song.",
+        "nl": "Drie zwaluwen boven water en dorpen, en drie bruine zangers die je het best aan de zang herkent."
+      }
+    },
+    "leaf-warblers": {
+      "title": {
+        "en": "Small warblers and Long-tailed Tit",
+        "nl": "Kleine zangers en staartmees"
+      },
+      "intro": {
+        "en": "Listen: each has its own song. The Long-tailed Tit moves in noisy little flocks.",
+        "nl": "Luister: elk heeft een eigen zang. De staartmees trekt in luidruchtige groepjes rond."
+      }
+    },
+    "sylviid-warblers": {
+      "title": {
+        "en": "Scrub warblers and Nuthatch",
+        "nl": "Grasmussen en boomklever"
+      },
+      "intro": {
+        "en": "Warblers of bushes and woodland, plus the Nuthatch that climbs trunks head down.",
+        "nl": "Zangers van struiken en bos, plus de boomklever die met de kop omlaag langs stammen loopt."
+      }
+    },
+    "wrens": {
+      "title": {
+        "en": "Thrushes, starling and wren",
+        "nl": "Lijsters, spreeuw en winterkoning"
+      },
+      "intro": {
+        "en": "Thrushes hop on lawns and sing from tree tops. The Wren is tiny, loud and cocks its tail.",
+        "nl": "Lijsters hippen over gazons en zingen in boomtoppen. De winterkoning is piepklein, luid en wipt zijn staart op."
+      }
+    },
+    "old-world-flycatchers-1": {
+      "title": {
+        "en": "Redstarts, chats and nightingale",
+        "nl": "Roodstaarten, paapje en nachtegaal"
+      },
+      "intro": {
+        "en": "Watch for colour in the tail and breast. The Nightingale stays hidden and sings from thickets, also at night.",
+        "nl": "Let op kleur in staart en borst. De nachtegaal blijft verborgen en zingt uit het struikgewas, ook ’s nachts."
+      }
+    },
+    "old-world-flycatchers-2": {
+      "title": {
+        "en": "Wheatear, Robin and friends",
+        "nl": "Tapuit, roodborst en verwanten"
+      },
+      "intro": {
+        "en": "Birds that perch in the open and drop to the ground or dash after insects.",
+        "nl": "Vogels die vrij zitten en naar de grond duiken of achter insecten aan flitsen."
+      }
+    },
+    "accentors": {
+      "title": {
+        "en": "Sparrows and Dunnock",
+        "nl": "Mussen en heggenmus"
+      },
+      "intro": {
+        "en": "Check the head: the cap, cheek patch and breast streaks separate the sparrows.",
+        "nl": "Let op de kop: kruin, wangvlek en borststrepen onderscheiden de mussen."
+      }
+    },
+    "wagtails-and-pipits": {
+      "title": {
+        "en": "Wagtails and pipits",
+        "nl": "Kwikstaarten en piepers"
+      },
+      "intro": {
+        "en": "Wagtails are bright and pump their tails. Pipits are streaked and brown; listen to the flight call.",
+        "nl": "Kwikstaarten zijn fel gekleurd en wippen met hun staart. Piepers zijn bruin gestreept; let op de vluchtroep."
+      }
+    },
+    "finches-euphonias-and-allies": {
+      "title": {
+        "en": "Finches",
+        "nl": "Vinken"
+      },
+      "intro": {
+        "en": "Short, stout bills and often flocks. Wing bars and the colour of the face help most.",
+        "nl": "Korte, dikke snavels en vaak in groepjes. Vleugelstrepen en de kleur van het gezicht helpen het meest."
+      }
+    },
+    "old-world-buntings": {
+      "title": {
+        "en": "Buntings",
+        "nl": "Gorzen"
+      },
+      "intro": {
+        "en": "Males sing from a bush or wire. The Black-headed Bunting is the bright summer bunting of the lowlands.",
+        "nl": "De mannetjes zingen vanaf een struik of draad. De zwartkopgors is de felgekleurde zomergors van het laagland."
+      }
+    }
+  },
+  "species": {},
+  "first_day": {
+    "title": {
+      "en": "Your first day",
+      "nl": "Je eerste dag"
+    },
+    "intro": {
+      "en": "Twenty birds you are likely to meet on the first walk, in town or just outside it.",
+      "nl": "Twintig vogels die je waarschijnlijk op de eerste wandeling ziet, in de stad of net erbuiten."
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "country": "CAUCASUS-STEPPE",
+  "intro": {
+    "en": "Eastern Georgia, the Ararat valley and much of Azerbaijan are dry country with southern and Asian birds. Good places are Davit Gareja, Vashlovani, Gobustan and Vedi. Go early, before the heat.",
+    "nl": "Oost-Georgië, de Araratvallei en een groot deel van Azerbeidzjan zijn droog land met zuidelijke en Aziatische vogels. Goede plekken zijn Davit Gareja, Vasjlovani, Gobustan en Vedi. Ga vroeg, vóór de hitte."
+  },
+  "groups": {},
+  "units": {
+    "grouse-quail-and-allies": {
+      "title": {
+        "en": "Francolin and partridges",
+        "nl": "Francolijn en patrijzen"
+      },
+      "intro": {
+        "en": "Heard before seen: the Francolin from dense scrub, Chukar and See-see from rocky gullies.",
+        "nl": "Je hoort ze eerder dan je ze ziet: de francolijn uit dicht struweel, steenpatrijzen uit rotsige geulen."
+      }
+    },
+    "sandgrouse": {
+      "title": {
+        "en": "Vulture, eagles and steppe birds",
+        "nl": "Gier, arenden en steppevogels"
+      },
+      "intro": {
+        "en": "Scan the plain for a Little Bustard or sandgrouse, and the sky for large raptors.",
+        "nl": "Speur de vlakte af naar een kleine trap of zandhoen, en de lucht naar grote roofvogels."
+      }
+    },
+    "bee-eaters": {
+      "title": {
+        "en": "Kestrel, shrikes and bee-eater",
+        "nl": "Valk, klauwieren en bijeneter"
+      },
+      "intro": {
+        "en": "Check wires and bush tops. Head pattern tells the shrikes apart.",
+        "nl": "Kijk op draden en struiktoppen. De koptekening onderscheidt de klauwieren."
+      }
+    },
+    "tits-chickadees-and-titmice": {
+      "title": {
+        "en": "Larks and Sombre Tit",
+        "nl": "Leeuweriken en rouwmees"
+      },
+      "intro": {
+        "en": "Three larks of the open plain, told by size, breast marks and song, and a large, plain tit.",
+        "nl": "Drie leeuweriken van de open vlakte, te onderscheiden aan grootte, borsttekening en zang, en een grote, sobere mees."
+      }
+    },
+    "reed-warblers-and-allies": {
+      "title": {
+        "en": "Rock nuthatches and warblers",
+        "nl": "Rotsklevers en zangers"
+      },
+      "intro": {
+        "en": "Rocky gorges and thorn bushes. The two rock nuthatches differ in size and in the eye-stripe.",
+        "nl": "Rotskloven en doornstruiken. De twee rotsklevers verschillen in grootte en oogstreep."
+      }
+    },
+    "old-world-flycatchers": {
+      "title": {
+        "en": "Wheatears and chats",
+        "nl": "Tapuiten en verwanten"
+      },
+      "intro": {
+        "en": "Look at back, throat and tail pattern. Wheatears flash white rumps as they fly off.",
+        "nl": "Let op rug, keel en staartpatroon. Tapuiten laten een witte stuit zien als ze wegvliegen."
+      }
+    },
+    "old-world-sparrows": {
+      "title": {
+        "en": "Sparrows, finch and bunting",
+        "nl": "Mussen, vink en gors"
+      },
+      "intro": {
+        "en": "Pale birds of stony hills. Visit water at dawn or in the evening, when they come to drink.",
+        "nl": "Bleke vogels van stenige heuvels. Ga bij zonsopkomst of ’s avonds naar water, als ze komen drinken."
+      }
+    }
+  },
+  "species": {}
+}

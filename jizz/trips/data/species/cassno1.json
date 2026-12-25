@@ -1,0 +1,22 @@
+{
+  "code": "cassno1",
+  "name": {
+    "en": "Caspian Snowcock",
+    "nl": "Kaspisch berghoen"
+  },
+  "latin": "Tetraogallus caspius",
+  "look_for": [
+    {
+      "en": "Greyer and plainer than Caucasian Snowcock",
+      "nl": "Grijzer en egaler dan het Kaukasisch berghoen"
+    },
+    {
+      "en": "Pale **breast** with dark spots, grey nape",
+      "nl": "Lichte **borst** met donkere vlekken, grijze nek"
+    },
+    {
+      "en": "Southern mountains, mostly the Lesser Caucasus",
+      "nl": "Zuidelijke bergen, vooral de Kleine Kaukasus"
+    }
+  ]
+}

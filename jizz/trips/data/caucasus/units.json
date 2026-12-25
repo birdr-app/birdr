@@ -1,0 +1,1016 @@
+{
+  "country": "CAUCASUS",
+  "groups": [
+    {
+      "slug": "waterfowl",
+      "name": {
+        "en": "Waterfowl",
+        "nl": "Watervogels"
+      },
+      "species": [
+        "gargan",
+        "norsho",
+        "mallar3",
+        "norpin",
+        "gnwtea",
+        "compoc"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "grouse-quail-and-allies",
+      "name": {
+        "en": "Grouse, Quail, and Allies",
+        "nl": "Hoenders, Kwartels en aanverwanten"
+      },
+      "species": [
+        "comqua1"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "pigeons-and-doves",
+      "name": {
+        "en": "Pigeons and Doves",
+        "nl": "Duiven"
+      },
+      "species": [
+        "rocpig",
+        "cowpig1",
+        "eutdov",
+        "eucdov"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "cuckoos",
+      "name": {
+        "en": "Cuckoos",
+        "nl": "Koekoes"
+      },
+      "species": [
+        "comcuc"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "nightjars",
+      "name": {
+        "en": "Nightjars",
+        "nl": "Nachtzwaluwen"
+      },
+      "species": [
+        "eurnig1"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "swifts",
+      "name": {
+        "en": "Swifts",
+        "nl": "Gierzwaluwen"
+      },
+      "species": [
+        "alpswi1",
+        "comswi"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "rails-gallinules-and-allies",
+      "name": {
+        "en": "Rails, Gallinules, and Allies",
+        "nl": "Rallen, Koeten en aanverwanten"
+      },
+      "species": [
+        "watrai1",
+        "commoo3",
+        "eurcoo"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "shorebirds",
+      "name": {
+        "en": "Shorebirds",
+        "nl": "Steltlopers"
+      },
+      "species": [
+        "corplo",
+        "lirplo",
+        "norlap",
+        "comsni",
+        "comsan",
+        "grnsan",
+        "woosan",
+        "comred1",
+        "comgre",
+        "ruff",
+        "litsti"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "gulls-terns-and-skimmers",
+      "name": {
+        "en": "Gulls, Terns, and Skimmers",
+        "nl": "Meeuwen, Sterns en Schaarbekken"
+      },
+      "species": [
+        "bkhgul",
+        "comter"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "grebes",
+      "name": {
+        "en": "Grebes",
+        "nl": "Futen"
+      },
+      "species": [
+        "litgre1",
+        "grcgre1"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "storks",
+      "name": {
+        "en": "Storks",
+        "nl": "Ooievaars"
+      },
+      "species": [
+        "whisto1"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "cormorants-and-anhingas",
+      "name": {
+        "en": "Cormorants and Anhingas",
+        "nl": "Aalscholvers en Slangehalsvogels"
+      },
+      "species": [
+        "grecor"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "herons-ibis-and-allies",
+      "name": {
+        "en": "Herons, Ibis, and Allies",
+        "nl": "Reigers, Ibissen en aanverwanten"
+      },
+      "species": [
+        "litegr",
+        "greegr",
+        "graher1"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "vultures-hawks-and-allies",
+      "name": {
+        "en": "Vultures, Hawks, and Allies",
+        "nl": "Gieren, Arenden, Buizerds, Haviken en aanverwanten"
+      },
+      "species": [
+        "lolbuz1",
+        "shteag1",
+        "booeag1",
+        "wemhar1",
+        "monhar1",
+        "eurspa1",
+        "blakit1",
+        "combuz1"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "owls",
+      "name": {
+        "en": "Owls",
+        "nl": "Uilen"
+      },
+      "species": [
+        "eursco1",
+        "litowl1"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "hoopoes",
+      "name": {
+        "en": "Hoopoes",
+        "nl": "Hoppen"
+      },
+      "species": [
+        "hoopoe"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "bee-eaters",
+      "name": {
+        "en": "Bee-eaters",
+        "nl": "Bijeneters"
+      },
+      "species": [
+        "eubeat1"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "kingfishers",
+      "name": {
+        "en": "Kingfishers",
+        "nl": "IJsvogels"
+      },
+      "species": [
+        "comkin1"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "rollers-and-allies",
+      "name": {
+        "en": "Rollers and Allies",
+        "nl": "Scharrelaars en aanverwanten"
+      },
+      "species": [
+        "eurrol1"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "woodpeckers",
+      "name": {
+        "en": "Woodpeckers",
+        "nl": "Spechten"
+      },
+      "species": [
+        "eurwry",
+        "grswoo",
+        "syrwoo1",
+        "eugwoo2"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "falcons-and-caracaras",
+      "name": {
+        "en": "Falcons and Caracaras",
+        "nl": "Valken en Caracaras"
+      },
+      "species": [
+        "eurhob",
+        "eurkes",
+        "perfal"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "old-world-orioles",
+      "name": {
+        "en": "Old World Orioles",
+        "nl": "Wielewalen"
+      },
+      "species": [
+        "eugori2"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "shrikes",
+      "name": {
+        "en": "Shrikes",
+        "nl": "Klauwieren"
+      },
+      "species": [
+        "rebshr1",
+        "legshr2"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "jays-magpies-crows-and-ravens",
+      "name": {
+        "en": "Jays, Magpies, Crows, and Ravens",
+        "nl": "Gaaien, Eksters, Kraaien en Raven"
+      },
+      "species": [
+        "eurjay1",
+        "eurmag1",
+        "eurjac",
+        "rook1",
+        "hoocro1",
+        "comrav"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "tits-chickadees-and-titmice",
+      "name": {
+        "en": "Tits, Chickadees, and Titmice",
+        "nl": "Mezen"
+      },
+      "species": [
+        "coatit2",
+        "blutit",
+        "gretit1"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "larks",
+      "name": {
+        "en": "Larks",
+        "nl": "Leeuweriken"
+      },
+      "species": [
+        "woolar1",
+        "skylar",
+        "crelar1"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "reed-warblers-and-allies",
+      "name": {
+        "en": "Reed Warblers and Allies",
+        "nl": "Karekieten en aanverwanten"
+      },
+      "species": [
+        "eaowar1",
+        "eurwar1",
+        "grrwar1"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "martins-and-swallows",
+      "name": {
+        "en": "Martins and Swallows",
+        "nl": "Zwaluwen"
+      },
+      "species": [
+        "banswa",
+        "barswa",
+        "comhom1"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "leaf-warblers",
+      "name": {
+        "en": "Leaf Warblers",
+        "nl": "Boszangers"
+      },
+      "species": [
+        "wlwwar",
+        "comchi1"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "bush-warblers-and-allies",
+      "name": {
+        "en": "Bush Warblers and Allies",
+        "nl": "Struikzangers en aanverwanten"
+      },
+      "species": [
+        "cetwar1"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "long-tailed-tits-and-bushtit",
+      "name": {
+        "en": "Long-tailed Tits and Bushtit",
+        "nl": "Long-tailed Tits and Bushtit"
+      },
+      "species": [
+        "lottit1"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "sylviid-warblers",
+      "name": {
+        "en": "Sylviid Warblers",
+        "nl": "Grasmussen"
+      },
+      "species": [
+        "blackc1",
+        "leswhi4",
+        "grewhi1"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "nuthatches",
+      "name": {
+        "en": "Nuthatches",
+        "nl": "Boom- en Rotsklevers"
+      },
+      "species": [
+        "eurnut2"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "wrens",
+      "name": {
+        "en": "Wrens",
+        "nl": "Winterkoningen"
+      },
+      "species": [
+        "winwre4"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "starlings-and-mynas",
+      "name": {
+        "en": "Starlings and Mynas",
+        "nl": "Spreeuwen en Glansspreeuwen"
+      },
+      "species": [
+        "eursta"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "thrushes",
+      "name": {
+        "en": "Thrushes",
+        "nl": "Lijsters"
+      },
+      "species": [
+        "misthr1",
+        "sonthr1",
+        "eurbla"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "old-world-flycatchers",
+      "name": {
+        "en": "Old World Flycatchers",
+        "nl": "Vliegenvangers van de Oude Wereld"
+      },
+      "species": [
+        "comnig1",
+        "blueth",
+        "comred2",
+        "blared1",
+        "whinch1",
+        "stonec4",
+        "norwhe",
+        "spofly2",
+        "eurrob1"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "accentors",
+      "name": {
+        "en": "Accentors",
+        "nl": "Heggenmussen"
+      },
+      "species": [
+        "dunnoc1"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "old-world-sparrows",
+      "name": {
+        "en": "Old World Sparrows",
+        "nl": "Mussen van de Oude Wereld"
+      },
+      "species": [
+        "houspa",
+        "spaspa1",
+        "eutspa"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "wagtails-and-pipits",
+      "name": {
+        "en": "Wagtails and Pipits",
+        "nl": "Kwikstaarten en Piepers"
+      },
+      "species": [
+        "grywag",
+        "eaywag1",
+        "whiwag",
+        "tawpip1",
+        "meapip1",
+        "trepip"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "finches-euphonias-and-allies",
+      "name": {
+        "en": "Finches, Euphonias, and Allies",
+        "nl": "Vinken, Euphonia's en aanverwanten"
+      },
+      "species": [
+        "comcha",
+        "eurgre1",
+        "eurlin1",
+        "eurgol",
+        "eursis"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "old-world-buntings",
+      "name": {
+        "en": "Old World Buntings",
+        "nl": "Gorzen van de Oude Wereld"
+      },
+      "species": [
+        "blhbun1",
+        "corbun1",
+        "rocbun1",
+        "yellow2",
+        "ortbun1",
+        "reebun"
+      ],
+      "endemics": []
+    }
+  ],
+  "first_day": [
+    "houspa",
+    "barswa",
+    "whiwag",
+    "gretit1",
+    "hoocro1",
+    "eurbla",
+    "combuz1",
+    "eurkes",
+    "eurmag1",
+    "comcha",
+    "eurjay1",
+    "eurgol",
+    "eubeat1",
+    "hoopoe",
+    "rebshr1",
+    "comswi",
+    "eucdov",
+    "comred2",
+    "blared1",
+    "comrav"
+  ],
+  "units": [
+    {
+      "slug": "waterfowl",
+      "title": {
+        "en": "Waterfowl and Grouse, Quail, and Allies",
+        "nl": "Watervogels en Hoenders, Kwartels en aanverwanten"
+      },
+      "groups": [
+        "waterfowl",
+        "grouse-quail-and-allies"
+      ],
+      "species": [
+        "gnwtea",
+        "mallar3",
+        "norsho",
+        "compoc",
+        "norpin",
+        "gargan",
+        "comqua1"
+      ]
+    },
+    {
+      "slug": "pigeons-and-doves",
+      "title": {
+        "en": "Pigeons and Doves",
+        "nl": "Duiven"
+      },
+      "groups": [
+        "pigeons-and-doves"
+      ],
+      "species": [
+        "rocpig",
+        "eucdov",
+        "cowpig1",
+        "eutdov"
+      ]
+    },
+    {
+      "slug": "cuckoos",
+      "title": {
+        "en": "Cuckoos, Nightjars and Swifts",
+        "nl": "Koekoes, Nachtzwaluwen en Gierzwaluwen"
+      },
+      "groups": [
+        "cuckoos",
+        "nightjars",
+        "swifts"
+      ],
+      "species": [
+        "comswi",
+        "alpswi1",
+        "comcuc",
+        "eurnig1"
+      ]
+    },
+    {
+      "slug": "rails-gallinules-and-allies",
+      "title": {
+        "en": "Rails, Gallinules, and Allies",
+        "nl": "Rallen, Koeten en aanverwanten"
+      },
+      "groups": [
+        "rails-gallinules-and-allies"
+      ],
+      "species": [
+        "eurcoo",
+        "commoo3",
+        "watrai1"
+      ]
+    },
+    {
+      "slug": "shorebirds-1",
+      "title": {
+        "en": "Shorebirds",
+        "nl": "Steltlopers"
+      },
+      "groups": [
+        "shorebirds"
+      ],
+      "species": [
+        "norlap",
+        "corplo",
+        "comsni",
+        "grnsan",
+        "lirplo",
+        "comsan"
+      ]
+    },
+    {
+      "slug": "shorebirds-2",
+      "title": {
+        "en": "Shorebirds",
+        "nl": "Steltlopers"
+      },
+      "groups": [
+        "shorebirds"
+      ],
+      "species": [
+        "ruff",
+        "woosan",
+        "litsti",
+        "comred1",
+        "comgre"
+      ]
+    },
+    {
+      "slug": "gulls-terns-and-skimmers",
+      "title": {
+        "en": "Gulls, Terns, and Skimmers and Grebes",
+        "nl": "Meeuwen, Sterns en Schaarbekken en Futen"
+      },
+      "groups": [
+        "gulls-terns-and-skimmers",
+        "grebes"
+      ],
+      "species": [
+        "bkhgul",
+        "grcgre1",
+        "litgre1",
+        "comter"
+      ]
+    },
+    {
+      "slug": "storks",
+      "title": {
+        "en": "Storks, Cormorants and Anhingas and Herons, Ibis, and Allies",
+        "nl": "Ooievaars, Aalscholvers en Slangehalsvogels en Reigers, Ibissen en aanverwanten"
+      },
+      "groups": [
+        "storks",
+        "cormorants-and-anhingas",
+        "herons-ibis-and-allies"
+      ],
+      "species": [
+        "grecor",
+        "litegr",
+        "graher1",
+        "greegr",
+        "whisto1"
+      ]
+    },
+    {
+      "slug": "vultures-hawks-and-allies-1",
+      "title": {
+        "en": "Vultures, Hawks, and Allies",
+        "nl": "Gieren, Arenden, Buizerds, Haviken en aanverwanten"
+      },
+      "groups": [
+        "vultures-hawks-and-allies"
+      ],
+      "species": [
+        "wemhar1",
+        "booeag1",
+        "shteag1",
+        "lolbuz1"
+      ]
+    },
+    {
+      "slug": "vultures-hawks-and-allies-2",
+      "title": {
+        "en": "Vultures, Hawks, and Allies",
+        "nl": "Gieren, Arenden, Buizerds, Haviken en aanverwanten"
+      },
+      "groups": [
+        "vultures-hawks-and-allies"
+      ],
+      "species": [
+        "combuz1",
+        "blakit1",
+        "eurspa1",
+        "monhar1"
+      ]
+    },
+    {
+      "slug": "owls",
+      "title": {
+        "en": "Owls, Hoopoes, Bee-eaters, Kingfishers and Rollers and Allies",
+        "nl": "Uilen, Hoppen, Bijeneters, IJsvogels en Scharrelaars en aanverwanten"
+      },
+      "groups": [
+        "owls",
+        "hoopoes",
+        "bee-eaters",
+        "kingfishers",
+        "rollers-and-allies"
+      ],
+      "species": [
+        "eubeat1",
+        "hoopoe",
+        "eurrol1",
+        "litowl1",
+        "comkin1",
+        "eursco1"
+      ]
+    },
+    {
+      "slug": "woodpeckers",
+      "title": {
+        "en": "Woodpeckers",
+        "nl": "Spechten"
+      },
+      "groups": [
+        "woodpeckers"
+      ],
+      "species": [
+        "grswoo",
+        "eugwoo2",
+        "syrwoo1",
+        "eurwry"
+      ]
+    },
+    {
+      "slug": "falcons-and-caracaras",
+      "title": {
+        "en": "Falcons and Caracaras, Old World Orioles and Shrikes",
+        "nl": "Valken en Caracaras, Wielewalen en Klauwieren"
+      },
+      "groups": [
+        "falcons-and-caracaras",
+        "old-world-orioles",
+        "shrikes"
+      ],
+      "species": [
+        "rebshr1",
+        "eurkes",
+        "legshr2",
+        "eugori2",
+        "perfal",
+        "eurhob"
+      ]
+    },
+    {
+      "slug": "jays-magpies-crows-and-ravens",
+      "title": {
+        "en": "Jays, Magpies, Crows, and Ravens",
+        "nl": "Gaaien, Eksters, Kraaien en Raven"
+      },
+      "groups": [
+        "jays-magpies-crows-and-ravens"
+      ],
+      "species": [
+        "rook1",
+        "eurmag1",
+        "eurjay1",
+        "comrav",
+        "hoocro1",
+        "eurjac"
+      ]
+    },
+    {
+      "slug": "tits-chickadees-and-titmice",
+      "title": {
+        "en": "Tits, Chickadees, and Titmice and Larks",
+        "nl": "Mezen en Leeuweriken"
+      },
+      "groups": [
+        "tits-chickadees-and-titmice",
+        "larks"
+      ],
+      "species": [
+        "skylar",
+        "crelar1",
+        "coatit2",
+        "blutit",
+        "gretit1",
+        "woolar1"
+      ]
+    },
+    {
+      "slug": "reed-warblers-and-allies",
+      "title": {
+        "en": "Reed Warblers and Allies and Martins and Swallows",
+        "nl": "Karekieten en aanverwanten en Zwaluwen"
+      },
+      "groups": [
+        "reed-warblers-and-allies",
+        "martins-and-swallows"
+      ],
+      "species": [
+        "barswa",
+        "comhom1",
+        "banswa",
+        "grrwar1",
+        "eurwar1",
+        "eaowar1"
+      ]
+    },
+    {
+      "slug": "leaf-warblers",
+      "title": {
+        "en": "Leaf Warblers, Bush Warblers and Allies and Long-tailed Tits and Bushtit",
+        "nl": "Boszangers, Struikzangers en aanverwanten en Long-tailed Tits and Bushtit"
+      },
+      "groups": [
+        "leaf-warblers",
+        "bush-warblers-and-allies",
+        "long-tailed-tits-and-bushtit"
+      ],
+      "species": [
+        "comchi1",
+        "wlwwar",
+        "cetwar1",
+        "lottit1"
+      ]
+    },
+    {
+      "slug": "sylviid-warblers",
+      "title": {
+        "en": "Sylviid Warblers and Nuthatches",
+        "nl": "Grasmussen en Boom- en Rotsklevers"
+      },
+      "groups": [
+        "sylviid-warblers",
+        "nuthatches"
+      ],
+      "species": [
+        "grewhi1",
+        "blackc1",
+        "eurnut2",
+        "leswhi4"
+      ]
+    },
+    {
+      "slug": "wrens",
+      "title": {
+        "en": "Wrens, Starlings and Mynas and Thrushes",
+        "nl": "Winterkoningen, Spreeuwen en Glansspreeuwen en Lijsters"
+      },
+      "groups": [
+        "wrens",
+        "starlings-and-mynas",
+        "thrushes"
+      ],
+      "species": [
+        "eursta",
+        "eurbla",
+        "misthr1",
+        "sonthr1",
+        "winwre4"
+      ]
+    },
+    {
+      "slug": "old-world-flycatchers-1",
+      "title": {
+        "en": "Old World Flycatchers",
+        "nl": "Vliegenvangers van de Oude Wereld"
+      },
+      "groups": [
+        "old-world-flycatchers"
+      ],
+      "species": [
+        "comred2",
+        "blared1",
+        "comnig1",
+        "whinch1",
+        "blueth"
+      ]
+    },
+    {
+      "slug": "old-world-flycatchers-2",
+      "title": {
+        "en": "Old World Flycatchers",
+        "nl": "Vliegenvangers van de Oude Wereld"
+      },
+      "groups": [
+        "old-world-flycatchers"
+      ],
+      "species": [
+        "norwhe",
+        "eurrob1",
+        "spofly2",
+        "stonec4"
+      ]
+    },
+    {
+      "slug": "accentors",
+      "title": {
+        "en": "Accentors and Old World Sparrows",
+        "nl": "Heggenmussen en Mussen van de Oude Wereld"
+      },
+      "groups": [
+        "accentors",
+        "old-world-sparrows"
+      ],
+      "species": [
+        "spaspa1",
+        "houspa",
+        "eutspa",
+        "dunnoc1"
+      ]
+    },
+    {
+      "slug": "wagtails-and-pipits",
+      "title": {
+        "en": "Wagtails and Pipits",
+        "nl": "Kwikstaarten en Piepers"
+      },
+      "groups": [
+        "wagtails-and-pipits"
+      ],
+      "species": [
+        "whiwag",
+        "meapip1",
+        "eaywag1",
+        "grywag",
+        "trepip",
+        "tawpip1"
+      ]
+    },
+    {
+      "slug": "finches-euphonias-and-allies",
+      "title": {
+        "en": "Finches, Euphonias, and Allies",
+        "nl": "Vinken, Euphonia's en aanverwanten"
+      },
+      "groups": [
+        "finches-euphonias-and-allies"
+      ],
+      "species": [
+        "comcha",
+        "eurlin1",
+        "eurgol",
+        "eurgre1",
+        "eursis"
+      ]
+    },
+    {
+      "slug": "old-world-buntings",
+      "title": {
+        "en": "Old World Buntings",
+        "nl": "Gorzen van de Oude Wereld"
+      },
+      "groups": [
+        "old-world-buntings"
+      ],
+      "species": [
+        "corbun1",
+        "yellow2",
+        "reebun",
+        "ortbun1",
+        "rocbun1",
+        "blhbun1"
+      ]
+    }
+  ],
+  "endemic_units": []
+}

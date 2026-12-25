@@ -1,0 +1,71 @@
+{
+  "country": "CAUCASUS-HIGH",
+  "intro": {
+    "en": "The high Caucasus holds birds found almost nowhere else, such as the Caucasian Grouse and Caucasian Snowcock. Start early around Stepantsminda, Tusheti, Shahdag or Aragats.",
+    "nl": "De hoge Kaukasus heeft vogels die je bijna nergens anders vindt, zoals het Kaukasisch korhoen en het Kaukasisch berghoen. Begin vroeg bij Stepantsminda, in Toesjetië, bij Sjahdag of op de Aragats."
+  },
+  "groups": {},
+  "units": {
+    "grouse-quail-and-allies": {
+      "title": {
+        "en": "Grouse, snowcocks and Corncrake",
+        "nl": "Korhoen, berghoenders en kwartelkoning"
+      },
+      "intro": {
+        "en": "Scan high slopes at first light and listen for whistles. The Corncrake rasps from mountain meadows.",
+        "nl": "Speur bij het eerste licht de hoge hellingen af en luister naar fluittonen. De kwartelkoning raspt in bergweiden."
+      }
+    },
+    "vultures-hawks-and-allies": {
+      "title": {
+        "en": "Vultures and Golden Eagle",
+        "nl": "Gieren en steenarend"
+      },
+      "intro": {
+        "en": "Wait for the air to warm. Tail shape is the quickest clue: wedge, short or long.",
+        "nl": "Wacht tot de lucht opwarmt. De staartvorm is de snelste aanwijzing: wigvormig, kort of lang."
+      }
+    },
+    "jays-magpies-crows-and-ravens": {
+      "title": {
+        "en": "Choughs, Shore Lark and Crag Martin",
+        "nl": "Kraaien, strandleeuwerik en rotszwaluw"
+      },
+      "intro": {
+        "en": "Around cliffs, passes and villages. Bill colour separates the two choughs.",
+        "nl": "Rond kliffen, passen en dorpen. De snavelkleur onderscheidt de alpenkraai van de alpenkauw."
+      }
+    },
+    "leaf-warblers": {
+      "title": {
+        "en": "Streams, cliffs and scrub",
+        "nl": "Beken, wanden en struweel"
+      },
+      "intro": {
+        "en": "A dipper on the river, a Wallcreeper on the rock face, a Ring Ouzel and a brown chiffchaff in the scrub.",
+        "nl": "Een waterspreeuw op de rivier, een rotskruiper op de wand, een beflijster en een bruine tjiftjaf in het struweel."
+      }
+    },
+    "old-world-flycatchers": {
+      "title": {
+        "en": "Redstart, accentors and snowfinch",
+        "nl": "Roodstaart, heggenmussen en sneeuwvink"
+      },
+      "intro": {
+        "en": "Birds of boulders, screes and snow patches. White in the wing or a striped head is what to look for.",
+        "nl": "Vogels van rotsblokken, puin en sneeuwvelden. Let op wit in de vleugel of een gestreepte kop."
+      }
+    },
+    "finches-euphonias-and-allies": {
+      "title": {
+        "en": "Mountain finches",
+        "nl": "Bergvinken"
+      },
+      "intro": {
+        "en": "Pink and red males are the stars. Look on flowery slopes and near the last bushes.",
+        "nl": "De roze en rode mannetjes zijn de blikvangers. Zoek op bloemrijke hellingen en bij de laatste struiken."
+      }
+    }
+  },
+  "species": {}
+}
