@@ -294,6 +294,12 @@ def _photo_urls(request, species, limit=2):
     return photos
 
 
+def _funding_goal():
+    from jizz.models import FundingGoal
+
+    return FundingGoal.objects.filter(year=2027).first()
+
+
 @require_GET
 def landing(request):
     context = base_context(
@@ -308,6 +314,7 @@ def landing(request):
             'for birders worldwide.'
         ),
         countries=_countries_for_request(request, 12),
+        funding=_funding_goal(),
     )
     return render(request, 'marketing/landing.html', context)
 

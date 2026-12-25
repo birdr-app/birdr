@@ -25,6 +25,15 @@ the files from there as soon as they exist, and falls back to building per reque
 don't. nginx can serve `sitemap.xml` straight from the directory; see docs/GOOGLE_OAUTH_PRODUCTION.md.
 Run it once by hand after deploying this, so the first request doesn't hit the slow path.
 
+```cron
+# Donation bar on the landing page: read the Stripe donations (needs STRIPE_API_KEY)
+*/15 * * * *  cd /path/to/jizz && ./venv/bin/python manage.py sync_funding >> /var/log/birdr/sync_funding.log 2>&1
+```
+
+`sync_funding` needs a Stripe restricted key with read access only to Payment Links, Checkout
+Sessions, PaymentIntents and Charges. Set it as `STRIPE_API_KEY` in the production settings or
+in the environment that cron sees. Never commit it.
+
 `league_generate` runs hourly so every timezone has tomorrow's quiz well before its midnight.
 
 One-off launch invite (check counts first):

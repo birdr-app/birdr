@@ -34,6 +34,12 @@ MEDIA_WIKIMEDIA_THUMB_WIDTH_PX = int(os.environ.get('MEDIA_WIKIMEDIA_THUMB_WIDTH
 # Width served to clients for Wikimedia images in game/API serializers (standard step).
 MEDIA_WIKIMEDIA_DISPLAY_WIDTH_PX = int(os.environ.get('MEDIA_WIKIMEDIA_DISPLAY_WIDTH_PX', '960'))
 # Object storage (Linode, S3-compatible). Set S3_HOST / S3_ACCESS_KEY / S3_SECRET_KEY in local.py.
+# Restricted read-only key used by `manage.py sync_funding` for the donation bar
+STRIPE_API_KEY = os.environ.get('STRIPE_API_KEY', '')
+STRIPE_DONATION_LINK = 'https://buy.stripe.com/9B63cxbog6bzgWJ1gv7Vm00'
+# Donations from this date on count towards the 2027 goal
+STRIPE_DONATIONS_SINCE = '2026-12-25'
+
 S3_HOST = os.environ.get('S3_HOST', '')  # de-fra-1.linodeobjects.com
 S3_ACCESS_KEY = os.environ.get('S3_ACCESS_KEY', '')
 S3_SECRET_KEY = os.environ.get('S3_SECRET_KEY', '')

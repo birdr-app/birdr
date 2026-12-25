@@ -2923,3 +2923,35 @@ class CourseLessonResult(models.Model):
 
     def __str__(self):
         return f'{self.user_id} {self.course} week {self.week}: {self.score}/{self.total}'
+
+
+class FundingGoal(models.Model):
+    """Running costs for one year and how much has been donated; drives the bar on the landing page."""
+
+    year = models.PositiveSmallIntegerField(unique=True)
+    monthly_cost_eur = models.PositiveIntegerField(default=95)
+    stripe_eur = models.PositiveIntegerField(
+        default=0, help_text='Donated through the Stripe payment link. Filled by manage.py sync_funding.'
+    )
+    other_eur = models.PositiveIntegerField(default=0, help_text='Donations received outside Stripe, added by hand.')
+    synced_at = models.DateTimeField(null=True, blank=True)
+
+    class Meta:
+        ordering = ['-year']
+
+    def __str__(self):
+        return f'{self.year}: €{self.raised_eur} of €{self.goal_eur}'
+
+    @property
+    def raised_eur(self):
+        return self.stripe_eur + self.other_eur
+
+    @property
+    def goal_eur(self):
+        return self.monthly_cost_eur * 12
+
+    @property
+    def percent(self):
+        if not self.goal_eur:
+            return 0
+        return min(100, round(100 * self.raised_eur / self.goal_eur))

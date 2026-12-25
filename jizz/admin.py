@@ -21,7 +21,7 @@ from django.utils.html import format_html, format_html_join
 from django.utils.http import urlencode
 from django.utils.safestring import mark_safe
 
-from jizz.models import CourseLessonResult, CoursePhotoPick, QuestionMediaReady
+from jizz.models import CourseLessonResult, CoursePhotoPick, FundingGoal, QuestionMediaReady
 from jizz.models import (Answer, FlockSharedGame, SharedGame, SharedGameAttempt, BirdrJourney, BirdrJourneyGame, Country,
                          CountrySpecies, CountrySpeciesFrequency, Feedback, FlagQuestion, Game, JourneyLevel,
                          JourneyStep, Page, Player,
@@ -2687,3 +2687,10 @@ class SpeciesAliasAdmin(admin.ModelAdmin):
 class TaxonomyVersionAdmin(admin.ModelAdmin):
     list_display = ['version', 'imported_at']
     readonly_fields = ['imported_at', 'summary']
+
+
+@register(FundingGoal)
+class FundingGoalAdmin(admin.ModelAdmin):
+    list_display = ['year', 'raised_eur', 'stripe_eur', 'other_eur', 'monthly_cost_eur', 'goal_eur', 'synced_at']
+    list_editable = ['other_eur', 'monthly_cost_eur']
+    readonly_fields = ['stripe_eur', 'synced_at']

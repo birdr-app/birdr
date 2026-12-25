@@ -912,8 +912,16 @@
     }
     @media (min-width: 860px) {
       .support-home { grid-template-columns: minmax(0, 1fr) 360px; }
-      .support-home .support-form { grid-column: 2; grid-row: 1 / span 10; }
+      .support-home .support-form,
+      .support-home .support-goal { grid-column: 2; grid-row: 1 / span 10; }
     }
+    .support-goal { display: grid; gap: 8px; text-align: center; padding: 8px 0 4px; }
+    .support-goal p { margin: 0; }
+    .support-goal-title, .support-goal-figure { font-weight: 700; }
+    .support-goal-bar { height: 18px; border-radius: 999px; background: var(--line); overflow: hidden; }
+    .support-goal-bar span { display: block; height: 100%; background: var(--birdr-800); }
+    .support-goal-note { font-size: 0.9rem; }
+    .support-goal .btn { justify-self: center; margin-top: 6px; }
     .support-form {
       display: grid;
       justify-items: center;
@@ -1422,29 +1430,6 @@
       cursor: pointer;
     }
     .login-dialog-close:hover { background: var(--birdr-50); }
-    .support-dialog {
-      width: min(460px, calc(100vw - 24px));
-      max-height: calc(100dvh - 24px);
-      overflow: hidden;
-    }
-    .support-dialog-panel { padding: 48px 12px 12px; }
-    /* The widget shows its own title; keep ours for screen readers only */
-    .support-dialog-panel h2 {
-      position: absolute;
-      width: 1px;
-      height: 1px;
-      overflow: hidden;
-      clip: rect(0 0 0 0);
-      white-space: nowrap;
-    }
-    .support-frame {
-      display: block;
-      width: 100%;
-      height: min(820px, calc(100dvh - 96px));
-      border: 0;
-      border-radius: 14px;
-      background: #fff;
-    }
     .login-form p { margin: 0 0 12px; }
     .login-form label { display: block; font-size: 0.85rem; font-weight: 600; margin: 0 0 4px; }
     .login-form input {
@@ -1726,7 +1711,6 @@
     </nav>
     {% endif %}
     {% include "marketing/_login_modal.html" %}
-    {% include "marketing/_support_dialog.html" %}
     {% block content %}{% endblock %}
   </main>
   <footer class="site">
@@ -1764,7 +1748,7 @@
           <li><a href="{{ '/site/updates/'|mpath }}">{% mt "Updates" %}</a></li>
           <li><a href="{{ '/site/newsletter/'|mpath }}">{% mt "Newsletter example" %}</a></li>
           <li><a href="https://www.facebook.com/groups/birdrcommunity" target="_blank" rel="noopener noreferrer">{% mt "Facebook group" %}</a></li>
-          <li><a href="https://buymeacoffee.com/loekd" target="_blank" rel="noopener noreferrer" data-support-open aria-haspopup="dialog" aria-controls="support-dialog">{% mt "Buy me a coffee" %}</a></li>
+          <li><a href="https://buy.stripe.com/9B63cxbog6bzgWJ1gv7Vm00" target="_blank" rel="noopener noreferrer">{% mt "Buy me a coffee" %}</a></li>
           <li><a href="https://github.com/birdr-app/birdr/issues" target="_blank" rel="noopener noreferrer">{% mt "GitHub issues" %}</a></li>
           <li><a href="{{ '/site/page/about/'|mpath }}">{% mt "About Motmot" %}</a></li>
           <li><a href="{{ '/site/page/privacy/'|mpath }}">{% mt "Privacy Policy" %}</a></li>
@@ -1773,25 +1757,6 @@
       </div>
     </div>
   </footer>
-  <script>
-  (function () {
-    // Buy Me a Coffee opens in a dialog; without it the links just go to buymeacoffee.com
-    var dialog = document.getElementById('support-dialog');
-    if (!dialog || !dialog.showModal) return;
-    var frame = dialog.querySelector('iframe');
-    document.addEventListener('click', function (e) {
-      var opener = e.target.closest('[data-support-open]');
-      if (!opener) return;
-      e.preventDefault();
-      if (!frame.getAttribute('src')) frame.setAttribute('src', frame.dataset.src);
-      dialog.showModal();
-    });
-    dialog.querySelector('.js-close-support').addEventListener('click', function () { dialog.close(); });
-    dialog.addEventListener('click', function (e) {
-      if (e.target === dialog) dialog.close();
-    });
-  })();
-  </script>
   <script>
   (function () {
     var login = document.getElementById('nav-login');
