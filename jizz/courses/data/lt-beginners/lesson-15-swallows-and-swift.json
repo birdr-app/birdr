@@ -1,0 +1,438 @@
+{
+  "course": "lt-beginners",
+  "week": 15,
+  "slug": "swallows-and-swift",
+  "part": 2,
+  "kind": "species",
+  "season": "summer",
+  "minutes": 10,
+  "title": {
+    "lt": "Kregždės ir čiurlys",
+    "en": "Swallows and swift"
+  },
+  "subtitle": {
+    "lt": "Keturi vasaros skrajūnai",
+    "en": "Four summer fliers"
+  },
+  "intro": {
+    "lt": "Kai pasirodo kregždės, vasara jau čia. Visi keturi šios pamokos paukščiai gaudo vabzdžius ore ir žiemoja Afrikoje. Atskiria juos uodegos forma ir baltos dėmės.\n\nSenas posakis: viena kregždė dar ne pavasaris.",
+    "en": "When the swallows appear, summer is near. All four birds in this lesson catch insects in flight and winter in Africa. Tail shape and white patches tell them apart.\n\nAs the saying goes, one swallow does not make a spring."
+  },
+  "words": [
+    {
+      "term": {
+        "lt": "antuodegis",
+        "en": "rump"
+      },
+      "explain": {
+        "lt": "Nugaros apačia virš uodegos.",
+        "en": "The lower back above the tail."
+      }
+    },
+    {
+      "term": {
+        "lt": "uodegos šakos",
+        "en": "tail streamers"
+      },
+      "explain": {
+        "lt": "Ilgos smailios uodegos kraštinės plunksnos.",
+        "en": "Long thin outer tail feathers."
+      }
+    }
+  ],
+  "words_shown": "inline: bold on the bird cards, with the explanation under the look-for lines",
+  "birds": [
+    {
+      "species_id": 7643,
+      "ebird_code": "barswa",
+      "latin": "Hirundo rustica",
+      "name": {
+        "lt": "Šelmeninė kregždė",
+        "en": "Swallow"
+      },
+      "plumage": {
+        "lt": "suaugęs paukštis",
+        "en": "adult"
+      },
+      "look_for": [
+        {
+          "lt": "Labai ilgos **uodegos šakos**",
+          "en": "Very long **tail streamers**"
+        },
+        {
+          "lt": "Tamsiai mėlyna nugara, raudona gerklė",
+          "en": "Dark blue above with a red throat"
+        },
+        {
+          "lt": "Kreminė apačia",
+          "en": "Creamy underparts"
+        }
+      ],
+      "where_when": {
+        "lt": "Kaimuose, tvartuose ir virš pievų nuo balandžio iki rugsėjo.",
+        "en": "Farms, barns and meadows from April to September."
+      },
+      "media": {
+        "card": [
+          846528,
+          846540
+        ],
+        "quiz": [
+          846554,
+          846589,
+          846604,
+          846573,
+          846647,
+          846652,
+          846606,
+          846605
+        ]
+      },
+      "media_from": {
+        "course": "nl-beginners",
+        "week": 15
+      },
+      "sound": {
+        "type": "song",
+        "chosen": [
+          {
+            "media_id": 1295416,
+            "xeno_canto": "XC1043386",
+            "type": "song",
+            "country": "Germany",
+            "quality": "A",
+            "seconds": 78.0,
+            "background_species": 0,
+            "recordist": "Beatrix Saadi-Varchmin"
+          },
+          {
+            "media_id": 1295428,
+            "xeno_canto": "XC1026106",
+            "type": "song",
+            "country": "United Kingdom",
+            "quality": "A",
+            "seconds": 237.0,
+            "background_species": 2,
+            "recordist": "David Boyle"
+          },
+          {
+            "media_id": 1295432,
+            "xeno_canto": "XC994586",
+            "type": "song",
+            "country": "Spain",
+            "quality": "A",
+            "seconds": 182.0,
+            "background_species": 2,
+            "recordist": "João Ferreira Tomás"
+          }
+        ],
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 19,
+        "pick": "xeno-canto song, Netherlands, Belgium, Germany first, quality A, no other birds",
+        "describe": {
+          "lt": "Linksmas čiulbėjimas su trumpu brazdėjimu.",
+          "en": "A cheerful twitter ending in a dry rattle."
+        }
+      }
+    },
+    {
+      "species_id": 7651,
+      "ebird_code": "comhom1",
+      "latin": "Delichon urbicum",
+      "name": {
+        "lt": "Langinė kregždė",
+        "en": "House Martin"
+      },
+      "plumage": {
+        "lt": "suaugęs paukštis",
+        "en": "adult"
+      },
+      "look_for": [
+        {
+          "lt": "Baltas **antuodegis**",
+          "en": "White **rump**"
+        },
+        {
+          "lt": "Balta apačia, juodai mėlyna nugara",
+          "en": "Pure white below, blue-black above"
+        },
+        {
+          "lt": "Trumpai išraižyta uodega",
+          "en": "Short forked tail"
+        }
+      ],
+      "where_when": {
+        "lt": "Miestuose ir kaimuose nuo balandžio pabaigos iki rugsėjo; lizdus lipdo po stogų atbrailomis.",
+        "en": "Towns and villages from late April to September; builds mud nests under eaves."
+      },
+      "media": {
+        "card": [
+          1345413,
+          1345325,
+          1345327
+        ],
+        "quiz": [
+          1345352,
+          1345412,
+          1345344,
+          1345338,
+          1345322,
+          1345313,
+          1345299
+        ]
+      },
+      "media_from": {
+        "course": "nl-beginners",
+        "week": 15
+      },
+      "sound": {
+        "type": "song",
+        "chosen": [
+          {
+            "media_id": 1345454,
+            "xeno_canto": "XC854550",
+            "type": "song",
+            "country": "United Kingdom",
+            "quality": "A",
+            "seconds": 60.0,
+            "background_species": 0,
+            "recordist": "David Pennington"
+          },
+          {
+            "media_id": 1345460,
+            "xeno_canto": "XC722482",
+            "type": "song",
+            "country": "Spain",
+            "quality": "A",
+            "seconds": 78.0,
+            "background_species": 0,
+            "recordist": "SonoNatura"
+          },
+          {
+            "media_id": 1345462,
+            "xeno_canto": "XC722476",
+            "type": "song",
+            "country": "Spain",
+            "quality": "A",
+            "seconds": 79.0,
+            "background_species": 0,
+            "recordist": "SonoNatura"
+          }
+        ],
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 18,
+        "pick": "xeno-canto song, Netherlands, Belgium, Germany first, quality A, no other birds",
+        "describe": {
+          "lt": "Sausas „prrit“.",
+          "en": "A dry \"prrit\"."
+        }
+      }
+    },
+    {
+      "species_id": 7601,
+      "ebird_code": "banswa",
+      "latin": "Riparia riparia",
+      "name": {
+        "lt": "Urvinė kregždė",
+        "en": "Sand Martin"
+      },
+      "plumage": {
+        "lt": "suaugęs paukštis",
+        "en": "adult"
+      },
+      "look_for": [
+        {
+          "lt": "Ruda nugara",
+          "en": "Brown above"
+        },
+        {
+          "lt": "Balta apačia su ruda juosta per krūtinę",
+          "en": "White below with a brown breast band"
+        },
+        {
+          "lt": "Maža, trumpa uodega",
+          "en": "Small with a short tail"
+        }
+      ],
+      "where_when": {
+        "lt": "Peri urveliuose upių šlaituose, pavyzdžiui, Neries, ir karjeruose; nuo balandžio pabaigos iki rugpjūčio.",
+        "en": "Nests in holes in river banks, such as along the Neris, and in quarries; late April to August."
+      },
+      "media": {
+        "card": [
+          1345169,
+          1345146,
+          1345128
+        ],
+        "quiz": [
+          1345095,
+          1345079,
+          1345224,
+          1345211,
+          1345122,
+          1345112,
+          1345111,
+          1345080,
+          1345078
+        ]
+      },
+      "media_from": {
+        "course": "nl-beginners",
+        "week": 15
+      },
+      "sound": {
+        "type": "song",
+        "chosen": [
+          {
+            "media_id": 1345263,
+            "xeno_canto": "XC426147",
+            "type": "song",
+            "country": "Netherlands",
+            "quality": "A",
+            "seconds": 145.0,
+            "background_species": 1,
+            "recordist": "Joost van Bruggen"
+          },
+          {
+            "media_id": 1345268,
+            "xeno_canto": "XC184471",
+            "type": "song",
+            "country": "Poland",
+            "quality": "A",
+            "seconds": 51.0,
+            "background_species": 4,
+            "recordist": "Jarek Matusiak"
+          },
+          {
+            "media_id": 1345253,
+            "xeno_canto": "XC826721",
+            "type": "song",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 116.0,
+            "background_species": 0,
+            "recordist": "Esperanza Poveda"
+          }
+        ],
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto song, Netherlands, Belgium, Germany first, quality A, no other birds",
+        "describe": {
+          "lt": "Kimus, čirškiantis „čžrr“.",
+          "en": "A rasping, dry chatter."
+        }
+      }
+    },
+    {
+      "species_id": 1352,
+      "ebird_code": "comswi",
+      "latin": "Apus apus",
+      "name": {
+        "lt": "Juodasis čiurlys",
+        "en": "Swift"
+      },
+      "plumage": {
+        "lt": "suaugęs paukštis",
+        "en": "adult"
+      },
+      "look_for": [
+        {
+          "lt": "Visas tamsus, šviesi gerklė",
+          "en": "All dark with a pale throat"
+        },
+        {
+          "lt": "Ilgi sparnai kaip pjautuvas",
+          "en": "Long scythe-shaped wings"
+        },
+        {
+          "lt": "Skraido garsiai spiegdamas",
+          "en": "Screams as it races"
+        }
+      ],
+      "where_when": {
+        "lt": "Miestuose nuo gegužės vidurio iki rugpjūčio pradžios.",
+        "en": "Towns from mid-May to early August."
+      },
+      "media": {
+        "card": [
+          240301,
+          240299,
+          240302
+        ],
+        "quiz": [
+          240287,
+          240266,
+          240264,
+          240257,
+          240256,
+          240254,
+          240252,
+          240250,
+          240221,
+          240195
+        ]
+      },
+      "media_from": {
+        "course": "nl-beginners",
+        "week": 15
+      },
+      "sound": {
+        "type": "",
+        "chosen": [],
+        "describe": {
+          "lt": "Aukštas spiegimas „sriii“.",
+          "en": "A high screaming \"sreee\"."
+        },
+        "status": "no recordings: not a bird you tell apart by voice"
+      },
+      "note": {
+        "lt": "Čiurlys ne kregždė: jis giminingas kolibriams.",
+        "en": "The Swift is not a swallow: it is related to hummingbirds."
+      }
+    }
+  ],
+  "compare": {
+    "after_species_id": 1352,
+    "species_ids": [
+      7643,
+      1352
+    ],
+    "title": {
+      "lt": "Kregždė ar čiurlys?",
+      "en": "Swallow or Swift?"
+    },
+    "text": {
+      "lt": "Kregždės apačia šviesi, uodega su ilgomis šakomis. Čiurlys visas tamsus, sparnai tarsi pjautuvas, spiegia skriedamas tarp namų.",
+      "en": "The swallow is pale below with long streamers. The Swift is all dark, with sickle wings, screaming between houses."
+    }
+  },
+  "quiz": {
+    "questions": 8,
+    "photos_from": "quiz",
+    "answers_from": "this lesson",
+    "review_from": [
+      13,
+      14
+    ],
+    "review_questions": 2,
+    "position": "last step of the lesson"
+  },
+  "outside": {
+    "lt": "Vasaros vakarą pažiūrėk į dangų. Suskaičiuok, kiek kregždžių rūšių matai. Ar spiegia čiurliai?",
+    "en": "Look up on a summer evening. How many kinds of swallow? Are swifts screaming?"
+  },
+  "outside_shown": "on the done screen, after the quiz",
+  "next": {
+    "lt": "Kitą savaitę: kikiliniai.",
+    "en": "Next week: finches."
+  },
+  "flow": [
+    "intro",
+    "bird:7643",
+    "bird:7651",
+    "bird:7601",
+    "bird:1352",
+    "quiz",
+    "done"
+  ]
+}

@@ -1,0 +1,367 @@
+{
+  "course": "lt-beginners",
+  "week": 12,
+  "slug": "birds-of-prey",
+  "part": 2,
+  "kind": "species",
+  "season": "any",
+  "minutes": 12,
+  "title": {
+    "lt": "Plėšrieji paukščiai",
+    "en": "Birds of prey"
+  },
+  "subtitle": {
+    "lt": "Penki plėšrūnai, kuriuos gali pamatyti iš kelio",
+    "en": "Five raptors you can see from the road"
+  },
+  "intro": {
+    "lt": "Plėšrūnus pažinti padeda ne spalva, o silueto forma ir skrydžio būdas: plačius sparnus turintis suopis sklando ratu, paukštvanagis greitai mostaguoja ir sklendžia, pelėsakalis „kaba“ ore.\n\nLietuvoje mažasis erelis rėksnys yra vienas dažnesnių erelių, o nuo suopio jį skiria tamsesnė, plačiais sparnais figūra.",
+    "en": "With raptors, shape and flight matter more than colour: a buzzard circles on broad wings, a Sparrowhawk flaps and glides, a Kestrel hovers.\n\nThe Lesser Spotted Eagle is one of the commoner eagles in Lithuania; a darker, broader-winged silhouette sets it apart from a buzzard."
+  },
+  "words": [
+    {
+      "term": {
+        "lt": "sparnų pirštai",
+        "en": "fingers"
+      },
+      "explain": {
+        "lt": "Ilgosios plunksnos sparno gale, išskėstos kaip pirštai.",
+        "en": "The long feathers at the wingtip, spread like fingers."
+      }
+    },
+    {
+      "term": {
+        "lt": "uodegos juosta",
+        "en": "tail band"
+      },
+      "explain": {
+        "lt": "Tamsus dryžis per uodegą.",
+        "en": "A dark stripe across the tail."
+      }
+    }
+  ],
+  "words_shown": "inline: bold on the bird cards, with the explanation under the look-for lines",
+  "birds": [
+    {
+      "species_id": 2944,
+      "ebird_code": "combuz1",
+      "latin": "Buteo buteo",
+      "name": {
+        "lt": "Paprastasis suopis",
+        "en": "Buzzard"
+      },
+      "plumage": {
+        "lt": "suaugęs paukštis, nuo šviesaus iki tamsaus",
+        "en": "adult, pale to dark"
+      },
+      "look_for": [
+        {
+          "lt": "Platūs sparnai, trumpa apvali uodega",
+          "en": "Broad wings and a short rounded tail"
+        },
+        {
+          "lt": "Rudas, spalva labai įvairi",
+          "en": "Brown, very variable"
+        },
+        {
+          "lt": "Sklando ratu ir miaukia",
+          "en": "Circles and mews"
+        }
+      ],
+      "where_when": {
+        "lt": "Dažniausias plėšrūnas: miškai ir laukai, daugiausia kovo-spalio mėnesiais, dalis žiemoja.",
+        "en": "The commonest raptor: woods and fields, mostly March–October, some winter."
+      },
+      "media": {
+        "card": [
+          439662,
+          439739
+        ],
+        "quiz": [
+          439721,
+          439661,
+          439762,
+          439675,
+          439775
+        ]
+      },
+      "media_from": {
+        "course": "nl-beginners",
+        "week": 12
+      },
+      "sound": {
+        "type": "",
+        "chosen": [],
+        "describe": {
+          "lt": "Ilgas miaukimas „piju“.",
+          "en": "A long mewing \"pee-oo\"."
+        },
+        "status": "no recordings: not a bird you tell apart by voice"
+      }
+    },
+    {
+      "species_id": 2824,
+      "ebird_code": "wemhar1",
+      "latin": "Circus aeruginosus",
+      "name": {
+        "lt": "Nendrinė lingė",
+        "en": "Marsh Harrier"
+      },
+      "plumage": {
+        "lt": "patelė",
+        "en": "female"
+      },
+      "look_for": [
+        {
+          "lt": "Ilgi sparnai, skraido žemai virš nendrių",
+          "en": "Long wings, flies low over reeds"
+        },
+        {
+          "lt": "Tamsiai ruda su kreminiu viršugalviu ir gerkle",
+          "en": "Dark brown with a cream crown and throat"
+        },
+        {
+          "lt": "Sklendžia sparnus laikydama V forma",
+          "en": "Glides with wings raised in a V"
+        }
+      ],
+      "where_when": {
+        "lt": "Nendrynuose ir šlapžemėse nuo balandžio iki rugsėjo.",
+        "en": "Reedbeds and wetlands, April to September."
+      },
+      "media": {
+        "card": [
+          423899,
+          423920,
+          423919
+        ],
+        "quiz": [
+          424014,
+          423917,
+          424007,
+          424000,
+          423992,
+          423980
+        ]
+      },
+      "media_from": {
+        "course": "nl-beginners",
+        "week": 12
+      },
+      "sound": {
+        "type": "",
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
+      }
+    },
+    {
+      "species_id": 2787,
+      "ebird_code": "leseag1",
+      "latin": "Clanga pomarina",
+      "name": {
+        "lt": "Mažasis erelis rėksnys",
+        "en": "Lesser Spotted Eagle"
+      },
+      "plumage": {
+        "lt": "suaugęs paukštis",
+        "en": "adult"
+      },
+      "look_for": [
+        {
+          "lt": "Tamsiai rudas, ilgais plačiais sparnais",
+          "en": "Dark brown with long broad wings"
+        },
+        {
+          "lt": "Aiškūs **sparnų pirštai** skrendant",
+          "en": "Clear **fingers** at the wingtips in flight"
+        },
+        {
+          "lt": "Sklando lėtai, sparnai truputį nulinkę",
+          "en": "Soars slowly with wings slightly drooped"
+        }
+      ],
+      "where_when": {
+        "lt": "Medžiais apaugusios pievos ir miškai nuo balandžio iki rugsėjo; ieško varlių ir pelių, dažnai vaikščiodamas.",
+        "en": "Meadows with woods from April to September; hunts frogs and voles, often on foot."
+      },
+      "media": {
+        "card": [
+          418355,
+          418451,
+          418394
+        ],
+        "quiz": [
+          418397,
+          418454,
+          418447,
+          418334,
+          418449,
+          418312
+        ]
+      },
+      "sound": {
+        "type": "",
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
+      },
+      "dont_confuse": {
+        "lt": "Paprastasis suopis: mažesnis, įvairiaspalvis, trumpesniais sparnų pirštais.",
+        "en": "Common Buzzard: smaller, more variable, shorter fingers."
+      }
+    },
+    {
+      "species_id": 3980,
+      "ebird_code": "eurkes",
+      "latin": "Falco tinnunculus",
+      "name": {
+        "lt": "Paprastasis pelėsakalis",
+        "en": "Kestrel"
+      },
+      "plumage": {
+        "lt": "suaugęs patinas",
+        "en": "adult male"
+      },
+      "look_for": [
+        {
+          "lt": "Kabo vienoje vietoje plazdėdamas",
+          "en": "Hovers in one spot"
+        },
+        {
+          "lt": "Pilkšvai mėlyna galva ir rausva dėmėta nugara",
+          "en": "Blue-grey head and spotted chestnut back"
+        },
+        {
+          "lt": "Ilga uodega, gale tamsi **uodegos juosta**",
+          "en": "Long tail with a dark **tail band**"
+        }
+      ],
+      "where_when": {
+        "lt": "Laukuose ir pakelėse, daugiausia vasarą.",
+        "en": "Fields and roadsides, mostly in summer."
+      },
+      "media": {
+        "card": [
+          548588,
+          548643
+        ],
+        "quiz": [
+          548671,
+          548564,
+          548597,
+          548692,
+          548638,
+          548559
+        ]
+      },
+      "media_from": {
+        "course": "nl-beginners",
+        "week": 12
+      },
+      "sound": {
+        "type": "",
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
+      }
+    },
+    {
+      "species_id": 2874,
+      "ebird_code": "eurspa1",
+      "latin": "Accipiter nisus",
+      "name": {
+        "lt": "Paukštvanagis",
+        "en": "Sparrowhawk"
+      },
+      "plumage": {
+        "lt": "suaugęs paukštis",
+        "en": "adult"
+      },
+      "look_for": [
+        {
+          "lt": "Trumpi apvalūs sparnai, ilga uodega",
+          "en": "Short rounded wings and a long tail"
+        },
+        {
+          "lt": "Skersai dryžuota krūtinė",
+          "en": "Barred breast"
+        },
+        {
+          "lt": "Geltona akis, puola staiga tarp krūmų",
+          "en": "Yellow eye; dashes between bushes"
+        }
+      ],
+      "where_when": {
+        "lt": "Miškuose ir miestų parkuose ištisus metus; puola paukščius prie lesyklų.",
+        "en": "Woods and town parks all year; hunts birds at feeders."
+      },
+      "media": {
+        "card": [
+          430469,
+          430472,
+          430392
+        ],
+        "quiz": [
+          430466,
+          430465,
+          430446,
+          430405,
+          430386,
+          430399,
+          430373
+        ]
+      },
+      "sound": {
+        "type": "",
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
+      },
+      "dont_confuse": {
+        "lt": "Gegutė: panašiai dryžuota, bet lėčiau skraido ir ku-kuoja.",
+        "en": "Cuckoo: similar barring but calls its name."
+      }
+    }
+  ],
+  "compare": {
+    "after_species_id": 2787,
+    "species_ids": [
+      2944,
+      2787
+    ],
+    "title": {
+      "lt": "Suopis ar erelis rėksnys?",
+      "en": "Buzzard or Lesser Spotted Eagle?"
+    },
+    "text": {
+      "lt": "Erelis didesnis, tamsesnis, su ilgais „pirštais“ ir sklendžia nuleidęs sparnus. Suopis smulkesnis, spalva įvairi ir sparnus laiko kiek pakeltus.",
+      "en": "The eagle is bigger and darker with long fingers and soars with drooped wings. The buzzard is smaller, more variable and holds its wings slightly raised."
+    }
+  },
+  "quiz": {
+    "questions": 8,
+    "photos_from": "quiz",
+    "answers_from": "this lesson",
+    "review_from": [
+      11
+    ],
+    "review_questions": 2,
+    "position": "last step of the lesson"
+  },
+  "outside": {
+    "lt": "Kelyje dairykis į stulpus. Ar tupi suopis? Jei kas nors „kabo“ ore, tai greičiausiai pelėsakalis.",
+    "en": "Watch the fence posts from the road. A buzzard? Something hovering is probably a Kestrel."
+  },
+  "outside_shown": "on the done screen, after the quiz",
+  "next": {
+    "lt": "Kitą savaitę: miške.",
+    "en": "Next week: in the woods."
+  },
+  "flow": [
+    "intro",
+    "bird:2944",
+    "bird:2824",
+    "bird:2787",
+    "bird:3980",
+    "bird:2874",
+    "quiz",
+    "done"
+  ]
+}

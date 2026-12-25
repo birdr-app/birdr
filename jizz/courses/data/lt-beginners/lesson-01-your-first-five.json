@@ -1,0 +1,602 @@
+{
+  "course": "lt-beginners",
+  "week": 1,
+  "slug": "your-first-five",
+  "part": 1,
+  "kind": "species",
+  "season": "any",
+  "minutes": 10,
+  "title": {
+    "lt": "Tavo pirmasis penketas",
+    "en": "Your first five"
+  },
+  "subtitle": {
+    "lt": "Paukščiai, kuriuos pamatysi pro langą",
+    "en": "Birds you can see from your window"
+  },
+  "intro": {
+    "lt": "Pradėkime nuo kiemo. Pasidaryk arbatos, atsisėsk prie lango ir pažiūrėk į lauką. Visai tikėtina, kad per dešimt minučių pamatysi bent tris iš penkių šios pamokos paukščių. Zylės ir naminis žvirblis Lietuvoje gyvena ištisus metus, o juodasis strazdas ir baltoji kielė labiausiai matomi nuo pavasario iki rudens.\n\nŠioje pamokoje išmoksi atpažinti penkis paukščius. Kiekvienam rasi tris dalykus, į kuriuos verta žiūrėti. Paryškinti žodžiai yra paukščio kūno dalys; ką jie reiškia, paaiškinta turinyje. Juodojo strazdo ir naminio žvirblio kol kas žiūrime tik patinus: patelės atrodo visai kitaip ir sulauks savo pamokos 5 savaitę.\n\nPamokos pabaigoje laukia trumpa aštuonių klausimų viktorina.",
+    "en": "We start close to home. Make a cup of tea, sit by the window and look outside. There's a good chance that within ten minutes you'll see at least three of the five birds in this lesson. The tits and the House Sparrow live in Lithuania all year round; the Blackbird and the White Wagtail you see mostly from spring to autumn.\n\nIn this lesson you learn to recognise five birds. For each bird you get three things to look for. Words in bold are parts of a bird; you'll find what they mean on the card. For the Blackbird and the House Sparrow we only look at the male for now: the females look very different and get their own lesson in week 5.\n\nAt the end of the lesson there's a short quiz of eight questions."
+  },
+  "words": [
+    {
+      "term": {
+        "lt": "viršugalvis",
+        "en": "crown"
+      },
+      "explain": {
+        "lt": "Galvos viršus.",
+        "en": "The top of the head."
+      }
+    },
+    {
+      "term": {
+        "lt": "skruostas",
+        "en": "cheek"
+      },
+      "explain": {
+        "lt": "Galvos šonas žemiau akies.",
+        "en": "The side of the head, below the eye."
+      }
+    },
+    {
+      "term": {
+        "lt": "pagurklis",
+        "en": "bib"
+      },
+      "explain": {
+        "lt": "Tamsi dėmė po snapu, ant gerklės.",
+        "en": "A dark patch on the throat."
+      }
+    },
+    {
+      "term": {
+        "lt": "krūtinė",
+        "en": "breast"
+      },
+      "explain": {
+        "lt": "Priekis tarp gerklės ir pilvo.",
+        "en": "The front, between throat and belly."
+      }
+    },
+    {
+      "term": {
+        "lt": "akies žiedas",
+        "en": "eye-ring"
+      },
+      "explain": {
+        "lt": "Žiedas aplink akį.",
+        "en": "A ring of bare skin or feathers around the eye."
+      }
+    }
+  ],
+  "words_shown": "inline: bold on the bird cards, with the explanation under the look-for lines",
+  "birds": [
+    {
+      "species_id": 7132,
+      "ebird_code": "gretit1",
+      "latin": "Parus major",
+      "name": {
+        "lt": "Didžioji zylė",
+        "en": "Great Tit"
+      },
+      "plumage": {
+        "lt": "suaugęs paukštis",
+        "en": "adult"
+      },
+      "look_for": [
+        {
+          "lt": "Juoda galva ir balti **skruostai**",
+          "en": "Black head with white **cheeks**"
+        },
+        {
+          "lt": "Geltona **krūtinė** su juodu dryžiu per vidurį, tarsi kaklaraiščiu",
+          "en": "Yellow **breast** with a black stripe down the middle, like a tie"
+        },
+        {
+          "lt": "Didesnė už mėlynąją zylę",
+          "en": "Bigger than a Blue Tit"
+        }
+      ],
+      "where_when": {
+        "lt": "Soduose, parkuose ir miškuose ištisus metus. Viena dažniausių lesyklų viešnių žiemą.",
+        "en": "Gardens, parks and woods all year round. One of the most regular winter visitors to a feeder."
+      },
+      "media": {
+        "card": [
+          805368,
+          805456,
+          805461
+        ],
+        "quiz": [
+          805357,
+          805392,
+          805444,
+          805405,
+          805362,
+          805376,
+          805493,
+          805411,
+          805387
+        ]
+      },
+      "media_from": {
+        "course": "nl-beginners",
+        "week": 1
+      },
+      "sound": {
+        "type": "song and call",
+        "pick": "xeno-canto both, Netherlands, Belgium, Germany first, quality A, no other birds",
+        "available": 16,
+        "chosen": [
+          {
+            "media_id": 1288063,
+            "xeno_canto": "XC996274",
+            "type": "song",
+            "country": "Netherlands",
+            "quality": "A",
+            "seconds": 79.0,
+            "background_species": 0,
+            "recordist": "Joost van Bruggen"
+          },
+          {
+            "media_id": 1288051,
+            "xeno_canto": "XC1072503",
+            "type": "call",
+            "country": "France",
+            "quality": "A",
+            "seconds": 72.0,
+            "background_species": 1,
+            "recordist": "Pablo Guillemaud"
+          },
+          {
+            "media_id": 1288057,
+            "xeno_canto": "XC1046158",
+            "type": "song",
+            "country": "France",
+            "quality": "A",
+            "seconds": 63.0,
+            "background_species": 0,
+            "recordist": "Jack Berteau"
+          }
+        ],
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "want": "both",
+        "describe": {
+          "lt": "Garsus, sūpuojantis dviejų natų kartojimas, pavasarį girdimas jau vasarį.",
+          "en": "A loud, see-sawing \"tea-cher, tea-cher\", heard already in February."
+        }
+      },
+      "note": {
+        "lt": "Patarimas: patino juodas dryžis platus ir siekia kojas, patelės siauresnis ir dažnai nutrūksta.",
+        "en": "Tip: a broad tie running down between the legs is a male; a thin one that often breaks off is a female."
+      }
+    },
+    {
+      "species_id": 7122,
+      "ebird_code": "blutit",
+      "latin": "Cyanistes caeruleus",
+      "name": {
+        "lt": "Mėlynoji zylė",
+        "en": "Blue Tit"
+      },
+      "plumage": {
+        "lt": "suaugęs paukštis",
+        "en": "adult"
+      },
+      "look_for": [
+        {
+          "lt": "Mėlynas **viršugalvis**",
+          "en": "Blue **crown**"
+        },
+        {
+          "lt": "Baltas veidas su tamsiu brūkšniu per akį",
+          "en": "White face with a dark line through the eye"
+        },
+        {
+          "lt": "Mažytė, geltonu pilvu ir mėlynais sparnais",
+          "en": "Small, yellow underneath, with blue wings"
+        }
+      ],
+      "where_when": {
+        "lt": "Soduose ir lapuočių miškuose ištisus metus. Mėgsta kaboti žemyn galva ant plonų šakelių ir lesyklų.",
+        "en": "Gardens and broadleaved woods all year round. Likes to hang upside down from thin twigs and feeders."
+      },
+      "media": {
+        "card": [
+          803756,
+          803705,
+          803702
+        ],
+        "quiz": [
+          803850,
+          803811,
+          803822,
+          803724,
+          803741,
+          803862,
+          803828
+        ]
+      },
+      "media_from": {
+        "course": "nl-beginners",
+        "week": 1
+      },
+      "sound": {
+        "type": "song",
+        "pick": "xeno-canto song, Netherlands, Belgium, Germany first, quality A, no other birds",
+        "available": 20,
+        "chosen": [
+          {
+            "media_id": 1287865,
+            "xeno_canto": "XC964470",
+            "type": "song",
+            "country": "Poland",
+            "quality": "A",
+            "seconds": 36.0,
+            "background_species": 0,
+            "recordist": "Jarek Matusiak"
+          },
+          {
+            "media_id": 1287852,
+            "xeno_canto": "XC991723",
+            "type": "song",
+            "country": "Spain",
+            "quality": "A",
+            "seconds": 52.0,
+            "background_species": 0,
+            "recordist": "Jacobo Ramil Millarengo"
+          },
+          {
+            "media_id": 1287861,
+            "xeno_canto": "XC972603",
+            "type": "song",
+            "country": "Italy",
+            "quality": "A",
+            "seconds": 70.0,
+            "background_species": 0,
+            "recordist": "Francesco Sottile"
+          }
+        ],
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "describe": {
+          "lt": "Aukštas „tsi-tsi-tsirrr“: dvi trys plonos natos ir trelė.",
+          "en": "A high \"tsee-tsee-tsirrrr\": thin notes followed by a trill."
+        }
+      },
+      "note": {
+        "lt": "Mėlynoji zylė mėgsta inkilus: pakabink vieną su maža landa ir pavasarį stebėk.",
+        "en": "Blue Tits love nest boxes: hang one up with a small hole and watch in spring."
+      }
+    },
+    {
+      "species_id": 9815,
+      "ebird_code": "houspa",
+      "latin": "Passer domesticus",
+      "name": {
+        "lt": "Naminis žvirblis",
+        "en": "House Sparrow"
+      },
+      "plumage": {
+        "lt": "suaugęs patinas",
+        "en": "adult male"
+      },
+      "look_for": [
+        {
+          "lt": "Pilkas **viršugalvis**",
+          "en": "Grey **crown**"
+        },
+        {
+          "lt": "Juodas **pagurklis**",
+          "en": "Black **bib**"
+        },
+        {
+          "lt": "Kaštoninės galvos šonų juostos ir pilkšvi **skruostai**",
+          "en": "Chestnut sides of the head and greyish-white **cheeks**"
+        }
+      ],
+      "where_when": {
+        "lt": "Prie namų, sodybose ir miestuose, ištisus metus, dažnai triukšmingais būreliais.",
+        "en": "Around houses, farmyards and towns all year round, often in noisy groups."
+      },
+      "media": {
+        "card": [
+          1037926,
+          1037924,
+          1037869
+        ],
+        "quiz": [
+          1037921,
+          1037880,
+          1037899,
+          1037972,
+          1037898,
+          1037988,
+          1037923,
+          1037892
+        ]
+      },
+      "media_from": {
+        "course": "nl-beginners",
+        "week": 1
+      },
+      "sound": {
+        "type": "call",
+        "pick": "xeno-canto call, Netherlands, Belgium, Germany first, quality A, no other birds",
+        "available": 19,
+        "chosen": [
+          {
+            "media_id": 1324533,
+            "xeno_canto": "XC1047608",
+            "type": "call",
+            "country": "Spain",
+            "quality": "A",
+            "seconds": 69.0,
+            "background_species": 0,
+            "recordist": "Esperanza Poveda"
+          },
+          {
+            "media_id": 1324531,
+            "xeno_canto": "XC1047611",
+            "type": "call",
+            "country": "Spain",
+            "quality": "A",
+            "seconds": 111.0,
+            "background_species": 0,
+            "recordist": "Esperanza Poveda"
+          },
+          {
+            "media_id": 1324529,
+            "xeno_canto": "XC1053149",
+            "type": "call",
+            "country": "Germany",
+            "quality": "A",
+            "seconds": 189.0,
+            "background_species": 1,
+            "recordist": "Johannes Worona"
+          }
+        ],
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "want": "call",
+        "describe": {
+          "lt": "Nuolatinis čirškimas „čirp, čirp“ iš gyvatvorės.",
+          "en": "Endless \"chirp, chirp\" from a hedge full of sparrows."
+        }
+      },
+      "note": {
+        "lt": "Lietuvoje gyvena ir kitas žvirblis, karklažvirblis: jį pažinsi 4 savaitę.",
+        "en": "Lithuania has a second sparrow, the Tree Sparrow: you meet it in week 4."
+      }
+    },
+    {
+      "species_id": 8861,
+      "ebird_code": "eurbla",
+      "latin": "Turdus merula",
+      "name": {
+        "lt": "Juodasis strazdas",
+        "en": "Blackbird"
+      },
+      "plumage": {
+        "lt": "suaugęs patinas",
+        "en": "adult male"
+      },
+      "look_for": [
+        {
+          "lt": "Visas juodas",
+          "en": "All black"
+        },
+        {
+          "lt": "Oranžiškai geltonas snapas",
+          "en": "Orange-yellow bill"
+        },
+        {
+          "lt": "Geltonas **akies žiedas**",
+          "en": "Yellow **eye-ring**"
+        }
+      ],
+      "where_when": {
+        "lt": "Miškuose, parkuose ir soduose, daugiausia nuo kovo iki spalio. Dalis peržiemoja, ypač miestuose. Šokuoja pievele, sustoja ir klausosi sliekų.",
+        "en": "Woods, parks and gardens, mostly from March to October. Some stay the winter, especially in towns. Hops across the lawn, stops and listens for worms."
+      },
+      "media": {
+        "card": [
+          948633,
+          948763,
+          948689
+        ],
+        "quiz": [
+          948691,
+          948653,
+          948651,
+          948750,
+          948770,
+          948769,
+          948634
+        ]
+      },
+      "media_from": {
+        "course": "nl-beginners",
+        "week": 1
+      },
+      "sound": {
+        "type": "song",
+        "pick": "xeno-canto song, Netherlands, Belgium, Germany first, quality A, no other birds",
+        "available": 20,
+        "chosen": [
+          {
+            "media_id": 1312706,
+            "xeno_canto": "XC1079136",
+            "type": "song",
+            "country": "Germany",
+            "quality": "A",
+            "seconds": 87.0,
+            "background_species": 0,
+            "recordist": "Amselforscher"
+          },
+          {
+            "media_id": 1312715,
+            "xeno_canto": "XC1075814",
+            "type": "song",
+            "country": "Spain",
+            "quality": "A",
+            "seconds": 51.0,
+            "background_species": 0,
+            "recordist": "Marc Anderson"
+          },
+          {
+            "media_id": 1312709,
+            "xeno_canto": "XC1078115",
+            "type": "song",
+            "country": "Germany",
+            "quality": "A",
+            "seconds": 91.0,
+            "background_species": 0,
+            "recordist": "Amselforscher"
+          }
+        ],
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "describe": {
+          "lt": "Lėtos, ramios, fleitiškos frazės nuo stogo ar medžio viršūnės, auštant ir temstant.",
+          "en": "Slow, relaxed, fluting phrases from a roof or a treetop, at dawn and dusk."
+        }
+      },
+      "note": {
+        "lt": "Juodas tik patinas. Rudas „juodasis strazdas“ yra patelė: 5 savaitė.",
+        "en": "Only the male is black. A brown \"Blackbird\" is a female: week 5."
+      }
+    },
+    {
+      "species_id": 9869,
+      "ebird_code": "whiwag",
+      "latin": "Motacilla alba",
+      "name": {
+        "lt": "Baltoji kielė",
+        "en": "White Wagtail"
+      },
+      "plumage": {
+        "lt": "suaugęs paukštis, vasarą",
+        "en": "adult, summer"
+      },
+      "look_for": [
+        {
+          "lt": "Balta kakta ir **skruostai**, juodas pakaušis",
+          "en": "White forehead and **cheeks**, black nape"
+        },
+        {
+          "lt": "Juodas **pagurklis** ir **krūtinė**, pilka nugara",
+          "en": "Black **bib** and **breast**, grey back"
+        },
+        {
+          "lt": "Ilga uodega, kurią nuolat mosuoja",
+          "en": "A long tail that never stops wagging"
+        }
+      ],
+      "where_when": {
+        "lt": "Nuo kovo pabaigos iki spalio prie vandens, kelių, kiemuose ir ant stogų. Greitai bėgioja, staiga šokteli gaudydama vabzdį.",
+        "en": "From late March to October near water, roads, farmyards and on roofs. Runs quickly and jumps up to snatch insects."
+      },
+      "media": {
+        "card": [
+          1044299,
+          1044306,
+          1044362
+        ],
+        "quiz": [
+          1044281,
+          1044315,
+          1044410,
+          1044405,
+          1044417,
+          1044298
+        ]
+      },
+      "sound": {
+        "type": "call",
+        "chosen": [
+          {
+            "media_id": 1325380,
+            "xeno_canto": "XC941738",
+            "type": "call",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 33.0,
+            "background_species": 0,
+            "recordist": "Ulf Elman"
+          },
+          {
+            "media_id": 1325388,
+            "xeno_canto": "XC813162",
+            "type": "call",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 33.0,
+            "background_species": 0,
+            "recordist": "Lars Edenius"
+          },
+          {
+            "media_id": 1325387,
+            "xeno_canto": "XC813506",
+            "type": "call",
+            "country": "Kyrgyzstan",
+            "quality": "A",
+            "seconds": 48.0,
+            "background_species": 0,
+            "recordist": "Peter Boesman"
+          }
+        ],
+        "want": "call",
+        "describe": {
+          "lt": "Trumpas, linksmas dviskiemenis „ci-vit“, dažnai skrendant.",
+          "en": "A short, cheerful two-note \"chis-sick\", often in flight."
+        },
+        "available": 20,
+        "pick": "xeno-canto call, Lithuania, Latvia, Poland first, quality A, no other birds",
+        "status": "chosen on stored xeno-canto details; listen before use"
+      },
+      "note": {
+        "lt": "Sakoma, kad parskridusi kielė uodega išmuša ledą: jos sugrįžimas reiškia tikrą pavasarį.",
+        "en": "An old Lithuanian saying has the returning wagtail breaking the ice with its tail: when it is back, spring is real."
+      }
+    }
+  ],
+  "compare": {
+    "after_species_id": 7122,
+    "species_ids": [
+      7132,
+      7122
+    ],
+    "title": {
+      "lt": "Didžioji ar mėlynoji zylė?",
+      "en": "Great Tit or Blue Tit?"
+    },
+    "text": {
+      "lt": "Pirmiausia žiūrėk į galvą. Juoda kepurė: didžioji zylė. Mėlyna kepurė: mėlynoji. Didžioji aiškiai stambesnė ir turi juodą kaklaraištį.",
+      "en": "Look at the head first. Black cap: Great Tit. Blue cap: Blue Tit. The Great Tit is also clearly bigger and has the black tie."
+    }
+  },
+  "quiz": {
+    "questions": 8,
+    "photos_from": "quiz",
+    "answers_from": "this lesson",
+    "position": "last step of the lesson"
+  },
+  "outside": {
+    "lt": "Šią savaitę dešimt minučių praleisk prie lango. Kuriuos iš penkių matei? Užsirašyk. Papildoma užduotis: pasižiūrėk į kiekvieną juodąjį strazdą. Ar kuris nors rudas? Tuomet jau radai patelę.",
+    "en": "Spend ten minutes at a window this week. Which of the five do you see? Write them down. Bonus: look at every Blackbird. Is one of them brown? Then you have already found a female."
+  },
+  "outside_shown": "on the done screen, after the quiz",
+  "next": {
+    "lt": "Kitą savaitę: prie vandens.",
+    "en": "Next week: by the water."
+  },
+  "flow": [
+    "intro",
+    "bird:7132",
+    "bird:7122",
+    "bird:9815",
+    "bird:8861",
+    "bird:9869",
+    "quiz",
+    "done"
+  ]
+}

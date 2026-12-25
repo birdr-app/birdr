@@ -1,0 +1,487 @@
+{
+  "course": "lt-beginners",
+  "week": 14,
+  "slug": "reeds-and-wetlands",
+  "part": 2,
+  "kind": "species",
+  "season": "spring",
+  "minutes": 12,
+  "title": {
+    "lt": "Nendrės ir šlapžemės",
+    "en": "Reeds and wetlands"
+  },
+  "subtitle": {
+    "lt": "Penki paukščiai prie vandens augmenijos",
+    "en": "Five birds of reeds and marshes"
+  },
+  "intro": {
+    "lt": "Nendrynuose pavasarį triukšminga. Giesmininkai slepiasi, tačiau giedodami lipa į stiebų viršūnes. Žuvintas, Čepkelių pelkė ir Nemuno delta yra puikios vietos.\n\nVisus šiuos paukščius geriausia stebėti nuo balandžio iki liepos.",
+    "en": "Reedbeds are noisy in spring. The singers hide, but climb a stem to sing. Žuvintas, the Čepkeliai bog and the Nemunas delta are great places.\n\nAll these birds are best watched from April to July."
+  },
+  "words": [
+    {
+      "term": {
+        "lt": "antakis",
+        "en": "eyebrow"
+      },
+      "explain": {
+        "lt": "Šviesi juostelė virš akies.",
+        "en": "A pale stripe above the eye."
+      }
+    },
+    {
+      "term": {
+        "lt": "ūsas",
+        "en": "moustache"
+      },
+      "explain": {
+        "lt": "Juostelė nuo snapo žemyn.",
+        "en": "A stripe running down from the bill."
+      }
+    }
+  ],
+  "words_shown": "inline: bold on the bird cards, with the explanation under the look-for lines",
+  "birds": [
+    {
+      "species_id": 7464,
+      "ebird_code": "sedwar1",
+      "latin": "Acrocephalus schoenobaenus",
+      "name": {
+        "lt": "Ežerinė nendrinukė",
+        "en": "Sedge Warbler"
+      },
+      "plumage": {
+        "lt": "suaugęs paukštis",
+        "en": "adult"
+      },
+      "look_for": [
+        {
+          "lt": "Mažas, rudas, dryžuota nugara",
+          "en": "Small brown bird with a streaked back"
+        },
+        {
+          "lt": "Ryškus kreminis **antakis**",
+          "en": "A strong creamy **eyebrow**"
+        },
+        {
+          "lt": "Tamsus viršugalvis",
+          "en": "Dark crown"
+        }
+      ],
+      "where_when": {
+        "lt": "Nendrynuose ir krūmuose prie vandens nuo balandžio pabaigos iki rugsėjo.",
+        "en": "Reeds and waterside bushes from late April to September."
+      },
+      "media": {
+        "card": [
+          833741,
+          833689,
+          833693
+        ],
+        "quiz": [
+          833752,
+          833749,
+          833674,
+          833729,
+          833727
+        ]
+      },
+      "sound": {
+        "type": "song",
+        "chosen": [
+          {
+            "media_id": 1292925,
+            "xeno_canto": "XC1014935",
+            "type": "song",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 50.0,
+            "background_species": 0,
+            "recordist": "Lars Edenius"
+          },
+          {
+            "media_id": 1292923,
+            "xeno_canto": "XC1015778",
+            "type": "song",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 267.0,
+            "background_species": 0,
+            "recordist": "SonoNatura"
+          },
+          {
+            "media_id": 1292915,
+            "xeno_canto": "XC1079371",
+            "type": "song",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 1434.0,
+            "background_species": 0,
+            "recordist": "Marc Anderson"
+          }
+        ],
+        "describe": {
+          "lt": "Greitas, nervingas čirškimas su švilpesiais.",
+          "en": "A hurried, scratchy chatter with whistles."
+        },
+        "available": 20,
+        "pick": "xeno-canto song, Lithuania, Latvia, Poland first, quality A, no other birds",
+        "status": "chosen on stored xeno-canto details; listen before use"
+      }
+    },
+    {
+      "species_id": 7479,
+      "ebird_code": "grrwar1",
+      "latin": "Acrocephalus arundinaceus",
+      "name": {
+        "lt": "Didžioji krakšlė",
+        "en": "Great Reed Warbler"
+      },
+      "plumage": {
+        "lt": "suaugęs paukštis",
+        "en": "adult"
+      },
+      "look_for": [
+        {
+          "lt": "Strazdo dydžio, didžiausia Lietuvos krakšlė",
+          "en": "Thrush-sized, the biggest of the reed warblers"
+        },
+        {
+          "lt": "Stiprus snapas ir blyškus **antakis**",
+          "en": "Strong bill and a faint **eyebrow**"
+        },
+        {
+          "lt": "Vientisai ruda nugara",
+          "en": "Plain brown back"
+        }
+      ],
+      "where_when": {
+        "lt": "Nendrynuose nuo gegužės iki rugpjūčio.",
+        "en": "Reedbeds from May to August."
+      },
+      "media": {
+        "card": [
+          835220,
+          835053,
+          835177
+        ],
+        "quiz": [
+          835086,
+          835094,
+          835104,
+          835106,
+          835052,
+          835080,
+          835138
+        ]
+      },
+      "media_from": {
+        "course": "nw-europe-advanced",
+        "week": 8
+      },
+      "sound": {
+        "type": "song",
+        "chosen": [
+          {
+            "media_id": 1293189,
+            "xeno_canto": "XC1049412",
+            "type": "song",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 57.0,
+            "background_species": 0,
+            "recordist": "Fredrik Grahn"
+          },
+          {
+            "media_id": 1293196,
+            "xeno_canto": "XC1004209",
+            "type": "song",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 63.0,
+            "background_species": 0,
+            "recordist": "johan lundgren"
+          },
+          {
+            "media_id": 1293193,
+            "xeno_canto": "XC1005468",
+            "type": "song",
+            "country": "Finland",
+            "quality": "A",
+            "seconds": 252.0,
+            "background_species": 0,
+            "recordist": "Aku Kalliomäki"
+          }
+        ],
+        "describe": {
+          "lt": "Garsus, kimus „karr-karr-kit-kit“.",
+          "en": "A loud, creaking \"karra-karra-kree-kree\"."
+        },
+        "available": 20,
+        "pick": "xeno-canto song, Lithuania, Latvia, Poland first, quality A, no other birds",
+        "status": "chosen on stored xeno-canto details; listen before use"
+      }
+    },
+    {
+      "species_id": 10200,
+      "ebird_code": "reebun",
+      "latin": "Schoeniclus schoeniclus",
+      "name": {
+        "lt": "Nendrinė starta",
+        "en": "Reed Bunting"
+      },
+      "plumage": {
+        "lt": "suaugęs patinas, vasarą",
+        "en": "adult male, summer"
+      },
+      "look_for": [
+        {
+          "lt": "Juoda galva ir gerklė",
+          "en": "Black head and throat"
+        },
+        {
+          "lt": "Baltas **ūsas** ir apykaklė",
+          "en": "White **moustache** and collar"
+        },
+        {
+          "lt": "Ruda dryžuota nugara",
+          "en": "Streaked brown back"
+        }
+      ],
+      "where_when": {
+        "lt": "Nendrynuose ir pelkėse nuo kovo iki spalio.",
+        "en": "Reeds and marshes from March to October."
+      },
+      "media": {
+        "card": [
+          1079534,
+          1079533,
+          1079617
+        ],
+        "quiz": [
+          1079546,
+          1079523,
+          1079520,
+          1079555,
+          1079503,
+          1079538,
+          1079531,
+          1079525,
+          1079524
+        ]
+      },
+      "media_from": {
+        "course": "nl-beginners",
+        "week": 14
+      },
+      "sound": {
+        "type": "song",
+        "chosen": [
+          {
+            "media_id": 1330076,
+            "xeno_canto": "XC810337",
+            "type": "song",
+            "country": "Belgium",
+            "quality": "A",
+            "seconds": 35.0,
+            "background_species": 0,
+            "recordist": "Dries Van de Loock"
+          },
+          {
+            "media_id": 1330074,
+            "xeno_canto": "XC897913",
+            "type": "song",
+            "country": "France",
+            "quality": "A",
+            "seconds": 87.0,
+            "background_species": 0,
+            "recordist": "Stanislas Wroza"
+          },
+          {
+            "media_id": 1330078,
+            "xeno_canto": "XC803321",
+            "type": "song",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 114.0,
+            "background_species": 0,
+            "recordist": "Lars Edenius"
+          }
+        ],
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto song, Netherlands, Belgium, Germany first, quality A, no other birds",
+        "describe": {
+          "lt": "Trumpa, lėta, „skaičiuojanti“ giesmelė.",
+          "en": "A short, slow, halting song."
+        }
+      },
+      "dont_confuse": {
+        "lt": "Žvirblio patinas: pilkas viršugalvis, be baltos apykaklės.",
+        "en": "House Sparrow male: grey crown, no white collar."
+      }
+    },
+    {
+      "species_id": 2102,
+      "ebird_code": "comsni",
+      "latin": "Gallinago gallinago",
+      "name": {
+        "lt": "Perkūno oželis",
+        "en": "Snipe"
+      },
+      "plumage": {
+        "lt": "suaugęs paukštis",
+        "en": "adult"
+      },
+      "look_for": [
+        {
+          "lt": "Labai ilgas tiesus snapas",
+          "en": "A very long straight bill"
+        },
+        {
+          "lt": "Rudas su šviesiais dryžiais nugaroje",
+          "en": "Brown with pale stripes on the back"
+        },
+        {
+          "lt": "Pakyla zigzagais",
+          "en": "Zigzags away when flushed"
+        }
+      ],
+      "where_when": {
+        "lt": "Šlapiose pievose ir pelkėse nuo balandžio iki spalio.",
+        "en": "Wet meadows and bogs from April to October."
+      },
+      "media": {
+        "card": [
+          324123,
+          324135,
+          324118
+        ],
+        "quiz": [
+          324132,
+          324130,
+          324110,
+          324103,
+          324142,
+          324143,
+          324146
+        ]
+      },
+      "sound": {
+        "type": "",
+        "chosen": [],
+        "describe": {
+          "lt": "Tuokiantis patinas „mekena“ — uodegos plunksnos skamba kaip oželis.",
+          "en": "The displaying male \"bleats\" with its tail feathers like a goat."
+        },
+        "status": "no recordings: not a bird you tell apart by voice"
+      },
+      "note": {
+        "lt": "Iš to lietuviškas vardas: perkūno oželis.",
+        "en": "Hence the Lithuanian name, \"Perkūnas's little goat\"."
+      }
+    },
+    {
+      "species_id": 563,
+      "ebird_code": "grcgre1",
+      "latin": "Podiceps cristatus",
+      "name": {
+        "lt": "Ausuotasis kragas",
+        "en": "Great Crested Grebe"
+      },
+      "plumage": {
+        "lt": "suaugęs paukštis, tuoktuvių apdaru",
+        "en": "adult, breeding"
+      },
+      "look_for": [
+        {
+          "lt": "Ilgas kaklas ir smailas snapas",
+          "en": "Long neck and dagger bill"
+        },
+        {
+          "lt": "Tamsūs kuodai ir rusva „apykaklė“",
+          "en": "Dark crests and a rusty frill"
+        },
+        {
+          "lt": "Neria ir ilgai nepasirodo",
+          "en": "Dives and stays down a long time"
+        }
+      ],
+      "where_when": {
+        "lt": "Ežeruose ir tvenkiniuose nuo balandžio iki spalio.",
+        "en": "Lakes and ponds from April to October."
+      },
+      "media": {
+        "card": [
+          173751,
+          173760,
+          173887
+        ],
+        "quiz": [
+          173756,
+          173733,
+          173761,
+          173734,
+          173765,
+          173749,
+          173743,
+          173766
+        ]
+      },
+      "media_from": {
+        "course": "nl-beginners",
+        "week": 14
+      },
+      "sound": {
+        "type": "",
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
+      }
+    }
+  ],
+  "compare": {
+    "after_species_id": 7479,
+    "species_ids": [
+      7464,
+      7479
+    ],
+    "title": {
+      "lt": "Ežerinė nendrinukė ar didžioji krakšlė?",
+      "en": "Sedge or Great Reed Warbler?"
+    },
+    "text": {
+      "lt": "Ežerinė mažytė, su ryškiu antakiu ir dryžuota nugara. Krakšlė dvigubai didesnė, lygia nugara ir gieda daug garsiau.",
+      "en": "The Sedge Warbler is tiny, with a bold eyebrow and streaked back. The Great Reed Warbler is much bigger, plain-backed and far louder."
+    }
+  },
+  "quiz": {
+    "questions": 10,
+    "photos_from": "quiz",
+    "answers_from": "this lesson",
+    "review_from": [
+      12,
+      13
+    ],
+    "review_questions": 3,
+    "position": "last step of the lesson"
+  },
+  "outside": {
+    "lt": "Eik prie nendrių auštant. Kiek giesmininkų girdi? Ar kuris nors užlipa į stiebo viršūnę?",
+    "en": "Visit reeds at dawn. How many singers can you hear? Does one climb to the top of a stem?"
+  },
+  "outside_shown": "on the done screen, after the quiz",
+  "next": {
+    "lt": "Kitą savaitę: kregždės ir čiurlys.",
+    "en": "Next week: swallows and swift."
+  },
+  "flow": [
+    "intro",
+    "bird:7464",
+    "bird:7479",
+    "bird:10200",
+    "bird:2102",
+    "bird:563",
+    "quiz",
+    "done"
+  ]
+}

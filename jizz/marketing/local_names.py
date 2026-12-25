@@ -26,6 +26,7 @@ SPECIES_NAME_LANGUAGE = {
     'it': 'it',
     'pt-BR': 'pt_BR',
     'ja': 'ja',
+    'lt': 'lt',
 }
 
 _DATA = Path(__file__).resolve().parent / 'data' / 'country_names.json'

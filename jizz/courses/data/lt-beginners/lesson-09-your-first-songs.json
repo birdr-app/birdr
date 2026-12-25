@@ -1,0 +1,665 @@
+{
+  "course": "lt-beginners",
+  "week": 9,
+  "slug": "your-first-songs",
+  "part": 1,
+  "kind": "sound",
+  "season": "spring",
+  "minutes": 12,
+  "title": {
+    "lt": "Tavo pirmosios giesmės",
+    "en": "Your first songs"
+  },
+  "subtitle": {
+    "lt": "Šeši paukščiai, kuriuos atpažinsi iš balso",
+    "en": "Six birds you can recognise by voice"
+  },
+  "intro": {
+    "lt": "Šiandien darome kitaip: užsimerk. Pavasario rytą Lietuvos miškai ir sodai skamba giesmėmis, o daugelis giesmininkų slepiasi lapuose. Atpažinęs balsus, pasivaikščiojimą paversi ekskursija.\n\nTris paukščius jau pažįsti, o trys nauji: pilkoji pečialinda, rytinė lakštingala ir gegutė. Lakštingala gieda gegužę ir birželį, net naktį.\n\nViktorinoje nebus nuotraukų: išgirsi balsą ir rinksiesi paukštį.",
+    "en": "Today something different: close your eyes. On a spring morning Lithuania's woods and gardens ring with song, and many singers stay hidden. Learn the voices and a walk becomes a tour.\n\nThree birds you know already, three are new: Chiffchaff, Thrush Nightingale and Cuckoo. The nightingale sings in May and June, even at night.\n\nThe quiz has no photos: you hear a voice and choose the bird."
+  },
+  "words": [
+    {
+      "term": {
+        "lt": "giesmė",
+        "en": "song"
+      },
+      "explain": {
+        "lt": "Ilgesnis paukščio dainavimas, dažniausiai patino, pavasarį.",
+        "en": "A bird's longer singing, mostly by the male in spring."
+      }
+    },
+    {
+      "term": {
+        "lt": "frazė",
+        "en": "phrase"
+      },
+      "explain": {
+        "lt": "Viena giesmės dalis iki trumpos pauzės.",
+        "en": "One stretch of song until a short pause."
+      }
+    },
+    {
+      "term": {
+        "lt": "trelė",
+        "en": "trill"
+      },
+      "explain": {
+        "lt": "Labai greitų vienodų natų eilė.",
+        "en": "A series of very fast, identical notes."
+      }
+    }
+  ],
+  "words_shown": "inline: bold on the bird cards, with the explanation under the look-for lines",
+  "birds": [
+    {
+      "species_id": 9925,
+      "ebird_code": "comcha",
+      "latin": "Fringilla coelebs",
+      "name": {
+        "lt": "Paprastasis kikilis",
+        "en": "Chaffinch"
+      },
+      "plumage": {
+        "lt": "suaugęs patinas",
+        "en": "adult male"
+      },
+      "look_for": [
+        {
+          "lt": "Trumpa, nuo aukšto žemyn riedanti **giesmė**",
+          "en": "A short **song** tumbling from high to low"
+        },
+        {
+          "lt": "Pabaigoje ryškus užraitas",
+          "en": "A flourish at the end"
+        },
+        {
+          "lt": "Kartoja vis tą pačią **frazę**",
+          "en": "Repeats the same **phrase** again and again"
+        }
+      ],
+      "where_when": {
+        "lt": "Nuo medžių viršūnių, nuo kovo pabaigos iki liepos.",
+        "en": "From treetops, from late March to July."
+      },
+      "media": {
+        "card": [
+          1050532,
+          1050520,
+          1050514
+        ],
+        "quiz": [
+          1050644,
+          1050504,
+          1050481,
+          1050596,
+          1050586,
+          1050486,
+          1050551,
+          1050554,
+          1050523,
+          1050544
+        ]
+      },
+      "media_from": {
+        "course": "nl-beginners",
+        "week": 9
+      },
+      "sound": {
+        "type": "song and call",
+        "chosen": [
+          {
+            "media_id": 1326217,
+            "xeno_canto": "XC1079231",
+            "type": "song",
+            "country": "Spain",
+            "quality": "A",
+            "seconds": 47.0,
+            "background_species": 0,
+            "recordist": "Marc Anderson"
+          },
+          {
+            "media_id": 1326228,
+            "xeno_canto": "XC1023759",
+            "type": "call",
+            "country": "Spain",
+            "quality": "A",
+            "seconds": 62.0,
+            "background_species": 0,
+            "recordist": "Paul Driver"
+          },
+          {
+            "media_id": 1326230,
+            "xeno_canto": "XC1013520",
+            "type": "song",
+            "country": "Poland",
+            "quality": "A",
+            "seconds": 76.0,
+            "background_species": 0,
+            "recordist": "Romuald Mikusek"
+          }
+        ],
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 19,
+        "want": "both",
+        "pick": "xeno-canto both, Netherlands, Belgium, Germany first, quality A, no other birds",
+        "describe": {
+          "lt": "Linksma, žemyn riedanti giesmė su užraitu gale.",
+          "en": "A cheerful song tumbling down with a flourish."
+        }
+      },
+      "photos_from_week": 4
+    },
+    {
+      "species_id": 7132,
+      "ebird_code": "gretit1",
+      "latin": "Parus major",
+      "name": {
+        "lt": "Didžioji zylė",
+        "en": "Great Tit"
+      },
+      "plumage": {
+        "lt": "suaugęs paukštis",
+        "en": "adult"
+      },
+      "look_for": [
+        {
+          "lt": "Dvi natos pakaitomis, tarsi siūbavimas",
+          "en": "Two notes, see-sawing"
+        },
+        {
+          "lt": "Labai garsi ir aiški **giesmė**",
+          "en": "A very loud, clear **song**"
+        },
+        {
+          "lt": "Girdima jau vasarį",
+          "en": "Heard already in February"
+        }
+      ],
+      "where_when": {
+        "lt": "Soduose ir miškuose, ypač anksti pavasarį.",
+        "en": "Gardens and woods, especially early spring."
+      },
+      "media": {
+        "card": [
+          805368,
+          805456,
+          805461
+        ],
+        "quiz": [
+          805357,
+          805392,
+          805444,
+          805405,
+          805362,
+          805376,
+          805493,
+          805411,
+          805387
+        ]
+      },
+      "media_from": {
+        "course": "nl-beginners",
+        "week": 9
+      },
+      "sound": {
+        "type": "song and call",
+        "chosen": [
+          {
+            "media_id": 1288063,
+            "xeno_canto": "XC996274",
+            "type": "song",
+            "country": "Netherlands",
+            "quality": "A",
+            "seconds": 79.0,
+            "background_species": 0,
+            "recordist": "Joost van Bruggen"
+          },
+          {
+            "media_id": 1288051,
+            "xeno_canto": "XC1072503",
+            "type": "call",
+            "country": "France",
+            "quality": "A",
+            "seconds": 72.0,
+            "background_species": 1,
+            "recordist": "Pablo Guillemaud"
+          },
+          {
+            "media_id": 1288057,
+            "xeno_canto": "XC1046158",
+            "type": "song",
+            "country": "France",
+            "quality": "A",
+            "seconds": 63.0,
+            "background_species": 0,
+            "recordist": "Jack Berteau"
+          }
+        ],
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 16,
+        "want": "both",
+        "pick": "xeno-canto both, Netherlands, Belgium, Germany first, quality A, no other birds",
+        "describe": {
+          "lt": "Garsus, sūpuojantis dviejų natų kartojimas.",
+          "en": "A loud, see-sawing two-note call."
+        }
+      },
+      "photos_from_week": 1
+    },
+    {
+      "species_id": 7854,
+      "ebird_code": "comchi1",
+      "latin": "Phylloscopus collybita",
+      "name": {
+        "lt": "Pilkoji pečialinda",
+        "en": "Chiffchaff"
+      },
+      "plumage": {
+        "lt": "suaugęs paukštis",
+        "en": "adult"
+      },
+      "look_for": [
+        {
+          "lt": "Lėtai tiksi „čif-čaf-čif-čaf“",
+          "en": "A slow, ticking \"chiff-chaff\""
+        },
+        {
+          "lt": "Vienodos, atskiros natos",
+          "en": "Single, even notes"
+        },
+        {
+          "lt": "Giesmė iš medžio viršūnės, atskrenda balandį",
+          "en": "Song from high in a tree; arrives in April"
+        }
+      ],
+      "where_when": {
+        "lt": "Lapuočių ir mišriuose miškuose, parkuose, nuo balandžio iki rugsėjo.",
+        "en": "Broadleaved and mixed woods and parks, April to September."
+      },
+      "media": {
+        "card": [
+          866074,
+          866072,
+          866083
+        ],
+        "quiz": [
+          865987,
+          866081,
+          865971,
+          866035,
+          866104,
+          865996,
+          865978,
+          865990
+        ]
+      },
+      "media_from": {
+        "course": "nl-beginners",
+        "week": 9
+      },
+      "sound": {
+        "type": "song",
+        "chosen": [
+          {
+            "media_id": 1298458,
+            "xeno_canto": "XC985808",
+            "type": "song",
+            "country": "Netherlands",
+            "quality": "A",
+            "seconds": 73.0,
+            "background_species": 0,
+            "recordist": "Abe Bakker"
+          },
+          {
+            "media_id": 1298460,
+            "xeno_canto": "XC985275",
+            "type": "song",
+            "country": "France",
+            "quality": "A",
+            "seconds": 127.0,
+            "background_species": 0,
+            "recordist": "Olivier SWIFT"
+          },
+          {
+            "media_id": 1298456,
+            "xeno_canto": "XC988039",
+            "type": "song",
+            "country": "Netherlands",
+            "quality": "A",
+            "seconds": 45.0,
+            "background_species": 3,
+            "recordist": "Arend Wassink"
+          }
+        ],
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 19,
+        "pick": "xeno-canto song, Netherlands, Belgium, Germany first, quality A, no other birds",
+        "describe": {
+          "lt": "Kartojamas „čif-čaf, čif-čaf“ — paukštis pats sako savo angliškąjį vardą.",
+          "en": "A repeated \"chiff-chaff, chiff-chaff\": the bird says its own name."
+        }
+      }
+    },
+    {
+      "species_id": 8861,
+      "ebird_code": "eurbla",
+      "latin": "Turdus merula",
+      "name": {
+        "lt": "Juodasis strazdas",
+        "en": "Blackbird"
+      },
+      "plumage": {
+        "lt": "suaugęs patinas",
+        "en": "adult male"
+      },
+      "look_for": [
+        {
+          "lt": "Lėtos, fleitiškos **frazės**",
+          "en": "Slow, fluting **phrases**"
+        },
+        {
+          "lt": "Kiekviena vis kitokia, su pauzėmis",
+          "en": "Each one different, with pauses"
+        },
+        {
+          "lt": "Gieda auštant ir temstant",
+          "en": "Sings at dawn and dusk"
+        }
+      ],
+      "where_when": {
+        "lt": "Nuo medžių viršūnių ir stogų, pavasarį ir vasarą.",
+        "en": "From treetops and roofs, spring and summer."
+      },
+      "media": {
+        "card": [
+          948633,
+          948763,
+          948689
+        ],
+        "quiz": [
+          948691,
+          948653,
+          948651,
+          948750,
+          948770,
+          948769,
+          948634
+        ]
+      },
+      "media_from": {
+        "course": "nl-beginners",
+        "week": 9
+      },
+      "sound": {
+        "type": "song",
+        "chosen": [
+          {
+            "media_id": 1312706,
+            "xeno_canto": "XC1079136",
+            "type": "song",
+            "country": "Germany",
+            "quality": "A",
+            "seconds": 87.0,
+            "background_species": 0,
+            "recordist": "Amselforscher"
+          },
+          {
+            "media_id": 1312715,
+            "xeno_canto": "XC1075814",
+            "type": "song",
+            "country": "Spain",
+            "quality": "A",
+            "seconds": 51.0,
+            "background_species": 0,
+            "recordist": "Marc Anderson"
+          },
+          {
+            "media_id": 1312709,
+            "xeno_canto": "XC1078115",
+            "type": "song",
+            "country": "Germany",
+            "quality": "A",
+            "seconds": 91.0,
+            "background_species": 0,
+            "recordist": "Amselforscher"
+          }
+        ],
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto song, Netherlands, Belgium, Germany first, quality A, no other birds",
+        "describe": {
+          "lt": "Ramios, fleitiškos frazės, retai pasikartojančios.",
+          "en": "Calm, fluting phrases that rarely repeat."
+        }
+      },
+      "photos_from_week": 1
+    },
+    {
+      "species_id": 9125,
+      "ebird_code": "thrnig1",
+      "latin": "Luscinia luscinia",
+      "name": {
+        "lt": "Rytinė lakštingala",
+        "en": "Thrush Nightingale"
+      },
+      "plumage": {
+        "lt": "suaugęs paukštis",
+        "en": "adult"
+      },
+      "look_for": [
+        {
+          "lt": "Labai garsi, pasikartojančių švilpesių ir **trelių** giesmė",
+          "en": "Very loud song of repeated whistles and **trills**"
+        },
+        {
+          "lt": "Gieda naktį ir auštant",
+          "en": "Sings at night and dawn"
+        },
+        {
+          "lt": "Rusvas, neryškus paukštis su rausva uodega",
+          "en": "A dull brown bird with a rusty tail"
+        }
+      ],
+      "where_when": {
+        "lt": "Drėgnuose krūmynuose, upių ir ežerų pakrantėse nuo gegužės pradžios. Sunku pamatyti, lengva išgirsti.",
+        "en": "Damp scrub along rivers and lakes from early May. Hard to see, easy to hear."
+      },
+      "media": {
+        "card": [
+          972913,
+          972945,
+          972825
+        ],
+        "quiz": [
+          972901,
+          972983,
+          972875,
+          972975,
+          972969,
+          972979,
+          972823,
+          972972
+        ]
+      },
+      "sound": {
+        "type": "song",
+        "chosen": [
+          {
+            "media_id": 1316168,
+            "xeno_canto": "XC1064306",
+            "type": "song",
+            "country": "Poland",
+            "quality": "A",
+            "seconds": 66.0,
+            "background_species": 0,
+            "recordist": "Andrzej Gusztyn"
+          },
+          {
+            "media_id": 1316176,
+            "xeno_canto": "XC1007424",
+            "type": "song",
+            "country": "Estonia",
+            "quality": "A",
+            "seconds": 1351.0,
+            "background_species": 0,
+            "recordist": "FlackoWeasel"
+          },
+          {
+            "media_id": 1316166,
+            "xeno_canto": "XC1079327",
+            "type": "song",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 51.0,
+            "background_species": 0,
+            "recordist": "Marc Anderson"
+          }
+        ],
+        "describe": {
+          "lt": "Galingi švilpesiai ir spragsėjimai, frazės su pauzėmis.",
+          "en": "Powerful whistles and clicks in separate phrases."
+        },
+        "available": 20,
+        "pick": "xeno-canto song, Lithuania, Latvia, Poland first, quality A, no other birds",
+        "status": "chosen on stored xeno-canto details; listen before use"
+      }
+    },
+    {
+      "species_id": 1137,
+      "ebird_code": "comcuc",
+      "latin": "Cuculus canorus",
+      "name": {
+        "lt": "Paprastoji gegutė",
+        "en": "Cuckoo"
+      },
+      "plumage": {
+        "lt": "suaugęs paukštis",
+        "en": "adult"
+      },
+      "look_for": [
+        {
+          "lt": "Dviejų natų „ku-kū“",
+          "en": "A two-note \"cuck-oo\""
+        },
+        {
+          "lt": "Ilga uodega, pilkas, skersai dryžuotu pilvu",
+          "en": "Long tail, grey with a barred belly"
+        },
+        {
+          "lt": "Skrendant panašus į paukštvanagį",
+          "en": "Looks like a Sparrowhawk in flight"
+        }
+      ],
+      "where_when": {
+        "lt": "Miškuose ir pelkėse nuo balandžio pabaigos iki birželio pabaigos.",
+        "en": "Woods and marshes from late April to late June."
+      },
+      "media": {
+        "card": [
+          225603,
+          225600,
+          225611
+        ],
+        "quiz": [
+          225612,
+          225601,
+          225613,
+          225554,
+          225569,
+          225543,
+          225599
+        ]
+      },
+      "sound": {
+        "type": "song",
+        "chosen": [
+          {
+            "media_id": 1207475,
+            "xeno_canto": "XC1079919",
+            "type": "song",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 86.0,
+            "background_species": 0,
+            "recordist": "Marc Anderson"
+          },
+          {
+            "media_id": 1207486,
+            "xeno_canto": "XC1044138",
+            "type": "song",
+            "country": "Poland",
+            "quality": "B",
+            "seconds": 83.0,
+            "background_species": 0,
+            "recordist": "Adam Gruszczyński"
+          },
+          {
+            "media_id": 1207478,
+            "xeno_canto": "XC1050838",
+            "type": "song",
+            "country": "Germany",
+            "quality": "B",
+            "seconds": 52.0,
+            "background_species": 0,
+            "recordist": "Lars Lachmann"
+          }
+        ],
+        "describe": {
+          "lt": "Garsus „ku-kū, ku-kū“, girdimas iš toli.",
+          "en": "A loud \"cuck-oo\" carrying far."
+        },
+        "available": 20,
+        "pick": "xeno-canto song, Lithuania, Latvia, Poland first, quality A, no other birds",
+        "status": "chosen on stored xeno-canto details; listen before use"
+      },
+      "note": {
+        "lt": "Liaudis tikėjo: jei pirmą kartą gegutę išgirsi turėdamas pinigų kišenėje, visus metus jų netrūks.",
+        "en": "Lithuanian folk belief: hear your first cuckoo with money in your pocket and you won't run short all year."
+      }
+    }
+  ],
+  "compare": {
+    "after_species_id": 7854,
+    "species_ids": [
+      7132,
+      7854
+    ],
+    "title": {
+      "lt": "Didžioji zylė ar pečialinda?",
+      "en": "Great Tit or Chiffchaff?"
+    },
+    "text": {
+      "lt": "Abi kartoja dvi natas. Zylė siūbuoja garsiai ir greitai, tarsi pompa. Pečialinda tiksi ramiai ir vienodai, viena nata po kitos.",
+      "en": "Both repeat two notes. The Great Tit see-saws loudly and fast. The Chiffchaff ticks calmly, one note after another."
+    }
+  },
+  "quiz": {
+    "questions": 8,
+    "kind": "sound",
+    "answers_from": "this lesson",
+    "review_from": [],
+    "review_questions": 0,
+    "position": "last step of the lesson"
+  },
+  "outside": {
+    "lt": "Išeik rytą į parką ir penkias minutes klausykis užsimerkęs. Kiek skirtingų balsų suskaičiuosi?",
+    "en": "Go to a park in the morning and listen for five minutes with your eyes closed. How many different voices can you count?"
+  },
+  "outside_shown": "on the done screen, after the quiz",
+  "next": {
+    "lt": "Kitą savaitę: pirmoji peržiūra.",
+    "en": "Next week: the first review."
+  },
+  "flow": [
+    "intro",
+    "bird:9925",
+    "bird:7132",
+    "bird:7854",
+    "bird:8861",
+    "bird:9125",
+    "bird:1137",
+    "quiz",
+    "done"
+  ]
+}

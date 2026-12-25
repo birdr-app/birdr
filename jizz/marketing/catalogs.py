@@ -2,6 +2,9 @@
 
 from __future__ import annotations
 
+import json
+from pathlib import Path
+
 _LOCALES = ('nl', 'es', 'fr', 'de', 'it', 'pt-BR', 'ja')
 
 # Each entry: English msgid, then translations in _LOCALES order.
@@ -702,3 +705,6 @@ for msgid, translations in (*_ENTRIES, *EXTRA_ENTRIES, *PAGES_ENTRIES, *UI_ENTRI
         raise ValueError(f'Bad translation count for {msgid!r}')
     for code, text in zip(_LOCALES, translations):
         CATALOGS[code][msgid] = text
+
+# Lithuanian is kept as its own {msgid: translation} file, outside the tuples above.
+CATALOGS['lt'] = json.loads((Path(__file__).resolve().parent / 'catalogs_lt.json').read_text(encoding='utf-8'))

@@ -1,0 +1,420 @@
+{
+  "course": "lt-beginners",
+  "week": 2,
+  "slug": "at-the-pond",
+  "part": 1,
+  "kind": "species",
+  "season": "any",
+  "minutes": 10,
+  "title": {
+    "lt": "Prie tvenkinio",
+    "en": "At the pond"
+  },
+  "subtitle": {
+    "lt": "Antys, gulbė ir garnys",
+    "en": "Ducks, a swan and a heron"
+  },
+  "intro": {
+    "lt": "Lietuva yra ežerų šalis, o beveik kiekviename miestelyje yra tvenkinys ar upė. Čia paukščius stebėti lengva: jie plaukia atvirame vandenyje ir leidžiasi apžiūrimi.\n\nŠiandien penki paukščiai: didžioji antis, laukys, klykuolė, gulbė nebylė ir pilkasis garnys. Daugumą jų geriausia matyti nuo pavasario iki rudens, o kai ežerai užšąla, likusieji susitelkia neužšąlančiose upėse.\n\nViktorinoje bus keli paukščiai ir iš pirmos pamokos.",
+    "en": "Lithuania is a land of lakes, and nearly every town has a pond or a river. Watching birds here is easy: they swim in the open and let you look.\n\nToday five birds: Mallard, Coot, Goldeneye, Mute Swan and Grey Heron. Most are easiest to see from spring to autumn; when the lakes freeze, those that stay gather on the ice-free rivers.\n\nThe quiz also brings back a few birds from lesson one."
+  },
+  "words": [
+    {
+      "term": {
+        "lt": "veidrodėlis",
+        "en": "speculum"
+      },
+      "explain": {
+        "lt": "Ryški spalvota dėmė ant anties sparno.",
+        "en": "The brightly coloured patch on a duck's wing."
+      }
+    },
+    {
+      "term": {
+        "lt": "kaktos plokštelė",
+        "en": "frontal shield"
+      },
+      "explain": {
+        "lt": "Plika plokštelė virš snapo.",
+        "en": "A bare patch above the bill."
+      }
+    }
+  ],
+  "words_shown": "inline: bold on the bird cards, with the explanation under the look-for lines",
+  "birds": [
+    {
+      "species_id": 165,
+      "ebird_code": "mallar3",
+      "latin": "Anas platyrhynchos",
+      "name": {
+        "lt": "Didžioji antis",
+        "en": "Mallard"
+      },
+      "plumage": {
+        "lt": "suaugęs patinas",
+        "en": "adult male"
+      },
+      "look_for": [
+        {
+          "lt": "Tamsiai žalia galva",
+          "en": "Dark green head"
+        },
+        {
+          "lt": "Geltonas snapas ir baltas žiedas ant kaklo",
+          "en": "Yellow bill and a white collar"
+        },
+        {
+          "lt": "Mėlynas **veidrodėlis** ant sparno",
+          "en": "A blue **speculum** on the wing"
+        }
+      ],
+      "where_when": {
+        "lt": "Visur, kur yra vandens, ištisus metus. Žiemą daug jų telkiasi miestų upėse, pavyzdžiui, Neryje Vilniuje.",
+        "en": "Wherever there is water, all year. In winter many gather on town rivers, such as the Neris in Vilnius."
+      },
+      "media": {
+        "card": [
+          130434,
+          130419,
+          130433
+        ],
+        "quiz": [
+          1345981,
+          1345978,
+          130527,
+          130455,
+          1345996,
+          130418
+        ]
+      },
+      "media_from": {
+        "course": "nl-beginners",
+        "week": 2
+      },
+      "sound": {
+        "type": "",
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
+      },
+      "note": {
+        "lt": "Vasarą patinai trumpam supanašėja su patelėmis: tuomet žiūrėk į geltoną snapą.",
+        "en": "In summer males look much like females for a while: check the yellow bill."
+      }
+    },
+    {
+      "species_id": 1851,
+      "ebird_code": "eurcoo",
+      "latin": "Fulica atra",
+      "name": {
+        "lt": "Laukys",
+        "en": "Coot"
+      },
+      "plumage": {
+        "lt": "suaugęs paukštis",
+        "en": "adult"
+      },
+      "look_for": [
+        {
+          "lt": "Visas tamsiai pilkas, beveik juodas",
+          "en": "All dark grey, nearly black"
+        },
+        {
+          "lt": "Baltas snapas ir balta **kaktos plokštelė**",
+          "en": "White bill and white **frontal shield**"
+        },
+        {
+          "lt": "Plaukia kaip antis, bet antis nėra: dažnai neria",
+          "en": "Swims like a duck but is not one: dives a lot"
+        }
+      ],
+      "where_when": {
+        "lt": "Ežeruose ir tvenkiniuose su nendrėmis, nuo kovo iki spalio; mažai jų peržiemoja neužšąlančiame vandenyje.",
+        "en": "Lakes and ponds with reeds, from March to October; few winter on ice-free water."
+      },
+      "media": {
+        "card": [
+          291401,
+          291392,
+          291305
+        ],
+        "quiz": [
+          291419,
+          291277,
+          291337,
+          291278,
+          291384,
+          291308,
+          291407
+        ]
+      },
+      "media_from": {
+        "course": "nl-beginners",
+        "week": 2
+      },
+      "sound": {
+        "type": "",
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
+      },
+      "note": {
+        "lt": "Laukys priklauso gervinių giminei: jo kojos pirštai su skiautėmis, ne su plėvėmis.",
+        "en": "The Coot is a rail: its toes have lobes, not webs."
+      }
+    },
+    {
+      "species_id": 220,
+      "ebird_code": "comgol",
+      "latin": "Bucephala clangula",
+      "name": {
+        "lt": "Paprastoji klykuolė",
+        "en": "Goldeneye"
+      },
+      "plumage": {
+        "lt": "suaugęs patinas",
+        "en": "adult male"
+      },
+      "look_for": [
+        {
+          "lt": "Juoda, žaliai blizganti galva su aukšta kakta",
+          "en": "Black, green-glossed head with a high crown"
+        },
+        {
+          "lt": "Apvali balta dėmė tarp akies ir snapo",
+          "en": "A round white spot between eye and bill"
+        },
+        {
+          "lt": "Balti šonai, juoda nugara, geltona akis",
+          "en": "White sides, black back, yellow eye"
+        }
+      ],
+      "where_when": {
+        "lt": "Peri Lietuvos ežerų ir upių pakrantėse, medžių drevėse ir inkiluose; žiemą laikosi neužšąlančiose upėse ir prie jūros.",
+        "en": "Breeds along lakes and rivers in tree holes and nest boxes; in winter on ice-free rivers and along the coast."
+      },
+      "media": {
+        "card": [
+          138543,
+          138508,
+          138550
+        ],
+        "quiz": [
+          138555,
+          138527,
+          138468,
+          138394,
+          138396,
+          138537,
+          138539
+        ]
+      },
+      "sound": {
+        "type": "",
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
+      },
+      "note": {
+        "lt": "Skrendant jos sparnai skamba tarsi švilpia: iš to ir angliškas vardas apie auksinę akį.",
+        "en": "Its wings whistle loudly in flight; the English name comes from the golden eye."
+      }
+    },
+    {
+      "species_id": 93,
+      "ebird_code": "mutswa",
+      "latin": "Cygnus olor",
+      "name": {
+        "lt": "Gulbė nebylė",
+        "en": "Mute Swan"
+      },
+      "plumage": {
+        "lt": "suaugęs paukštis",
+        "en": "adult"
+      },
+      "look_for": [
+        {
+          "lt": "Didelė, visa balta",
+          "en": "Large and all white"
+        },
+        {
+          "lt": "Oranžinis snapas su juodu gumburėliu",
+          "en": "Orange bill with a black knob"
+        },
+        {
+          "lt": "Plaukia išlenkusi kaklą S raide",
+          "en": "Swims with its neck in an S-curve"
+        }
+      ],
+      "where_when": {
+        "lt": "Ežeruose ir tvenkiniuose ištisus metus; žiemą daug susirenka prie jūros, Kuršių mariose ir neužšąlančiose upėse.",
+        "en": "On lakes and ponds all year; in winter many gather on the coast, the Curonian Lagoon and ice-free rivers."
+      },
+      "media": {
+        "card": [
+          119684,
+          119695,
+          119728
+        ],
+        "quiz": [
+          119784,
+          119699,
+          119733,
+          119725,
+          119724,
+          119722,
+          119736,
+          119757
+        ]
+      },
+      "media_from": {
+        "course": "nl-beginners",
+        "week": 2
+      },
+      "sound": {
+        "type": "call",
+        "pick": "xeno-canto call, Netherlands, Belgium, Germany first, quality A, no other birds",
+        "available": 20,
+        "chosen": [
+          {
+            "media_id": 1193991,
+            "xeno_canto": "XC793056",
+            "type": "call",
+            "country": "France",
+            "quality": "A",
+            "seconds": 154.0,
+            "background_species": 0,
+            "recordist": "Stanislas Wroza"
+          },
+          {
+            "media_id": 1193999,
+            "xeno_canto": "XC656394",
+            "type": "call",
+            "country": "United Kingdom",
+            "quality": "A",
+            "seconds": 46.0,
+            "background_species": 0,
+            "recordist": "Guy Kirwan"
+          },
+          {
+            "media_id": 1193988,
+            "xeno_canto": "XC989045",
+            "type": "call",
+            "country": "United Kingdom",
+            "quality": "A",
+            "seconds": 48.0,
+            "background_species": 0,
+            "recordist": "David Darrell-Lambert"
+          }
+        ],
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "describe": {
+          "lt": "Dažniausiai tyli; kartais šnypščia ar tyliai kriuksi. Skrendant garsiai švilpia sparnai.",
+          "en": "Mostly silent; sometimes hisses or grunts. Its wings sing loudly in flight."
+        }
+      },
+      "note": {
+        "lt": "Nenusileisk prie lizdo: gulbės jį gina smarkiai.",
+        "en": "Keep away from the nest: swans defend it fiercely."
+      }
+    },
+    {
+      "species_id": 2652,
+      "ebird_code": "graher1",
+      "latin": "Ardea cinerea",
+      "name": {
+        "lt": "Pilkasis garnys",
+        "en": "Grey Heron"
+      },
+      "plumage": {
+        "lt": "suaugęs paukštis",
+        "en": "adult"
+      },
+      "look_for": [
+        {
+          "lt": "Didelis, pilkas, ilgomis kojomis",
+          "en": "Large and grey with long legs"
+        },
+        {
+          "lt": "Balta galva su juodu brūkšniu už akies",
+          "en": "White head with a black stripe behind the eye"
+        },
+        {
+          "lt": "Skrenda įtraukęs kaklą, lėtais sparnų mostais",
+          "en": "Flies with its neck drawn in and slow wingbeats"
+        }
+      ],
+      "where_when": {
+        "lt": "Prie ežerų, upių ir žuvininkystės tvenkinių nuo kovo iki spalio; dalis peržiemoja. Juodkrantėje, Kuršių nerijoje, yra didelė garnių ir kormoranų kolonija.",
+        "en": "By lakes, rivers and fish ponds from March to October; some stay the winter. Juodkrantė on the Curonian Spit has a large heron and cormorant colony."
+      },
+      "media": {
+        "card": [
+          399944,
+          399818,
+          399832
+        ],
+        "quiz": [
+          399827,
+          399811,
+          399855,
+          399894,
+          399951,
+          399949,
+          399837,
+          399958
+        ]
+      },
+      "media_from": {
+        "course": "nl-beginners",
+        "week": 2
+      },
+      "sound": {
+        "type": "",
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
+      }
+    }
+  ],
+  "compare": {
+    "after_species_id": 220,
+    "species_ids": [
+      1851,
+      220
+    ],
+    "title": {
+      "lt": "Laukys ar klykuolė?",
+      "en": "Coot or Goldeneye?"
+    },
+    "text": {
+      "lt": "Abu tamsūs ir nardo. Laukys visas tamsus su baltu snapu. Klykuolės patinas turi baltus šonus ir baltą dėmę prie snapo.",
+      "en": "Both dive and look dark. A Coot is dark all over with a white bill. A male Goldeneye has white sides and a white spot by the bill."
+    }
+  },
+  "quiz": {
+    "questions": 8,
+    "photos_from": "quiz",
+    "answers_from": "this lesson",
+    "review_from": [
+      1
+    ],
+    "review_questions": 2,
+    "position": "last step of the lesson"
+  },
+  "outside": {
+    "lt": "Nueik prie artimiausio vandens. Suskaičiuok antis ir pasižiūrėk, kiek iš jų yra patinai. Jei pamatysi nardantį paukštį, palauk, kur jis išners.",
+    "en": "Go to the nearest water. Count the ducks and see how many are males. If you see a bird dive, wait to see where it comes up."
+  },
+  "outside_shown": "on the done screen, after the quiz",
+  "next": {
+    "lt": "Kitą savaitę: karveliai ir varniniai.",
+    "en": "Next week: pigeons and crows."
+  },
+  "flow": [
+    "intro",
+    "bird:165",
+    "bird:1851",
+    "bird:220",
+    "bird:93",
+    "bird:2652",
+    "quiz",
+    "done"
+  ]
+}

@@ -174,10 +174,10 @@ class SpeciesDescriptionOnDemandTests(TestCase):
                 patch('compare.descriptions.translate_description') as translate:
             response = self.client.post(self.url, {'language': 'nl'}, content_type='application/json')
         self.assertEqual(response.status_code, 202)
-        # The visitor's language is translated first, then the other six.
+        # The visitor's language is translated first, then the other seven.
         languages = [c.args[1] for c in translate.call_args_list]
         self.assertEqual(languages[0], 'nl')
-        self.assertEqual(len(languages), 7)
+        self.assertEqual(len(languages), 8)
         status = self.client.get(self.url)
         self.assertEqual(status.json(), {'ready': True})
         self.assertEqual(status['Cache-Control'], 'no-store')

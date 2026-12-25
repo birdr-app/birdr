@@ -737,7 +737,7 @@ class SpeciesGroupAdmin(admin.ModelAdmin):
     list_display = ['name_en', 'name_nl', 'name_es', 'slug', 'sort_order', 'ebird_name']
     search_fields = [
         'name_en', 'name_nl', 'name_es', 'name_fr', 'name_de',
-        'name_it', 'name_pt_br', 'name_ja', 'slug', 'ebird_name',
+        'name_it', 'name_pt_br', 'name_ja', 'name_lt', 'slug', 'ebird_name',
     ]
     ordering = ['sort_order', 'name_en']
     prepopulated_fields = {'slug': ('name_en',)}
@@ -746,7 +746,7 @@ class SpeciesGroupAdmin(admin.ModelAdmin):
         ('Names', {
             'fields': (
                 'name_en', 'name_nl', 'name_es', 'name_fr',
-                'name_de', 'name_it', 'name_pt_br', 'name_ja',
+                'name_de', 'name_it', 'name_pt_br', 'name_ja', 'name_lt',
             ),
         }),
         ('Descriptions', {'fields': ('description_en', 'description_nl')}),

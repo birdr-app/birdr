@@ -8,6 +8,7 @@ import de from './locales/de.json';
 import it from './locales/it.json';
 import ptBR from './locales/pt-BR.json';
 import ja from './locales/ja.json';
+import lt from './locales/lt.json';
 import type { AppLocale } from './appLocales';
 
 export const translations: Record<string, Record<string, string>> = {
@@ -2194,6 +2195,7 @@ export const translations: Record<string, Record<string, string>> = {
   it: it as Record<string, string>,
   'pt-BR': ptBR as Record<string, string>,
   ja: ja as Record<string, string>,
+  lt: lt as Record<string, string>,
 };
 
 export type Locale = AppLocale;

@@ -1,0 +1,360 @@
+{
+  "course": "lt-beginners",
+  "week": 8,
+  "slug": "ducks-the-males",
+  "part": 1,
+  "kind": "species",
+  "season": "any",
+  "minutes": 12,
+  "title": {
+    "lt": "Antys: patinai",
+    "en": "Ducks: the males"
+  },
+  "subtitle": {
+    "lt": "Penkios antys nuo ežero iki jūros",
+    "en": "Five ducks from lake to sea"
+  },
+  "intro": {
+    "lt": "Ančių patinus pažinti lengviau nei pateles: kiekvieno raštas savitas. Šiandien penkios rūšys, kurias pamatysi įvairiu metų laiku: kuoduotoji antis ir rudagalvė kryklė peri pas mus, šaukštasnapė reta, cyplė dažniausia migruojant, o ledinė antis atskrenda žiemoti prie Baltijos.\n\nVasarą patinai dėvi kuklesnį apdarą, todėl geriausia juos stebėti nuo rudens iki pavasario.",
+    "en": "Male ducks are easier than females: each has its own pattern. Today five kinds at different times of year: Tufted Duck and Teal breed here, the Shoveler is scarce, the Wigeon is mostly a passage bird and the Long-tailed Duck comes to winter on the Baltic.\n\nIn summer males wear a duller plumage, so autumn to spring is the best time."
+  },
+  "words": [
+    {
+      "term": {
+        "lt": "kuodas",
+        "en": "tuft"
+      },
+      "explain": {
+        "lt": "Plunksnų kuokštas ant pakaušio.",
+        "en": "A bunch of feathers at the back of the head."
+      }
+    }
+  ],
+  "words_shown": "inline: bold on the bird cards, with the explanation under the look-for lines",
+  "birds": [
+    {
+      "species_id": 202,
+      "ebird_code": "tufduc",
+      "latin": "Aythya fuligula",
+      "name": {
+        "lt": "Kuoduotoji antis",
+        "en": "Tufted Duck"
+      },
+      "plumage": {
+        "lt": "suaugęs patinas",
+        "en": "adult male"
+      },
+      "look_for": [
+        {
+          "lt": "Juoda su baltais šonais",
+          "en": "Black with white sides"
+        },
+        {
+          "lt": "Ilgas **kuodas** nukaręs ant pakaušio",
+          "en": "A drooping **tuft** at the back of the head"
+        },
+        {
+          "lt": "Geltona akis, melsvai pilkas snapas",
+          "en": "Yellow eye, blue-grey bill"
+        }
+      ],
+      "where_when": {
+        "lt": "Ežeruose peri, žiemą dideli būriai prie jūros ir Kuršių mariose.",
+        "en": "Breeds on lakes; large winter flocks on the coast and Curonian Lagoon."
+      },
+      "media": {
+        "card": [
+          135672,
+          135667,
+          135653
+        ],
+        "quiz": [
+          135674,
+          135645,
+          135642,
+          135628,
+          135588,
+          135567
+        ]
+      },
+      "media_from": {
+        "course": "nl-beginners",
+        "week": 8
+      },
+      "sound": {
+        "type": "",
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
+      }
+    },
+    {
+      "species_id": 175,
+      "ebird_code": "gnwtea",
+      "latin": "Anas crecca",
+      "name": {
+        "lt": "Rudagalvė kryklė",
+        "en": "Teal"
+      },
+      "plumage": {
+        "lt": "suaugęs patinas",
+        "en": "adult male"
+      },
+      "look_for": [
+        {
+          "lt": "Mažiausia antis",
+          "en": "The smallest duck"
+        },
+        {
+          "lt": "Kaštoninė galva su žalia juosta per akį",
+          "en": "Chestnut head with a green band through the eye"
+        },
+        {
+          "lt": "Geltona trikampė dėmė pauodegyje",
+          "en": "A yellow triangle under the tail"
+        }
+      ],
+      "where_when": {
+        "lt": "Peri pelkėse ir mažuose vandenyse; migruodamos susirenka į būrius. Pakyla staigiai, beveik vertikaliai.",
+        "en": "Breeds in bogs and small waters; gathers in flocks on passage. Springs up almost vertically."
+      },
+      "media": {
+        "card": [
+          1346036,
+          132066,
+          1346023
+        ],
+        "quiz": [
+          132015,
+          1346037,
+          1346038,
+          1346014,
+          132090,
+          132073,
+          132067
+        ]
+      },
+      "media_from": {
+        "course": "nl-beginners",
+        "week": 8
+      },
+      "sound": {
+        "type": "",
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
+      }
+    },
+    {
+      "species_id": 152,
+      "ebird_code": "eurwig",
+      "latin": "Mareca penelope",
+      "name": {
+        "lt": "Eurazinė cyplė",
+        "en": "Wigeon"
+      },
+      "plumage": {
+        "lt": "suaugęs patinas",
+        "en": "adult male"
+      },
+      "look_for": [
+        {
+          "lt": "Kaštoninė galva su kreminiu viršugalviu",
+          "en": "Chestnut head with a cream forehead stripe"
+        },
+        {
+          "lt": "Pilkas kūnas, rausva krūtinė",
+          "en": "Grey body, pink breast"
+        },
+        {
+          "lt": "Balta dėmė sparne, juodas pauodegys",
+          "en": "White wing patch, black under the tail"
+        }
+      ],
+      "where_when": {
+        "lt": "Dažniausia per migraciją, kovą-balandį ir rudenį; Lietuvoje peri retai.",
+        "en": "Mostly on passage, March–April and autumn; breeds rarely."
+      },
+      "media": {
+        "card": [
+          128610,
+          128619,
+          128608
+        ],
+        "quiz": [
+          128680,
+          128609,
+          128597,
+          128590,
+          128580,
+          128616,
+          128654,
+          128726,
+          128624
+        ]
+      },
+      "media_from": {
+        "course": "nl-beginners",
+        "week": 8
+      },
+      "sound": {
+        "type": "",
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
+      }
+    },
+    {
+      "species_id": 149,
+      "ebird_code": "norsho",
+      "latin": "Spatula clypeata",
+      "name": {
+        "lt": "Šaukštasnapė antis",
+        "en": "Shoveler"
+      },
+      "plumage": {
+        "lt": "suaugęs patinas",
+        "en": "adult male"
+      },
+      "look_for": [
+        {
+          "lt": "Didelis plokščias kaip šaukštas snapas",
+          "en": "A huge spoon-shaped bill"
+        },
+        {
+          "lt": "Tamsiai žalia galva, balta krūtinė",
+          "en": "Dark green head, white breast"
+        },
+        {
+          "lt": "Kaštoniniai šonai",
+          "en": "Chestnut flanks"
+        }
+      ],
+      "where_when": {
+        "lt": "Negausiai peri šlapžemėse, nuo balandžio iki spalio; snapu koša vandenį.",
+        "en": "Scarce breeder in wetlands, April to October; sieves the water with its bill."
+      },
+      "media": {
+        "card": [
+          128168,
+          128097,
+          128107
+        ],
+        "quiz": [
+          128153,
+          128081,
+          128054,
+          128132,
+          128127,
+          128092,
+          128091,
+          128055,
+          128053
+        ]
+      },
+      "media_from": {
+        "course": "nl-beginners",
+        "week": 8
+      },
+      "sound": {
+        "type": "",
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
+      }
+    },
+    {
+      "species_id": 218,
+      "ebird_code": "lotduc",
+      "latin": "Clangula hyemalis",
+      "name": {
+        "lt": "Ledinė antis",
+        "en": "Long-tailed Duck"
+      },
+      "plumage": {
+        "lt": "suaugęs patinas, žiemą",
+        "en": "adult male, winter"
+      },
+      "look_for": [
+        {
+          "lt": "Balta galva su tamsia dėme skruoste",
+          "en": "White head with a dark cheek patch"
+        },
+        {
+          "lt": "Juoda ir balta, ilgos smailios uodegos plunksnos",
+          "en": "Black and white, with long pointed tail feathers"
+        },
+        {
+          "lt": "Rausva juosta ant snapo",
+          "en": "A pink band on the bill"
+        }
+      ],
+      "where_when": {
+        "lt": "Žiemoja Baltijos jūroje ties Palanga ir Kuršių nerija, maždaug nuo spalio iki balandžio. Nardo labai giliai.",
+        "en": "Winters on the Baltic off Palanga and the Curonian Spit, roughly October to April. Dives very deep."
+      },
+      "media": {
+        "card": [
+          138196,
+          138147,
+          138163
+        ],
+        "quiz": [
+          138202,
+          138185,
+          138167,
+          138154,
+          138175,
+          138168,
+          138195
+        ]
+      },
+      "sound": {
+        "type": "",
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
+      }
+    }
+  ],
+  "compare": {
+    "after_species_id": 202,
+    "species_ids": [
+      220,
+      202
+    ],
+    "title": {
+      "lt": "Klykuolė ar kuoduotoji antis?",
+      "en": "Goldeneye or Tufted Duck?"
+    },
+    "text": {
+      "lt": "Abi juodos ir baltos. Klykuolės nugara ir šonai daugiau balti, o prie snapo yra balta dėmė. Kuoduotosios nugara juoda, ant pakaušio kuodas.",
+      "en": "Both are black and white. The Goldeneye has a white face spot. The Tufted Duck has an all-black back and a tuft."
+    }
+  },
+  "quiz": {
+    "questions": 8,
+    "photos_from": "quiz",
+    "answers_from": "this lesson",
+    "review_from": [
+      6,
+      7
+    ],
+    "review_questions": 2,
+    "position": "last step of the lesson"
+  },
+  "outside": {
+    "lt": "Žiemą ar anksti pavasarį nueik prie didelio vandens. Ar matai nardančių ančių? Kiek rūšių patinų suskaičiuoji?",
+    "en": "In winter or early spring visit a big water. Do you see diving ducks? How many kinds of male?"
+  },
+  "outside_shown": "on the done screen, after the quiz",
+  "next": {
+    "lt": "Kitą savaitę: pirmosios giesmės.",
+    "en": "Next week: your first songs."
+  },
+  "flow": [
+    "intro",
+    "bird:202",
+    "bird:175",
+    "bird:152",
+    "bird:149",
+    "bird:218",
+    "quiz",
+    "done"
+  ]
+}
