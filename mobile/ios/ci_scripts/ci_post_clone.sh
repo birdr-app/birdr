@@ -16,18 +16,26 @@ echo "▸ Installing Node / CocoaPods deps for Birdr"
 export HOMEBREW_NO_AUTO_UPDATE=1
 export HOMEBREW_NO_INSTALL_CLEANUP=1
 
+# Node comes straight from nodejs.org: Homebrew's node@22, installed without an auto-update,
+# can end up linked against libraries the runner doesn't have, and then aborts (exit 134).
+NODE_HOME="$HOME/node22"
+
 ensure_node_22() {
-  if command -v node >/dev/null 2>&1; then
-    major="$(node -p "process.versions.node.split('.')[0]")"
-    if [ "$major" -ge 22 ]; then
-      echo "▸ node $(node --version)"
-      return 0
-    fi
-  fi
-  echo "▸ Installing node@22 via Homebrew"
-  brew install node@22
-  brew link --overwrite --force node@22 || true
-  export PATH="$(brew --prefix node@22)/bin:${PATH}"
+  case "$(uname -m)" in
+    arm64) arch=arm64 ;;
+    *) arch=x64 ;;
+  esac
+  base="https://nodejs.org/dist/latest-v22.x"
+  tmp="$(mktemp -d)"
+  curl -fsSL --retry 3 "$base/SHASUMS256.txt" -o "$tmp/SHASUMS256.txt"
+  line="$(grep "node-v22[0-9.]*-darwin-$arch.tar.gz\$" "$tmp/SHASUMS256.txt")"
+  file="${line##* }"
+  echo "▸ Downloading $file"
+  curl -fsSL --retry 3 "$base/$file" -o "$tmp/$file"
+  (cd "$tmp" && echo "$line" | shasum -a 256 -c -)
+  mkdir -p "$NODE_HOME"
+  tar -xzf "$tmp/$file" -C "$NODE_HOME" --strip-components 1
+  export PATH="$NODE_HOME/bin:${PATH}"
   echo "▸ node $(node --version)"
 }
 
@@ -48,4 +56,7 @@ echo "▸ pod install in $IOS_DIR"
 pod install
 
 test -f "Pods/Target Support Files/Pods-Birdr/Pods-Birdr.release.xcconfig"
+
+# Xcode's script phases don't inherit this shell's PATH: tell them where node is.
+echo "export NODE_BINARY=\"$NODE_HOME/bin/node\"" > "$IOS_DIR/.xcode.env.local"
 echo "▸ Pods ready"
