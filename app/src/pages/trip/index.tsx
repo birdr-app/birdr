@@ -1,9 +1,9 @@
-import { Box, Button, Flex, Heading, Text } from '@chakra-ui/react';
+import { Box, Button, Flex, Heading, Link, Text } from '@chakra-ui/react';
 import { useEffect, useMemo, useState } from 'react';
-import { useNavigate, useParams } from 'react-router-dom';
+import { Link as RouterLink, useNavigate, useParams } from 'react-router-dom';
 import { countryCodeToFlag } from '../../api/birdrJourney';
 import { unitKnown } from '../../core/trip-quiz';
-import { fetchTrips, fetchTripProgress, loadTripState, tripRows, updateTripState, withTravelMonth, type TripRegion, type TripSummary, type TripUnit } from '../../api/trip';
+import { fetchTrips, fetchTripProgress, loadTripState, tripSections, updateTripState, withTravelMonth, type TripContinent, type TripCountryLink, type TripRegion, type TripSummary, type TripUnit } from '../../api/trip';
 import { Page } from '../../shared/components/layout';
 import { Kicker } from '../course/parts';
 import { FoldedAbout, ProgressRing, TripBackLink, TripLoading, UnitRow } from './parts';
@@ -18,7 +18,6 @@ import { orderedUnits, tripComplete, useTrip, useTripLang, useTripText } from '.
 export function TripListPage() {
   const t = useTripText();
   const lang = useTripLang();
-  const navigate = useNavigate();
   const [trips, setTrips] = useState<TripSummary[] | null>(null);
   const [error, setError] = useState(false);
   const load = () => {
@@ -30,6 +29,28 @@ export function TripListPage() {
   useEffect(load, [lang]);
 
   if (!trips) return <TripLoading error={error} onRetry={load} />;
+  const continents: Record<TripContinent, string> = {
+    europe: t('trip_continent_europe', 'Europe'),
+    africa: t('trip_continent_africa', 'Africa'),
+    asia: t('trip_continent_asia', 'Asia'),
+    americas: t('trip_continent_americas', 'The Americas'),
+    oceania: t('trip_continent_oceania', 'Oceania'),
+    other: t('trip_continent_other', 'Elsewhere'),
+  };
+  const countryLinks = (countries: TripCountryLink[]) => (
+    <Flex wrap="wrap" columnGap={4}>
+      {countries.map((c) => (
+        <Link asChild key={c.key} color="primary.800" fontWeight="600" py={1} textDecorationColor="primary.200">
+          <RouterLink to={`/trips/${c.trip.country}`}>
+            <Box as="span" aria-hidden="true" mr={1}>
+              {countryCodeToFlag(c.code)}
+            </Box>
+            {c.name}
+          </RouterLink>
+        </Link>
+      ))}
+    </Flex>
+  );
   return (
     <Page>
       <Page.Header>
@@ -43,29 +64,21 @@ export function TripListPage() {
             {t('trip_list_intro', "Going abroad? Learn the birds before you go: first the kinds of birds, then the species, group by group. Birds you already know from other games count straight away.")}
           </Text>
           <UnderConstruction feature="Trip prep" lang={lang} />
-          {tripRows(trips, lang).map(({ key, trip, code, label }) => (
-            <Button
-              key={key}
-              variant="outline"
-              height="auto"
-              py={1.5}
-              px={4}
-              justifyContent="flex-start"
-              whiteSpace="normal"
-              bg="white"
-              borderColor="primary.200"
-              borderRadius="xl"
-              onClick={() => navigate(`/trips/${trip.country}`)}
-            >
-              <Flex align="center" gap={3} w="full" textAlign="left">
-                <Text fontSize="2xl" lineHeight="1.2">{countryCodeToFlag(code)}</Text>
-                <Box flex={1}>
-                  <Text fontSize="lg" fontWeight="700" color="primary.800">
-                    {label}
+          {tripSections(trips, lang).map((section) => (
+            <Box key={section.continent} mt={2}>
+              <Text as="h2" fontSize="lg" fontWeight="700" color="primary.800" borderBottomWidth="1px" borderColor="primary.200" mb={1}>
+                {continents[section.continent]}
+              </Text>
+              {section.countries.length ? countryLinks(section.countries) : null}
+              {section.groups.map((group) => (
+                <Box key={group.trip.country} mt={1.5}>
+                  <Text fontSize="xs" color="primary.600">
+                    {group.trip.name}
                   </Text>
+                  {countryLinks(group.countries)}
                 </Box>
-              </Flex>
-            </Button>
+              ))}
+            </Box>
           ))}
           <TripRequestForm />
         </Flex>

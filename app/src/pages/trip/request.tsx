@@ -11,6 +11,8 @@ export function TripRequestForm() {
   const [note, setNote] = useState('');
   const [state, setState] = useState<'idle' | 'sending' | 'sent' | 'error'>('idle');
 
+  const [open, setOpen] = useState(false);
+
   const submit = async () => {
     if (!country.trim()) return;
     setState('sending');
@@ -22,6 +24,13 @@ export function TripRequestForm() {
     setState(ok ? 'sent' : 'error');
   };
 
+  if (!open) {
+    return (
+      <Box as="button" onClick={() => setOpen(true)} alignSelf="flex-start" mt={3} color="primary.700" textDecoration="underline" cursor="pointer">
+        {t('trip_request_title', 'Going somewhere else?')}
+      </Box>
+    );
+  }
   return (
     <Box bg="white" borderRadius="xl" p={4} borderWidth="1px" borderColor="primary.200" mt={4}>
       <Text fontSize="lg" fontWeight="700" color="primary.800">

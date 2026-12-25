@@ -112,23 +112,51 @@ export type TripProgress = {
 
 export type TripAnswer = { species_id: number; answer_id: number; media_id: number | null };
 
-/** One row of the trip overview: a country, with its trip (Spain – Iberia and Portugal – Iberia share one). */
-export type TripRow = { key: string; trip: TripSummary; code: string; label: string };
+/** The overview lists countries per continent. A trip over several countries is one line: its name,
+ *  then a link per country. */
+export type TripCountryLink = { key: string; trip: TripSummary; code: string; name: string };
+export type TripSection = {
+  continent: TripContinent;
+  countries: TripCountryLink[];
+  groups: { trip: TripSummary; countries: TripCountryLink[] }[];
+};
 
-/** The overview focuses on countries: a trip over several countries gets a row per country,
- *  labelled "Spain – Iberia". Rows are sorted by label, ignoring case and accents. */
-export function tripRows(trips: TripSummary[], lang: string): TripRow[] {
-  const rows: TripRow[] = [];
-  for (const trip of trips.filter((t) => !t.parent)) {
-    if (trip.countries && trip.countries.length > 1) {
-      for (const c of trip.countries) {
-        rows.push({ key: `${trip.country}:${c.code}`, trip, code: c.code, label: `${c.name} – ${trip.name}` });
-      }
-    } else {
-      rows.push({ key: trip.country, trip, code: trip.country, label: trip.name });
-    }
-  }
-  return rows.sort((a, b) => a.label.localeCompare(b.label, lang, { sensitivity: 'base' }));
+export type TripContinent = 'europe' | 'africa' | 'asia' | 'americas' | 'oceania' | 'other';
+
+const CONTINENT_TRIPS: Record<Exclude<TripContinent, 'other'>, string> = {
+  europe: 'FR IS IBERIA BRITISHISLES BALTICS SEEUROPE ALPS NORDICS',
+  africa: 'MA ZA UG MG SC WESTAFRICA',
+  asia: 'IN LK TH KH JP CAUCASUS',
+  americas: 'US MX CR CO BR DO',
+  oceania: 'AU NZ',
+};
+
+export function tripSections(trips: TripSummary[], lang: string): TripSection[] {
+  const byName = (a: { name: string }, b: { name: string }) => a.name.localeCompare(b.name, lang, { sensitivity: 'base' });
+  const continentOf = (id: string) =>
+    (Object.keys(CONTINENT_TRIPS) as (keyof typeof CONTINENT_TRIPS)[]).find((c) => CONTINENT_TRIPS[c].split(' ').includes(id)) ??
+    'other';
+  const order: TripContinent[] = ['europe', 'africa', 'asia', 'americas', 'oceania', 'other'];
+  return order
+    .map((continent) => {
+      const own = trips.filter((t) => !t.parent && continentOf(t.country) === continent);
+      const several = (t: TripSummary) => (t.countries?.length ?? 0) > 1;
+      return {
+        continent,
+        countries: own
+          .filter((t) => !several(t))
+          .map((t) => ({ key: t.country, trip: t, code: t.country, name: t.name }))
+          .sort(byName),
+        groups: own
+          .filter(several)
+          .sort(byName)
+          .map((trip) => ({
+            trip,
+            countries: trip.countries!.map((c) => ({ key: `${trip.country}:${c.code}`, trip, code: c.code, name: c.name })).sort(byName),
+          })),
+      };
+    })
+    .filter((s) => s.countries.length || s.groups.length);
 }
 
 export async function fetchTrips(lang: string): Promise<TripSummary[]> {

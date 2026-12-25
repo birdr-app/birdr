@@ -16,6 +16,8 @@ export function TripRequestForm() {
   const [note, setNote] = useState('');
   const [state, setState] = useState<'idle' | 'sending' | 'sent' | 'error'>('idle');
 
+  const [open, setOpen] = useState(false);
+
   const submit = async () => {
     if (!country.trim()) return;
     setState('sending');
@@ -33,6 +35,13 @@ export function TripRequestForm() {
   };
 
   const disabled = !country.trim() || state === 'sending';
+  if (!open) {
+    return (
+      <TouchableOpacity style={styles.openLink} onPress={() => setOpen(true)} accessibilityRole="button" testID="trip.request.open">
+        <Text style={styles.openText}>{t('trip_request_title')}</Text>
+      </TouchableOpacity>
+    );
+  }
   return (
     <View style={[tripStyles.card, styles.card]}>
       <Text style={styles.title}>{t('trip_request_title')}</Text>
@@ -85,6 +94,8 @@ export function TripRequestForm() {
 }
 
 const styles = StyleSheet.create({
+  openLink: { alignSelf: 'flex-start', paddingVertical: 8, marginTop: 8 },
+  openText: { fontSize: 15, color: colors.primary[700], textDecorationLine: 'underline' },
   card: { marginTop: 12 },
   title: { fontSize: 18, fontWeight: '700', color: colors.primary[800] },
   input: {
