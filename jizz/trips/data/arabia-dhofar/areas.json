@@ -1,0 +1,47 @@
+{
+  "note": "Dhofar (southern Oman) and Al Mahrah: khareef woodland, khors and sea cliffs.",
+  "areas": [
+    {
+      "name": "Khawr Rori",
+      "lat": 17.04,
+      "lon": 54.43,
+      "weight": 1.0
+    },
+    {
+      "name": "Ayn Hamran",
+      "lat": 17.1,
+      "lon": 54.61,
+      "weight": 1.0
+    },
+    {
+      "name": "Wadi Darbat",
+      "lat": 17.1,
+      "lon": 54.45,
+      "weight": 0.8
+    },
+    {
+      "name": "East Khawr, Salalah",
+      "lat": 17.03,
+      "lon": 54.31,
+      "weight": 0.8
+    },
+    {
+      "name": "Raysut and Mughsail",
+      "lat": 16.88,
+      "lon": 53.78,
+      "weight": 0.8
+    },
+    {
+      "name": "Mirbat",
+      "lat": 16.99,
+      "lon": 54.69,
+      "weight": 0.5
+    },
+    {
+      "name": "Al Ghaydah",
+      "lat": 16.21,
+      "lon": 52.18,
+      "weight": 0.2
+    }
+  ]
+}

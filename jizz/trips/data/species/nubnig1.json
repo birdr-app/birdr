@@ -1,0 +1,22 @@
+{
+  "code": "nubnig1",
+  "name": {
+    "en": "Nubian Nightjar",
+    "nl": "Nubische nachtzwaluw"
+  },
+  "latin": "Caprimulgus nubicus",
+  "look_for": [
+    {
+      "en": "Small nightjar with a short **tail** and blunt wings",
+      "nl": "Kleine nachtzwaluw met korte **staart** en stompe vleugels"
+    },
+    {
+      "en": "Rusty band across the hind **neck**",
+      "nl": "Roestbruine band over de achterkant van de **nek**"
+    },
+    {
+      "en": "White **wing** spots show in flight",
+      "nl": "Witte **vleugelvlekken** vallen op in vlucht"
+    }
+  ]
+}

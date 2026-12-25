@@ -1,0 +1,22 @@
+{
+  "code": "licsan1",
+  "name": {
+    "en": "Lichtenstein's Sandgrouse",
+    "nl": "Lichtensteins zandhoen"
+  },
+  "latin": "Pterocles lichtensteinii",
+  "look_for": [
+    {
+      "en": "Densely **barred** all over, no long tail pin",
+      "nl": "Overal dicht **gebandeerd**, geen lange staartpen"
+    },
+    {
+      "en": "Male has black and white bars on **forehead**",
+      "nl": "Man met zwart-witte banden op het **voorhoofd**"
+    },
+    {
+      "en": "Flies to water at dusk and before dawn",
+      "nl": "Vliegt in schemer en vóór zonsopkomst naar water"
+    }
+  ]
+}

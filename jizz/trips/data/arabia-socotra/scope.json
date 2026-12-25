@@ -1,0 +1,20 @@
+{
+  "country": "ARABIA-SOCOTRA",
+  "notes": "Socotra's endemics and near-endemics. Hand-picked; the model has no view on them. Photos include unreviewed picks from contact sheets: approve them on /trip-photos. Shaky picks: Socotra Bunting, Socotra Cisticola, Socotra Scops Owl, Socotra Starling.",
+  "manual": true,
+  "add": [
+    "socbuz1",
+    "socsun2",
+    "socsta1",
+    "socspa1",
+    "socbun1",
+    "soccis1",
+    "socwar2",
+    "afrsco2",
+    "gowgro3",
+    "aakspa1",
+    "abywhe1",
+    "somsta1"
+  ],
+  "drop": []
+}

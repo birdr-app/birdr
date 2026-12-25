@@ -1,0 +1,22 @@
+{
+  "code": "arawoo1",
+  "name": {
+    "en": "Arabian Woodpecker",
+    "nl": "Arabische specht"
+  },
+  "latin": "Dendrocoptes dorae",
+  "look_for": [
+    {
+      "en": "Small brownish woodpecker with white-barred **wings**",
+      "nl": "Kleine bruinige specht met wit gebandeerde **vleugels**"
+    },
+    {
+      "en": "Male has a red patch on the rear **crown**",
+      "nl": "Man met een rode vlek op de achterste **kruin**"
+    },
+    {
+      "en": "Greyish streaked underparts, red centre of **belly**",
+      "nl": "Grijzig gestreepte onderdelen, rood midden op de **buik**"
+    }
+  ]
+}

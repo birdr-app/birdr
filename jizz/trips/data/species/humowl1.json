@@ -1,0 +1,22 @@
+{
+  "code": "humowl1",
+  "name": {
+    "en": "Desert Owl",
+    "nl": "Palestijnse bosuil"
+  },
+  "latin": "Strix hadorami",
+  "look_for": [
+    {
+      "en": "Pale sandy owl with a round head, no tufts",
+      "nl": "Bleke zandkleurige uil, ronde kop, zonder pluimen"
+    },
+    {
+      "en": "Large yellow-orange **eyes**",
+      "nl": "Grote geeloranje **ogen**"
+    },
+    {
+      "en": "Faintly marked **underparts**; lives in rocky desert gorges",
+      "nl": "Vaag getekende **onderzijde**; leeft in woestijnkloven"
+    }
+  ]
+}

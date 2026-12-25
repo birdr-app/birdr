@@ -1,0 +1,65 @@
+{
+  "note": "Tidal flats, mangroves, islands and headlands of the Gulf, the Arabian Sea and the Red Sea.",
+  "areas": [
+    {
+      "name": "Barr al Hikman",
+      "lat": 20.64,
+      "lon": 58.4,
+      "weight": 1.0
+    },
+    {
+      "name": "Masirah",
+      "lat": 20.45,
+      "lon": 58.79,
+      "weight": 0.8
+    },
+    {
+      "name": "Duqm",
+      "lat": 19.66,
+      "lon": 57.71,
+      "weight": 0.6
+    },
+    {
+      "name": "Khor Kalba",
+      "lat": 25.0,
+      "lon": 56.36,
+      "weight": 0.8
+    },
+    {
+      "name": "Umm al Quwain lagoon",
+      "lat": 25.56,
+      "lon": 55.58,
+      "weight": 0.6
+    },
+    {
+      "name": "Sulaibikhat Bay",
+      "lat": 29.34,
+      "lon": 47.9,
+      "weight": 0.7
+    },
+    {
+      "name": "Tubli Bay",
+      "lat": 26.18,
+      "lon": 50.56,
+      "weight": 0.6
+    },
+    {
+      "name": "Al Thakhira mangroves",
+      "lat": 25.72,
+      "lon": 51.54,
+      "weight": 0.6
+    },
+    {
+      "name": "Farasan Islands",
+      "lat": 16.7,
+      "lon": 42.0,
+      "weight": 0.8
+    },
+    {
+      "name": "Jizan coast",
+      "lat": 16.89,
+      "lon": 42.55,
+      "weight": 0.6
+    }
+  ]
+}

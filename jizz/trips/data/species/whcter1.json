@@ -1,0 +1,22 @@
+{
+  "code": "whcter1",
+  "name": {
+    "en": "White-cheeked Tern",
+    "nl": "Arabische stern"
+  },
+  "latin": "Sterna repressa",
+  "look_for": [
+    {
+      "en": "Dark grey body with a white **cheek** stripe",
+      "nl": "Donkergrijs lijf met witte **wangstreep**"
+    },
+    {
+      "en": "Black cap, long red **bill** with dark tip",
+      "nl": "Zwarte kap, lange rode **snavel** met donkere punt"
+    },
+    {
+      "en": "Grey **rump** and tail, same as the back",
+      "nl": "Grijze **stuit** en staart, zelfde als rug"
+    }
+  ]
+}

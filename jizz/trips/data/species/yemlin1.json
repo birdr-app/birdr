@@ -1,0 +1,22 @@
+{
+  "code": "yemlin1",
+  "name": {
+    "en": "Yemen Linnet",
+    "nl": "Jemenitische kneu"
+  },
+  "latin": "Linaria yemenensis",
+  "look_for": [
+    {
+      "en": "Male has a pale grey head and **breast**",
+      "nl": "Man met lichtgrijze kop en **borst**"
+    },
+    {
+      "en": "Plain chestnut-brown **back** and flank patches",
+      "nl": "Effen kastanjebruine **rug** en flankvlekken"
+    },
+    {
+      "en": "Female and non-breeding birds are duller",
+      "nl": "Vrouw en winterkleed zijn fletser"
+    }
+  ]
+}

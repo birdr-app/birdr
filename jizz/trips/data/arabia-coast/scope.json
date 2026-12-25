@@ -1,0 +1,48 @@
+{
+  "country": "ARABIA-COAST",
+  "notes": "Seabirds, terns, gulls, waders and mangrove birds of the three seas. Hand-picked. Photos include unreviewed picks from contact sheets: approve them on /trip-photos.",
+  "manual": true,
+  "add": [
+    "soccor1",
+    "craplo1",
+    "brbsan",
+    "tersan",
+    "euroys1",
+    "pieavo1",
+    "pagplo",
+    "brnboo",
+    "masboo",
+    "pershe1",
+    "joupet",
+    "rebtro",
+    "brnnod",
+    "briter1",
+    "whcter1",
+    "santer1",
+    "lecter2",
+    "grcter1",
+    "sauter2",
+    "litter1",
+    "comter",
+    "gbhgul2",
+    "casgul2",
+    "whegul2",
+    "renpha",
+    "colkin1",
+    "inpher1",
+    "grekno",
+    "flfshe",
+    "wispet"
+  ],
+  "drop": [],
+  "lookalikes": [
+    {
+      "here": "inpher1",
+      "home": "squher1"
+    },
+    {
+      "here": "grcter1",
+      "home": "santer1"
+    }
+  ]
+}

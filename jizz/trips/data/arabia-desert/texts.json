@@ -1,0 +1,80 @@
+{
+  "country": "ARABIA-DESERT",
+  "intro": {
+    "en": "Gravel plains, dunes, wadis and desert farms look empty until you stop and wait. This pack adds 35 birds: sandgrouse, larks, wheatears, owls and rare raptors. November to April is the comfortable season, and many of these birds are thinly spread, so allow time and go early.",
+    "nl": "Grindvlakten, duinen, wadi's en woestijnboerderijen lijken leeg tot je stopt en wacht. Dit pakket voegt 35 vogels toe: zandhoenders, leeuweriken, tapuiten, uilen en zeldzame roofvogels. November tot april is het aangename seizoen, en veel van deze vogels zijn dun gezaaid, dus neem de tijd en ga vroeg op pad."
+  },
+  "units": {
+    "grouse-quail-and-allies": {
+      "title": {
+        "en": "Partridges and sandgrouse",
+        "nl": "Woestijnpatrijzen en zandhoenders"
+      },
+      "intro": {
+        "en": "Sandgrouse fly to water in the early morning or at dusk, calling as they come. Belly, tail and face pattern separate them; See-see Partridge is very unlikely.",
+        "nl": "Zandhoenders vliegen 's ochtends vroeg of in de schemering roepend naar water. Buik, staart en gezichtstekening onderscheiden ze; de Perzische woestijnpatrijs zie je hoogstwaarschijnlijk niet."
+      }
+    },
+    "bustards": {
+      "title": {
+        "en": "Plains birds and a nightjar",
+        "nl": "Vlaktevogels en een nachtzwaluw"
+      },
+      "intro": {
+        "en": "Birds of open plains and desert fields. The houbara is shy and rare, the nightjar hides by day, and the courser runs and stops in the open.",
+        "nl": "Vogels van open vlakten en woestijnakkers. De kraagtrap is schuw en zeldzaam, de nachtzwaluw verstopt zich overdag en de renvogel rent en stopt in het open veld."
+      }
+    },
+    "vultures-hawks-and-allies": {
+      "title": {
+        "en": "Vulture, owls and falcons",
+        "nl": "Gier, uilen en valken"
+      },
+      "intro": {
+        "en": "Large and powerful birds that are all hard to find. The owls live in rocky wadis and are mostly heard at night; Sooty Falcon is a summer breeder and is mostly away in winter.",
+        "nl": "Grote, krachtige vogels die allemaal moeilijk te vinden zijn. De uilen leven in rotsige wadi's en hoor je vooral 's nachts; de woestijnvalk broedt in de zomer en is in de winter meestal weg."
+      }
+    },
+    "larks": {
+      "title": {
+        "en": "Desert larks",
+        "nl": "Woestijnleeuweriken"
+      },
+      "intro": {
+        "en": "Six larks of stony and sandy ground. Start with the bill, thick or thin, then look at the tail and the face.",
+        "nl": "Zes leeuweriken van stenen en zand. Begin bij de snavel, dik of dun, en kijk dan naar staart en gezicht."
+      }
+    },
+    "leaf-warblers": {
+      "title": {
+        "en": "Small desert warblers",
+        "nl": "Kleine woestijnzangers"
+      },
+      "intro": {
+        "en": "Three tiny warblers of low bushes. Watch the tail: one cocks it high, one has a rusty tail and the third is very plain, with no clear marks.",
+        "nl": "Drie piepkleine zangers van lage struiken. Let op de staart: de een houdt hem hoog omhoog, de ander heeft een roestkleurige staart en de derde is heel egaal, zonder duidelijke kenmerken."
+      }
+    },
+    "old-world-flycatchers": {
+      "title": {
+        "en": "Desert wheatears",
+        "nl": "Woestijntapuiten"
+      },
+      "intro": {
+        "en": "Wheatears of rocks and ruins in bare country, mostly black and white; the Persian is grey-brown with a reddish rump. Check where the white sits: crown, belly, rump and tail.",
+        "nl": "Tapuiten van rotsen en ruïnes in kaal land, meestal zwart-wit; de roodstaarttapuit is grijsbruin met een roodachtige stuit. Kijk waar het wit zit: kruin, buik, stuit en staart."
+      }
+    },
+    "hypocolius": {
+      "title": {
+        "en": "Hypocolius and seed-eaters",
+        "nl": "Zijdestaart en zaadeters"
+      },
+      "intro": {
+        "en": "Hypocolius is a sleek, long-tailed bird that winters in date gardens and scrub, with Bahrain a known place. The sparrows, finch and bunting live in dry, open country; check water points.",
+        "nl": "De zijdestaart is een slanke, langstaartige vogel die overwintert in dadeltuinen en struweel; Bahrein is een bekende plek. De mussen, vink en gors leven in droog, open land; kijk bij drinkplekken."
+      }
+    }
+  },
+  "species": {}
+}

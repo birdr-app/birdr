@@ -1,0 +1,22 @@
+{
+  "code": "soofal1",
+  "name": {
+    "en": "Sooty Falcon",
+    "nl": "Woestijnvalk"
+  },
+  "latin": "Falco concolor",
+  "look_for": [
+    {
+      "en": "Slim, all blue-grey adult with yellow **feet**",
+      "nl": "Slank, adult geheel blauwgrijs met gele **poten**"
+    },
+    {
+      "en": "Long pointed **wings** reach past the tail tip",
+      "nl": "Lange spitse **vleugels** steken voorbij de staart"
+    },
+    {
+      "en": "Hunts small birds, often at dawn and dusk",
+      "nl": "Jaagt op kleine vogels, vaak in de schemering"
+    }
+  ]
+}

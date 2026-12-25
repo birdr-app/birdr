@@ -516,6 +516,43 @@ TRIPS: dict[str, dict] = {
         'parent': 'CAUCASUS',
         'countries': ['AM', 'GE', 'AZ'],
     },
+    # The Arabian Peninsula: seven countries as one trip (a row per country in the trip list), with five packs.
+    # Some photos are unreviewed picks: see each scope.json and approve them on /trip-photos.
+    'ARABIA': {
+        'name': {'en': 'Arabian Peninsula', 'nl': 'Arabisch Schiereiland'},
+        'languages': ('en', 'nl'),
+        'countries': ['SA', 'YE', 'OM', 'AE', 'QA', 'BH', 'KW'],
+    },
+    'ARABIA-SOUTHWEST': {
+        'name': {'en': 'Asir and Yemen highlands', 'nl': 'Asir en het Jemenitische hoogland'},
+        'languages': ('en', 'nl'),
+        'parent': 'ARABIA',
+        'countries': ['SA', 'YE'],
+    },
+    'ARABIA-DHOFAR': {
+        'name': {'en': 'Dhofar and the monsoon south', 'nl': 'Dhofar en het moessonzuiden'},
+        'languages': ('en', 'nl'),
+        'parent': 'ARABIA',
+        'countries': ['OM', 'YE'],
+    },
+    'ARABIA-DESERT': {
+        'name': {'en': 'Desert and steppe', 'nl': 'Woestijn en steppe'},
+        'languages': ('en', 'nl'),
+        'parent': 'ARABIA',
+        'countries': ['SA', 'OM', 'AE', 'QA', 'KW', 'BH', 'YE'],
+    },
+    'ARABIA-COAST': {
+        'name': {'en': 'Coasts, mudflats and islands', 'nl': 'Kusten, wadplaten en eilanden'},
+        'languages': ('en', 'nl'),
+        'parent': 'ARABIA',
+        'countries': ['OM', 'AE', 'SA', 'QA', 'BH', 'KW', 'YE'],
+    },
+    'ARABIA-SOCOTRA': {
+        'name': {'en': 'Socotra', 'nl': 'Socotra'},
+        'languages': ('en', 'nl'),
+        'parent': 'ARABIA',
+        'countries': ['YE'],
+    },
 }
 
 LANGUAGES = ('en', 'nl')

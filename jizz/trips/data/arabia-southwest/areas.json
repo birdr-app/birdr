@@ -1,0 +1,53 @@
+{
+  "note": "Asir and Sarawat mountains, the Jizan foothills and the Yemen highlands.",
+  "areas": [
+    {
+      "name": "Abha and Al Souda",
+      "lat": 18.27,
+      "lon": 42.37,
+      "weight": 1.0
+    },
+    {
+      "name": "Tanomah",
+      "lat": 18.92,
+      "lon": 42.17,
+      "weight": 0.8
+    },
+    {
+      "name": "Al Baha",
+      "lat": 20.01,
+      "lon": 41.47,
+      "weight": 0.7
+    },
+    {
+      "name": "Taif (Al Hada)",
+      "lat": 21.37,
+      "lon": 40.29,
+      "weight": 0.7
+    },
+    {
+      "name": "Wadi Jizan and Malaki dam",
+      "lat": 17.05,
+      "lon": 42.97,
+      "weight": 1.0
+    },
+    {
+      "name": "Raydah escarpment",
+      "lat": 18.19,
+      "lon": 42.41,
+      "weight": 0.8
+    },
+    {
+      "name": "Sanaa highlands",
+      "lat": 15.35,
+      "lon": 44.2,
+      "weight": 0.4
+    },
+    {
+      "name": "Ibb and Taiz",
+      "lat": 13.97,
+      "lon": 44.18,
+      "weight": 0.4
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "code": "socbun1",
+  "name": {
+    "en": "Socotra Bunting",
+    "nl": "Socotragors"
+  },
+  "latin": "Fringillaria socotrana",
+  "look_for": [
+    {
+      "en": "Bold black and white striped **head**",
+      "nl": "Fel zwart-wit gestreepte **kop**"
+    },
+    {
+      "en": "Chestnut **wing coverts**, streaked grey-brown back",
+      "nl": "Kastanjebruine **vleugeldekveren**, gestreepte grijsbruine rug"
+    },
+    {
+      "en": "Whitish **throat**, cinnamon breast fading to belly",
+      "nl": "Witachtige **keel**, kaneelbruine borst vervagend naar buik"
+    }
+  ]
+}

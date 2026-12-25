@@ -1,0 +1,47 @@
+{
+  "note": "Gravel plains, sand desert and farms of the interior.",
+  "areas": [
+    {
+      "name": "Muntasar oasis",
+      "lat": 19.45,
+      "lon": 54.6,
+      "weight": 1.0
+    },
+    {
+      "name": "Al Beed farm",
+      "lat": 19.96,
+      "lon": 56.0,
+      "weight": 0.7
+    },
+    {
+      "name": "Jiddat al Harasis",
+      "lat": 19.9,
+      "lon": 57.0,
+      "weight": 0.6
+    },
+    {
+      "name": "Mahazat as-Sayd reserve",
+      "lat": 22.2,
+      "lon": 41.9,
+      "weight": 1.0
+    },
+    {
+      "name": "Riyadh desert (Thumamah)",
+      "lat": 25.3,
+      "lon": 46.6,
+      "weight": 0.8
+    },
+    {
+      "name": "Al Jawf farms",
+      "lat": 29.8,
+      "lon": 39.9,
+      "weight": 0.5
+    },
+    {
+      "name": "UAE interior (Al Qudra)",
+      "lat": 24.84,
+      "lon": 55.37,
+      "weight": 0.6
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "code": "arapar1",
+  "name": {
+    "en": "Arabian Partridge",
+    "nl": "Arabische steenpatrijs"
+  },
+  "latin": "Alectoris melanocephala",
+  "look_for": [
+    {
+      "en": "Black **crown** and a broad white stripe behind eye",
+      "nl": "Zwarte **kruin** en brede witte streep achter het oog"
+    },
+    {
+      "en": "White **throat** framed by a narrow black line",
+      "nl": "Witte **keel** omlijst door een smalle zwarte lijn"
+    },
+    {
+      "en": "Bold black-and-white bars on the **flanks**",
+      "nl": "Opvallende zwart-witte banden op de **flanken**"
+    }
+  ]
+}

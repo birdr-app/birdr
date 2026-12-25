@@ -1,0 +1,22 @@
+{
+  "code": "eurmag5",
+  "name": {
+    "en": "Asir Magpie",
+    "nl": "Asirekster"
+  },
+  "latin": "Pica asirensis",
+  "look_for": [
+    {
+      "en": "Black magpie with white **shoulders** and belly",
+      "nl": "Zwarte ekster met witte **schouders** en buik"
+    },
+    {
+      "en": "Black **rump** and less white than other magpies",
+      "nl": "Zwarte **stuit** en minder wit dan andere eksters"
+    },
+    {
+      "en": "Long stout **bill**, glossy dark tail",
+      "nl": "Lange zware **snavel**, donker glanzende staart"
+    }
+  ]
+}

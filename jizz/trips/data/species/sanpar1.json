@@ -1,0 +1,22 @@
+{
+  "code": "sanpar1",
+  "name": {
+    "en": "Sand Partridge",
+    "nl": "Arabische woestijnpatrijs"
+  },
+  "latin": "Ammoperdix heyi",
+  "look_for": [
+    {
+      "en": "Plump, sandy bird that runs over rocky slopes",
+      "nl": "Mollige zandkleurige vogel, rent over rotshellingen"
+    },
+    {
+      "en": "Male has wavy brown and white **flanks**",
+      "nl": "Man met golvend bruin-witte **flanken**"
+    },
+    {
+      "en": "White patch behind eye, orange **bill**; female plain",
+      "nl": "Witte vlek achter oog, oranje **snavel**; vrouw egaal"
+    }
+  ]
+}

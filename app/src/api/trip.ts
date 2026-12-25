@@ -126,7 +126,7 @@ export type TripContinent = 'europe' | 'africa' | 'asia' | 'americas' | 'oceania
 const CONTINENT_TRIPS: Record<Exclude<TripContinent, 'other'>, string> = {
   europe: 'FR IS IBERIA BRITISHISLES BALTICS SEEUROPE ALPS NORDICS',
   africa: 'MA ZA UG MG SC WESTAFRICA',
-  asia: 'IN LK TH KH JP CAUCASUS',
+  asia: 'IN LK TH KH JP CAUCASUS ARABIA',
   americas: 'US MX CR CO BR DO',
   oceania: 'AU NZ',
 };

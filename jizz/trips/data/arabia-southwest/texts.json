@@ -1,0 +1,90 @@
+{
+  "country": "ARABIA-SOUTHWEST",
+  "intro": {
+    "en": "The mountains and foothills of south-west Saudi Arabia and Yemen hold most of Arabia's endemic birds, alongside species that are mainly African. Juniper woods around Abha, the Raydah escarpment and the Jizan lowlands are well-known places; Yemen is currently hard to visit. This pack adds 42 birds, several of them scarce and local.",
+    "nl": "De bergen en uitlopers van het zuidwesten van Saoedi-Arabië en Jemen herbergen de meeste endemische vogels van Arabië, naast soorten die vooral Afrikaans zijn. Jeneverbesbossen rond Abha, de Raydah-steilrand en het laagland van Jizan zijn bekende plekken; Jemen is momenteel moeilijk te bezoeken. Dit pakket voegt 42 vogels toe, waarvan een aantal schaars en plaatselijk is."
+  },
+  "units": {
+    "grouse-quail-and-allies": {
+      "title": {
+        "en": "Partridges, guineafowl and doves",
+        "nl": "Patrijzen, parelhoen en duiven"
+      },
+      "intro": {
+        "en": "Ground birds of rocky slopes and bushy wadis, plus three doves. The partridges are wary, so listen early in the morning and scan the hillsides.",
+        "nl": "Grondvogels van rotshellingen en struikrijke wadi's, met drie duiven. De patrijzen zijn schuw, dus luister vroeg in de ochtend en speur de hellingen af."
+      }
+    },
+    "cuckoos": {
+      "title": {
+        "en": "A swift, cuckoos and a nightjar",
+        "nl": "Gierzwaluw, koekoeken en nachtzwaluw"
+      },
+      "intro": {
+        "en": "Four birds of the warm lowlands and foothills. The cuckoos and the nightjar are hard to find: Klaas's Cuckoo comes mainly in the warmer months and the nightjar is active after dark.",
+        "nl": "Vier vogels van het warme laagland en de uitlopers. De koekoeken en de nachtzwaluw zijn moeilijk te vinden: de klaaskoekoek komt vooral in de warmere maanden en de nachtzwaluw is actief in het donker."
+      }
+    },
+    "storks": {
+      "title": {
+        "en": "Stork, hamerkop and raptors",
+        "nl": "Ooievaar, hamerkop en roofvogels"
+      },
+      "intro": {
+        "en": "A small dark stork, an odd brown waterbird with a hammer-shaped head and three raptors. Check pools, farmland and cliffs.",
+        "nl": "Een kleine donkere ooievaar, een vreemde bruine watervogel met een hamervormige kop en drie roofvogels. Kijk bij poelen, op akkers en langs kliffen."
+      }
+    },
+    "hornbills": {
+      "title": {
+        "en": "Highland and foothill specials",
+        "nl": "Specialiteiten van berg en voorland"
+      },
+      "intro": {
+        "en": "A magpie, a woodpecker, a raven, a bee-eater and a hornbill. The Asir Magpie lives only in a small part of the Saudi highlands and takes real searching.",
+        "nl": "Een ekster, een specht, een raaf, een bijeneter en een neushoornvogel. De Asirekster leeft alleen in een klein deel van de Saoedische hooglanden en vraagt echt zoekwerk."
+      }
+    },
+    "leaf-warblers": {
+      "title": {
+        "en": "Warblers, a starling and a thrush",
+        "nl": "Zangers, een spreeuw en een lijster"
+      },
+      "intro": {
+        "en": "Birds of junipers, acacias and thick scrub. The warblers are plain; the male Violet-backed Starling, mostly a summer visitor, stands out at once.",
+        "nl": "Vogels van jeneverbessen, acacia's en dichte struiken. De zangers zijn onopvallend; het mannetje van de amethistspreeuw, vooral een zomergast, valt meteen op."
+      }
+    },
+    "old-world-flycatchers": {
+      "title": {
+        "en": "Chats, wheatears and a flycatcher",
+        "nl": "Tapuiten en een vliegenvanger"
+      },
+      "intro": {
+        "en": "Upright little birds on rocks, walls and bare branches. Compare the underparts and the tail pattern, and note how high up you are.",
+        "nl": "Kleine rechtop zittende vogels op rotsen, muren en kale takken. Vergelijk de onderdelen en de staarttekening, en let op hoe hoog je zit."
+      }
+    },
+    "sunbirds-and-spiderhunters": {
+      "title": {
+        "en": "Sunbirds, seed-eaters and a pipit",
+        "nl": "Honingzuigers, zaadeters en een pieper"
+      },
+      "intro": {
+        "en": "Small birds of gardens, acacia valleys and farmland. Watch flowering bushes for sunbirds and water points for weavers, waxbills and sparrows.",
+        "nl": "Kleine vogels van tuinen, acaciadalen en akkers. Kijk bij bloeiende struiken naar honingzuigers en bij drinkplekken naar wevers, astrilden en mussen."
+      }
+    },
+    "finches-euphonias-and-allies": {
+      "title": {
+        "en": "Arabian finches",
+        "nl": "Arabische vinken"
+      },
+      "intro": {
+        "en": "Four finches that live nowhere else or almost nowhere else. Look on rocky slopes, terraces and seeding plants in the highlands, and compare bill size and face pattern.",
+        "nl": "Vier vinken die nergens of bijna nergens anders leven. Zoek op rotshellingen, terrassen en zaaddragende planten in de hooglanden, en vergelijk snavelgrootte en gezichtstekening."
+      }
+    }
+  },
+  "species": {}
+}

@@ -1,0 +1,22 @@
+{
+  "code": "reswar1",
+  "name": {
+    "en": "Arabian Warbler",
+    "nl": "Arabische zwartkop"
+  },
+  "latin": "Curruca leucomelaena",
+  "look_for": [
+    {
+      "en": "Male has a blackish **hood** and white eye-ring",
+      "nl": "Man met een zwartige **kap** en witte oogring"
+    },
+    {
+      "en": "Grey-brown back, whitish **throat**, pale grey below",
+      "nl": "Grijsbruine rug, witachtige **keel**, onder lichtgrijs"
+    },
+    {
+      "en": "Often flicks its long dark **tail** downwards",
+      "nl": "Wipt de lange donkere **staart** vaak omlaag"
+    }
+  ]
+}

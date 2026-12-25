@@ -1,0 +1,22 @@
+{
+  "code": "arabab1",
+  "name": {
+    "en": "Arabian Babbler",
+    "nl": "Arabische babbelaar"
+  },
+  "latin": "Argya squamiceps",
+  "look_for": [
+    {
+      "en": "Long-tailed grey-brown bird with a curved **bill**",
+      "nl": "Grijsbruine vogel met lange staart en gebogen **snavel**"
+    },
+    {
+      "en": "Dark streaks on the **back**, whitish throat",
+      "nl": "Donkere strepen op de **rug**, witachtige keel"
+    },
+    {
+      "en": "Noisy groups, often hopping on the ground",
+      "nl": "Luidruchtige groepen, vaak hippend op de grond"
+    }
+  ]
+}

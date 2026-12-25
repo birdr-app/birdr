@@ -1,0 +1,70 @@
+{
+  "country": "ARABIA-COAST",
+  "intro": {
+    "en": "Arabia's coasts on the Red Sea, the Arabian Sea and the Gulf have mudflats, mangroves, islands and rich waters offshore. This pack adds 30 birds, with Crab-Plover, White-eyed Gull and a long list of terns among them. Waders are at their best from November to April, while many seabirds are easier from spring to autumn or need a boat.",
+    "nl": "De kusten van Arabië aan de Rode Zee, de Arabische Zee en de Golf hebben wadplaten, mangroven, eilanden en rijke wateren voor de kust. Dit pakket voegt 30 vogels toe, waaronder de krabplevier, de witoogmeeuw en een reeks sterns. Steltlopers zijn van november tot april op hun best, terwijl veel zeevogels van voorjaar tot najaar makkelijker zijn of een boot vragen."
+  },
+  "units": {
+    "shorebirds-1": {
+      "title": {
+        "en": "Black-and-white waders and more",
+        "nl": "Scholekster, kluut en meer"
+      },
+      "intro": {
+        "en": "Four waders of shores and lagoons, from a tiny swimmer that spins on the water to the bulky oystercatcher. Bill shape gives each one away.",
+        "nl": "Vier steltlopers van kust en lagune, van een klein zwemmertje dat rondjes draait tot de forse scholekster. De snavelvorm verraadt elke soort."
+      }
+    },
+    "shorebirds-2": {
+      "title": {
+        "en": "Mudflat specialities",
+        "nl": "Specialiteiten van het wad"
+      },
+      "intro": {
+        "en": "Look through the flocks at low tide or at a roost at high tide. Crab-Plover is large, white and black with a heavy bill, and much wanted.",
+        "nl": "Kijk de groepen door bij laagwater of op een hoogwatervluchtplaats. De krabplevier is groot, wit met zwart, met een zware snavel, en zeer gewild."
+      }
+    },
+    "gulls-terns-and-skimmers-1": {
+      "title": {
+        "en": "Gulls, terns and a noddy",
+        "nl": "Meeuwen, sterns en een noddy"
+      },
+      "intro": {
+        "en": "Six birds of beaches, harbours and open sea. Head pattern and bill colour help most; White-cheeked Tern is much easier in the warmer months.",
+        "nl": "Zes vogels van strand, haven en open zee. Koptekening en snavelkleur helpen het meest; de Arabische stern zie je veel makkelijker in de warmere maanden."
+      }
+    },
+    "gulls-terns-and-skimmers-2": {
+      "title": {
+        "en": "Crested and little terns",
+        "nl": "Kuifsterns en dwergsterns"
+      },
+      "intro": {
+        "en": "Terns resting on sandbanks let you compare size and bill colour side by side. The two little terns are very hard to tell apart in winter.",
+        "nl": "Rustende sterns op zandbanken kun je naast elkaar vergelijken op formaat en snavelkleur. De twee dwergsterns zijn in de winter heel moeilijk te onderscheiden."
+      }
+    },
+    "tropicbirds": {
+      "title": {
+        "en": "Seabirds offshore",
+        "nl": "Zeevogels op open water"
+      },
+      "intro": {
+        "en": "Tropicbird, petrels and shearwaters are mostly seen from boats or headlands, chiefly off Oman. Expect distant views and watch the flight style.",
+        "nl": "Keerkringvogel, stormvogels en pijlstormvogels zie je vooral vanaf een boot of kaap, meestal voor de kust van Oman. Reken op waarnemingen op afstand en let op de manier van vliegen."
+      }
+    },
+    "frigatebirds-boobies-and-gannets": {
+      "title": {
+        "en": "Boobies, cormorant and mangroves",
+        "nl": "Genten, aalscholver en mangroven"
+      },
+      "intro": {
+        "en": "Out at sea are two boobies and a dark cormorant. A rare kingfisher lives in a few mangroves, and the Indian Pond Heron is a winter visitor, mainly in the east.",
+        "nl": "Op zee zitten twee genten en een donkere aalscholver. In een paar mangrovebossen leeft een zeldzame ijsvogel, en de Indische ralreiger is een wintergast, vooral in het oosten."
+      }
+    }
+  },
+  "species": {}
+}

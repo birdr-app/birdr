@@ -1,0 +1,40 @@
+{
+  "country": "ARABIA-SOCOTRA",
+  "intro": {
+    "en": "Socotra is an island group of Yemen in the Arabian Sea with birds found nowhere else, living among dragon's blood trees, limestone plateaus and dry valleys. Yemen is currently hard to visit. This pack adds 12 birds, and October to April is the usual season.",
+    "nl": "Socotra is een eilandengroep van Jemen in de Arabische Zee met vogels die nergens anders voorkomen, tussen drakenbloedbomen, kalksteenplateaus en droge dalen. Jemen is momenteel moeilijk te bezoeken. Dit pakket voegt 12 vogels toe; oktober tot april is het gebruikelijke seizoen."
+  },
+  "units": {
+    "vultures-hawks-and-allies": {
+      "title": {
+        "en": "Buzzard, owl and two warblers",
+        "nl": "Buizerd, uil en twee zangers"
+      },
+      "intro": {
+        "en": "Four Socotra birds. The buzzard soars over the valleys, the small owl calls at night, and the warbler and cisticola skulk in low scrub.",
+        "nl": "Vier vogels van Socotra. De buizerd zweeft boven de dalen, het uiltje roept 's nachts en de twee zangertjes scharrelen door lage struiken."
+      }
+    },
+    "white-eyes-yuhinas-and-allies": {
+      "title": {
+        "en": "Starlings, sunbird and white-eye",
+        "nl": "Spreeuwen, honingzuiger en brilvogel"
+      },
+      "intro": {
+        "en": "Birds you find at flowering and fruiting trees. The two starlings look alike, so compare the tail: the Somali Starling's is longer and more pointed.",
+        "nl": "Vogels die je bij bloeiende en vruchtdragende bomen vindt. De twee spreeuwen lijken op elkaar, dus vergelijk de staart: die van de Somalische spreeuw is langer en spitser."
+      }
+    },
+    "old-world-sparrows": {
+      "title": {
+        "en": "Sparrows, grosbeak and bunting",
+        "nl": "Mussen, goudvleugelvink en gors"
+      },
+      "intro": {
+        "en": "Four seed-eaters. Abd al Kuri Sparrow lives only on the small island of that name, which few visitors reach.",
+        "nl": "Vier zaadeters. De Abd-Al-Kurimus leeft alleen op het kleine eiland van die naam, dat weinig bezoekers bereiken."
+      }
+    }
+  },
+  "species": {}
+}
