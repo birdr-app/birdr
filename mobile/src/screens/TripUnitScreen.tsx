@@ -104,7 +104,13 @@ function UnitFlow({ trip, unit, data, travel }: { trip: Trip; unit: TripUnit; da
   const result = step.kind === 'done' ? step : null;
   const score = result && result.total ? result.correct / result.total : 1;
   const passed = score >= PASS_SCORE;
-  const following = result ? nextUnit(trip, unit, data.knownGroups, data.local) : null;
+  // The families come right after the first day, before the other units.
+  const familiesNext =
+    !trip.parent && unit.slug === trip.first_day.slug && !(data.local.families_done || trip.groups.every((g) => data.knownGroups.has(g.slug)));
+  const nextOpen = result && !familiesNext ? nextUnit(trip, unit, data.knownGroups, data.local) : null;
+  const following = familiesNext
+    ? { title: t('trip_families_title'), open: () => navigation.replace('TripFamilies', { country: trip.country }) }
+    : nextOpen && { title: nextOpen.title, open: () => navigation.replace('TripUnit', { country: trip.country, slug: nextOpen.slug }) };
   const primaryStyle = (primary: boolean) => (primary ? tripStyles.primaryButton : tripStyles.secondaryButton);
   const primaryText = (primary: boolean) => (primary ? tripStyles.primaryButtonText : tripStyles.secondaryButtonText);
 
@@ -188,7 +194,7 @@ function UnitFlow({ trip, unit, data, travel }: { trip: Trip; unit: TripUnit; da
           {following ? (
             <TouchableOpacity
               style={primaryStyle(passed)}
-              onPress={() => navigation.replace('TripUnit', { country: trip.country, slug: following.slug })}
+              onPress={following.open}
               accessibilityRole="button"
               testID="trip.unit.next"
             >

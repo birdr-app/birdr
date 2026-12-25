@@ -3,7 +3,7 @@ import { useMemo, useState } from 'react';
 import { useNavigate, useParams } from 'react-router-dom';
 import { updateTripState, type Trip, type TripGroup, type TripMedia } from '../../api/trip';
 import { BirdrArtImage } from '../../components/birdr-art-image';
-import { buildFamilyQuiz } from '../../core/trip-quiz';
+import { buildFamilyQuiz, unitKnown } from '../../core/trip-quiz';
 import { Page } from '../../shared/components/layout';
 import { Kicker, StepBar } from '../course/parts';
 import { Tag, TripBackLink, TripLoading, TripPhoto } from './parts';
@@ -15,7 +15,7 @@ export function TripFamiliesPage() {
   const country = countryParam.toUpperCase();
   const t = useTripText();
   const navigate = useNavigate();
-  const { trip, error, reload, known, knownGroups, setLocal } = useTrip(country);
+  const { trip, error, reload, local, known, knownGroups, setLocal } = useTrip(country);
   const [index, setIndex] = useState(0);
   const [quiz, setQuiz] = useState(false);
   const [finished, setFinished] = useState<{ score: number; total: number } | null>(null);
@@ -36,6 +36,7 @@ export function TripFamiliesPage() {
     window.scrollTo({ top: 0 });
   };
   const newCount = groups.length;
+  const firstDayDone = local.units_done.includes(trip.first_day.slug) || unitKnown(trip.first_day.species, known);
 
   return (
     <Page>
@@ -60,11 +61,15 @@ export function TripFamiliesPage() {
                   </Text>
                 </Box>
               </Flex>
-              <Text color="primary.800">{t('trip_families_next', 'Next: the birds you will see on your first day.')}</Text>
-              <Button colorPalette="primary" onClick={() => navigate(`/trips/${country}/units/${trip.first_day.slug}`)}>
-                {t('trip_continue', 'Continue')}
-              </Button>
-              <Button variant="outline" colorPalette="primary" onClick={() => navigate(`/trips/${country}`)}>
+              {!firstDayDone ? (
+                <>
+                  <Text color="primary.800">{t('trip_families_next', 'Next: the birds you will see on your first day.')}</Text>
+                  <Button colorPalette="primary" onClick={() => navigate(`/trips/${country}/units/${trip.first_day.slug}`)}>
+                    {t('trip_continue', 'Continue')}
+                  </Button>
+                </>
+              ) : null}
+              <Button variant={firstDayDone ? 'solid' : 'outline'} colorPalette="primary" onClick={() => navigate(`/trips/${country}`)}>
                 {t('trip_back_home', 'Back to the trip')}
               </Button>
             </Flex>

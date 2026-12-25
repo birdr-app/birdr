@@ -161,12 +161,12 @@ export function TripHomePage() {
     ? (trip.home_species?.[lookalikes[0].home] ?? trip.species[lookalikes[0].home])?.images[0]?.url
     : undefined;
 
-  // What to do next: the families, the first day, the lookalikes, then the next unit.
+  // What to do next: the first day, the families, the lookalikes, then the next unit.
   let next: { label: string; title: string; go: () => void } | null = null;
-  if (!isPack && !familiesDone) {
-    next = { label: t('trip_start_here', 'Start here'), title: t('trip_families_title', 'Meet the families'), go: () => navigate(`/trips/${country}/families`) };
-  } else if (!isPack && !isDone(trip.first_day)) {
-    next = { label: t('trip_next', 'Next'), title: trip.first_day.title, go: () => navigate(`/trips/${country}/units/${trip.first_day.slug}`) };
+  if (!isPack && !isDone(trip.first_day)) {
+    next = { label: t('trip_start_here', 'Start here'), title: trip.first_day.title, go: () => navigate(`/trips/${country}/units/${trip.first_day.slug}`) };
+  } else if (!isPack && !familiesDone) {
+    next = { label: t('trip_next', 'Next'), title: t('trip_families_title', 'Meet the families'), go: () => navigate(`/trips/${country}/families`) };
   } else if (!isPack && lookalikes.length && !local.lookalikes_done) {
     next = { label: t('trip_next', 'Next'), title: t('trip_lookalikes_title', 'Lookalikes from home'), go: () => navigate(`/trips/${country}/lookalikes`) };
   } else {
@@ -260,15 +260,6 @@ export function TripHomePage() {
             </Text>
           ) : null}
           {!isPack ? <UnitRow
-            title={t('trip_families_title', 'Meet the families')}
-            subtitle={t('trip_groups_count', '{count} groups', { count: trip.groups.length })}
-            image={trip.species[trip.groups[0]?.species[0]]?.images[0]?.url}
-            known={knownGroups.size ? trip.groups.filter((g) => knownGroups.has(g.slug)).length : 0}
-            total={trip.groups.length}
-            done={familiesDone}
-            onClick={() => navigate(`/trips/${country}/families`)}
-          /> : null}
-          {!isPack ? <UnitRow
             title={trip.first_day.title}
             subtitle={`${knownIn(trip.first_day)}/${trip.first_day.species.length}`}
             image={unitImage(trip.first_day)}
@@ -276,6 +267,15 @@ export function TripHomePage() {
             total={trip.first_day.species.length}
             done={isDone(trip.first_day)}
             onClick={() => navigate(`/trips/${country}/units/${trip.first_day.slug}`)}
+          /> : null}
+          {!isPack ? <UnitRow
+            title={t('trip_families_title', 'Meet the families')}
+            subtitle={t('trip_groups_count', '{count} groups', { count: trip.groups.length })}
+            image={trip.species[trip.groups[0]?.species[0]]?.images[0]?.url}
+            known={knownGroups.size ? trip.groups.filter((g) => knownGroups.has(g.slug)).length : 0}
+            total={trip.groups.length}
+            done={familiesDone}
+            onClick={() => navigate(`/trips/${country}/families`)}
           /> : null}
           {lookalikes.length ? (
             <UnitRow

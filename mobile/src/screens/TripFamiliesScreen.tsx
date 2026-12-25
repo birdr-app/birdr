@@ -21,7 +21,7 @@ export function TripFamiliesScreen() {
   const country = route.params.country.toUpperCase();
   const { t } = useTranslation();
   const { visualStyle } = useVisualStyle();
-  const { trip, progress, error, reload, known, knownGroups, setLocal } = useTrip(country);
+  const { trip, progress, local, error, reload, known, knownGroups, setLocal } = useTrip(country);
   const [index, setIndex] = useState(0);
   const [quiz, setQuiz] = useState(false);
   const [finished, setFinished] = useState<{ score: number; total: number } | null>(null);
@@ -58,6 +58,7 @@ export function TripFamiliesScreen() {
   };
   const newCount = groups.filter((g) => !knownGroups.has(g.slug)).length;
   const group = groups[index];
+  const firstDayDone = local.units_done.includes(trip.first_day.slug);
 
   return (
     <ScrollView ref={scrollRef} style={tripStyles.container} contentContainerStyle={tripStyles.content}>
@@ -73,17 +74,25 @@ export function TripFamiliesScreen() {
               <Text style={tripStyles.title}>{t('trip_families_done')}</Text>
             </View>
           </View>
-          <Text style={tripStyles.body}>{t('trip_families_next')}</Text>
+          {!firstDayDone ? (
+            <>
+              <Text style={tripStyles.body}>{t('trip_families_next')}</Text>
+              <TouchableOpacity
+                style={tripStyles.primaryButton}
+                onPress={() => navigation.replace('TripUnit', { country, slug: trip.first_day.slug })}
+                accessibilityRole="button"
+                testID="trip.families.continue"
+              >
+                <Text style={tripStyles.primaryButtonText}>{t('trip_continue')}</Text>
+              </TouchableOpacity>
+            </>
+          ) : null}
           <TouchableOpacity
-            style={tripStyles.primaryButton}
-            onPress={() => navigation.replace('TripUnit', { country, slug: trip.first_day.slug })}
+            style={firstDayDone ? tripStyles.primaryButton : tripStyles.secondaryButton}
+            onPress={() => navigation.goBack()}
             accessibilityRole="button"
-            testID="trip.families.continue"
           >
-            <Text style={tripStyles.primaryButtonText}>{t('trip_continue')}</Text>
-          </TouchableOpacity>
-          <TouchableOpacity style={tripStyles.secondaryButton} onPress={() => navigation.goBack()} accessibilityRole="button">
-            <Text style={tripStyles.secondaryButtonText}>{t('trip_back_home')}</Text>
+            <Text style={firstDayDone ? tripStyles.primaryButtonText : tripStyles.secondaryButtonText}>{t('trip_back_home')}</Text>
           </TouchableOpacity>
         </View>
       ) : quiz ? (
