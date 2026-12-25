@@ -1,5 +1,5 @@
 {% load mt %}<div class="support-goal">
-  {% if funding %}
+  {% if funding and not hide_bar %}
     <p class="support-goal-title">{% mt "Running costs for {year}" year=funding.year %}</p>
     <div class="support-goal-bar" role="progressbar" aria-valuemin="0" aria-valuemax="{{ funding.goal_eur }}" aria-valuenow="{{ funding.raised_eur }}" aria-label="{% mt "Running costs for {year}" year=funding.year %}">
       <span style="width: {{ funding.percent }}%"></span>
@@ -7,5 +7,5 @@
     <p class="support-goal-figure">{% mt "€{raised} of €{goal} raised" raised=funding.raised_eur goal=funding.goal_eur %}</p>
     <p class="support-goal-note">{% mt "Hosting and AI tokens cost about €{monthly} a month." monthly=funding.monthly_cost_eur %}</p>
   {% endif %}
-  <a class="btn btn-support" href="https://buy.stripe.com/9B63cxbog6bzgWJ1gv7Vm00" target="_blank" rel="noopener noreferrer">{% mt "Support Motmot" %}</a>
+  {% if not hide_button %}<a class="btn btn-support" href="https://buy.stripe.com/9B63cxbog6bzgWJ1gv7Vm00" target="_blank" rel="noopener noreferrer">{% mt "Support Motmot" %}</a>{% endif %}
 </div>

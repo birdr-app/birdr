@@ -13,6 +13,7 @@
         {% include "marketing/_store_badges.html" %}
         {% include "marketing/_support_btn.html" %}
       </div>
+      {% include "marketing/_support_goal.html" with hide_button=True %}
       <p><a class="web-link" href="/play">{% mt "Or play a quiz in the browser" %}</a></p>
     </div>
     <div class="hero-stage">
@@ -263,7 +264,7 @@
     <h2>{% mt "Support Motmot" %}</h2>
     <p>{% mt "Motmot is free, open source, and built in spare time. There is no funding behind it right now. A donation via Stripe helps cover hosting and AI credits so the quiz can stay free." %}</p>
     <p>{% mt "Donating is one way. If you have another idea for how to fund Motmot—a partnership, a grant, a club, a company—write to <a href=\"mailto:info@motmot.club\">info@motmot.club</a>. I would like to talk." %}</p>
-    {% include "marketing/_support_goal.html" %}
+    {% include "marketing/_support_goal.html" with hide_bar=True %}
     <p><a href="mailto:info@motmot.club">{% mt "Write about funding or a partnership" %}</a></p>
   </article>
 </section>

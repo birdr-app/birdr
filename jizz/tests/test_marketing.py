@@ -138,7 +138,9 @@ class MarketingPagesTests(TestCase):
         self.assertNotIn('support-dialog', html)
         self.assertNotIn('buymeacoffee', html)
         self.assertIn('id="support-birdr"', html)
-        self.assertIn('€0 of €1140 raised', html)
+        # The funding bar sits once, in the hero above the first section
+        self.assertEqual(html.count('€0 of €1140 raised'), 1)
+        self.assertLess(html.index('€0 of €1140 raised'), html.index('id="what-is-birdr"'))
         self.assertIn('There is no funding behind it right now', html)
         self.assertIn('Donating is one way', html)
         self.assertIn('Write about funding or a partnership', html)
