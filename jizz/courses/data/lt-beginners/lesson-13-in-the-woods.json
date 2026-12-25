@@ -95,16 +95,6 @@
         "type": "call",
         "chosen": [
           {
-            "media_id": 1239989,
-            "xeno_canto": "XC1025975",
-            "type": "call",
-            "country": "Spain",
-            "quality": "A",
-            "seconds": 54.0,
-            "background_species": 0,
-            "recordist": "SonoNatura"
-          },
-          {
             "media_id": 1239975,
             "xeno_canto": "XC1079930",
             "type": "call",
@@ -123,11 +113,21 @@
             "seconds": 45.0,
             "background_species": 0,
             "recordist": "Lennart Jeppsson"
+          },
+          {
+            "media_id": 1239989,
+            "xeno_canto": "XC1025975",
+            "type": "call",
+            "country": "Spain",
+            "quality": "A",
+            "seconds": 54.0,
+            "background_species": 0,
+            "recordist": "SonoNatura"
           }
         ],
         "status": "chosen on stored xeno-canto details; listen before use",
         "available": 19,
-        "pick": "xeno-canto call, Netherlands, Belgium, Germany first, quality A, no other birds",
+        "pick": "xeno-canto call, Lithuania, Latvia, Poland first, quality A, no other birds",
         "describe": {
           "lt": "Aštrus „kik“ ir trumpas būgnijimas pavasarį.",
           "en": "A sharp \"kick\" and short drumming in spring."
@@ -282,6 +282,16 @@
         "type": "call",
         "chosen": [
           {
+            "media_id": 1284945,
+            "xeno_canto": "XC925285",
+            "type": "call",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 46.0,
+            "background_species": 0,
+            "recordist": "Lars Edenius"
+          },
+          {
             "media_id": 1284927,
             "xeno_canto": "XC1075821",
             "type": "call",
@@ -300,22 +310,12 @@
             "seconds": 40.0,
             "background_species": 0,
             "recordist": "Jacobo Ramil Millarengo"
-          },
-          {
-            "media_id": 1284941,
-            "xeno_canto": "XC932631",
-            "type": "call",
-            "country": "Taiwan",
-            "quality": "A",
-            "seconds": 39.0,
-            "background_species": 0,
-            "recordist": "Chi-Hsuan Shao"
           }
         ],
         "status": "chosen on stored xeno-canto details; listen before use",
         "available": 20,
         "want": "call",
-        "pick": "xeno-canto call, Netherlands, Belgium, Germany first, quality A, no other birds",
+        "pick": "xeno-canto call, Lithuania, Latvia, Poland first, quality A, no other birds",
         "describe": {
           "lt": "Šiurkštus, garsus riksmas, pavojaus signalas miškui.",
           "en": "A harsh, loud screech: the forest's alarm."
@@ -409,7 +409,7 @@
         "status": "chosen on stored xeno-canto details; listen before use",
         "available": 20,
         "want": "both",
-        "pick": "xeno-canto both, Netherlands, Belgium, Germany first, quality A, no other birds",
+        "pick": "xeno-canto both, Lithuania, Latvia, Poland first, quality A, no other birds",
         "describe": {
           "lt": "Skambus „tvit, tvit, tvit“ ir švilpimas.",
           "en": "A ringing \"twit, twit\" and clear whistles."

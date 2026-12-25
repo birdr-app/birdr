@@ -270,19 +270,9 @@
       },
       "sound": {
         "type": "call",
-        "pick": "xeno-canto call, Netherlands, Belgium, Germany first, quality A, no other birds",
+        "pick": "xeno-canto call, Lithuania, Latvia, Poland first, quality A, no other birds",
         "available": 20,
         "chosen": [
-          {
-            "media_id": 1193991,
-            "xeno_canto": "XC793056",
-            "type": "call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 154.0,
-            "background_species": 0,
-            "recordist": "Stanislas Wroza"
-          },
           {
             "media_id": 1193999,
             "xeno_canto": "XC656394",
@@ -302,6 +292,16 @@
             "seconds": 48.0,
             "background_species": 0,
             "recordist": "David Darrell-Lambert"
+          },
+          {
+            "media_id": 1194003,
+            "xeno_canto": "XC636218",
+            "type": "call",
+            "country": "Ireland",
+            "quality": "A",
+            "seconds": 49.0,
+            "background_species": 0,
+            "recordist": "Irish Wildlife Sounds"
           }
         ],
         "status": "chosen on stored xeno-canto details; listen before use",

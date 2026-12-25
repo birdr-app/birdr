@@ -308,9 +308,19 @@
       },
       "sound": {
         "type": "call",
-        "pick": "xeno-canto call, Netherlands, Belgium, Germany first, quality A, no other birds",
+        "pick": "xeno-canto call, Lithuania, Latvia, Poland first, quality A, no other birds",
         "available": 20,
         "chosen": [
+          {
+            "media_id": 1285379,
+            "xeno_canto": "XC1025967",
+            "type": "call",
+            "country": "Poland",
+            "quality": "A",
+            "seconds": 60.0,
+            "background_species": 0,
+            "recordist": "Grzegorz Lorek"
+          },
           {
             "media_id": 1285377,
             "xeno_canto": "XC1038902",
@@ -322,24 +332,14 @@
             "recordist": "Frank Holzapfel"
           },
           {
-            "media_id": 1285374,
-            "xeno_canto": "XC1055218",
+            "media_id": 1285368,
+            "xeno_canto": "XC1079336",
             "type": "call",
-            "country": "France",
+            "country": "Sweden",
             "quality": "A",
-            "seconds": 124.0,
+            "seconds": 61.0,
             "background_species": 0,
-            "recordist": "Stanislas Wroza"
-          },
-          {
-            "media_id": 1285372,
-            "xeno_canto": "XC1059919",
-            "type": "call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 31.0,
-            "background_species": 0,
-            "recordist": "Mark Plummer"
+            "recordist": "Marc Anderson"
           }
         ],
         "status": "chosen on stored xeno-canto details; listen before use",
@@ -400,18 +400,18 @@
       },
       "sound": {
         "type": "call",
-        "pick": "xeno-canto call, Netherlands, Belgium, Germany first, quality A, no other birds",
+        "pick": "xeno-canto call, Lithuania, Latvia, Poland first, quality A, no other birds",
         "available": 17,
         "chosen": [
           {
-            "media_id": 1285620,
-            "xeno_canto": "XC770931",
+            "media_id": 1285604,
+            "xeno_canto": "XC959254",
             "type": "call",
-            "country": "Netherlands",
+            "country": "Spain",
             "quality": "A",
-            "seconds": 83.0,
+            "seconds": 86.0,
             "background_species": 0,
-            "recordist": "Michel Veldt"
+            "recordist": "João Tomás"
           },
           {
             "media_id": 1285605,
@@ -424,14 +424,14 @@
             "recordist": "Simon Elliott"
           },
           {
-            "media_id": 1285604,
-            "xeno_canto": "XC959254",
+            "media_id": 1285620,
+            "xeno_canto": "XC770931",
             "type": "call",
-            "country": "Spain",
+            "country": "Netherlands",
             "quality": "A",
-            "seconds": 86.0,
+            "seconds": 83.0,
             "background_species": 0,
-            "recordist": "João Tomás"
+            "recordist": "Michel Veldt"
           }
         ],
         "status": "chosen on stored xeno-canto details; listen before use",

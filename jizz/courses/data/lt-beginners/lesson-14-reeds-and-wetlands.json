@@ -278,6 +278,16 @@
         "type": "song",
         "chosen": [
           {
+            "media_id": 1330078,
+            "xeno_canto": "XC803321",
+            "type": "song",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 114.0,
+            "background_species": 0,
+            "recordist": "Lars Edenius"
+          },
+          {
             "media_id": 1330076,
             "xeno_canto": "XC810337",
             "type": "song",
@@ -296,21 +306,11 @@
             "seconds": 87.0,
             "background_species": 0,
             "recordist": "Stanislas Wroza"
-          },
-          {
-            "media_id": 1330078,
-            "xeno_canto": "XC803321",
-            "type": "song",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 114.0,
-            "background_species": 0,
-            "recordist": "Lars Edenius"
           }
         ],
         "status": "chosen on stored xeno-canto details; listen before use",
         "available": 20,
-        "pick": "xeno-canto song, Netherlands, Belgium, Germany first, quality A, no other birds",
+        "pick": "xeno-canto song, Lithuania, Latvia, Poland first, quality A, no other birds",
         "describe": {
           "lt": "Trumpa, lėta, „skaičiuojanti“ giesmelė.",
           "en": "A short, slow, halting song."

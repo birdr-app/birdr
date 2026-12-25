@@ -94,7 +94,7 @@
       },
       "sound": {
         "type": "song",
-        "pick": "xeno-canto song, Netherlands, Belgium, Germany first, quality A, no other birds",
+        "pick": "xeno-canto song, Lithuania, Latvia, Poland first, quality A, no other birds",
         "available": 20,
         "chosen": [
           {
@@ -191,24 +191,14 @@
         "type": "song",
         "chosen": [
           {
-            "media_id": 1312614,
-            "xeno_canto": "XC1040843",
+            "media_id": 1312605,
+            "xeno_canto": "XC1080501",
             "type": "song",
-            "country": "France",
+            "country": "Sweden",
             "quality": "A",
-            "seconds": 147.0,
+            "seconds": 35.0,
             "background_species": 0,
-            "recordist": "Jack Berteau"
-          },
-          {
-            "media_id": 1312624,
-            "xeno_canto": "XC1009822",
-            "type": "song",
-            "country": "France",
-            "quality": "A",
-            "seconds": 208.0,
-            "background_species": 0,
-            "recordist": "Olivier SWIFT"
+            "recordist": "Marc Anderson"
           },
           {
             "media_id": 1312617,
@@ -219,11 +209,21 @@
             "seconds": 31.0,
             "background_species": 0,
             "recordist": "Filippo Ceccolini"
+          },
+          {
+            "media_id": 1312623,
+            "xeno_canto": "XC1010005",
+            "type": "song",
+            "country": "United Kingdom",
+            "quality": "A",
+            "seconds": 32.0,
+            "background_species": 0,
+            "recordist": "David Darrell-Lambert"
           }
         ],
         "status": "chosen on stored xeno-canto details; listen before use",
         "available": 20,
-        "pick": "xeno-canto song, Netherlands, Belgium, Germany first, quality A, no other birds",
+        "pick": "xeno-canto song, Lithuania, Latvia, Poland first, quality A, no other birds",
         "describe": {
           "lt": "Kiekvieną frazę pakartoja du ar tris kartus.",
           "en": "Repeats each phrase two or three times."
@@ -301,16 +301,6 @@
             "recordist": "Beatrix Saadi-Varchmin"
           },
           {
-            "media_id": 1313878,
-            "xeno_canto": "XC670308",
-            "type": "call",
-            "country": "Norway",
-            "quality": "A",
-            "seconds": 33.0,
-            "background_species": 0,
-            "recordist": "Frode Falkenberg"
-          },
-          {
             "media_id": 1313866,
             "xeno_canto": "XC902525",
             "type": "call",
@@ -319,12 +309,22 @@
             "seconds": 36.0,
             "background_species": 0,
             "recordist": "Lars Edenius"
+          },
+          {
+            "media_id": 1313862,
+            "xeno_canto": "XC969023",
+            "type": "call",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 74.0,
+            "background_species": 0,
+            "recordist": "Ulf Elman"
           }
         ],
         "status": "chosen on stored xeno-canto details; listen before use",
         "available": 19,
         "want": "call",
-        "pick": "xeno-canto call, Netherlands, Belgium, Germany first, quality A, no other birds",
+        "pick": "xeno-canto call, Lithuania, Latvia, Poland first, quality A, no other birds",
         "describe": {
           "lt": "Šiurkštus „čak-čak-čak“.",
           "en": "A harsh \"chack-chack-chack\"."
@@ -418,7 +418,7 @@
         "status": "chosen on stored xeno-canto details; listen before use",
         "available": 20,
         "want": "call",
-        "pick": "xeno-canto call, Netherlands, Belgium, Germany first, quality A, no other birds",
+        "pick": "xeno-canto call, Lithuania, Latvia, Poland first, quality A, no other birds",
         "describe": {
           "lt": "Plonas, tylus „syyp“, ypač naktį skrendant.",
           "en": "A thin \"seep\", especially at night in flight."
@@ -479,16 +479,6 @@
         "type": "song",
         "chosen": [
           {
-            "media_id": 1312604,
-            "xeno_canto": "XC879652",
-            "type": "song",
-            "country": "Denmark",
-            "quality": "A",
-            "seconds": 62.0,
-            "background_species": 0,
-            "recordist": "Christian Vemmelund Helligsø"
-          },
-          {
             "media_id": 1312594,
             "xeno_canto": "XC986909",
             "type": "song",
@@ -497,6 +487,16 @@
             "seconds": 33.0,
             "background_species": 0,
             "recordist": "Lars Edenius"
+          },
+          {
+            "media_id": 1312604,
+            "xeno_canto": "XC879652",
+            "type": "song",
+            "country": "Denmark",
+            "quality": "A",
+            "seconds": 62.0,
+            "background_species": 0,
+            "recordist": "Christian Vemmelund Helligsø"
           },
           {
             "media_id": 1312587,
@@ -511,7 +511,7 @@
         ],
         "status": "chosen on stored xeno-canto details; listen before use",
         "available": 20,
-        "pick": "xeno-canto song, Netherlands, Belgium, Germany first, quality A, no other birds",
+        "pick": "xeno-canto song, Lithuania, Latvia, Poland first, quality A, no other birds",
         "describe": {
           "lt": "Garsi, gaili, trumpomis frazėmis giesmė iš medžio viršūnės.",
           "en": "A loud, wild song in short phrases from a treetop."

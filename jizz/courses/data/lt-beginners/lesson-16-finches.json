@@ -100,26 +100,6 @@
         "type": "song",
         "chosen": [
           {
-            "media_id": 1328025,
-            "xeno_canto": "XC798295",
-            "type": "song",
-            "country": "France",
-            "quality": "A",
-            "seconds": 90.0,
-            "background_species": 0,
-            "recordist": "Dominique Guillerme"
-          },
-          {
-            "media_id": 1328017,
-            "xeno_canto": "XC1047734",
-            "type": "song",
-            "country": "France",
-            "quality": "A",
-            "seconds": 95.0,
-            "background_species": 0,
-            "recordist": "Jack Berteau"
-          },
-          {
             "media_id": 1328034,
             "xeno_canto": "XC707029",
             "type": "song",
@@ -128,11 +108,31 @@
             "seconds": 37.0,
             "background_species": 0,
             "recordist": "Lars Edenius"
+          },
+          {
+            "media_id": 1328021,
+            "xeno_canto": "XC968632",
+            "type": "song",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 82.0,
+            "background_species": 0,
+            "recordist": "Ulf Elman"
+          },
+          {
+            "media_id": 1328025,
+            "xeno_canto": "XC798295",
+            "type": "song",
+            "country": "France",
+            "quality": "A",
+            "seconds": 90.0,
+            "background_species": 0,
+            "recordist": "Dominique Guillerme"
           }
         ],
         "status": "chosen on stored xeno-canto details; listen before use",
         "available": 20,
-        "pick": "xeno-canto song, Netherlands, Belgium, Germany first, quality A, no other birds",
+        "pick": "xeno-canto song, Lithuania, Latvia, Poland first, quality A, no other birds",
         "describe": {
           "lt": "Trelės ir traškus „džžž“.",
           "en": "Trills and a wheezy \"dzhree\"."
@@ -196,6 +196,16 @@
         "type": "song",
         "chosen": [
           {
+            "media_id": 1328828,
+            "xeno_canto": "XC945796",
+            "type": "song",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 56.0,
+            "background_species": 0,
+            "recordist": "Ulf Elman"
+          },
+          {
             "media_id": 1328833,
             "xeno_canto": "XC819266",
             "type": "song",
@@ -206,29 +216,19 @@
             "recordist": "Alain Malengreau"
           },
           {
-            "media_id": 1328836,
-            "xeno_canto": "XC810580",
+            "media_id": 1328825,
+            "xeno_canto": "XC1052341",
             "type": "song",
-            "country": "France",
+            "country": "United Kingdom",
             "quality": "A",
-            "seconds": 94.0,
+            "seconds": 51.0,
             "background_species": 0,
-            "recordist": "Dominique Guillerme"
-          },
-          {
-            "media_id": 1328840,
-            "xeno_canto": "XC797484",
-            "type": "song",
-            "country": "France",
-            "quality": "A",
-            "seconds": 94.0,
-            "background_species": 0,
-            "recordist": "Grégoire Chauvot"
+            "recordist": "Lee Alder"
           }
         ],
         "status": "chosen on stored xeno-canto details; listen before use",
         "available": 20,
-        "pick": "xeno-canto song, Netherlands, Belgium, Germany first, quality A, no other birds",
+        "pick": "xeno-canto song, Lithuania, Latvia, Poland first, quality A, no other birds",
         "describe": {
           "lt": "Skambus, linksmas „tik-lit“ čiulbėjimas.",
           "en": "A liquid, tinkling \"tik-lit\" twitter."
@@ -295,16 +295,6 @@
         "type": "song",
         "chosen": [
           {
-            "media_id": 1329054,
-            "xeno_canto": "XC628008",
-            "type": "song",
-            "country": "Spain",
-            "quality": "A",
-            "seconds": 73.0,
-            "background_species": 0,
-            "recordist": "Marcel Gil Velasco"
-          },
-          {
             "media_id": 1329047,
             "xeno_canto": "XC702167",
             "type": "song",
@@ -313,6 +303,16 @@
             "seconds": 31.0,
             "background_species": 0,
             "recordist": "Lars Edenius"
+          },
+          {
+            "media_id": 1329054,
+            "xeno_canto": "XC628008",
+            "type": "song",
+            "country": "Spain",
+            "quality": "A",
+            "seconds": 73.0,
+            "background_species": 0,
+            "recordist": "Marcel Gil Velasco"
           },
           {
             "media_id": 1329036,
@@ -327,7 +327,7 @@
         ],
         "status": "chosen on stored xeno-canto details; listen before use",
         "available": 20,
-        "pick": "xeno-canto song, Netherlands, Belgium, Germany first, quality A, no other birds",
+        "pick": "xeno-canto song, Lithuania, Latvia, Poland first, quality A, no other birds",
         "describe": {
           "lt": "Gailus „tylii“ ir čiurlenimas.",
           "en": "A plaintive \"tsy-zee\" and twittering."
@@ -391,26 +391,6 @@
         "type": "call",
         "chosen": [
           {
-            "media_id": 1327686,
-            "xeno_canto": "XC704729",
-            "type": "call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 33.0,
-            "background_species": 0,
-            "recordist": "Dominique Guillerme"
-          },
-          {
-            "media_id": 1327690,
-            "xeno_canto": "XC637393",
-            "type": "call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 230.0,
-            "background_species": 0,
-            "recordist": "Stanislas Wroza"
-          },
-          {
             "media_id": 1327693,
             "xeno_canto": "XC613587",
             "type": "call",
@@ -419,12 +399,32 @@
             "seconds": 70.0,
             "background_species": 0,
             "recordist": "Uku Paal"
+          },
+          {
+            "media_id": 1327683,
+            "xeno_canto": "XC938052",
+            "type": "call",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 39.0,
+            "background_species": 0,
+            "recordist": "Lars Edenius"
+          },
+          {
+            "media_id": 1327682,
+            "xeno_canto": "XC965743",
+            "type": "call",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 69.0,
+            "background_species": 0,
+            "recordist": "Ulf Elman"
           }
         ],
         "status": "chosen on stored xeno-canto details; listen before use",
         "available": 20,
         "want": "call",
-        "pick": "xeno-canto call, Netherlands, Belgium, Germany first, quality A, no other birds",
+        "pick": "xeno-canto call, Lithuania, Latvia, Poland first, quality A, no other birds",
         "describe": {
           "lt": "Švelnus, liūdnas „diu“.",
           "en": "A soft, piping \"deu\"."
@@ -490,14 +490,14 @@
         "type": "song",
         "chosen": [
           {
-            "media_id": 1328621,
-            "xeno_canto": "XC793053",
+            "media_id": 1328617,
+            "xeno_canto": "XC902135",
             "type": "song",
-            "country": "France",
+            "country": "Sweden",
             "quality": "A",
-            "seconds": 34.0,
+            "seconds": 69.0,
             "background_species": 0,
-            "recordist": "Stanislas Wroza"
+            "recordist": "Ulf Elman"
           },
           {
             "media_id": 1328618,
@@ -510,19 +510,19 @@
             "recordist": "Jorge Leitão"
           },
           {
-            "media_id": 1328614,
-            "xeno_canto": "XC917311",
+            "media_id": 1328621,
+            "xeno_canto": "XC793053",
             "type": "song",
-            "country": "Ireland",
+            "country": "France",
             "quality": "A",
-            "seconds": 43.0,
+            "seconds": 34.0,
             "background_species": 0,
-            "recordist": "Paul Kelly"
+            "recordist": "Stanislas Wroza"
           }
         ],
         "status": "chosen on stored xeno-canto details; listen before use",
         "available": 19,
-        "pick": "xeno-canto song, Netherlands, Belgium, Germany first, quality A, no other birds",
+        "pick": "xeno-canto song, Lithuania, Latvia, Poland first, quality A, no other birds",
         "describe": {
           "lt": "Malonus čiulbėjimas su traškėjimais.",
           "en": "A sweet twittering with rattles."

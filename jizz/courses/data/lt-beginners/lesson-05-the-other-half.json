@@ -128,7 +128,7 @@
         ],
         "status": "chosen on stored xeno-canto details; listen before use",
         "available": 20,
-        "pick": "xeno-canto song, Netherlands, Belgium, Germany first, quality A, no other birds",
+        "pick": "xeno-canto song, Lithuania, Latvia, Poland first, quality A, no other birds",
         "describe": {
           "lt": "Patelė negieda, bet garsiai „čiak“, kai sunerimsta.",
           "en": "The female does not sing but gives a loud \"chak\" when alarmed."
@@ -225,7 +225,7 @@
         "status": "chosen on stored xeno-canto details; listen before use",
         "available": 19,
         "want": "call",
-        "pick": "xeno-canto call, Netherlands, Belgium, Germany first, quality A, no other birds",
+        "pick": "xeno-canto call, Lithuania, Latvia, Poland first, quality A, no other birds",
         "describe": {
           "lt": "Tas pats čirškimas kaip patino.",
           "en": "The same chirping as the male."
@@ -283,14 +283,14 @@
         "type": "song and call",
         "chosen": [
           {
-            "media_id": 1326217,
-            "xeno_canto": "XC1079231",
+            "media_id": 1326230,
+            "xeno_canto": "XC1013520",
             "type": "song",
-            "country": "Spain",
+            "country": "Poland",
             "quality": "A",
-            "seconds": 47.0,
+            "seconds": 76.0,
             "background_species": 0,
-            "recordist": "Marc Anderson"
+            "recordist": "Romuald Mikusek"
           },
           {
             "media_id": 1326228,
@@ -303,20 +303,20 @@
             "recordist": "Paul Driver"
           },
           {
-            "media_id": 1326230,
-            "xeno_canto": "XC1013520",
+            "media_id": 1326217,
+            "xeno_canto": "XC1079231",
             "type": "song",
-            "country": "Poland",
+            "country": "Spain",
             "quality": "A",
-            "seconds": 76.0,
+            "seconds": 47.0,
             "background_species": 0,
-            "recordist": "Romuald Mikusek"
+            "recordist": "Marc Anderson"
           }
         ],
         "status": "chosen on stored xeno-canto details; listen before use",
         "available": 19,
         "want": "both",
-        "pick": "xeno-canto both, Netherlands, Belgium, Germany first, quality A, no other birds",
+        "pick": "xeno-canto both, Lithuania, Latvia, Poland first, quality A, no other birds",
         "describe": {
           "lt": "Patelė negieda; šauksmas „pink“ toks pat.",
           "en": "The female does not sing; the \"pink\" call is the same."
@@ -426,16 +426,6 @@
         "type": "call",
         "chosen": [
           {
-            "media_id": 1193991,
-            "xeno_canto": "XC793056",
-            "type": "call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 154.0,
-            "background_species": 0,
-            "recordist": "Stanislas Wroza"
-          },
-          {
             "media_id": 1193999,
             "xeno_canto": "XC656394",
             "type": "call",
@@ -454,11 +444,21 @@
             "seconds": 48.0,
             "background_species": 0,
             "recordist": "David Darrell-Lambert"
+          },
+          {
+            "media_id": 1194003,
+            "xeno_canto": "XC636218",
+            "type": "call",
+            "country": "Ireland",
+            "quality": "A",
+            "seconds": 49.0,
+            "background_species": 0,
+            "recordist": "Irish Wildlife Sounds"
           }
         ],
         "status": "chosen on stored xeno-canto details; listen before use",
         "available": 20,
-        "pick": "xeno-canto call, Netherlands, Belgium, Germany first, quality A, no other birds",
+        "pick": "xeno-canto call, Lithuania, Latvia, Poland first, quality A, no other birds",
         "describe": {
           "lt": "Šnypščia ar tyliai cypsi; suaugusios dažniausiai tyli.",
           "en": "Hisses or gives soft peeps; adults are mostly silent."

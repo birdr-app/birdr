@@ -107,14 +107,24 @@
         "type": "song",
         "chosen": [
           {
-            "media_id": 1309992,
-            "xeno_canto": "XC1075384",
+            "media_id": 1310009,
+            "xeno_canto": "XC893246",
             "type": "song",
-            "country": "France",
+            "country": "Sweden",
             "quality": "A",
-            "seconds": 270.0,
+            "seconds": 62.0,
             "background_species": 1,
-            "recordist": "Olivier SWIFT"
+            "recordist": "Lars Edenius"
+          },
+          {
+            "media_id": 1309998,
+            "xeno_canto": "XC1003433",
+            "type": "song",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 106.0,
+            "background_species": 3,
+            "recordist": "Ulf Elman"
           },
           {
             "media_id": 1310004,
@@ -125,21 +135,11 @@
             "seconds": 63.0,
             "background_species": 3,
             "recordist": "Lee Alder"
-          },
-          {
-            "media_id": 1310009,
-            "xeno_canto": "XC893246",
-            "type": "song",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 62.0,
-            "background_species": 1,
-            "recordist": "Lars Edenius"
           }
         ],
         "status": "chosen on stored xeno-canto details; listen before use",
         "available": 19,
-        "pick": "xeno-canto song, Netherlands, Belgium, Germany first, quality A, no other birds",
+        "pick": "xeno-canto song, Lithuania, Latvia, Poland first, quality A, no other birds",
         "describe": {
           "lt": "Margas čiulbėjimas su spragsėjimais, švilpesiais ir pamėgdžiojimais.",
           "en": "A jumble of clicks, whistles and imitations."
@@ -211,14 +211,14 @@
         "type": "song and call",
         "chosen": [
           {
-            "media_id": 1326217,
-            "xeno_canto": "XC1079231",
+            "media_id": 1326230,
+            "xeno_canto": "XC1013520",
             "type": "song",
-            "country": "Spain",
+            "country": "Poland",
             "quality": "A",
-            "seconds": 47.0,
+            "seconds": 76.0,
             "background_species": 0,
-            "recordist": "Marc Anderson"
+            "recordist": "Romuald Mikusek"
           },
           {
             "media_id": 1326228,
@@ -231,20 +231,20 @@
             "recordist": "Paul Driver"
           },
           {
-            "media_id": 1326230,
-            "xeno_canto": "XC1013520",
+            "media_id": 1326217,
+            "xeno_canto": "XC1079231",
             "type": "song",
-            "country": "Poland",
+            "country": "Spain",
             "quality": "A",
-            "seconds": 76.0,
+            "seconds": 47.0,
             "background_species": 0,
-            "recordist": "Romuald Mikusek"
+            "recordist": "Marc Anderson"
           }
         ],
         "status": "chosen on stored xeno-canto details; listen before use",
         "available": 19,
         "want": "both",
-        "pick": "xeno-canto both, Netherlands, Belgium, Germany first, quality A, no other birds",
+        "pick": "xeno-canto both, Lithuania, Latvia, Poland first, quality A, no other birds",
         "describe": {
           "lt": "Linksma, žemyn riedanti giesmelė, kurios pabaigoje užraitas. Šauksmas yra skambus „pink“.",
           "en": "A cheerful song tumbling downwards, ending in a flourish. Call a clear \"pink\"."
@@ -404,7 +404,7 @@
       },
       "sound": {
         "type": "song",
-        "pick": "xeno-canto song, Netherlands, Belgium, Germany first, quality A, no other birds",
+        "pick": "xeno-canto song, Lithuania, Latvia, Poland first, quality A, no other birds",
         "available": 20,
         "chosen": [
           {
