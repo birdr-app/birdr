@@ -11,7 +11,6 @@ from datetime import datetime
 from typing import Any
 
 from django.db.models import Count, F, Max, Q, QuerySet
-from django.db.models.functions import Coalesce
 
 from jizz.models import (
     Answer,
@@ -103,23 +102,25 @@ def _answered_answers_qs(game_ids: list[int], scores: QuerySet) -> QuerySet:
     )
 
 
-def _species_sets(game_ids: list[int], scores: QuerySet) -> tuple[set[int], set[int]]:
+def _species_stats(game_ids: list[int], scores: QuerySet) -> dict[int, dict[str, Any]]:
     """
-    encountered: user answered a question targeting this species (right or wrong).
-    identified: user ever chose the correct species for such a question (any game);
-    later wrong answers on the same species do not remove it from identified.
-    """
-    if not game_ids:
-        return set(), set()
+    Per targeted species: how often and when the user answered and identified it.
 
-    answers = _answered_answers_qs(game_ids, scores)
-    encountered = set(answers.values_list('question__species_id', flat=True).distinct())
-    identified = set(
-        answers.filter(answer_id=F('question__species_id')).values_list(
-            'question__species_id', flat=True
-        ).distinct()
+    Aggregates from the user's own answers. Joining from CountrySpecies instead
+    walks every player's answers for every species in the country (20s+).
+    """
+    correct = Q(answer_id=F('question__species_id'))
+    rows = (
+        _answered_answers_qs(game_ids, scores)
+        .values('question__species_id')
+        .annotate(
+            times_encountered=Count('id'),
+            times_identified=Count('id', filter=correct),
+            last_encountered_at=Max('created'),
+            last_identified_at=Max('created', filter=correct),
+        )
     )
-    return encountered, identified
+    return {row['question__species_id']: row for row in rows}
 
 
 def resolve_checklist_user(player: Player, request=None):
@@ -196,25 +197,17 @@ def compute_checklist_missed(player: Player, question, correct: bool, user=None,
 
 
 def _compute_totals(
-    country: Country,
+    frequency_by_species: dict[int, str | None],
     encountered: set[int],
     identified: set[int],
 ) -> dict[str, int]:
-    checklist_ids = set(_country_species_qs(country).values_list('species_id', flat=True))
-    encountered = encountered & checklist_ids
-    identified = identified & checklist_ids
-    cs_qs = _country_species_qs(country)
-    total = cs_qs.count()
-    identified_count = len(identified)
-    missed_count = len(encountered - identified)
-    unseen_count = total - len(encountered)
-    very_rare_count = cs_qs.filter(frequency__in=VERY_RARE_FREQUENCIES).count()
+    total = len(frequency_by_species)
     return {
         'all': total,
-        'identified': identified_count,
-        'missed': missed_count,
-        'unseen': unseen_count,
-        'very_rare': very_rare_count,
+        'identified': len(identified),
+        'missed': len(encountered - identified),
+        'unseen': total - len(encountered),
+        'very_rare': sum(f in VERY_RARE_FREQUENCIES for f in frequency_by_species.values()),
     }
 
 
@@ -266,50 +259,35 @@ def _filter_country_species(
     return cs_qs
 
 
-def _annotate_species_stats(cs_qs: QuerySet, game_ids: list[int], scores: QuerySet) -> QuerySet:
-    if not game_ids:
-        return cs_qs
-
-    answered_filter = Q(
-        species__questions__game_id__in=game_ids,
-        species__questions__answers__player_score__in=scores,
-    )
-    correct_filter = answered_filter & Q(
-        species__questions__answers__answer_id=F('species__questions__species_id'),
-    )
-    return cs_qs.annotate(
-        times_encountered=Count(
-            'species__questions__answers',
-            filter=answered_filter,
-            distinct=True,
-        ),
-        times_identified=Count(
-            'species__questions__answers',
-            filter=correct_filter,
-            distinct=True,
-        ),
-        last_encountered_at=Max(
-            'species__questions__answers__created',
-            filter=answered_filter,
-        ),
-        last_identified_at=Max(
-            'species__questions__answers__created',
-            filter=correct_filter,
-        ),
-    )
-
-
-def _sort_queryset(cs_qs: QuerySet, sort: str, game_ids: list[int]) -> QuerySet:
-    if sort in ('species', 'name'):
-        return cs_qs.order_by('species_id')
+def _page_rows(
+    cs_qs: QuerySet,
+    sort: str,
+    stats: dict[int, dict[str, Any]],
+    start: int,
+    page_size: int,
+) -> tuple[list[CountrySpecies], int]:
+    """(rows for this page, total matching rows)."""
     if sort == 'rarity':
-        return cs_qs.order_by('-frequency', 'species_id')
-    if game_ids:
-        return cs_qs.order_by(
-            Coalesce('last_identified_at', 'last_encountered_at').desc(nulls_last=True),
-            'species_id',
-        )
-    return cs_qs.order_by('species_id')
+        ordered = cs_qs.order_by('-frequency', 'species_id')
+    else:
+        ordered = cs_qs.order_by('species_id')
+    ids = list(ordered.values_list('id', 'species_id'))
+
+    if sort == 'recent':
+        # Most recently identified (else encountered) first, never seen last.
+        # The sort is stable, so ties stay in species order.
+        def recency(item):
+            row = stats.get(item[1])
+            if row is None:
+                return (1, 0.0)
+            seen = row['last_identified_at'] or row['last_encountered_at']
+            return (0, -seen.timestamp())
+
+        ids.sort(key=recency)
+
+    page_ids = [pk for pk, _ in ids[start : start + page_size]]
+    rows = CountrySpecies.objects.select_related('species__taxonomic_order').in_bulk(page_ids)
+    return [rows[pk] for pk in page_ids], len(ids)
 
 
 def _iso_datetime(value: datetime | None) -> str | None:
@@ -384,13 +362,19 @@ def build_checklist(user, params: ChecklistParams, request=None) -> dict[str, An
 
     scores = _player_scores_for_user(user, country)
     game_ids = _qualifying_game_ids(scores, params.source)
-    encountered, identified = _species_sets(game_ids, scores)
-    checklist_ids = set(_country_species_qs(country).values_list('species_id', flat=True))
-    encountered &= checklist_ids
-    identified &= checklist_ids
-    totals = _compute_totals(country, encountered, identified)
+    frequency_by_species = dict(
+        _country_species_qs(country).values_list('species_id', 'frequency')
+    )
+    stats = {
+        sid: row
+        for sid, row in _species_stats(game_ids, scores).items()
+        if sid in frequency_by_species
+    }
+    encountered = set(stats)
+    identified = {sid for sid, row in stats.items() if row['times_identified']}
+    totals = _compute_totals(frequency_by_species, encountered, identified)
 
-    cs_qs = _country_species_qs(country).select_related('species')
+    cs_qs = _country_species_qs(country)
     if params.tax_order:
         cs_qs = cs_qs.filter(species__taxonomic_order__name_latin=params.tax_order)
     if params.search:
@@ -403,14 +387,11 @@ def build_checklist(user, params: ChecklistParams, request=None) -> dict[str, An
             )
 
     cs_qs = _filter_country_species(cs_qs, params.status, encountered, identified)
-    cs_qs = _annotate_species_stats(cs_qs, game_ids, scores)
-    cs_qs = _sort_queryset(cs_qs, params.sort, game_ids)
 
     page_size = max(1, min(params.page_size, 100))
     page = max(1, params.page)
-    total_filtered = cs_qs.count()
     start = (page - 1) * page_size
-    page_rows = list(cs_qs[start : start + page_size])
+    page_rows, total_filtered = _page_rows(cs_qs, params.sort, stats, start, page_size)
 
     species_ids = [row.species_id for row in page_rows]
     ill_map = species_cover_urls_bulk(species_ids, request)
@@ -420,6 +401,7 @@ def build_checklist(user, params: ChecklistParams, request=None) -> dict[str, An
     for row in page_rows:
         sp = row.species
         sid = sp.id
+        species_stats = stats.get(sid, {})
         species_payload.append({
             'id': sid,
             'code': sp.code,
@@ -430,10 +412,10 @@ def build_checklist(user, params: ChecklistParams, request=None) -> dict[str, An
             'tax_order': sp.tax_order,
             'status': _status_for_species(sid, encountered, identified),
             'frequency': row.frequency,
-            'times_encountered': getattr(row, 'times_encountered', 0) or 0,
-            'times_identified': getattr(row, 'times_identified', 0) or 0,
-            'last_encountered_at': _iso_datetime(getattr(row, 'last_encountered_at', None)),
-            'last_identified_at': _iso_datetime(getattr(row, 'last_identified_at', None)),
+            'times_encountered': species_stats.get('times_encountered', 0),
+            'times_identified': species_stats.get('times_identified', 0),
+            'last_encountered_at': _iso_datetime(species_stats.get('last_encountered_at')),
+            'last_identified_at': _iso_datetime(species_stats.get('last_identified_at')),
             'illustration_url': ill_map.get(sid),
         })
 
