@@ -5,7 +5,9 @@ export CI=true
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 cd "$ROOT/android"
 
-if ./gradlew connectedDebugAndroidTest --no-daemon --stacktrace; then
+# Only the app's own tests: the bare task also builds test APKs for every library, and
+# react-native-gesture-handler's fails on a duplicate libfbjni.so.
+if ./gradlew :app:connectedDebugAndroidTest --no-daemon --stacktrace; then
   exit 0
 fi
 

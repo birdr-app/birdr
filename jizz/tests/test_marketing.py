@@ -7,6 +7,9 @@ from datetime import datetime, timezone as dt_timezone
 from pathlib import Path
 from unittest.mock import patch
 
+from django.utils import timezone
+from django.utils.formats import date_format
+from django.utils import translation
 from django.conf import settings
 from django.core.cache import cache
 from django.test import SimpleTestCase, TestCase, override_settings
@@ -2128,7 +2131,9 @@ class MarketingUpdatesTests(TestCase):
         html = self.client.get('/nl/site/updates/').content.decode()
         self.assertIn('Birdr heet nu Motmot!', html)
         self.assertIn('Een nieuwe naam.', html)
-        self.assertIn('november', html)
+        with translation.override('nl'):
+            month = date_format(timezone.localtime(self.update.created), 'F')
+        self.assertIn(month, html)
 
     @patch('jizz.update_i18n._translate_with_openai')
     def test_missing_translation_falls_back_to_english_without_calling_openai(self, translate):

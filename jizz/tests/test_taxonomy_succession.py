@@ -394,6 +394,8 @@ class RepairSpeciesCountriesTests(TestCase):
     """A split that was never recorded: the continuing species kept the old lumped country list."""
 
     def setUp(self):
+        # Migrations seed countries; the repair walks every one, so start from only these.
+        Country.objects.all().delete()
         self.us = Country.objects.create(code='US', name='United States')
         self.gb = Country.objects.create(code='GB', name='United Kingdom')
         self.nl = Country.objects.create(code='NL', name='Netherlands')
