@@ -15,7 +15,11 @@ CACHES = {
     "default": {
         "BACKEND": "django.core.cache.backends.locmem.LocMemCache",
         "LOCATION": "jizz-tests",
-    }
+    },
+    "shared": {
+        "BACKEND": "django.core.cache.backends.locmem.LocMemCache",
+        "LOCATION": "jizz-tests-shared",
+    },
 }
 
 EBIRD_API_TOKEN = 'ebird'

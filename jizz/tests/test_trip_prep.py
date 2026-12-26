@@ -1,6 +1,9 @@
 import json
+from io import StringIO
+from unittest import mock
 
-from django.core.cache import cache
+from django.core.cache import cache, caches
+from django.core.management import call_command
 from django.test import SimpleTestCase, TestCase
 from rest_framework.test import APIClient
 
@@ -149,6 +152,7 @@ class TripApiTestCase(TestCase):
 
     def setUp(self):
         cache.clear()
+        caches['shared'].clear()
         self.client = APIClient()
         media = json.loads((DATA_DIR / 'lk' / 'media.json').read_text())['species']
         self.bulbul_id = media['revbul']['species_id']
@@ -232,12 +236,20 @@ class TripRegionApiTestCase(TestCase):
 
     def setUp(self):
         cache.clear()
+        caches['shared'].clear()
         self.client = APIClient()
 
     def test_list_shows_countries_only(self):
         codes = [t['country'] for t in self.client.get('/api/trips/').json()]
         self.assertIn('CR', codes)
         self.assertNotIn('CR-CARIBBEAN', codes)
+
+    def test_a_warmed_overview_is_not_rebuilt_per_request(self):
+        call_command('warm_trip_overview', stdout=StringIO())
+        with mock.patch('jizz.trips.api.build_overview') as build:
+            res = self.client.get('/api/trips/?lang=nl')
+        build.assert_not_called()
+        self.assertTrue(res.json())
 
     def test_list_carries_the_overview_counts(self):
         trips = {t['country']: t for t in self.client.get('/api/trips/?lang=en').json()}

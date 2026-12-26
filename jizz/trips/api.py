@@ -7,7 +7,10 @@
 
 from __future__ import annotations
 
+import unicodedata
 from functools import lru_cache
+
+from django.core.cache import caches
 
 from jizz.courses.content import text
 from jizz.trips.content import (
@@ -25,6 +28,8 @@ from jizz.trips.content import (
 )
 
 QUIZ_PHOTOS = 8
+# The overview hardly changes: a deploy rebuilds it (``warm_trip_overview``), else once a day.
+OVERVIEW_CACHE_SECONDS = 24 * 60 * 60
 
 
 class TripNotFound(Exception):
@@ -126,7 +131,8 @@ def country_rows(country: str, lang: str) -> list[dict]:
 
 
 def trip_summary(country: str, lang: str) -> dict:
-    files = _files(country)
+    # Photo picks don't change any of this, so skip the query that overlays them.
+    files = _static_files(country)
     units = files['units']
     endemics = [c for g in units['groups'] for c in g.get('endemics', [])]
     meta = TRIPS[country]
@@ -148,14 +154,14 @@ def trip_summary(country: str, lang: str) -> dict:
 def overview_counts(country: str) -> dict:
     """The numbers on a trip's card in the overview: birds in the trip, birds in its region packs,
     other regular birds an Advanced game asks about (the bonus rounds, minus what a pack covers)
-    and the birds on record. The bonus count costs a database query, so the view caches this."""
+    and the birds on record."""
     from jizz.models import CountrySpecies
 
     known = set(trip_species_ids(country))
     region_species = 0
     for region in region_ids(country):
         try:
-            files = _files(region)
+            files = _static_files(region)
         except TripNotFound:
             continue
         region_species += sum(len(g['species']) for g in files['units']['groups'])
@@ -168,6 +174,40 @@ def overview_counts(country: str) -> dict:
         .distinct()
         .count(),
     }
+
+
+def overview_language(wanted: str | None) -> str:
+    """The language the overview is built in: one the trips have texts in, else English."""
+    wanted = (wanted or '').lower()[:2]
+    return wanted if wanted in overview_languages() else 'en'
+
+
+def overview_languages() -> list[str]:
+    return sorted({lang for trip in TRIPS.values() for lang in trip['languages']})
+
+
+def build_overview(lang: str) -> list[dict]:
+    """The list behind /api/trips/. Takes seconds to build, see ``cached_overview``."""
+    trips = [
+        {**trip_summary(code, trip_language(code, lang)), **overview_counts(code)}
+        for code in TRIPS
+        # A pack is listed under its country; a draft trip has no content yet.
+        if not is_region(code) and not TRIPS[code].get('draft')
+    ]
+    # By name in the reader's language; accents and case don't count (Australië sits with the A's).
+    trips.sort(key=lambda t: unicodedata.normalize('NFKD', t['name']).encode('ascii', 'ignore').decode().lower())
+    return trips
+
+
+def cached_overview(lang: str, refresh: bool = False) -> list[dict]:
+    """``build_overview`` from the cache all web processes share; ``refresh`` rebuilds it."""
+    cache = caches['shared']
+    key = f'trip-overview:{lang}'
+    trips = None if refresh else cache.get(key)
+    if trips is None:
+        trips = build_overview(lang)
+        cache.set(key, trips, OVERVIEW_CACHE_SECONDS)
+    return trips
 
 
 def region_summaries(country: str, lang: str) -> list[dict]:
@@ -333,7 +373,7 @@ def _advanced_gap(country: str, known_ids: set[int]) -> list[int]:
 
 
 def trip_species_ids(country: str) -> set[int]:
-    files = _files(country)
+    files = _static_files(country)
     return {entry.get('species_id') for entry in files['media'].values() if entry.get('species_id')}
 
 
