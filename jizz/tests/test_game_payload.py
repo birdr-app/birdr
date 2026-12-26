@@ -9,6 +9,19 @@ from jizz.services.game_payload import prepare_game_payload
 from media.models import Media, MediaReview
 
 
+def _sort_answers(data):
+    """Answers have no set order in the database: sort every list of them, high score included."""
+    if isinstance(data, dict):
+        for key, value in data.items():
+            if key == 'answers':
+                value.sort(key=lambda a: a['question_id'])
+            else:
+                _sort_answers(value)
+    elif isinstance(data, list):
+        for item in data:
+            _sort_answers(item)
+
+
 class GamePayloadTests(TestCase):
     """prepare_game_payload keeps GameSerializer output the same with far fewer queries."""
 
@@ -48,6 +61,7 @@ class GamePayloadTests(TestCase):
             if prepare:
                 prepare_game_payload(game)
             data = GameSerializer(game).data
+        _sort_answers(data)
         return data, len(ctx.captured_queries)
 
     def test_output_is_unchanged(self):

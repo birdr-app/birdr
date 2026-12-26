@@ -13,6 +13,11 @@ export const BirdrMenu = () => {
               <FormattedMessage id={'home'} defaultMessage={'Home'}/>
             </Link>
             <Link asChild textDecoration="none">
+              <RouterLink to={'/welcome'}>
+                <FormattedMessage id="onb_check_level" defaultMessage="Check my level" />
+              </RouterLink>
+            </Link>
+            <Link asChild textDecoration="none">
               <RouterLink to={'/scores'}>
                 <FormattedMessage id="game_hiscores" defaultMessage="Game high scores" />
               </RouterLink>

@@ -1,4 +1,6 @@
 import {useContext, useEffect, useMemo, useState, type ComponentType, type ReactNode} from "react"
+import {generatedPlayerName, sawOnboarding} from '../core/placement'
+import {useGameModes} from '../core/use-game-modes'
 import AppContext, {Player} from "../core/app-context"
 import {Box, Button, Checkbox, Dialog, Flex, Heading, Link, RadioCard, Text} from "@chakra-ui/react"
 import {FormattedMessage} from "react-intl"
@@ -75,6 +77,7 @@ export const CreateGame = ({
     setPlayLevel,
     setMediaType,
     playerName,
+    setPlayerName,
     language,
     gameSettingsBody,
   } = useContext(AppContext);
@@ -88,6 +91,11 @@ export const CreateGame = ({
   const [modesInfoOpen, setModesInfoOpen] = useState(false)
   const navigate = useNavigate()
   const {countries} = UseCountries()
+  const modes = useGameModes()
+  const [unfolded, setUnfolded] = useState(false)
+  // Until the first finished game, someone who came through the welcome screen
+  // only picks birds and starts; the rest waits behind "More game settings".
+  const simple = sawOnboarding() && modes.gamesPlayed === 0 && !modes.showAll && !unfolded
 
   useEffect(() => {
     if (pickCountry && countries && countries.length > 0) {
@@ -113,6 +121,11 @@ export const CreateGame = ({
     pickLevel, pickLength, pickMediaType, pickRarity, pickPlayLevel,
     setPlayLevel, setMediaType, setLength, setCountry
   ]);
+
+  // Someone who skipped the welcome screen shouldn't have to type a name before the first bird.
+  useEffect(() => {
+    if (!playerName && !player && sawOnboarding()) setPlayerName?.(generatedPlayerName())
+  }, [playerName, player, setPlayerName])
 
   const differsFromProfile = useMemo(() => {
     if (!profile) return false
@@ -185,14 +198,18 @@ export const CreateGame = ({
             </Box>
           </Flex>
         )}
-        <FormattedMessage
-          defaultMessage={'To get a high score, you need to identify the birds correctly, but you also need to be fast! After each answer you see how many points you got.'}
-          id={'game info'}/>
-        <SetName/>
+        {!simple && (
+          <>
+            <FormattedMessage
+              defaultMessage={'To get a high score, you need to identify the birds correctly, but you also need to be fast! After each answer you see how many points you got.'}
+              id={'game info'}/>
+            <SetName/>
+          </>
+        )}
         <SelectLanguage/>
         {!pickCountry && <SelectCountry/>}
 
-        <Box>
+        {!simple && <Box>
           <Heading size="md" mb={4} colorPalette="primary">
             <FormattedMessage id={'play_mode_heading'} defaultMessage={'How do you want to play?'}/>
           </Heading>
@@ -246,9 +263,9 @@ export const CreateGame = ({
               error={shareError}
             />
           )}
-        </Box>
+        </Box>}
 
-        {differsFromProfile ? (
+        {differsFromProfile && !simple ? (
           <Box as="label" cursor="pointer" display="flex" alignItems="center" gap={2}>
             <Checkbox.Root
               colorPalette="primary"
@@ -279,24 +296,32 @@ export const CreateGame = ({
           {createLabel}
         </Button>
 
-        <Heading size={'lg'}><FormattedMessage id='more game settings' defaultMessage={'More game settings'}/></Heading>
+        {simple ? (
+          <Button variant="ghost" colorPalette="primary" textDecoration="underline" onClick={() => setUnfolded(true)}>
+            <FormattedMessage id='more game settings' defaultMessage={'More game settings'}/>
+          </Button>
+        ) : (
+          <>
+          <Heading size={'lg'}><FormattedMessage id='more game settings' defaultMessage={'More game settings'}/></Heading>
 
-        {pickPlayLevel === undefined && pickLevel === undefined && <SelectSpeciesStatus/>}
-        {!pickLength && <SelectLength/>}
-        {pickPlayLevel === undefined && pickLevel === undefined && <SelectLevel/>}
-        {!pickMediaType && <SelectMediaType/>}
-        <SelectTaxOrder/>
-        <SelectTaxFamily/>
-        <SelectSpeciesGroup/>
-        <Button
-          disabled={startDisabled}
-          loading={loading}
-          size='lg'
-          onClick={create}
-          colorPalette="primary"
-        >
-          {createLabel}
-        </Button>
+          {pickPlayLevel === undefined && pickLevel === undefined && <SelectSpeciesStatus/>}
+          {!pickLength && <SelectLength/>}
+          {pickPlayLevel === undefined && pickLevel === undefined && <SelectLevel/>}
+          {!pickMediaType && <SelectMediaType/>}
+          <SelectTaxOrder/>
+          <SelectTaxFamily/>
+          <SelectSpeciesGroup/>
+          <Button
+            disabled={startDisabled}
+            loading={loading}
+            size='lg'
+            onClick={create}
+            colorPalette="primary"
+          >
+            {createLabel}
+          </Button>
+          </>
+        )}
       </Flex>
   )
 }

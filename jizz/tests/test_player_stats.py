@@ -69,6 +69,13 @@ class CompletedGamesTestCase(TestCase):
         self.assertEqual(response.status_code, status.HTTP_200_OK)
         self.assertEqual(response.data['games_played'], 1)
 
+    def test_profile_keeps_the_play_level(self):
+        self.client.force_authenticate(self.user)
+        self.assertEqual(self.client.get('/api/profile/').data['play_level'], '')
+        response = self.client.put('/api/profile/', {'play_level': 'advanced'}, format='json')
+        self.assertEqual(response.data['play_level'], 'advanced')
+        self.assertEqual(self.client.put('/api/profile/', {'play_level': 'wizard'}, format='json').status_code, 400)
+
     def test_profile_exposes_games_played_and_show_all_modes(self):
         self.game(Player.objects.create(name='Phone', user=self.user), answered=2)
         token = RefreshToken.for_user(self.user).access_token

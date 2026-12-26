@@ -27,6 +27,7 @@ const PANEL_WIDTH = Math.min(SCREEN_WIDTH * 0.85, 340);
  */
 const MENU_ITEMS: { route: string; labelKey: string; advanced?: boolean; locales?: string[]; beta?: boolean; divider?: boolean; small?: boolean }[] = [
   { route: 'Home', labelKey: 'home' },
+  { route: 'Welcome', labelKey: 'onb_check_level' },
   { route: 'Scores', labelKey: 'game_hiscores' },
   { route: 'Courses', labelKey: 'courses_title' },
   { route: 'TripList', labelKey: 'trip_title', beta: true },

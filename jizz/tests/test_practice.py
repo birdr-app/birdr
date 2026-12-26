@@ -989,7 +989,8 @@ class SpeciesPracticeTests(TestCase):
         )
 
         seen: list[int] = []
-        for _ in range(12):
+        # The focus is picked a third of the time at random: enough rounds that it surely repeats.
+        for _ in range(60):
             question = create_species_practice_question(game)
             seen.append(question.species_id)
 
