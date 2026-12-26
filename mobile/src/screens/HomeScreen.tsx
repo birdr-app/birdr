@@ -22,6 +22,7 @@ import { useVisualStyle } from '../context/VisualStyleContext';
 import { useGameModes } from '../context/GameModesContext';
 import { modeVisibility } from '../game/gameModes';
 import { FeedbackForm } from '../components/FeedbackForm';
+import { isNewVisitor, sawOnboarding } from '../lib/onboarding';
 import { useSoftUpdateAvailable } from '../hooks/useSoftUpdateAvailable';
 import { fetchLeague, fetchLeagueOverview, pickMainLeague, type LeagueCountry, type LeagueDetail } from '../api/league';
 import { leagueFlag } from '../lib/league';
@@ -99,6 +100,26 @@ export function HomeScreen() {
   const [leagueSuggested, setLeagueSuggested] = useState<LeagueCountry | null>(null);
   const [leagueLoaded, setLeagueLoaded] = useState(false);
   const gameModes = useGameModes();
+  // 'checking' keeps the full page from flashing up before a first visit moves to Welcome.
+  const [visit, setVisit] = useState<'checking' | 'welcomed' | 'returning'>('checking');
+
+  useFocusEffect(
+    useCallback(() => {
+      let cancelled = false;
+      (async () => {
+        // Not when a link already opened another screen on top.
+        if ((await isNewVisitor()) && navigation.isFocused()) {
+          (navigation as any).replace('Welcome');
+          return;
+        }
+        const welcomed = await sawOnboarding();
+        if (!cancelled) setVisit(welcomed ? 'welcomed' : 'returning');
+      })().catch(() => !cancelled && setVisit('returning'));
+      return () => {
+        cancelled = true;
+      };
+    }, [navigation])
+  );
 
   const loadLeagueSummary = useCallback(async () => {
     try {
@@ -264,6 +285,12 @@ export function HomeScreen() {
   );
 
 
+  if (visit === 'checking') return <View style={styles.container} />;
+
+  // Until the first finished game, someone who came through Welcome gets one thing to do.
+  const newcomer =
+    visit === 'welcomed' && gameModes.gamesPlayed === 0 && !gameModes.showAll && !leagueDetail && !activeJourney;
+
   return (
     <ScrollView style={styles.container} contentContainerStyle={styles.content}>
       {softUpdate.available && softUpdate.storeLabel && (
@@ -285,7 +312,7 @@ export function HomeScreen() {
           </TouchableOpacity>
         </View>
       )}
-      {!isAuthenticated && (
+      {!isAuthenticated && !newcomer && (
         <View style={styles.signUpSection}>
           <TouchableOpacity
             style={styles.primaryButton}
@@ -326,6 +353,26 @@ export function HomeScreen() {
         </View>
       </TouchableOpacity>
 
+      {newcomer ? (
+        <>
+          <TouchableOpacity
+            style={styles.ghostButton}
+            onPress={() => navigation.navigate('Welcome' as never)}
+            testID="home.checkLevel"
+          >
+            <Text style={styles.ghostButtonText}>{t('onb_check_level')}</Text>
+          </TouchableOpacity>
+          <TouchableOpacity
+            style={styles.showAllLink}
+            onPress={() => gameModes.setShowAll(true)}
+            testID="home.showAllModes"
+            accessibilityRole="button"
+          >
+            <Text style={styles.showAllLinkText}>{t('show_all_game_modes')}</Text>
+          </TouchableOpacity>
+        </>
+      ) : (
+        <>
       <View style={styles.secondaryHeroColumn}>
         {journeyLoading ? (
           <View style={styles.secondaryLoadingWrap}>
@@ -453,6 +500,8 @@ export function HomeScreen() {
       >
         <Text style={styles.ghostButtonText}>{t('more_updates')}</Text>
       </TouchableOpacity>
+        </>
+      )}
     </ScrollView>
   );
 }

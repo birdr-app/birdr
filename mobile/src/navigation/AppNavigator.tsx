@@ -5,6 +5,7 @@ import { useTranslation } from '../i18n/TranslationContext';
 import { UserMenuModal } from '../components/UserMenuModal';
 import { LeftMenuModal } from '../components/LeftMenuModal';
 import { HomeScreen } from '../screens/HomeScreen';
+import { WelcomeScreen } from '../screens/WelcomeScreen';
 import { UpdatesScreen } from '../screens/UpdatesScreen';
 import { HelpOverviewScreen } from '../screens/HelpScreen';
 import { HelpDetailScreenWrapper } from '../screens/HelpDetailScreen';
@@ -80,6 +81,7 @@ function GlobalTroubleSpotsScreen() {
 const SCREENS: { name: string; titleKey: string; component: React.ComponentType<any> }[] = [
   { name: 'Home', titleKey: 'app_name', component: HomeScreen },
   { name: 'Start', titleKey: 'new_game', component: StartScreen },
+  { name: 'Welcome', titleKey: 'app_name', component: WelcomeScreen },
   { name: 'Courses', titleKey: 'courses_title', component: CoursesScreen },
   { name: 'Course', titleKey: 'course_title', component: CourseScreen },
   { name: 'CourseLesson', titleKey: 'course_title', component: CourseLessonScreen },
@@ -178,6 +180,8 @@ export default function AppNavigator() {
             key={screen.name}
             name={screen.name}
             component={screen.component}
+            // The first-run flow has no header: no menus to get lost in.
+            options={screen.name === 'Welcome' ? { headerShown: false } : undefined}
           />
         ))}
       </Stack.Navigator>

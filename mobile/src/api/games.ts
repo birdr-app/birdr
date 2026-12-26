@@ -71,6 +71,8 @@ type CreateGameBody = {
   tax_family?: string;
   species_group?: string;
   season?: string;
+  /** 'placement' for the first-run level check. */
+  game_type?: string;
 };
 
 const GAME_REQUEST_TIMEOUT_MS = 30000;

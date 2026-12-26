@@ -14,6 +14,8 @@ export type UserProfile = {
   visual_style?: string;
   /** Show every game mode on home and in the menus, not just the beginner set. */
   show_all_modes?: boolean;
+  /** Level preselected for a new game; '' until the player chose one. */
+  play_level?: string;
   /** Finished games across all the user's players (read-only). */
   games_played?: number;
   country_code: string | null;
@@ -32,6 +34,7 @@ export type ProfileUpdateData = {
   timezone?: string;
   visual_style?: string;
   show_all_modes?: boolean;
+  play_level?: string;
   country_code?: string | null;
 };
 

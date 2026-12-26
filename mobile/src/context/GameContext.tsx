@@ -4,12 +4,20 @@ import type { Country } from '../api/countries';
 import type { Language } from '../api/languages';
 import type { Player } from '../api/player';
 import type { Game, Rarity } from '../api/games';
-import { settingsFromPlayLevel, type PlayLevel } from '../game/playLevel';
+import {
+  initialPlayLevel,
+  PLAY_LEVEL_ORDER,
+  PLAY_LEVEL_STORAGE_KEY,
+  settingsFromPlayLevel,
+  type PlayLevel,
+} from '../game/playLevel';
 import type { TaxOrderRow, TaxFamilyRow, SpeciesGroupRow } from '../api/taxonomy';
 import * as playerApi from '../api/player';
 import * as gamesApi from '../api/games';
 import * as authApi from '../api/auth';
 import { useAuth } from './AuthContext';
+import { useProfile } from './ProfileContext';
+import { updateProfile } from '../api/profile';
 import { readStoredCountryCode, writeStoredCountryCode } from '../lib/countryPreference';
 
 const PLAYER_TOKEN_KEY = playerApi.PLAYER_TOKEN_STORAGE_KEY;
@@ -27,6 +35,8 @@ type GameContextType = {
   setLevel: (v: string) => void;
   playLevel: PlayLevel;
   setPlayLevel: (v: PlayLevel) => void;
+  /** Keep a chosen level for next time: on this device, and on the account when signed in. */
+  rememberPlayLevel: (v: PlayLevel) => Promise<void>;
   length: string;
   setLength: (v: string) => void;
   mediaType: string;
@@ -72,18 +82,67 @@ export function GameProvider({ children }: { children: ReactNode }) {
   const [country, setCountryState] = useState<Country | undefined>(undefined);
   const [countryReady, setCountryReady] = useState(false);
   const [language, setLanguage] = useState('en');
-  const [playLevel, setPlayLevelState] = useState<PlayLevel>('advanced');
-  const [level, setLevel] = useState('advanced');
+  const [playLevel, setPlayLevelState] = useState<PlayLevel>('beginner');
+  const [level, setLevel] = useState('beginner');
   const [length, setLength] = useState('10');
   const [mediaType, setMediaType] = useState('images');
   const [soundsScope, setSoundsScope] = useState<'all' | 'passerines'>('all');
-  const [rarity, setRarity] = useState<Rarity>('regular');
-  const setPlayLevel = useCallback((pl: PlayLevel) => {
+  const [rarity, setRarity] = useState<Rarity>('familiar');
+  const levelChosenRef = useRef(false);
+  const applyPlayLevel = useCallback((pl: PlayLevel) => {
     setPlayLevelState(pl);
     const preset = settingsFromPlayLevel(pl);
     setLevel(preset.level);
     setRarity(preset.rarity);
   }, []);
+  const setPlayLevel = useCallback(
+    (pl: PlayLevel) => {
+      levelChosenRef.current = true;
+      applyPlayLevel(pl);
+    },
+    [applyPlayLevel]
+  );
+  useEffect(() => {
+    (async () => {
+      const stored = await AsyncStorage.getItem(PLAY_LEVEL_STORAGE_KEY);
+      const token = await AsyncStorage.getItem(PLAYER_TOKEN_KEY);
+      const initial = initialPlayLevel(stored, !!token);
+      // Stored at once: a first Survival or League game also creates a player,
+      // which must not turn a new player into an "existing" one next launch.
+      await AsyncStorage.setItem(PLAY_LEVEL_STORAGE_KEY, initial);
+      if (!levelChosenRef.current) applyPlayLevel(initial);
+    })().catch(() => {});
+  }, [applyPlayLevel]);
+  const rememberPlayLevel = useCallback(
+    async (pl: PlayLevel) => {
+      await AsyncStorage.setItem(PLAY_LEVEL_STORAGE_KEY, pl);
+      if (isAuthenticated) updateProfile({ play_level: pl }).catch(() => {});
+    },
+    [isAuthenticated]
+  );
+  // The level follows the account; a level chosen before signing in is saved to it.
+  // Applied once per sign-in, so a later profile refresh doesn't undo a newer pick.
+  const { profile } = useProfile();
+  const levelSyncedRef = useRef(false);
+  useEffect(() => {
+    if (!isAuthenticated) {
+      levelSyncedRef.current = false;
+      return;
+    }
+    if (!profile || levelSyncedRef.current) return;
+    levelSyncedRef.current = true;
+    const profileLevel = PLAY_LEVEL_ORDER.find((l) => l === profile.play_level);
+    (async () => {
+      if (profileLevel) {
+        setPlayLevel(profileLevel);
+        await AsyncStorage.setItem(PLAY_LEVEL_STORAGE_KEY, profileLevel);
+        return;
+      }
+      const stored = await AsyncStorage.getItem(PLAY_LEVEL_STORAGE_KEY);
+      const level = PLAY_LEVEL_ORDER.find((l) => l === stored);
+      if (level) await updateProfile({ play_level: level });
+    })().catch(() => {});
+  }, [isAuthenticated, profile, setPlayLevel]);
   const [taxOrder, setTaxOrder] = useState<TaxOrderRow | undefined>(undefined);
   const [taxFamily, setTaxFamily] = useState<TaxFamilyRow | undefined>(undefined);
   const [speciesGroup, setSpeciesGroup] = useState<SpeciesGroupRow | undefined>(undefined);
@@ -302,6 +361,7 @@ export function GameProvider({ children }: { children: ReactNode }) {
       });
       if (g) {
         await AsyncStorage.setItem(GAME_TOKEN_KEY, g.token);
+        await rememberPlayLevel(playLevel);
         setGame(g);
         return g;
       }
@@ -309,7 +369,7 @@ export function GameProvider({ children }: { children: ReactNode }) {
       setLoading(false);
     }
     return null;
-  }, [player, playerName, country, language, level, length, mediaType, soundsScope, rarity, taxOrder, taxFamily, speciesGroup, season, createPlayer, settingsBody]);
+  }, [player, playerName, country, language, level, length, mediaType, soundsScope, rarity, playLevel, taxOrder, taxFamily, speciesGroup, season, createPlayer, settingsBody, rememberPlayLevel]);
 
   const clearGame = useCallback(async () => {
     await AsyncStorage.removeItem(GAME_TOKEN_KEY);
@@ -341,6 +401,7 @@ export function GameProvider({ children }: { children: ReactNode }) {
         setLevel,
         playLevel,
         setPlayLevel,
+        rememberPlayLevel,
         length,
         setLength,
         mediaType,
