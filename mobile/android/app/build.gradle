@@ -170,6 +170,12 @@ android {
     compileSdk rootProject.ext.compileSdkVersion
 
     namespace 'pro.birdr.app'
+    // Instrumented tests in CI run against release: a debug build opens expo-dev-client's
+    // launcher instead of the app.
+    if (System.getenv("CI") == "true") {
+        testBuildType "release"
+    }
+
     defaultConfig {
         applicationId 'pro.birdr.app'
         minSdkVersion rootProject.ext.minSdkVersion

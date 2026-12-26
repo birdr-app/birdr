@@ -23,8 +23,8 @@ import org.junit.runner.RunWith
 import java.util.concurrent.TimeoutException
 
 /**
- * Minimal CI smoke test: debug APK must embed JS (no Metro) and reach the home screen.
- * Run: cd mobile/android && CI=true ./gradlew connectedDebugAndroidTest
+ * Minimal CI smoke test: the release APK must reach the home screen.
+ * Run: cd mobile/android && CI=true ./gradlew :app:connectedReleaseAndroidTest
  */
 @RunWith(AndroidJUnit4::class)
 class HomeSmokeTest {
@@ -71,7 +71,7 @@ class HomeSmokeTest {
                     .withViewDescription(HumanReadables.describe(view))
                     .withCause(
                         TimeoutException(
-                            "Home UI not found. Local debug builds need Metro, or run with CI=true to embed JS."
+                            "Home UI not found."
                         )
                     )
                     .build()

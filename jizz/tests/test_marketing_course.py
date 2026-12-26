@@ -108,7 +108,7 @@ class MarketingUkCourseTestCase(TestCase):
         self.assertIn('"storage_key": "course:uk-beginners:progress"', page)
         self.assertNotIn('hreflang="nl"', page)
         self.assertRegex(page, r'rel="canonical" href="https?://[^"]+/site/bird-course/"')
-        self.assertIn('Bird course</a>', page)  # menu link for English visitors
+        self.assertIn('Bird courses</a>', page)  # menu link for English visitors
 
     def test_lesson_page_has_the_birds_and_the_quiz(self):
         response = self.client.get('/site/bird-course/lesson-1-your-first-five/')
