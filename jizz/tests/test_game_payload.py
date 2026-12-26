@@ -48,6 +48,9 @@ class GamePayloadTests(TestCase):
             if prepare:
                 prepare_game_payload(game)
             data = GameSerializer(game).data
+        # Answers have no set order in the database, so compare them by question.
+        for score in data['scores']:
+            score['answers'] = sorted(score['answers'], key=lambda a: a['question_id'])
         return data, len(ctx.captured_queries)
 
     def test_output_is_unchanged(self):
