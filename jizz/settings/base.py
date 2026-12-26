@@ -39,6 +39,8 @@ STRIPE_API_KEY = os.environ.get('STRIPE_API_KEY', '')
 STRIPE_DONATION_LINK = 'https://buy.stripe.com/9B63cxbog6bzgWJ1gv7Vm00'
 # Donations from this date on count towards the 2027 goal
 STRIPE_DONATIONS_SINCE = '2026-12-25'
+# Signing secret (whsec_...) of the webhook endpoint /api/stripe/webhook/
+STRIPE_WEBHOOK_SECRET = os.environ.get('STRIPE_WEBHOOK_SECRET', '')
 
 S3_HOST = os.environ.get('S3_HOST', '')  # de-fra-1.linodeobjects.com
 S3_ACCESS_KEY = os.environ.get('S3_ACCESS_KEY', '')

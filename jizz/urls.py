@@ -57,6 +57,7 @@ from jizz.data_views import (
     data_taxon_orders_view,
     data_taxon_groups_view,
 )
+from jizz.stripe_webhook import stripe_webhook
 from jizz.update_views import (
     UpdateDetailView,
     UpdateEmailOpenTrackingView,
@@ -532,6 +533,7 @@ urlpatterns = [
     path('api/register/', RegisterView.as_view(), name='register'),
     path('api/profile/', ProfileView.as_view(), name='profile'),
     path('api/member-stats/', MemberStatsView.as_view(), name='member-stats'),
+    path('api/stripe/webhook/', stripe_webhook, name='stripe-webhook'),
     path('api/analytics/event/', UsageEventCreateView.as_view(), name='analytics-event'),
     path('api/checklist/', ChecklistView.as_view(), name='checklist'),
     path('api/my-games/', UserGamesView.as_view(), name='user-games'),

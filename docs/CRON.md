@@ -34,6 +34,11 @@ Run it once by hand after deploying this, so the first request doesn't hit the s
 Sessions, PaymentIntents and Charges. Set it as `STRIPE_API_KEY` in the production settings or
 in the environment that cron sees. Never commit it.
 
+The bar normally updates at once through a Stripe webhook; this cron is the fallback. In Stripe,
+add the endpoint `https://motmot.club/api/stripe/webhook/` for the events
+`checkout.session.completed`, `checkout.session.async_payment_succeeded` and `charge.refunded`,
+and set its signing secret as `STRIPE_WEBHOOK_SECRET` in the production settings.
+
 `league_generate` runs hourly so every timezone has tomorrow's quiz well before its midnight.
 
 One-off launch invite (check counts first):
