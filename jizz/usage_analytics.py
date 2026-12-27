@@ -1,12 +1,15 @@
 from __future__ import annotations
 
+import hashlib
 import re
 from datetime import date, datetime, timedelta
 from typing import Any
 from urllib.parse import parse_qs, unquote, urlparse
 
+from django.conf import settings
+from django.core.cache import caches
+from django.db import connection, transaction
 from django.db.models import Count
-from django.db.models.functions import TruncDay
 from django.utils import timezone
 
 from jizz.api_event_labels import resolve_websocket_event_label
@@ -580,36 +583,231 @@ def _filtered_queryset(
     return qs
 
 
-def usage_by_ip_country(qs, *, limit: int = 50, max_api_lookups: int = 60) -> list[dict[str, Any]]:
-    """Aggregate events by GeoIP country code (same lookup path as Top IP addresses)."""
-    from collections import Counter
+# Without the local MaxMind file every IP has to go through the DB cache (and ip-api on a miss),
+# so only the busiest IPs are resolved; with it the whole range is resolved in memory.
+IP_COUNTRY_LIMIT_WITHOUT_MMDB = 5000
+IP_COUNTRY_LIVE_LOOKUPS = 10
+TOP_IPS_LIMIT = 15
+# Finished days summarised during a page load, at most.
+LAZY_ROLLUP_DAYS = 2
 
-    from jizz.ip_geo import lookup_ip_locations, mmdb_available
 
-    counter: Counter[str] = Counter()
-    ip_rows = list(
+def _ip_event_rows(qs, *, limit: int | None = None) -> list[dict[str, Any]]:
+    rows = (
         qs.exclude(ip_address__isnull=True)
         .values('ip_address')
         .annotate(events=Count('id'))
-        .order_by('-events')
+        .order_by('-events', 'ip_address')
     )
-    live_cap = None if mmdb_available() else max_api_lookups
-    locations = lookup_ip_locations(
-        [str(row['ip_address']).strip() for row in ip_rows],
-        max_live_lookups=live_cap,
-    )
+    return list(rows[:limit] if limit else rows)
 
-    for row in ip_rows:
-        ip = str(row['ip_address']).strip()
-        location = locations.get(ip, {})
-        code = (location.get('country_code') or '').upper()
+
+def _country_events_from_ip_rows(ip_rows: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """Aggregate per-IP event counts by GeoIP country (same lookup path as Top IP addresses)."""
+    from collections import Counter
+
+    from jizz.ip_geo import lookup_ip_country_mmdb, lookup_ip_locations, mmdb_available
+
+    counter: Counter[str] = Counter()
+    ips = [str(row['ip_address']).strip() for row in ip_rows]
+
+    if mmdb_available():
+        # In-process lookups take microseconds, so skip the DB cache entirely.
+        locations = {ip: lookup_ip_country_mmdb(ip) for ip in ips}
+    else:
+        locations = lookup_ip_locations(ips, max_live_lookups=IP_COUNTRY_LIVE_LOOKUPS)
+
+    for row, ip in zip(ip_rows, ips):
+        code = ((locations.get(ip) or {}).get('country_code') or '').upper()
         if code:
             counter[code] += row['events']
+    return counter.most_common()
 
+
+def usage_by_ip_country(qs, *, limit: int = 50) -> list[dict[str, Any]]:
+    """Aggregate events by GeoIP country code (same lookup path as Top IP addresses)."""
+    from jizz.ip_geo import mmdb_available
+
+    ip_rows = _ip_event_rows(qs, limit=None if mmdb_available() else IP_COUNTRY_LIMIT_WITHOUT_MMDB)
     return [
         {'country_code': code, 'events': count}
-        for code, count in counter.most_common(limit)
+        for code, count in _country_events_from_ip_rows(ip_rows)[:limit]
     ]
+
+
+def _traffic_rollups(rows: list[dict[str, Any]]) -> dict[str, list[dict[str, Any]]]:
+    """Referer and UTM tables from one set of grouped rows."""
+    from collections import Counter
+
+    referers: Counter[str] = Counter()
+    sources: Counter[str] = Counter()
+    mediums: Counter[str] = Counter()
+    campaigns: Counter[str] = Counter()
+    for row in rows:
+        referers[row['referer_host']] += row['events']
+        if row['utm_source']:
+            sources[row['utm_source']] += row['events']
+        if row['utm_medium']:
+            mediums[row['utm_medium']] += row['events']
+        if row['utm_campaign']:
+            campaigns[row['utm_campaign']] += row['events']
+
+    def _top(counter: Counter[str], limit: int = 20) -> list[tuple[str, int]]:
+        return sorted(counter.items(), key=lambda item: (-item[1], item[0]))[:limit]
+
+    referer_rows = [
+        {'referer_host': host, 'label': host, 'events': events}
+        for host, events in _top(Counter({k: v for k, v in referers.items() if k}))
+    ]
+    direct = referers.get('', 0)
+    if direct:
+        referer_rows.append({'referer_host': '', 'label': 'Direct / unknown', 'events': direct})
+        referer_rows.sort(key=lambda row: (-row['events'], row['label']))
+
+    def _utm(counter: Counter[str]) -> list[dict[str, Any]]:
+        return [{'value': value, 'events': events} for value, events in _top(counter)]
+
+    return {
+        'top_referers': referer_rows,
+        'top_utm_sources': _utm(sources),
+        'top_utm_mediums': _utm(mediums),
+        'top_utm_campaigns': _utm(campaigns),
+    }
+
+
+def _ranked(counter, label: str) -> list[dict[str, Any]]:
+    return [
+        {label: key, 'events': events}
+        for key, events in sorted(counter.items(), key=lambda item: (-item[1], item[0]))
+    ]
+
+
+def _build_usage_dashboard(
+    start: date,
+    end: date,
+    *,
+    platform: str | None,
+    device_type: str | None,
+    country_code: str | None,
+    event_type: str | None,
+    ip_address: str | None,
+) -> tuple[dict[str, Any], list[dict[str, Any]]]:
+    from jizz.games_played_stats import games_played_map_style
+    from jizz.ip_geo import enrich_ip_rows, mmdb_available
+    from jizz.usage_rollups import UsageTotals, build_day, missing_days
+
+    events = _filtered_queryset(
+        start,
+        end,
+        platform=platform,
+        device_type=device_type,
+        country_code=country_code,
+        event_type=event_type,
+        ip_address=ip_address,
+    )
+    filters: dict[str, str] = {}
+    if platform in _PLATFORM_CHOICES:
+        filters['platform'] = platform
+    if device_type in _DEVICE_CHOICES:
+        filters['device_type'] = device_type
+    if country_code and _COUNTRY_RE.match(country_code.upper()):
+        filters['country_code'] = country_code.upper()
+    if event_type in _EVENT_TYPE_CHOICES:
+        filters['event_type'] = event_type
+
+    # Stored totals are not broken down per IP; that filter is served by the (ip, date) index.
+    use_stored = not ip_address
+    if use_stored:
+        # Keeps the totals current without a cron job; a long backlog is for
+        # ``manage.py build_usage_rollups``.
+        for day in missing_days(start, end)[-LAZY_ROLLUP_DAYS:]:
+            build_day(day)
+
+    with transaction.atomic():
+        if connection.vendor == 'postgresql':
+            with connection.cursor() as cursor:
+                cursor.execute("SET LOCAL work_mem = '64MB'")
+        totals = UsageTotals(start, end, events, filters, use_stored=use_stored)
+
+        series = totals.series()
+        top_paths = [{'path': path, 'events': n} for path, n in totals.top('path', 'path', 20)]
+        by_platform_counts, by_device_counts, by_event_type_counts = totals.breakdowns()
+
+        # One pass for both the country breakdown and the Top IP addresses table.
+        ip_limit = None if mmdb_available() else IP_COUNTRY_LIMIT_WITHOUT_MMDB
+        ip_rows = [{'ip_address': ip, 'events': n} for ip, n in totals.top('ip', 'ip_address', ip_limit)]
+        unique_sessions = totals.unique_sessions()
+        traffic = totals.traffic()
+
+    by_country = [
+        {'country_code': code, 'events': count}
+        for code, count in _country_events_from_ip_rows(ip_rows)[:50]
+    ]
+    top_ips = enrich_ip_rows(ip_rows[:TOP_IPS_LIMIT])
+
+    payload = {
+        'start': start.isoformat(),
+        'end': end.isoformat(),
+        'platform': platform or '',
+        'device_type': device_type or '',
+        'country_code': (country_code or '').upper(),
+        'event_type': event_type or '',
+        'total_events': sum(row['events'] for row in series),
+        'unique_sessions': unique_sessions,
+        'series': series,
+        'top_paths': top_paths,
+        'by_platform': _ranked(by_platform_counts, 'platform'),
+        'by_device': _ranked(by_device_counts, 'device_type'),
+        'by_event_type': _ranked(by_event_type_counts, 'event_type'),
+        'by_country': by_country,
+        'country_map': {row['country_code']: row['events'] for row in by_country},
+        **_traffic_rollups(traffic),
+        'map_style': games_played_map_style(),
+    }
+    return payload, top_ips
+
+
+def _dashboard_cache_key(start, end, platform, device_type, country_code, event_type, ip_address) -> str:
+    raw = '|'.join(
+        str(part or '')
+        for part in (start, end, platform, device_type, country_code, event_type, ip_address)
+    )
+    return 'usage-dashboard:' + hashlib.md5(raw.encode()).hexdigest()
+
+
+def usage_dashboard(
+    start: date,
+    end: date,
+    *,
+    platform: str | None = None,
+    device_type: str | None = None,
+    country_code: str | None = None,
+    event_type: str | None = None,
+    ip_address: str | None = None,
+    refresh: bool = False,
+) -> tuple[dict[str, Any], list[dict[str, Any]]]:
+    """Stats payload plus Top IPs, cached for ``USAGE_STATS_CACHE_SECONDS`` (0 disables)."""
+    start, end = normalize_range(start, end)
+    # Shared between the gunicorn workers; the default cache is per process.
+    cache = caches['shared']
+    ttl = getattr(settings, 'USAGE_STATS_CACHE_SECONDS', 0)
+    key = _dashboard_cache_key(start, end, platform, device_type, country_code, event_type, ip_address)
+    if ttl and not refresh:
+        hit = cache.get(key)
+        if hit is not None:
+            return hit['payload'], hit['top_ips']
+    payload, top_ips = _build_usage_dashboard(
+        start,
+        end,
+        platform=platform,
+        device_type=device_type,
+        country_code=country_code,
+        event_type=event_type,
+        ip_address=ip_address,
+    )
+    if ttl:
+        cache.set(key, {'payload': payload, 'top_ips': top_ips}, ttl)
+    return payload, top_ips
 
 
 def usage_stats_payload(
@@ -621,9 +819,9 @@ def usage_stats_payload(
     country_code: str | None = None,
     event_type: str | None = None,
     ip_address: str | None = None,
+    refresh: bool = False,
 ) -> dict[str, Any]:
-    start, end = normalize_range(start, end)
-    qs = _filtered_queryset(
+    payload, _top_ips = usage_dashboard(
         start,
         end,
         platform=platform,
@@ -631,80 +829,12 @@ def usage_stats_payload(
         country_code=country_code,
         event_type=event_type,
         ip_address=ip_address,
+        refresh=refresh,
     )
-
-    daily = (
-        qs.annotate(day=TruncDay('created_at'))
-        .values('day')
-        .annotate(events=Count('id'))
-        .order_by('day')
-    )
-    series = [
-        {'period': row['day'].date().isoformat(), 'events': row['events']}
-        for row in daily
-    ]
-
-    top_paths = list(
-        qs.values('path')
-        .annotate(events=Count('id'))
-        .order_by('-events', 'path')[:20]
-    )
-
-    by_platform = list(
-        qs.values('platform')
-        .annotate(events=Count('id'))
-        .order_by('-events', 'platform')
-    )
-    by_device = list(
-        qs.values('device_type')
-        .annotate(events=Count('id'))
-        .order_by('-events', 'device_type')
-    )
-    by_event_type = list(
-        qs.values('event_type')
-        .annotate(events=Count('id'))
-        .order_by('-events', 'event_type')
-    )
-    by_country = usage_by_ip_country(qs)
-
-    session_qs = qs.exclude(session_key='').values('session_key').distinct()
-    unique_sessions = session_qs.count()
-
-    country_map = {row['country_code']: row['events'] for row in by_country}
-
-    from jizz.games_played_stats import games_played_map_style
-
-    return {
-        'start': start.isoformat(),
-        'end': end.isoformat(),
-        'platform': platform or '',
-        'device_type': device_type or '',
-        'country_code': (country_code or '').upper(),
-        'event_type': event_type or '',
-        'total_events': qs.count(),
-        'unique_sessions': unique_sessions,
-        'series': series,
-        'top_paths': top_paths,
-        'by_platform': by_platform,
-        'by_device': by_device,
-        'by_event_type': by_event_type,
-        'by_country': by_country,
-        'country_map': country_map,
-        'top_referers': top_referer_rows(qs),
-        'top_utm_sources': top_utm_rows(qs, 'utm_source'),
-        'top_utm_mediums': top_utm_rows(qs, 'utm_medium'),
-        'top_utm_campaigns': top_utm_rows(qs, 'utm_campaign'),
-        'map_style': games_played_map_style(),
-    }
+    return payload
 
 
-def usage_top_ips(qs, *, limit: int = 15) -> list[dict[str, Any]]:
+def usage_top_ips(qs, *, limit: int = TOP_IPS_LIMIT) -> list[dict[str, Any]]:
     from jizz.ip_geo import enrich_ip_rows
 
-    rows = list(
-        qs.exclude(ip_address__isnull=True)
-        .values('ip_address')
-        .annotate(events=Count('id'))
-        .order_by('-events', 'ip_address')[:limit]
-    )
-    return enrich_ip_rows(rows)
+    return enrich_ip_rows(_ip_event_rows(qs, limit=limit))

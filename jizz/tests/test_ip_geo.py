@@ -1,5 +1,6 @@
 from unittest.mock import patch
 
+from django.core.cache import cache
 from django.test import TestCase, override_settings
 
 from jizz.ip_geo import (
@@ -17,6 +18,7 @@ from jizz.models import IpGeoCache
 class IpGeoTests(TestCase):
     def setUp(self):
         IpGeoCache.objects.all().delete()
+        cache.clear()
 
     def test_private_ip_labelled_local_and_cached(self):
         location = lookup_ip_location('127.0.0.1')
@@ -141,3 +143,40 @@ class IpGeoTests(TestCase):
         ip_geo_module._geo_reader = None
         ip_geo_module._geo_reader_failed = False
         self.assertFalse(mmdb_available())
+
+    @patch('jizz.ip_geo._lookup_via_ip_api', return_value={})
+    @patch('jizz.ip_geo._lookup_via_mmdb', return_value={})
+    def test_failed_lookup_is_not_persisted_and_not_retried_straight_away(self, _mmdb, mock_api):
+        self.assertEqual(lookup_ip_locations(['8.8.8.8']), {'8.8.8.8': {}})
+        self.assertFalse(IpGeoCache.objects.filter(ip_address='8.8.8.8').exists())
+        self.assertEqual(mock_api.call_count, 1)
+
+        lookup_ip_locations(['8.8.8.8'])
+        self.assertEqual(mock_api.call_count, 1)
+
+        cache.clear()
+        mock_api.return_value = {'country_code': 'US', 'country_name': 'United States', 'city': ''}
+        self.assertEqual(lookup_ip_locations(['8.8.8.8'])['8.8.8.8']['country_code'], 'US')
+        self.assertTrue(IpGeoCache.objects.filter(ip_address='8.8.8.8', country_code='US').exists())
+
+    @patch('jizz.ip_geo._lookup_via_ip_api')
+    @patch('jizz.ip_geo._lookup_via_mmdb', return_value={})
+    def test_old_empty_cache_row_is_retried(self, _mmdb, mock_api):
+        IpGeoCache.objects.create(ip_address='8.8.8.8')
+        mock_api.return_value = {'country_code': 'US', 'country_name': 'United States', 'city': ''}
+        self.assertEqual(lookup_ip_locations(['8.8.8.8'])['8.8.8.8']['country_code'], 'US')
+        self.assertEqual(IpGeoCache.objects.get(ip_address='8.8.8.8').country_code, 'US')
+
+    @patch('jizz.ip_geo._lookup_via_ip_api', return_value={})
+    @patch('jizz.ip_geo._lookup_via_mmdb')
+    def test_failed_refresh_keeps_the_existing_entry(self, mock_mmdb, _api):
+        IpGeoCache.objects.create(ip_address='84.85.68.210', country_code='NL', country_name='Netherlands')
+        mock_mmdb.return_value = {}
+        refresh_ip_geo_cache('84.85.68.210')
+        self.assertEqual(IpGeoCache.objects.get(ip_address='84.85.68.210').country_code, 'NL')
+
+    def test_max_live_lookups_zero_never_goes_live(self):
+        with patch('jizz.ip_geo._resolve_ip_location_live') as mock_live:
+            locations = lookup_ip_locations(['8.8.8.8'], max_live_lookups=0)
+        self.assertEqual(locations, {'8.8.8.8': {}})
+        mock_live.assert_not_called()

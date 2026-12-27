@@ -2,7 +2,10 @@ from datetime import date, datetime
 from unittest.mock import patch
 
 from django.contrib.auth.models import User
-from django.test import Client, RequestFactory, TestCase
+from django.core.cache import caches
+from django.db import connection
+from django.test import Client, RequestFactory, TestCase, override_settings
+from django.test.utils import CaptureQueriesContext
 from django.urls import reverse
 from django.utils import timezone
 from rest_framework.test import APIClient
@@ -53,6 +56,7 @@ class UsageAnalyticsHelpersTests(TestCase):
         self.assertEqual(resolve_country_code(request, None), 'BE')
 
 
+@override_settings(USAGE_STATS_CACHE_SECONDS=0)
 class UsageAnalyticsAggregationTests(TestCase):
     def setUp(self):
         self.day_one = timezone.make_aware(datetime(2026, 5, 1, 12, 0))
@@ -141,6 +145,66 @@ class UsageAnalyticsAggregationTests(TestCase):
         self.assertEqual(country_map['US'], 1)
 
 
+    @patch('jizz.ip_geo.lookup_ip_locations')
+    @patch('jizz.ip_geo.mmdb_available', return_value=True)
+    @patch('jizz.ip_geo.lookup_ip_country_mmdb')
+    def test_country_breakdown_uses_mmdb_directly_when_available(self, mock_mmdb, _avail, mock_locations):
+        from jizz.usage_analytics import usage_by_ip_country
+
+        mock_mmdb.side_effect = lambda ip: {'country_code': 'NL' if ip.startswith('84.') else 'US'}
+        self._event(path='/a', ip_address='84.85.68.210', when=self.day_one)
+        self._event(path='/b', ip_address='139.178.131.76', when=self.day_two)
+        by_country = {row['country_code']: row['events'] for row in usage_by_ip_country(UsageEvent.objects.filter(path__in=['/a', '/b']))}
+        self.assertEqual(by_country, {'NL': 1, 'US': 1})
+        mock_locations.assert_not_called()
+
+    def test_traffic_and_breakdowns_roll_up_from_single_scans(self):
+        e1 = self._event(path='/a', platform='web', device_type='desktop', when=self.day_one)
+        e2 = self._event(path='/b', platform='ios', device_type='mobile', when=self.day_one, session_key='s2')
+        e3 = self._event(path='/c', platform='ios', device_type='mobile', when=self.day_two, session_key='s3')
+        UsageEvent.objects.filter(pk=e1.pk).update(referer_host='google.com', utm_source='news', utm_medium='email')
+        UsageEvent.objects.filter(pk=e2.pk).update(referer_host='google.com', utm_source='news')
+        # e3 has no referer: counts as Direct / unknown.
+        payload = usage_stats_payload(date(2026, 5, 1), date(2026, 5, 2))
+        self.assertEqual(payload['total_events'], 3)
+        self.assertEqual(payload['by_platform'], [
+            {'platform': 'ios', 'events': 2},
+            {'platform': 'web', 'events': 1},
+        ])
+        self.assertEqual(payload['by_device'][0], {'device_type': 'mobile', 'events': 2})
+        self.assertEqual(payload['top_referers'], [
+            {'referer_host': 'google.com', 'label': 'google.com', 'events': 2},
+            {'referer_host': '', 'label': 'Direct / unknown', 'events': 1},
+        ])
+        self.assertEqual(payload['top_utm_sources'], [{'value': 'news', 'events': 2}])
+        self.assertEqual(payload['top_utm_mediums'], [{'value': 'email', 'events': 1}])
+        self.assertEqual(payload['top_utm_campaigns'], [])
+        self.assertIsNotNone(e3)
+
+    # The events are added to a past day, so keep that day from being stored.
+    @patch('jizz.usage_analytics.LAZY_ROLLUP_DAYS', 0)
+    @patch('jizz.usage_rollups.missing_days', lambda start, end: [])
+    @override_settings(USAGE_STATS_CACHE_SECONDS=300)
+    def test_dashboard_is_cached_until_refresh(self):
+        caches['shared'].clear()
+        self._event(path='/a', when=self.day_one)
+        first = usage_stats_payload(date(2026, 5, 1), date(2026, 5, 2))
+        self.assertEqual(first['total_events'], 1)
+
+        self._event(path='/b', when=self.day_one, session_key='s2')
+        cached = usage_stats_payload(date(2026, 5, 1), date(2026, 5, 2))
+        self.assertEqual(cached['total_events'], 1)
+
+        fresh = usage_stats_payload(date(2026, 5, 1), date(2026, 5, 2), refresh=True)
+        self.assertEqual(fresh['total_events'], 2)
+        self.assertEqual(usage_stats_payload(date(2026, 5, 1), date(2026, 5, 2))['total_events'], 2)
+
+        other_filter = usage_stats_payload(date(2026, 5, 1), date(2026, 5, 2), platform='ios')
+        self.assertEqual(other_filter['total_events'], 0)
+        caches['shared'].clear()
+
+
+@override_settings(USAGE_STATS_CACHE_SECONDS=0)
 class UsageAnalyticsApiTests(TestCase):
     def test_post_event_creates_row_with_ip(self):
         client = APIClient()

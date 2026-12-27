@@ -2234,6 +2234,7 @@ class UsageEvent(models.Model):
             models.Index(fields=['app_build', 'created_at'], name='jizz_usagee_app_bui_idx'),
             models.Index(fields=['referer_host', 'created_at'], name='jizz_usagee_ref_host_idx'),
             models.Index(fields=['utm_source', 'created_at'], name='jizz_usagee_utm_src_idx'),
+            models.Index(fields=['ip_address', 'created_at'], name='jizz_usagee_ip_idx'),
         ]
 
     def __str__(self):
@@ -2243,6 +2244,29 @@ class UsageEvent(models.Model):
     def proxy_headers(self) -> dict:
         meta = self.metadata or {}
         return meta.get('proxy') or meta.get('_request') or {}
+
+
+class UsageDailyRollup(models.Model):
+    """One finished day of ``UsageEvent`` totals (see ``jizz.usage_rollups``)."""
+
+    day = models.DateField()
+    platform = models.CharField(max_length=20)
+    device_type = models.CharField(max_length=20)
+    event_type = models.CharField(max_length=20)
+    country_code = models.CharField(max_length=2, blank=True, default='')
+    kind = models.CharField(max_length=8)
+    key = models.CharField(max_length=700, blank=True, default='')
+    events = models.PositiveIntegerField()
+
+    class Meta:
+        indexes = [models.Index(fields=['kind', 'day'], name='jizz_usageroll_kind_day_idx')]
+
+
+class UsageRollupDay(models.Model):
+    """Marks a day whose totals are stored in ``UsageDailyRollup``."""
+
+    day = models.DateField(unique=True)
+    built_at = models.DateTimeField(auto_now_add=True)
 
 
 class Flock(models.Model):
