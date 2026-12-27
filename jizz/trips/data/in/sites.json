@@ -1,0 +1,678 @@
+{
+  "source": "eBird Observation Dataset via GBIF, CC BY 4.0",
+  "url": "https://www.gbif.org/dataset/4fa7b334-ce0d-4e88-aaae-2e0c138d049e",
+  "years": [
+    2016,
+    2026
+  ],
+  "generated": "2026-12-27",
+  "species": {
+    "ancdov1": [
+      {
+        "id": "L15066989",
+        "name": "Kalatang Hotspot",
+        "region": "Andaman and Nicobar Islands",
+        "country": "IN",
+        "records": 523
+      },
+      {
+        "id": "L2529622",
+        "name": "Mount Harriet NP",
+        "region": "Andaman and Nicobar Islands",
+        "country": "IN",
+        "records": 85
+      },
+      {
+        "id": "L10146708",
+        "name": "Chidyatapu Biological Park",
+        "region": "Andaman and Nicobar Islands",
+        "country": "IN",
+        "records": 72
+      }
+    ],
+    "andcra1": [
+      {
+        "id": "L15066989",
+        "name": "Kalatang Hotspot",
+        "region": "Andaman and Nicobar Islands",
+        "country": "IN",
+        "records": 467
+      },
+      {
+        "id": "L10146708",
+        "name": "Chidyatapu Biological Park",
+        "region": "Andaman and Nicobar Islands",
+        "country": "IN",
+        "records": 121
+      },
+      {
+        "id": "L2529622",
+        "name": "Mount Harriet NP",
+        "region": "Andaman and Nicobar Islands",
+        "country": "IN",
+        "records": 64
+      }
+    ],
+    "andcus1": [
+      {
+        "id": "L15066989",
+        "name": "Kalatang Hotspot",
+        "region": "Andaman and Nicobar Islands",
+        "country": "IN",
+        "records": 609
+      },
+      {
+        "id": "L2529622",
+        "name": "Mount Harriet NP",
+        "region": "Andaman and Nicobar Islands",
+        "country": "IN",
+        "records": 56
+      },
+      {
+        "id": "L10146708",
+        "name": "Chidyatapu Biological Park",
+        "region": "Andaman and Nicobar Islands",
+        "country": "IN",
+        "records": 49
+      }
+    ],
+    "andflo1": [
+      {
+        "id": "L15066989",
+        "name": "Kalatang Hotspot",
+        "region": "Andaman and Nicobar Islands",
+        "country": "IN",
+        "records": 677
+      },
+      {
+        "id": "L10146708",
+        "name": "Chidyatapu Biological Park",
+        "region": "Andaman and Nicobar Islands",
+        "country": "IN",
+        "records": 441
+      },
+      {
+        "id": "L2529622",
+        "name": "Mount Harriet NP",
+        "region": "Andaman and Nicobar Islands",
+        "country": "IN",
+        "records": 172
+      }
+    ],
+    "andhao1": [
+      {
+        "id": "L10146708",
+        "name": "Chidyatapu Biological Park",
+        "region": "Andaman and Nicobar Islands",
+        "country": "IN",
+        "records": 244
+      },
+      {
+        "id": "L57200191",
+        "name": "Wild Grass Resort (Main Area)",
+        "region": "Andaman and Nicobar Islands",
+        "country": "IN",
+        "records": 36
+      },
+      {
+        "id": "L28270410",
+        "name": "Road to Chidiya Tapu",
+        "region": "Andaman and Nicobar Islands",
+        "country": "IN",
+        "records": 33
+      }
+    ],
+    "andnig1": [
+      {
+        "id": "L10146708",
+        "name": "Chidyatapu Biological Park",
+        "region": "Andaman and Nicobar Islands",
+        "country": "IN",
+        "records": 140
+      },
+      {
+        "id": "L57200191",
+        "name": "Wild Grass Resort (Main Area)",
+        "region": "Andaman and Nicobar Islands",
+        "country": "IN",
+        "records": 44
+      },
+      {
+        "id": "L3086750",
+        "name": "Sippighat",
+        "region": "Andaman and Nicobar Islands",
+        "country": "IN",
+        "records": 32
+      }
+    ],
+    "andsha1": [
+      {
+        "id": "L10146708",
+        "name": "Chidyatapu Biological Park",
+        "region": "Andaman and Nicobar Islands",
+        "country": "IN",
+        "records": 619
+      },
+      {
+        "id": "L15066989",
+        "name": "Kalatang Hotspot",
+        "region": "Andaman and Nicobar Islands",
+        "country": "IN",
+        "records": 502
+      },
+      {
+        "id": "L2529622",
+        "name": "Mount Harriet NP",
+        "region": "Andaman and Nicobar Islands",
+        "country": "IN",
+        "records": 152
+      }
+    ],
+    "andtea1": [
+      {
+        "id": "L11135075",
+        "name": "Salt Marsh, Sippighat",
+        "region": "Andaman and Nicobar Islands",
+        "country": "IN",
+        "records": 278
+      },
+      {
+        "id": "L3086750",
+        "name": "Sippighat",
+        "region": "Andaman and Nicobar Islands",
+        "country": "IN",
+        "records": 248
+      },
+      {
+        "id": "L11135695",
+        "name": "Ograbraj Wetlands",
+        "region": "Andaman and Nicobar Islands",
+        "country": "IN",
+        "records": 163
+      }
+    ],
+    "andtre1": [
+      {
+        "id": "L15066989",
+        "name": "Kalatang Hotspot",
+        "region": "Andaman and Nicobar Islands",
+        "country": "IN",
+        "records": 535
+      },
+      {
+        "id": "L10146708",
+        "name": "Chidyatapu Biological Park",
+        "region": "Andaman and Nicobar Islands",
+        "country": "IN",
+        "records": 465
+      },
+      {
+        "id": "L2529622",
+        "name": "Mount Harriet NP",
+        "region": "Andaman and Nicobar Islands",
+        "country": "IN",
+        "records": 116
+      }
+    ],
+    "andwoo1": [
+      {
+        "id": "L15066989",
+        "name": "Kalatang Hotspot",
+        "region": "Andaman and Nicobar Islands",
+        "country": "IN",
+        "records": 730
+      },
+      {
+        "id": "L10146708",
+        "name": "Chidyatapu Biological Park",
+        "region": "Andaman and Nicobar Islands",
+        "country": "IN",
+        "records": 377
+      },
+      {
+        "id": "L2529622",
+        "name": "Mount Harriet NP",
+        "region": "Andaman and Nicobar Islands",
+        "country": "IN",
+        "records": 96
+      }
+    ],
+    "anseag1": [
+      {
+        "id": "L10146708",
+        "name": "Chidyatapu Biological Park",
+        "region": "Andaman and Nicobar Islands",
+        "country": "IN",
+        "records": 494
+      },
+      {
+        "id": "L15066989",
+        "name": "Kalatang Hotspot",
+        "region": "Andaman and Nicobar Islands",
+        "country": "IN",
+        "records": 156
+      },
+      {
+        "id": "L2529622",
+        "name": "Mount Harriet NP",
+        "region": "Andaman and Nicobar Islands",
+        "country": "IN",
+        "records": 130
+      }
+    ],
+    "ansowl1": [
+      {
+        "id": "L10146708",
+        "name": "Chidyatapu Biological Park",
+        "region": "Andaman and Nicobar Islands",
+        "country": "IN",
+        "records": 120
+      },
+      {
+        "id": "L15066989",
+        "name": "Kalatang Hotspot",
+        "region": "Andaman and Nicobar Islands",
+        "country": "IN",
+        "records": 55
+      },
+      {
+        "id": "L23225801",
+        "name": "Ferragunj forest",
+        "region": "Andaman and Nicobar Islands",
+        "country": "IN",
+        "records": 43
+      }
+    ],
+    "anwpig1": [
+      {
+        "id": "L10146708",
+        "name": "Chidyatapu Biological Park",
+        "region": "Andaman and Nicobar Islands",
+        "country": "IN",
+        "records": 144
+      },
+      {
+        "id": "L2529622",
+        "name": "Mount Harriet NP",
+        "region": "Andaman and Nicobar Islands",
+        "country": "IN",
+        "records": 81
+      },
+      {
+        "id": "L15066989",
+        "name": "Kalatang Hotspot",
+        "region": "Andaman and Nicobar Islands",
+        "country": "IN",
+        "records": 80
+      }
+    ],
+    "barfly1": [
+      {
+        "id": "L2872496",
+        "name": "Sim's Park, Conoor",
+        "region": "Tamil Nadu",
+        "country": "IN",
+        "records": 649
+      },
+      {
+        "id": "L2755118",
+        "name": "Botanical Garden, Ooty",
+        "region": "Tamil Nadu",
+        "country": "IN",
+        "records": 255
+      },
+      {
+        "id": "L10977000",
+        "name": "Bombay Shola, Kodaikanal",
+        "region": "Tamil Nadu",
+        "country": "IN",
+        "records": 166
+      }
+    ],
+    "barowl5": [
+      {
+        "id": "L11135065",
+        "name": "Brookshabad Pondicherry University Campus",
+        "region": "Andaman and Nicobar Islands",
+        "country": "IN",
+        "records": 151
+      },
+      {
+        "id": "L12907751",
+        "name": "DIET Boys Hostel",
+        "region": "Andaman and Nicobar Islands",
+        "country": "IN",
+        "records": 85
+      },
+      {
+        "id": "L2529615",
+        "name": "Port Blair",
+        "region": "Andaman and Nicobar Islands",
+        "country": "IN",
+        "records": 38
+      }
+    ],
+    "bkclau2": [
+      {
+        "id": "L3030776",
+        "name": "Doddabetta Peak",
+        "region": "Tamil Nadu",
+        "country": "IN",
+        "records": 300
+      },
+      {
+        "id": "L2933116",
+        "name": "Longwood Shola",
+        "region": "Tamil Nadu",
+        "country": "IN",
+        "records": 196
+      },
+      {
+        "id": "L27180895",
+        "name": "Destiny Farm Resort Area",
+        "region": "Tamil Nadu",
+        "country": "IN",
+        "records": 95
+      }
+    ],
+    "brtgra2": [
+      {
+        "id": "L4025539",
+        "name": "Kanifnath Temple",
+        "region": "Maharashtra",
+        "country": "IN",
+        "records": 130
+      },
+      {
+        "id": "L5648859",
+        "name": "Sinhgad Fort",
+        "region": "Maharashtra",
+        "country": "IN",
+        "records": 55
+      },
+      {
+        "id": "L3085936",
+        "name": "Kattampally",
+        "region": "Kerala",
+        "country": "IN",
+        "records": 43
+      }
+    ],
+    "buglio1": [
+      {
+        "id": "L6942046",
+        "name": "Singchung Bugun Village Community Reserve (SBVCR)",
+        "region": "Arunachal Pradesh",
+        "country": "IN",
+        "records": 455
+      },
+      {
+        "id": "L3774779",
+        "name": "Eaglenest WLS & Surroundings--Lama Camp",
+        "region": "Arunachal Pradesh",
+        "country": "IN",
+        "records": 185
+      },
+      {
+        "id": "L3025449",
+        "name": "Eaglenest WLS & Surroundings--Bompu Camp",
+        "region": "Arunachal Pradesh",
+        "country": "IN",
+        "records": 66
+      }
+    ],
+    "forowl1": [
+      {
+        "id": "L3166421",
+        "name": "Tansa Wildlife Sanctuary",
+        "region": "Maharashtra",
+        "country": "IN",
+        "records": 163
+      },
+      {
+        "id": "L7372768",
+        "name": "Tansa WLS--Quaripada",
+        "region": "Maharashtra",
+        "country": "IN",
+        "records": 121
+      },
+      {
+        "id": "L12901505",
+        "name": "Dadra and Nagar Haveli WLS",
+        "region": "Dadra and Nagar Haveli",
+        "country": "IN",
+        "records": 37
+      }
+    ],
+    "marbab2": [
+      {
+        "id": "L18909035",
+        "name": "Jia Grassland",
+        "region": "Arunachal Pradesh",
+        "country": "IN",
+        "records": 152
+      },
+      {
+        "id": "L17023205",
+        "name": "Dibru-Saikhowa NP (Outskirts)--Baghjan Grassland",
+        "region": "Assam",
+        "country": "IN",
+        "records": 149
+      },
+      {
+        "id": "L2525751",
+        "name": "Maguri Beel (Maguri Wetland)",
+        "region": "Assam",
+        "country": "IN",
+        "records": 82
+      }
+    ],
+    "miswrb1": [
+      {
+        "id": "L13071676",
+        "name": "Mishmi Hills--Mayodia Pass (56 km)",
+        "region": "Arunachal Pradesh",
+        "country": "IN",
+        "records": 113
+      },
+      {
+        "id": "L4700860",
+        "name": "Mehao WLS & Surroundings--General Area",
+        "region": "Arunachal Pradesh",
+        "country": "IN",
+        "records": 93
+      },
+      {
+        "id": "L14476568",
+        "name": "Mishmi Hills--65 (65 km)",
+        "region": "Arunachal Pradesh",
+        "country": "IN",
+        "records": 80
+      }
+    ],
+    "nilpip1": [
+      {
+        "id": "L2505459",
+        "name": "Eravikulam NP--Rajamala",
+        "region": "Kerala",
+        "country": "IN",
+        "records": 162
+      },
+      {
+        "id": "L1366429",
+        "name": "Eravikulam NP--General Area",
+        "region": "Kerala",
+        "country": "IN",
+        "records": 89
+      },
+      {
+        "id": "L4074630",
+        "name": "Eravikulam NP--Parking",
+        "region": "Kerala",
+        "country": "IN",
+        "records": 52
+      }
+    ],
+    "niwpig1": [
+      {
+        "id": "L3150186",
+        "name": "Nandi Hills",
+        "region": "Karnataka",
+        "country": "IN",
+        "records": 427
+      },
+      {
+        "id": "L2872496",
+        "name": "Sim's Park, Conoor",
+        "region": "Tamil Nadu",
+        "country": "IN",
+        "records": 356
+      },
+      {
+        "id": "L3030776",
+        "name": "Doddabetta Peak",
+        "region": "Tamil Nadu",
+        "country": "IN",
+        "records": 164
+      }
+    ],
+    "pomgrp4": [
+      {
+        "id": "L15066989",
+        "name": "Kalatang Hotspot",
+        "region": "Andaman and Nicobar Islands",
+        "country": "IN",
+        "records": 441
+      },
+      {
+        "id": "L10146708",
+        "name": "Chidyatapu Biological Park",
+        "region": "Andaman and Nicobar Islands",
+        "country": "IN",
+        "records": 427
+      },
+      {
+        "id": "L2529622",
+        "name": "Mount Harriet NP",
+        "region": "Andaman and Nicobar Islands",
+        "country": "IN",
+        "records": 136
+      }
+    ],
+    "wbbfly1": [
+      {
+        "id": "L31177516",
+        "name": "Old Magazine House, Ganeshgudi",
+        "region": "Karnataka",
+        "country": "IN",
+        "records": 933
+      },
+      {
+        "id": "L3789514",
+        "name": "Thattekkad Bird Sanctuary--General Area",
+        "region": "Kerala",
+        "country": "IN",
+        "records": 262
+      },
+      {
+        "id": "L2726505",
+        "name": "Thattekad Bird Sanctuary--Urulanthanni",
+        "region": "Kerala",
+        "country": "IN",
+        "records": 231
+      }
+    ],
+    "whbsho1": [
+      {
+        "id": "L2933116",
+        "name": "Longwood Shola",
+        "region": "Tamil Nadu",
+        "country": "IN",
+        "records": 100
+      },
+      {
+        "id": "L2872496",
+        "name": "Sim's Park, Conoor",
+        "region": "Tamil Nadu",
+        "country": "IN",
+        "records": 77
+      },
+      {
+        "id": "L3030776",
+        "name": "Doddabetta Peak",
+        "region": "Tamil Nadu",
+        "country": "IN",
+        "records": 72
+      }
+    ],
+    "whbsho3": [
+      {
+        "id": "L2505459",
+        "name": "Eravikulam NP--Rajamala",
+        "region": "Kerala",
+        "country": "IN",
+        "records": 189
+      },
+      {
+        "id": "L10977000",
+        "name": "Bombay Shola, Kodaikanal",
+        "region": "Tamil Nadu",
+        "country": "IN",
+        "records": 148
+      },
+      {
+        "id": "L10452235",
+        "name": "KIS Guest House (Restricted Access)",
+        "region": "Tamil Nadu",
+        "country": "IN",
+        "records": 100
+      }
+    ],
+    "whhsta2": [
+      {
+        "id": "L15066989",
+        "name": "Kalatang Hotspot",
+        "region": "Andaman and Nicobar Islands",
+        "country": "IN",
+        "records": 677
+      },
+      {
+        "id": "L10146708",
+        "name": "Chidyatapu Biological Park",
+        "region": "Andaman and Nicobar Islands",
+        "country": "IN",
+        "records": 660
+      },
+      {
+        "id": "L2529622",
+        "name": "Mount Harriet NP",
+        "region": "Andaman and Nicobar Islands",
+        "country": "IN",
+        "records": 110
+      }
+    ],
+    "yetbul1": [
+      {
+        "id": "L3773416",
+        "name": "Uma Maheswaram",
+        "region": "Telangana",
+        "country": "IN",
+        "records": 316
+      },
+      {
+        "id": "L2464155",
+        "name": "Rishi Valley--School Campus",
+        "region": "Andhra Pradesh",
+        "country": "IN",
+        "records": 191
+      },
+      {
+        "id": "L5245974",
+        "name": "Hampi--Matanga Hill ಹಂಪಿ--ಮಾತಂಗ ಪರ್ವತ",
+        "region": "Karnataka",
+        "country": "IN",
+        "records": 182
+      }
+    ]
+  }
+}

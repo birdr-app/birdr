@@ -1,0 +1,218 @@
+{
+  "source": "eBird Observation Dataset via GBIF, CC BY 4.0",
+  "url": "https://www.gbif.org/dataset/4fa7b334-ce0d-4e88-aaae-2e0c138d049e",
+  "years": [
+    2016,
+    2026
+  ],
+  "generated": "2026-12-27",
+  "species": {
+    "blucha2": [
+      {
+        "id": "L938728",
+        "name": "Corona Forestal PNat--Las Lajas",
+        "region": "Canarias",
+        "country": "ES",
+        "records": 582
+      },
+      {
+        "id": "L4032639",
+        "name": "PNat corona forestal Teide--Área recreativa Ramón Caminero",
+        "region": "Canarias",
+        "country": "ES",
+        "records": 186
+      },
+      {
+        "id": "L8174261",
+        "name": "PN Teide--El Portillo (Centro de Visitantes)",
+        "region": "Canarias",
+        "country": "ES",
+        "records": 114
+      }
+    ],
+    "blucha3": [
+      {
+        "id": "L3109331",
+        "name": "Llanos de la Pez",
+        "region": "Canarias",
+        "country": "ES",
+        "records": 225
+      },
+      {
+        "id": "L9013077",
+        "name": "Bailico",
+        "region": "Canarias",
+        "country": "ES",
+        "records": 102
+      },
+      {
+        "id": "L5208815",
+        "name": "Pajonales--El Juncal",
+        "region": "Canarias",
+        "country": "ES",
+        "records": 28
+      }
+    ],
+    "bolpig1": [
+      {
+        "id": "L8440595",
+        "name": "Sendero monte del agua",
+        "region": "Canarias",
+        "country": "ES",
+        "records": 311
+      },
+      {
+        "id": "L4032663",
+        "name": "Barranco de Ruiz",
+        "region": "Canarias",
+        "country": "ES",
+        "records": 104
+      },
+      {
+        "id": "L3571091",
+        "name": "Garajonay PN--Laguna Grande",
+        "region": "Canarias",
+        "country": "ES",
+        "records": 74
+      }
+    ],
+    "caisto1": [
+      {
+        "id": "L1566063",
+        "name": "Barranco del Rio Cabras",
+        "region": "Canarias",
+        "country": "ES",
+        "records": 379
+      },
+      {
+        "id": "L1929933",
+        "name": "Embalse de los Molinos",
+        "region": "Canarias",
+        "country": "ES",
+        "records": 316
+      },
+      {
+        "id": "L2414626",
+        "name": "Morro Jable--Campo de golf Jandía",
+        "region": "Canarias",
+        "country": "ES",
+        "records": 122
+      }
+    ],
+    "comcha17": [
+      {
+        "id": "L1072904",
+        "name": "PN Ribeiro Frio",
+        "region": "Região Autónoma da Madeira",
+        "country": "PT",
+        "records": 255
+      },
+      {
+        "id": "L26420060",
+        "name": "Jardim Tropical do Monte Palace",
+        "region": "Região Autónoma da Madeira",
+        "country": "PT",
+        "records": 156
+      },
+      {
+        "id": "L1067935",
+        "name": "Risco",
+        "region": "Região Autónoma da Madeira",
+        "country": "PT",
+        "records": 131
+      }
+    ],
+    "eurbul1": [
+      {
+        "id": "L9301175",
+        "name": "RF Cancela do Cinzeiro--Centro Ambiental do Priolo",
+        "region": "Região Autónoma dos Açores",
+        "country": "PT",
+        "records": 102
+      },
+      {
+        "id": "L1549938",
+        "name": "IBA Pico da Vara--planalto dos Graminhais",
+        "region": "Região Autónoma dos Açores",
+        "country": "PT",
+        "records": 83
+      },
+      {
+        "id": "L1549914",
+        "name": "IBA Pico da Vara--Serra da Tronqueira",
+        "region": "Região Autónoma dos Açores",
+        "country": "PT",
+        "records": 81
+      }
+    ],
+    "firecr3": [
+      {
+        "id": "L1072904",
+        "name": "PN Ribeiro Frio",
+        "region": "Região Autónoma da Madeira",
+        "country": "PT",
+        "records": 208
+      },
+      {
+        "id": "L26420060",
+        "name": "Jardim Tropical do Monte Palace",
+        "region": "Região Autónoma da Madeira",
+        "country": "PT",
+        "records": 135
+      },
+      {
+        "id": "L1067935",
+        "name": "Risco",
+        "region": "Região Autónoma da Madeira",
+        "country": "PT",
+        "records": 121
+      }
+    ],
+    "laupig1": [
+      {
+        "id": "L10230676",
+        "name": "Mirador de la Grimona",
+        "region": "Canarias",
+        "country": "ES",
+        "records": 252
+      },
+      {
+        "id": "L4032663",
+        "name": "Barranco de Ruiz",
+        "region": "Canarias",
+        "country": "ES",
+        "records": 163
+      },
+      {
+        "id": "L8440595",
+        "name": "Sendero monte del agua",
+        "region": "Canarias",
+        "country": "ES",
+        "records": 143
+      }
+    ],
+    "tropig1": [
+      {
+        "id": "L1072904",
+        "name": "PN Ribeiro Frio",
+        "region": "Região Autónoma da Madeira",
+        "country": "PT",
+        "records": 155
+      },
+      {
+        "id": "L26420060",
+        "name": "Jardim Tropical do Monte Palace",
+        "region": "Região Autónoma da Madeira",
+        "country": "PT",
+        "records": 97
+      },
+      {
+        "id": "L3023708",
+        "name": "Levada do Caldeirão Verde",
+        "region": "Região Autónoma da Madeira",
+        "country": "PT",
+        "records": 60
+      }
+    ]
+  }
+}

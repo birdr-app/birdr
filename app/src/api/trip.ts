@@ -12,6 +12,9 @@ export type TripMedia = {
   source: string;
 };
 
+/** A public eBird hotspot; `records` counts reports there, not the chance of seeing the bird. */
+export type TripSite = { id: string; name: string; region: string; records: number };
+
 export type TripSpecies = {
   code: string;
   species_id: number;
@@ -20,6 +23,8 @@ export type TripSpecies = {
   group: string;
   endemic: boolean;
   look_for: string[];
+  /** Endemics and specialities: the eBird hotspots that report this bird most. */
+  sites?: TripSite[];
   here: string;
   images: TripMedia[];
   quiz_images: TripMedia[];

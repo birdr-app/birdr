@@ -864,6 +864,8 @@
   "trip_bird_of": "Bird {n} of {total}",
   "trip_photo": "Photo",
   "trip_look_for": "Look for",
+  "trip_where_to_see": "Where to see it",
+  "trip_sites_source": "eBird hotspots that report it most. Data: eBird Observation Dataset via GBIF (CC BY 4.0)",
   "trip_next_bird": "Next bird",
   "trip_to_quiz": "To the quiz",
   "trip_no_questions": "There are no quiz photos for this unit yet.",

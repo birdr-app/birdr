@@ -1,0 +1,2488 @@
+{
+  "source": "eBird Observation Dataset via GBIF, CC BY 4.0",
+  "url": "https://www.gbif.org/dataset/4fa7b334-ce0d-4e88-aaae-2e0c138d049e",
+  "years": [
+    2016,
+    2026
+  ],
+  "generated": "2026-12-27",
+  "species": {
+    "alepar1": [
+      {
+        "id": "L2562965",
+        "name": "Jupiter Well",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 13
+      },
+      {
+        "id": "L945869",
+        "name": "Centennial Park (Sydney)",
+        "region": "New South Wales",
+        "country": "AU",
+        "records": 6
+      }
+    ],
+    "athscr1": [
+      {
+        "id": "L930534",
+        "name": "Mount Hypipamee National Park",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 379
+      },
+      {
+        "id": "L942132",
+        "name": "Mt Lewis",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 349
+      },
+      {
+        "id": "L8337047",
+        "name": "Ringtail Crossing Nature Refuge (restricted access)",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 279
+      }
+    ],
+    "auscra1": [
+      {
+        "id": "L921850",
+        "name": "Western Treatment Plant (restricted access)",
+        "region": "Victoria",
+        "country": "AU",
+        "records": 2499
+      },
+      {
+        "id": "L921851",
+        "name": "Jerrabomberra Wetlands Nature Reserve",
+        "region": "Australian Capital Territory",
+        "country": "AU",
+        "records": 1451
+      },
+      {
+        "id": "L1174063",
+        "name": "Western Treatment Plant--T Section Ponds (restricted access)",
+        "region": "Victoria",
+        "country": "AU",
+        "records": 1161
+      }
+    ],
+    "auspas1": [
+      {
+        "id": "L2550662",
+        "name": "Bells Swamp",
+        "region": "Victoria",
+        "country": "AU",
+        "records": 241
+      },
+      {
+        "id": "L10300320",
+        "name": "Wetland at Bulbul Crescent, Fletcher",
+        "region": "New South Wales",
+        "country": "AU",
+        "records": 138
+      },
+      {
+        "id": "L1788977",
+        "name": "Sandy Camp Road Wetlands",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 125
+      }
+    ],
+    "ausswi1": [
+      {
+        "id": "L930524",
+        "name": "Cairns Esplanade",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 1733
+      },
+      {
+        "id": "L8467701",
+        "name": "Daintree Village Boat Cruise",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 1075
+      },
+      {
+        "id": "L981446",
+        "name": "Cattana Wetlands",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 942
+      }
+    ],
+    "ayweye3": [
+      {
+        "id": "L986012",
+        "name": "Broome Bird Observatory",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 2438
+      },
+      {
+        "id": "L2538188",
+        "name": "Crab Creek Mangroves (Roebuck Bay)",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 1203
+      },
+      {
+        "id": "L2538369",
+        "name": "Streeters Jetty (Broome)",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 681
+      }
+    ],
+    "babhon1": [
+      {
+        "id": "L9853688",
+        "name": "Muirhead bushland",
+        "region": "Northern Territory",
+        "country": "AU",
+        "records": 886
+      },
+      {
+        "id": "L958432",
+        "name": "Fogg Dam Conservation Reserve",
+        "region": "Northern Territory",
+        "country": "AU",
+        "records": 226
+      },
+      {
+        "id": "L1120552",
+        "name": "Kakadu National Park--Yellow Water",
+        "region": "Northern Territory",
+        "country": "AU",
+        "records": 224
+      }
+    ],
+    "bansti1": [
+      {
+        "id": "L921850",
+        "name": "Western Treatment Plant (restricted access)",
+        "region": "Victoria",
+        "country": "AU",
+        "records": 1205
+      },
+      {
+        "id": "L1174063",
+        "name": "Western Treatment Plant--T Section Ponds (restricted access)",
+        "region": "Victoria",
+        "country": "AU",
+        "records": 406
+      },
+      {
+        "id": "L940571",
+        "name": "Rottnest Island",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 323
+      }
+    ],
+    "banwhi1": [
+      {
+        "id": "L2563181",
+        "name": "Newhaven Wildlife Sanctuary",
+        "region": "Northern Territory",
+        "country": "AU",
+        "records": 56
+      },
+      {
+        "id": "L2533171",
+        "name": "Stuart Hwy, 21km north of Erldunda",
+        "region": "Northern Territory",
+        "country": "AU",
+        "records": 41
+      },
+      {
+        "id": "L2531897",
+        "name": "Waddy Acacia, Eyre Developmental Rd, Qld",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 31
+      }
+    ],
+    "bbfdov2": [
+      {
+        "id": "L1120554",
+        "name": "Kakadu National Park--Nourlangie Rock",
+        "region": "Northern Territory",
+        "country": "AU",
+        "records": 325
+      },
+      {
+        "id": "L2538947",
+        "name": "Kakadu National Park--Gubara",
+        "region": "Northern Territory",
+        "country": "AU",
+        "records": 29
+      },
+      {
+        "id": "L2538937",
+        "name": "Kakadu National Park--Nawurlandja Lookout",
+        "region": "Northern Territory",
+        "country": "AU",
+        "records": 26
+      }
+    ],
+    "blbduc1": [
+      {
+        "id": "L921850",
+        "name": "Western Treatment Plant (restricted access)",
+        "region": "Victoria",
+        "country": "AU",
+        "records": 2698
+      },
+      {
+        "id": "L2519055",
+        "name": "Jawbone Flora and Fauna Reserve",
+        "region": "Victoria",
+        "country": "AU",
+        "records": 1525
+      },
+      {
+        "id": "L2040946",
+        "name": "Braeside Park",
+        "region": "Victoria",
+        "country": "AU",
+        "records": 871
+      }
+    ],
+    "blbfai1": [
+      {
+        "id": "L2537068",
+        "name": "Dryandra Woodland",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 341
+      },
+      {
+        "id": "L1052620",
+        "name": "Stirling Range Retreat",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 110
+      },
+      {
+        "id": "L921966",
+        "name": "Lake Gilles Conservation Park",
+        "region": "South Australia",
+        "country": "AU",
+        "records": 87
+      }
+    ],
+    "bltfin1": [
+      {
+        "id": "L1121838",
+        "name": "Cumberland Dam",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 258
+      },
+      {
+        "id": "L1121836",
+        "name": "Rinyirru (Lakefield) National Park--Nifold Plains",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 85
+      },
+      {
+        "id": "L2562886",
+        "name": "Old Flinders Hwy, Woodstock to Ross River Dam",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 72
+      }
+    ],
+    "boupar2": [
+      {
+        "id": "L3011826",
+        "name": "Bowra Wildlife Sanctuary",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 933
+      },
+      {
+        "id": "L1650663",
+        "name": "Paddabilla Bore (aka Eulo Bore)",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 185
+      },
+      {
+        "id": "L2386626",
+        "name": "Kunoth Bore",
+        "region": "Northern Territory",
+        "country": "AU",
+        "records": 124
+      }
+    ],
+    "bowsht1": [
+      {
+        "id": "L8337047",
+        "name": "Ringtail Crossing Nature Refuge (restricted access)",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 816
+      },
+      {
+        "id": "L930534",
+        "name": "Mount Hypipamee National Park",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 367
+      },
+      {
+        "id": "L928828",
+        "name": "Crater Lakes National Park--Lake Eacham",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 282
+      }
+    ],
+    "brihon1": [
+      {
+        "id": "L930534",
+        "name": "Mount Hypipamee National Park",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 519
+      },
+      {
+        "id": "L8337047",
+        "name": "Ringtail Crossing Nature Refuge (restricted access)",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 401
+      },
+      {
+        "id": "L942132",
+        "name": "Mt Lewis",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 323
+      }
+    ],
+    "cabgoo1": [
+      {
+        "id": "L921850",
+        "name": "Western Treatment Plant (restricted access)",
+        "region": "Victoria",
+        "country": "AU",
+        "records": 3057
+      },
+      {
+        "id": "L1818531",
+        "name": "Serendip Sanctuary",
+        "region": "Victoria",
+        "country": "AU",
+        "records": 1509
+      },
+      {
+        "id": "L2550161",
+        "name": "Rhyll",
+        "region": "Victoria",
+        "country": "AU",
+        "records": 1465
+      }
+    ],
+    "chbbut2": [
+      {
+        "id": "L14724279",
+        "name": "Taylor's Park (Restricted Access)",
+        "region": "Northern Territory",
+        "country": "AU",
+        "records": 66
+      },
+      {
+        "id": "L2540253",
+        "name": "Chainman Creek at -14.60722, 132.14361",
+        "region": "Northern Territory",
+        "country": "AU",
+        "records": 45
+      },
+      {
+        "id": "L1275248",
+        "name": "Chainman Creek (Victoria Hwy)",
+        "region": "Northern Territory",
+        "country": "AU",
+        "records": 25
+      }
+    ],
+    "chbwhi1": [
+      {
+        "id": "L1664024",
+        "name": "William Hutchinson Memorial",
+        "region": "South Australia",
+        "country": "AU",
+        "records": 73
+      },
+      {
+        "id": "L2536989",
+        "name": "Bon Bon Rest Area (Stuart Hwy)",
+        "region": "South Australia",
+        "country": "AU",
+        "records": 46
+      },
+      {
+        "id": "L2558717",
+        "name": "Stuart Hwy at -27.06167, 133.45611",
+        "region": "South Australia",
+        "country": "AU",
+        "records": 26
+      }
+    ],
+    "chcbab2": [
+      {
+        "id": "L3011826",
+        "name": "Bowra Wildlife Sanctuary",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 1292
+      },
+      {
+        "id": "L1176760",
+        "name": "Brookfield Conservation Park",
+        "region": "South Australia",
+        "country": "AU",
+        "records": 216
+      },
+      {
+        "id": "L919860",
+        "name": "Gluepot Reserve",
+        "region": "South Australia",
+        "country": "AU",
+        "records": 180
+      }
+    ],
+    "chequt1": [
+      {
+        "id": "L1836621",
+        "name": "Hattah-Kulkyne National Park--Nowingi Track b/w Old Calder Hwy and Konardin Track",
+        "region": "Victoria",
+        "country": "AU",
+        "records": 349
+      },
+      {
+        "id": "L921559",
+        "name": "Hattah-Kulkyne National Park (general location)",
+        "region": "Victoria",
+        "country": "AU",
+        "records": 204
+      },
+      {
+        "id": "L1176760",
+        "name": "Brookfield Conservation Park",
+        "region": "South Australia",
+        "country": "AU",
+        "records": 175
+      }
+    ],
+    "chiwed2": [
+      {
+        "id": "L923970",
+        "name": "Australian Arid Lands Botanic Gardens",
+        "region": "South Australia",
+        "country": "AU",
+        "records": 516
+      },
+      {
+        "id": "L2537953",
+        "name": "Living Desert State Park",
+        "region": "New South Wales",
+        "country": "AU",
+        "records": 185
+      },
+      {
+        "id": "L6551067",
+        "name": "UNSW Arid Zone Research Station, Fowlers Gap (Restricted access)",
+        "region": "New South Wales",
+        "country": "AU",
+        "records": 147
+      }
+    ],
+    "chowch1": [
+      {
+        "id": "L8337047",
+        "name": "Ringtail Crossing Nature Refuge (restricted access)",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 931
+      },
+      {
+        "id": "L941549",
+        "name": "Crater Lakes National Park--Lake Barrine",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 498
+      },
+      {
+        "id": "L942132",
+        "name": "Mt Lewis",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 357
+      }
+    ],
+    "cqrpig1": [
+      {
+        "id": "L984086",
+        "name": "Kakadu National Park--Ubirr",
+        "region": "Northern Territory",
+        "country": "AU",
+        "records": 217
+      },
+      {
+        "id": "L1608618",
+        "name": "Kakadu National Park--Bardedjilidji Sandstone Walk",
+        "region": "Northern Territory",
+        "country": "AU",
+        "records": 162
+      },
+      {
+        "id": "L1120554",
+        "name": "Kakadu National Park--Nourlangie Rock",
+        "region": "Northern Territory",
+        "country": "AU",
+        "records": 115
+      }
+    ],
+    "cresht2": [
+      {
+        "id": "L1052620",
+        "name": "Stirling Range Retreat",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 215
+      },
+      {
+        "id": "L2537068",
+        "name": "Dryandra Woodland",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 83
+      },
+      {
+        "id": "L1162269",
+        "name": "Collins Rd (Beverley)",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 81
+      }
+    ],
+    "cresht3": [
+      {
+        "id": "L2540255",
+        "name": "Central Arnhem Rd at -14.60250, 132.71172",
+        "region": "Northern Territory",
+        "country": "AU",
+        "records": 37
+      },
+      {
+        "id": "L3049075",
+        "name": "Central Arnhem Road at -14.61116, 132.70454",
+        "region": "Northern Territory",
+        "country": "AU",
+        "records": 27
+      },
+      {
+        "id": "L4679585",
+        "name": "Central Arnhem Rd at -14.58678, 132.72513",
+        "region": "Northern Territory",
+        "country": "AU",
+        "records": 23
+      }
+    ],
+    "dusgra1": [
+      {
+        "id": "L3691409",
+        "name": "Santa Teresa Rd Tyre in Pole site",
+        "region": "Northern Territory",
+        "country": "AU",
+        "records": 144
+      },
+      {
+        "id": "L921757",
+        "name": "Tjoritja / West MacDonnell National Park--Ormiston Gorge",
+        "region": "Northern Territory",
+        "country": "AU",
+        "records": 81
+      },
+      {
+        "id": "L1237351",
+        "name": "Watarrka National Park--Kings Canyon rim walk",
+        "region": "Northern Territory",
+        "country": "AU",
+        "records": 64
+      }
+    ],
+    "dusrob1": [
+      {
+        "id": "L942969",
+        "name": "Inala (restricted access)",
+        "region": "Tasmania",
+        "country": "AU",
+        "records": 750
+      },
+      {
+        "id": "L1482910",
+        "name": "Cape Bruny",
+        "region": "Tasmania",
+        "country": "AU",
+        "records": 194
+      },
+      {
+        "id": "L943017",
+        "name": "Adventure Bay",
+        "region": "Tasmania",
+        "country": "AU",
+        "records": 161
+      }
+    ],
+    "easbri1": [
+      {
+        "id": "L945748",
+        "name": "Barren Grounds Nature Reserve",
+        "region": "New South Wales",
+        "country": "AU",
+        "records": 570
+      },
+      {
+        "id": "L962364",
+        "name": "Budderoo National Park--Budderoo Fire Trail",
+        "region": "New South Wales",
+        "country": "AU",
+        "records": 359
+      },
+      {
+        "id": "L2542759",
+        "name": "Beecroft Weapons Range",
+        "region": "New South Wales",
+        "country": "AU",
+        "records": 118
+      }
+    ],
+    "fernwr1": [
+      {
+        "id": "L942132",
+        "name": "Mt Lewis",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 287
+      },
+      {
+        "id": "L4005870",
+        "name": "Mt Lewis clearing to dam track",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 173
+      },
+      {
+        "id": "L1173452",
+        "name": "Mt Lewis--clearing",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 132
+      }
+    ],
+    "fospar1": [
+      {
+        "id": "L942969",
+        "name": "Inala (restricted access)",
+        "region": "Tasmania",
+        "country": "AU",
+        "records": 877
+      },
+      {
+        "id": "L4348325",
+        "name": "Missionary Rd at -43.141016, 147.355750",
+        "region": "Tasmania",
+        "country": "AU",
+        "records": 118
+      },
+      {
+        "id": "L3007442",
+        "name": "Missionary Rd at -43.137263, 147.358958",
+        "region": "Tasmania",
+        "country": "AU",
+        "records": 98
+      }
+    ],
+    "freduc1": [
+      {
+        "id": "L921851",
+        "name": "Jerrabomberra Wetlands Nature Reserve",
+        "region": "Australian Capital Territory",
+        "country": "AU",
+        "records": 2744
+      },
+      {
+        "id": "L921850",
+        "name": "Western Treatment Plant (restricted access)",
+        "region": "Victoria",
+        "country": "AU",
+        "records": 879
+      },
+      {
+        "id": "L923357",
+        "name": "Herdsman Lake",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 713
+      }
+    ],
+    "frnmon1": [
+      {
+        "id": "L2038367",
+        "name": "Kutini-Payamu (Iron Range) National Park",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 216
+      },
+      {
+        "id": "L2539117",
+        "name": "The GreenHoose",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 163
+      },
+      {
+        "id": "L1879950",
+        "name": "Kutini-Payamu (Iron Range) National Park--Cooks Hut camping area",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 109
+      }
+    ],
+    "gilwhi1": [
+      {
+        "id": "L922100",
+        "name": "Mount Korong Nature Conservation Reserve",
+        "region": "Victoria",
+        "country": "AU",
+        "records": 535
+      },
+      {
+        "id": "L919860",
+        "name": "Gluepot Reserve",
+        "region": "South Australia",
+        "country": "AU",
+        "records": 248
+      },
+      {
+        "id": "L2551464",
+        "name": "Birremathool, Bailieston (restricted access)",
+        "region": "Victoria",
+        "country": "AU",
+        "records": 218
+      }
+    ],
+    "golbow1": [
+      {
+        "id": "L930534",
+        "name": "Mount Hypipamee National Park",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 414
+      },
+      {
+        "id": "L3594363",
+        "name": "Mount Hypipamee National Park--Picnic Area",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 220
+      },
+      {
+        "id": "L942132",
+        "name": "Mt Lewis",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 197
+      }
+    ],
+    "gospar1": [
+      {
+        "id": "L2040202",
+        "name": "Artemis Station",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 475
+      },
+      {
+        "id": "L3040297",
+        "name": "Artemis Station--Dam at -14.987, 143.572",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 30
+      },
+      {
+        "id": "L6456309",
+        "name": "Artemis Station--Bird Feeder",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 30
+      }
+    ],
+    "goufin3": [
+      {
+        "id": "L9853688",
+        "name": "Muirhead bushland",
+        "region": "Northern Territory",
+        "country": "AU",
+        "records": 256
+      },
+      {
+        "id": "L6354978",
+        "name": "Edith Falls Rd at -14.1871,132.0824",
+        "region": "Northern Territory",
+        "country": "AU",
+        "records": 188
+      },
+      {
+        "id": "L2539525",
+        "name": "Mornington Wildlife Sanctuary",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 112
+      }
+    ],
+    "grebow1": [
+      {
+        "id": "L986012",
+        "name": "Broome Bird Observatory",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 4186
+      },
+      {
+        "id": "L2560717",
+        "name": "Carlyle Gardens Retirement Resort, Townsville",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 2349
+      },
+      {
+        "id": "L2561111",
+        "name": "Mt Louisa",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 1853
+      }
+    ],
+    "gropar1": [
+      {
+        "id": "L1408971",
+        "name": "Great Sandy National Park--Cooloola Way at Thomas & Thomas Site",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 310
+      },
+      {
+        "id": "L1121917",
+        "name": "Southwest National Park--Melaleuca",
+        "region": "Tasmania",
+        "country": "AU",
+        "records": 166
+      },
+      {
+        "id": "L945748",
+        "name": "Barren Grounds Nature Reserve",
+        "region": "New South Wales",
+        "country": "AU",
+        "records": 151
+      }
+    ],
+    "gryfal1": [
+      {
+        "id": "L2562431",
+        "name": "Lark Quarry T/O, Winton Jundah Rd",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 149
+      },
+      {
+        "id": "L2398931",
+        "name": "Lark Quarry Conservation Park",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 44
+      },
+      {
+        "id": "L920752",
+        "name": "Mungerannie",
+        "region": "South Australia",
+        "country": "AU",
+        "records": 27
+      }
+    ],
+    "grygra1": [
+      {
+        "id": "L2533225",
+        "name": "Cuttaburra Crossing, Eyre Developmental Rd",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 36
+      },
+      {
+        "id": "L5255374",
+        "name": "Birdsville Track at -26.65557, 139.61802",
+        "region": "South Australia",
+        "country": "AU",
+        "records": 34
+      },
+      {
+        "id": "L2559720",
+        "name": "Birdsville Track at -26.65444, 139.61667",
+        "region": "South Australia",
+        "country": "AU",
+        "records": 18
+      }
+    ],
+    "gryhon1": [
+      {
+        "id": "L1176261",
+        "name": "Alice Springs Desert Park (please don't report captive species)",
+        "region": "Northern Territory",
+        "country": "AU",
+        "records": 88
+      },
+      {
+        "id": "L2782364",
+        "name": "Alice Springs Desert Park Entrance",
+        "region": "Northern Territory",
+        "country": "AU",
+        "records": 54
+      },
+      {
+        "id": "L2563462",
+        "name": "John Flynn's Grave / Desert Park Track",
+        "region": "Northern Territory",
+        "country": "AU",
+        "records": 11
+      }
+    ],
+    "gybrob1": [
+      {
+        "id": "L1653351",
+        "name": "Victoria Dam--Access road, track and picnic area",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 448
+      },
+      {
+        "id": "L2537068",
+        "name": "Dryandra Woodland",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 280
+      },
+      {
+        "id": "L1052620",
+        "name": "Stirling Range Retreat",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 125
+      }
+    ],
+    "gyhrob2": [
+      {
+        "id": "L8337047",
+        "name": "Ringtail Crossing Nature Refuge (restricted access)",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 1382
+      },
+      {
+        "id": "L930534",
+        "name": "Mount Hypipamee National Park",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 970
+      },
+      {
+        "id": "L984123",
+        "name": "Crater Lakes National Park--Chambers Rainforest Lodge",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 710
+      }
+    ],
+    "halbab1": [
+      {
+        "id": "L3011826",
+        "name": "Bowra Wildlife Sanctuary",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 667
+      },
+      {
+        "id": "L4668791",
+        "name": "Idalia National Park--Monks Tank camping area",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 62
+      },
+      {
+        "id": "L2562431",
+        "name": "Lark Quarry T/O, Winton Jundah Rd",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 58
+      }
+    ],
+    "hoopar1": [
+      {
+        "id": "L1142379",
+        "name": "Pine Creek",
+        "region": "Northern Territory",
+        "country": "AU",
+        "records": 497
+      },
+      {
+        "id": "L2541038",
+        "name": "Pine Creek Water Gardens",
+        "region": "Northern Territory",
+        "country": "AU",
+        "records": 375
+      },
+      {
+        "id": "L7971566",
+        "name": "Lazy Lizard Campground (Pine Creek)",
+        "region": "Northern Territory",
+        "country": "AU",
+        "records": 214
+      }
+    ],
+    "kimhon1": [
+      {
+        "id": "L2539862",
+        "name": "Mitchell River National Park--general",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 48
+      },
+      {
+        "id": "L1120617",
+        "name": "Little Mertens Falls",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 46
+      },
+      {
+        "id": "L17551547",
+        "name": "River lookout walk",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 21
+      }
+    ],
+    "lovfai1": [
+      {
+        "id": "L949343",
+        "name": "Abattoir Swamp, Julatten",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 398
+      },
+      {
+        "id": "L981446",
+        "name": "Cattana Wetlands",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 262
+      },
+      {
+        "id": "L2539396",
+        "name": "Euluma Creek Rd, Julatten at -16.56237, 145.38771 (restricted access)",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 220
+      }
+    ],
+    "machon2": [
+      {
+        "id": "L2539396",
+        "name": "Euluma Creek Rd, Julatten at -16.56237, 145.38771 (restricted access)",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 2308
+      },
+      {
+        "id": "L942073",
+        "name": "Kingfisher Park Birdwatchers Lodge",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 921
+      },
+      {
+        "id": "L8337047",
+        "name": "Ringtail Crossing Nature Refuge (restricted access)",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 520
+      }
+    ],
+    "malemu1": [
+      {
+        "id": "L1836621",
+        "name": "Hattah-Kulkyne National Park--Nowingi Track b/w Old Calder Hwy and Konardin Track",
+        "region": "Victoria",
+        "country": "AU",
+        "records": 321
+      },
+      {
+        "id": "L921559",
+        "name": "Hattah-Kulkyne National Park (general location)",
+        "region": "Victoria",
+        "country": "AU",
+        "records": 206
+      },
+      {
+        "id": "L7929616",
+        "name": "Hattah-Kulkyne National Park--Nowingi Track at Konardin Track",
+        "region": "Victoria",
+        "country": "AU",
+        "records": 102
+      }
+    ],
+    "mallee1": [
+      {
+        "id": "L10316892",
+        "name": "Patchewollock Conservation Reserve (Private Access)",
+        "region": "Victoria",
+        "country": "AU",
+        "records": 202
+      },
+      {
+        "id": "L1836621",
+        "name": "Hattah-Kulkyne National Park--Nowingi Track b/w Old Calder Hwy and Konardin Track",
+        "region": "Victoria",
+        "country": "AU",
+        "records": 80
+      },
+      {
+        "id": "L921559",
+        "name": "Hattah-Kulkyne National Park (general location)",
+        "region": "Victoria",
+        "country": "AU",
+        "records": 79
+      }
+    ],
+    "manhon1": [
+      {
+        "id": "L960635",
+        "name": "Tinchi Tamba Wetlands",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 1080
+      },
+      {
+        "id": "L1176744",
+        "name": "Kedron Brook Wetlands Reserve",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 963
+      },
+      {
+        "id": "L2533273",
+        "name": "Bundaberg Botanical Gardens",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 481
+      }
+    ],
+    "masfin1": [
+      {
+        "id": "L9853688",
+        "name": "Muirhead bushland",
+        "region": "Northern Territory",
+        "country": "AU",
+        "records": 661
+      },
+      {
+        "id": "L1121838",
+        "name": "Cumberland Dam",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 246
+      },
+      {
+        "id": "L6354978",
+        "name": "Edith Falls Rd at -14.1871,132.0824",
+        "region": "Northern Territory",
+        "country": "AU",
+        "records": 220
+      }
+    ],
+    "moutho1": [
+      {
+        "id": "L8337047",
+        "name": "Ringtail Crossing Nature Refuge (restricted access)",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 1060
+      },
+      {
+        "id": "L930534",
+        "name": "Mount Hypipamee National Park",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 416
+      },
+      {
+        "id": "L942132",
+        "name": "Mt Lewis",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 357
+      }
+    ],
+    "nosbir1": [
+      {
+        "id": "L921845",
+        "name": "Arpenteur Nature Reserve (incl. encompassing trails)",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 471
+      },
+      {
+        "id": "L2043739",
+        "name": "Cheynes Beach",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 451
+      },
+      {
+        "id": "L3321508",
+        "name": "Cheynes Beach Caravan Park",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 166
+      }
+    ],
+    "nosrob1": [
+      {
+        "id": "L2539117",
+        "name": "The GreenHoose",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 227
+      },
+      {
+        "id": "L2038367",
+        "name": "Kutini-Payamu (Iron Range) National Park",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 112
+      },
+      {
+        "id": "L3235788",
+        "name": "Kutini-Payamu (Iron Range) National Park--Rainforest camping area",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 108
+      }
+    ],
+    "paihon1": [
+      {
+        "id": "L922100",
+        "name": "Mount Korong Nature Conservation Reserve",
+        "region": "Victoria",
+        "country": "AU",
+        "records": 460
+      },
+      {
+        "id": "L9593899",
+        "name": "Jondaryan Sabine Rd at -27.36927, 151.61280 (roadside birding only)",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 274
+      },
+      {
+        "id": "L2559145",
+        "name": "Doctors Creek Reserve",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 144
+      }
+    ],
+    "parrif1": [
+      {
+        "id": "L921568",
+        "name": "O'Reilly's Rainforest Retreat",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 903
+      },
+      {
+        "id": "L966772",
+        "name": "D'Aguilar National Park--Maiala Loop Walk",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 286
+      },
+      {
+        "id": "L1212569",
+        "name": "Lamington National Park--Python Rock track",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 257
+      }
+    ],
+    "picmun1": [
+      {
+        "id": "L6346441",
+        "name": "Halls Creek Wastewater Treatment Plant",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 164
+      },
+      {
+        "id": "L2539525",
+        "name": "Mornington Wildlife Sanctuary",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 122
+      },
+      {
+        "id": "L921978",
+        "name": "Lake Moondarra",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 78
+      }
+    ],
+    "pieduc1": [
+      {
+        "id": "L921850",
+        "name": "Western Treatment Plant (restricted access)",
+        "region": "Victoria",
+        "country": "AU",
+        "records": 4251
+      },
+      {
+        "id": "L921851",
+        "name": "Jerrabomberra Wetlands Nature Reserve",
+        "region": "Australian Capital Territory",
+        "country": "AU",
+        "records": 2882
+      },
+      {
+        "id": "L923357",
+        "name": "Herdsman Lake",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 2092
+      }
+    ],
+    "pincoc1": [
+      {
+        "id": "L3011826",
+        "name": "Bowra Wildlife Sanctuary",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 1485
+      },
+      {
+        "id": "L2536456",
+        "name": "Eyre Bird Observatory",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 190
+      },
+      {
+        "id": "L6272574",
+        "name": "Bowra Wildlife Sanctuary--Lagoon Camping Area",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 155
+      }
+    ],
+    "powowl1": [
+      {
+        "id": "L945869",
+        "name": "Centennial Park (Sydney)",
+        "region": "New South Wales",
+        "country": "AU",
+        "records": 1518
+      },
+      {
+        "id": "L2040883",
+        "name": "Shepherds Bush",
+        "region": "Victoria",
+        "country": "AU",
+        "records": 824
+      },
+      {
+        "id": "L922048",
+        "name": "Banyule Flats Reserve",
+        "region": "Victoria",
+        "country": "AU",
+        "records": 378
+      }
+    ],
+    "pucfai2": [
+      {
+        "id": "L2539525",
+        "name": "Mornington Wildlife Sanctuary",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 266
+      },
+      {
+        "id": "L3040685",
+        "name": "Victoria River Crossing--boat ramp",
+        "region": "Northern Territory",
+        "country": "AU",
+        "records": 99
+      },
+      {
+        "id": "L2560936",
+        "name": "Boodjamulla National Park--Lawn Hill Gorge",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 85
+      }
+    ],
+    "pughon1": [
+      {
+        "id": "L2300514",
+        "name": "Greater Bendigo National Park--Kamarooka (general location)",
+        "region": "Victoria",
+        "country": "AU",
+        "records": 227
+      },
+      {
+        "id": "L1171949",
+        "name": "Monarto Conservation Park",
+        "region": "South Australia",
+        "country": "AU",
+        "records": 222
+      },
+      {
+        "id": "L2308197",
+        "name": "Greater Bendigo National Park--Old Distillery Dam",
+        "region": "Victoria",
+        "country": "AU",
+        "records": 205
+      }
+    ],
+    "raipit1": [
+      {
+        "id": "L1064118",
+        "name": "Howard Springs Nature Park",
+        "region": "Northern Territory",
+        "country": "AU",
+        "records": 359
+      },
+      {
+        "id": "L958432",
+        "name": "Fogg Dam Conservation Reserve",
+        "region": "Northern Territory",
+        "country": "AU",
+        "records": 336
+      },
+      {
+        "id": "L1761184",
+        "name": "East Point Reserve--Monsoon Forest Walk",
+        "region": "Northern Territory",
+        "country": "AU",
+        "records": 165
+      }
+    ],
+    "redgos1": [
+      {
+        "id": "L4566797",
+        "name": "Marina Plains Rd at Lilyvale Rd",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 82
+      },
+      {
+        "id": "L6129843",
+        "name": "Musgrave Roadhouse",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 27
+      },
+      {
+        "id": "L4962166",
+        "name": "Litchfield National Park--Tjaynera (Sandy Creek Falls)",
+        "region": "Northern Territory",
+        "country": "AU",
+        "records": 23
+      }
+    ],
+    "reefir1": [
+      {
+        "id": "L1653351",
+        "name": "Victoria Dam--Access road, track and picnic area",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 345
+      },
+      {
+        "id": "L948185",
+        "name": "Manjimup",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 345
+      },
+      {
+        "id": "L1120447",
+        "name": "Lake Seppings (Albany)",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 297
+      }
+    ],
+    "regbow1": [
+      {
+        "id": "L921568",
+        "name": "O'Reilly's Rainforest Retreat",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 2045
+      },
+      {
+        "id": "L961145",
+        "name": "D'Aguilar National Park--Maiala picnic ground",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 375
+      },
+      {
+        "id": "L3251781",
+        "name": "O'Reilly's Rainforest Retreat--Boardwalk Treetop Walk circuit",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 303
+      }
+    ],
+    "reghon1": [
+      {
+        "id": "L2558336",
+        "name": "Highfields Falls",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 164
+      },
+      {
+        "id": "L2535347",
+        "name": "Morisset Sub-station site",
+        "region": "New South Wales",
+        "country": "AU",
+        "records": 117
+      },
+      {
+        "id": "L2560470",
+        "name": "Spring Lake Springfield",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 71
+      }
+    ],
+    "relwhi1": [
+      {
+        "id": "L928046",
+        "name": "Murray-Sunset National Park (general location)",
+        "region": "Victoria",
+        "country": "AU",
+        "records": 43
+      },
+      {
+        "id": "L7960349",
+        "name": "Nombinnie Nature Reserve (West)",
+        "region": "New South Wales",
+        "country": "AU",
+        "records": 35
+      },
+      {
+        "id": "L919860",
+        "name": "Gluepot Reserve",
+        "region": "South Australia",
+        "country": "AU",
+        "records": 30
+      }
+    ],
+    "renavo1": [
+      {
+        "id": "L921850",
+        "name": "Western Treatment Plant (restricted access)",
+        "region": "Victoria",
+        "country": "AU",
+        "records": 3711
+      },
+      {
+        "id": "L1174063",
+        "name": "Western Treatment Plant--T Section Ponds (restricted access)",
+        "region": "Victoria",
+        "country": "AU",
+        "records": 1174
+      },
+      {
+        "id": "L957973",
+        "name": "Hunter Wetlands National Park--Stockton Sandspit",
+        "region": "New South Wales",
+        "country": "AU",
+        "records": 893
+      }
+    ],
+    "rewfai1": [
+      {
+        "id": "L1653351",
+        "name": "Victoria Dam--Access road, track and picnic area",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 536
+      },
+      {
+        "id": "L1120447",
+        "name": "Lake Seppings (Albany)",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 516
+      },
+      {
+        "id": "L948185",
+        "name": "Manjimup",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 475
+      }
+    ],
+    "rocpar1": [
+      {
+        "id": "L921948",
+        "name": "Cape Leeuwin Lighthouse",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 253
+      },
+      {
+        "id": "L2557156",
+        "name": "Windy Harbour",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 79
+      },
+      {
+        "id": "L8934850",
+        "name": "Bremer Bay boat harbour",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 51
+      }
+    ],
+    "rocwar1": [
+      {
+        "id": "L930538",
+        "name": "Royal National Park--Wattamolla",
+        "region": "New South Wales",
+        "country": "AU",
+        "records": 244
+      },
+      {
+        "id": "L1073240",
+        "name": "Blue Mountains National Park--Evans Lookout",
+        "region": "New South Wales",
+        "country": "AU",
+        "records": 194
+      },
+      {
+        "id": "L922402",
+        "name": "Bens Walk (Nowra)",
+        "region": "New South Wales",
+        "country": "AU",
+        "records": 85
+      }
+    ],
+    "rucemu1": [
+      {
+        "id": "L2562431",
+        "name": "Lark Quarry T/O, Winton Jundah Rd",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 108
+      },
+      {
+        "id": "L2398931",
+        "name": "Lark Quarry Conservation Park",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 90
+      },
+      {
+        "id": "L3691409",
+        "name": "Santa Teresa Rd Tyre in Pole site",
+        "region": "Northern Territory",
+        "country": "AU",
+        "records": 88
+      }
+    ],
+    "rufbri1": [
+      {
+        "id": "L921929",
+        "name": "Point Addis",
+        "region": "Victoria",
+        "country": "AU",
+        "records": 553
+      },
+      {
+        "id": "L921940",
+        "name": "Split Point",
+        "region": "Victoria",
+        "country": "AU",
+        "records": 464
+      },
+      {
+        "id": "L2123914",
+        "name": "Point Danger",
+        "region": "Victoria",
+        "country": "AU",
+        "records": 225
+      }
+    ],
+    "ruffie2": [
+      {
+        "id": "L1174846",
+        "name": "Lake Tyrrell Wildlife Reserve at Baileys Road",
+        "region": "Victoria",
+        "country": "AU",
+        "records": 398
+      },
+      {
+        "id": "L2541594",
+        "name": "Lake Tyrrell",
+        "region": "Victoria",
+        "country": "AU",
+        "records": 150
+      },
+      {
+        "id": "L921815",
+        "name": "Nullarbor Roadhouse",
+        "region": "South Australia",
+        "country": "AU",
+        "records": 84
+      }
+    ],
+    "ruffie3": [
+      {
+        "id": "L1768180",
+        "name": "Salt River Rd Salt lake",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 86
+      },
+      {
+        "id": "L1768176",
+        "name": "Stirling Range National Park--Mount Trio Road",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 61
+      },
+      {
+        "id": "L2806755",
+        "name": "Stirling Range National Park--Southern Wayside Stop",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 41
+      }
+    ],
+    "ruftre3": [
+      {
+        "id": "L2537068",
+        "name": "Dryandra Woodland",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 611
+      },
+      {
+        "id": "L1162269",
+        "name": "Collins Rd (Beverley)",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 332
+      },
+      {
+        "id": "L2493249",
+        "name": "Dryandra Woodland--Old Mill Dam",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 217
+      }
+    ],
+    "ruthon1": [
+      {
+        "id": "L986012",
+        "name": "Broome Bird Observatory",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 1913
+      },
+      {
+        "id": "L922044",
+        "name": "Townsville Town Common Conservation Park",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 439
+      },
+      {
+        "id": "L2538219",
+        "name": "Yawuru Birragun Conservation Park (BBO and Jabiru Paddocks)",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 393
+      }
+    ],
+    "sansht2": [
+      {
+        "id": "L1120554",
+        "name": "Kakadu National Park--Nourlangie Rock",
+        "region": "Northern Territory",
+        "country": "AU",
+        "records": 183
+      },
+      {
+        "id": "L984086",
+        "name": "Kakadu National Park--Ubirr",
+        "region": "Northern Territory",
+        "country": "AU",
+        "records": 164
+      },
+      {
+        "id": "L7880243",
+        "name": "Mirima National Park",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 120
+      }
+    ],
+    "sccpar1": [
+      {
+        "id": "L919860",
+        "name": "Gluepot Reserve",
+        "region": "South Australia",
+        "country": "AU",
+        "records": 75
+      },
+      {
+        "id": "L1650864",
+        "name": "Gluepot Reserve--Mallee Trail",
+        "region": "South Australia",
+        "country": "AU",
+        "records": 22
+      },
+      {
+        "id": "L2557107",
+        "name": "Gluepot Reserve--Atlas Site LM4A (restricted access)",
+        "region": "South Australia",
+        "country": "AU",
+        "records": 21
+      }
+    ],
+    "scrubt2": [
+      {
+        "id": "L1433768",
+        "name": "Mavista Nature Walk",
+        "region": "Tasmania",
+        "country": "AU",
+        "records": 217
+      },
+      {
+        "id": "L2548382",
+        "name": "Wellington Park--Fern Glade Track",
+        "region": "Tasmania",
+        "country": "AU",
+        "records": 163
+      },
+      {
+        "id": "L3263931",
+        "name": "Cradle Mountain National Park--Enchanted Walk",
+        "region": "Tasmania",
+        "country": "AU",
+        "records": 67
+      }
+    ],
+    "slbtho2": [
+      {
+        "id": "L2555831",
+        "name": "Port Gawler Conservation Park",
+        "region": "South Australia",
+        "country": "AU",
+        "records": 113
+      },
+      {
+        "id": "L2394923",
+        "name": "Whyalla Conservation Park",
+        "region": "South Australia",
+        "country": "AU",
+        "records": 59
+      },
+      {
+        "id": "L2537688",
+        "name": "Corunna Station at -32.71000, 137.13972",
+        "region": "South Australia",
+        "country": "AU",
+        "records": 40
+      }
+    ],
+    "soulog1": [
+      {
+        "id": "L921568",
+        "name": "O'Reilly's Rainforest Retreat",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 1845
+      },
+      {
+        "id": "L1056389",
+        "name": "Mary Cairncross Reserve",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 600
+      },
+      {
+        "id": "L3251781",
+        "name": "O'Reilly's Rainforest Retreat--Boardwalk Treetop Walk circuit",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 539
+      }
+    ],
+    "spobow1": [
+      {
+        "id": "L3011826",
+        "name": "Bowra Wildlife Sanctuary",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 1617
+      },
+      {
+        "id": "L6272574",
+        "name": "Bowra Wildlife Sanctuary--Lagoon Camping Area",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 226
+      },
+      {
+        "id": "L2560866",
+        "name": "Pamela Street Water Tanks, Mt Isa",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 182
+      }
+    ],
+    "spocat2": [
+      {
+        "id": "L2539396",
+        "name": "Euluma Creek Rd, Julatten at -16.56237, 145.38771 (restricted access)",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 1286
+      },
+      {
+        "id": "L984123",
+        "name": "Crater Lakes National Park--Chambers Rainforest Lodge",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 907
+      },
+      {
+        "id": "L941549",
+        "name": "Crater Lakes National Park--Lake Barrine",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 739
+      }
+    ],
+    "stbhon2": [
+      {
+        "id": "L942969",
+        "name": "Inala (restricted access)",
+        "region": "Tasmania",
+        "country": "AU",
+        "records": 601
+      },
+      {
+        "id": "L1206912",
+        "name": "Waterworks Reserve",
+        "region": "Tasmania",
+        "country": "AU",
+        "records": 88
+      },
+      {
+        "id": "L943017",
+        "name": "Adventure Bay",
+        "region": "Tasmania",
+        "country": "AU",
+        "records": 76
+      }
+    ],
+    "strfie1": [
+      {
+        "id": "L921850",
+        "name": "Western Treatment Plant (restricted access)",
+        "region": "Victoria",
+        "country": "AU",
+        "records": 2214
+      },
+      {
+        "id": "L1174063",
+        "name": "Western Treatment Plant--T Section Ponds (restricted access)",
+        "region": "Victoria",
+        "country": "AU",
+        "records": 367
+      },
+      {
+        "id": "L2547646",
+        "name": "Eumeralla Flora Reserve",
+        "region": "Victoria",
+        "country": "AU",
+        "records": 347
+      }
+    ],
+    "strgra2": [
+      {
+        "id": "L1836621",
+        "name": "Hattah-Kulkyne National Park--Nowingi Track b/w Old Calder Hwy and Konardin Track",
+        "region": "Victoria",
+        "country": "AU",
+        "records": 301
+      },
+      {
+        "id": "L921559",
+        "name": "Hattah-Kulkyne National Park (general location)",
+        "region": "Victoria",
+        "country": "AU",
+        "records": 134
+      },
+      {
+        "id": "L7929616",
+        "name": "Hattah-Kulkyne National Park--Nowingi Track at Konardin Track",
+        "region": "Victoria",
+        "country": "AU",
+        "records": 86
+      }
+    ],
+    "thbgra4": [
+      {
+        "id": "L1664248",
+        "name": "Leigh Creek Coal Retention Dam",
+        "region": "South Australia",
+        "country": "AU",
+        "records": 25
+      },
+      {
+        "id": "L920760",
+        "name": "Cowarie Station",
+        "region": "South Australia",
+        "country": "AU",
+        "records": 25
+      },
+      {
+        "id": "L2554816",
+        "name": "Witchelina",
+        "region": "South Australia",
+        "country": "AU",
+        "records": 24
+      }
+    ],
+    "tobcat2": [
+      {
+        "id": "L928828",
+        "name": "Crater Lakes National Park--Lake Eacham",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 463
+      },
+      {
+        "id": "L941549",
+        "name": "Crater Lakes National Park--Lake Barrine",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 459
+      },
+      {
+        "id": "L942132",
+        "name": "Mt Lewis",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 305
+      }
+    ],
+    "vicrif1": [
+      {
+        "id": "L8337047",
+        "name": "Ringtail Crossing Nature Refuge (restricted access)",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 1180
+      },
+      {
+        "id": "L984123",
+        "name": "Crater Lakes National Park--Chambers Rainforest Lodge",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 908
+      },
+      {
+        "id": "L941549",
+        "name": "Crater Lakes National Park--Lake Barrine",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 828
+      }
+    ],
+    "wesbow1": [
+      {
+        "id": "L1176748",
+        "name": "Olive Pink Botanic Garden",
+        "region": "Northern Territory",
+        "country": "AU",
+        "records": 594
+      },
+      {
+        "id": "L1176261",
+        "name": "Alice Springs Desert Park (please don't report captive species)",
+        "region": "Northern Territory",
+        "country": "AU",
+        "records": 137
+      },
+      {
+        "id": "L1593660",
+        "name": "Cape Range National Park--Yardie Creek",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 123
+      }
+    ],
+    "wesbri1": [
+      {
+        "id": "L921845",
+        "name": "Arpenteur Nature Reserve (incl. encompassing trails)",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 470
+      },
+      {
+        "id": "L2043739",
+        "name": "Cheynes Beach",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 217
+      },
+      {
+        "id": "L3321508",
+        "name": "Cheynes Beach Caravan Park",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 155
+      }
+    ],
+    "wesspi1": [
+      {
+        "id": "L1653351",
+        "name": "Victoria Dam--Access road, track and picnic area",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 760
+      },
+      {
+        "id": "L921845",
+        "name": "Arpenteur Nature Reserve (incl. encompassing trails)",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 389
+      },
+      {
+        "id": "L2043739",
+        "name": "Cheynes Beach",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 288
+      }
+    ],
+    "westho1": [
+      {
+        "id": "L1653351",
+        "name": "Victoria Dam--Access road, track and picnic area",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 445
+      },
+      {
+        "id": "L2537068",
+        "name": "Dryandra Woodland",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 231
+      },
+      {
+        "id": "L2493249",
+        "name": "Dryandra Woodland--Old Mill Dam",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 103
+      }
+    ],
+    "weswhi1": [
+      {
+        "id": "L921845",
+        "name": "Arpenteur Nature Reserve (incl. encompassing trails)",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 410
+      },
+      {
+        "id": "L2043739",
+        "name": "Cheynes Beach",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 194
+      },
+      {
+        "id": "L3321508",
+        "name": "Cheynes Beach Caravan Park",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 111
+      }
+    ],
+    "whbrob1": [
+      {
+        "id": "L1653351",
+        "name": "Victoria Dam--Access road, track and picnic area",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 534
+      },
+      {
+        "id": "L2043739",
+        "name": "Cheynes Beach",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 478
+      },
+      {
+        "id": "L948185",
+        "name": "Manjimup",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 374
+      }
+    ],
+    "whbtre2": [
+      {
+        "id": "L3011826",
+        "name": "Bowra Wildlife Sanctuary",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 404
+      },
+      {
+        "id": "L919860",
+        "name": "Gluepot Reserve",
+        "region": "South Australia",
+        "country": "AU",
+        "records": 182
+      },
+      {
+        "id": "L937591",
+        "name": "Yarrara Flora and Fauna Reserve",
+        "region": "Victoria",
+        "country": "AU",
+        "records": 134
+      }
+    ],
+    "whbwhi2": [
+      {
+        "id": "L2538188",
+        "name": "Crab Creek Mangroves (Roebuck Bay)",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 1379
+      },
+      {
+        "id": "L2538369",
+        "name": "Streeters Jetty (Broome)",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 213
+      },
+      {
+        "id": "L1175729",
+        "name": "Mangroves near Orchard Rd (Coconut Grove)",
+        "region": "Northern Territory",
+        "country": "AU",
+        "records": 171
+      }
+    ],
+    "whfcha1": [
+      {
+        "id": "L921850",
+        "name": "Western Treatment Plant (restricted access)",
+        "region": "Victoria",
+        "country": "AU",
+        "records": 5022
+      },
+      {
+        "id": "L1174063",
+        "name": "Western Treatment Plant--T Section Ponds (restricted access)",
+        "region": "Victoria",
+        "country": "AU",
+        "records": 2190
+      },
+      {
+        "id": "L2591344",
+        "name": "Western Treatment Plant--Western Lagoons (restricted access)",
+        "region": "Victoria",
+        "country": "AU",
+        "records": 1661
+      }
+    ],
+    "whlhon1": [
+      {
+        "id": "L1120554",
+        "name": "Kakadu National Park--Nourlangie Rock",
+        "region": "Northern Territory",
+        "country": "AU",
+        "records": 322
+      },
+      {
+        "id": "L2538937",
+        "name": "Kakadu National Park--Nawurlandja Lookout",
+        "region": "Northern Territory",
+        "country": "AU",
+        "records": 36
+      },
+      {
+        "id": "L2393660",
+        "name": "Kakadu National Park--Jim Jim Falls",
+        "region": "Northern Territory",
+        "country": "AU",
+        "records": 32
+      }
+    ],
+    "whnhon3": [
+      {
+        "id": "L1653351",
+        "name": "Victoria Dam--Access road, track and picnic area",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 600
+      },
+      {
+        "id": "L948185",
+        "name": "Manjimup",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 516
+      },
+      {
+        "id": "L1052620",
+        "name": "Stirling Range Retreat",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 425
+      }
+    ],
+    "wqrpig1": [
+      {
+        "id": "L7880243",
+        "name": "Mirima National Park",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 221
+      },
+      {
+        "id": "L2538507",
+        "name": "Judbarra / Gregory National Park--Escarpment Walk",
+        "region": "Northern Territory",
+        "country": "AU",
+        "records": 78
+      },
+      {
+        "id": "L2540396",
+        "name": "Lake Argyle",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 74
+      }
+    ],
+    "yelcha1": [
+      {
+        "id": "L989143",
+        "name": "Kidney Bean Claypan and Duck Lake",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 632
+      },
+      {
+        "id": "L2538219",
+        "name": "Yawuru Birragun Conservation Park (BBO and Jabiru Paddocks)",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 475
+      },
+      {
+        "id": "L2540396",
+        "name": "Lake Argyle",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 76
+      }
+    ],
+    "yelhon1": [
+      {
+        "id": "L2560717",
+        "name": "Carlyle Gardens Retirement Resort, Townsville",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 2567
+      },
+      {
+        "id": "L922044",
+        "name": "Townsville Town Common Conservation Park",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 2082
+      },
+      {
+        "id": "L14010682",
+        "name": "Kensei Court, Kelso",
+        "region": "Queensland",
+        "country": "AU",
+        "records": 1369
+      }
+    ],
+    "yermun1": [
+      {
+        "id": "L17164044",
+        "name": "Katherine Showgrounds drainline",
+        "region": "Northern Territory",
+        "country": "AU",
+        "records": 67
+      },
+      {
+        "id": "L2538504",
+        "name": "Bradshaw Bridge at -15.61389, 130.4075",
+        "region": "Northern Territory",
+        "country": "AU",
+        "records": 47
+      },
+      {
+        "id": "L2538268",
+        "name": "Lily Creek Lagoon and Celebrity Tree Park",
+        "region": "Western Australia",
+        "country": "AU",
+        "records": 43
+      }
+    ]
+  }
+}

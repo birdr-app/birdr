@@ -23,6 +23,7 @@ from jizz.trips.content import (
     read_json,
     region_ids,
 )
+from jizz.trips.sites import load_sites
 
 QUIZ_PHOTOS = 8
 
@@ -213,6 +214,7 @@ def trip_payload(country: str, lang: str) -> dict:
         picks[code] = (entry.get('card', []), entry.get('quiz', [])[:QUIZ_PHOTOS])
     rows = _media_rows({m for card, quiz in picks.values() for m in card + quiz})
     group_of = {c: g['slug'] for g in units['groups'] for c in g['species']}
+    sites = load_sites(country)
 
     species = {}
     for code in codes:
@@ -229,6 +231,7 @@ def trip_payload(country: str, lang: str) -> dict:
             'here': text(texts.get('species', {}).get(code, {}).get('here'), lang),
             'images': [rows[m] for m in card if m in rows],
             'quiz_images': [rows[m] for m in quiz if m in rows],
+            'sites': sites.get(code, []),
         }
 
     groups = []
@@ -382,6 +385,7 @@ def plus_payload(country: str, lang: str) -> dict:
             'here': '',
             'images': shots[:PLUS_CARD_PHOTOS],
             'quiz_images': shots,
+            'sites': [],
         }
 
     # Chunks of up to six birds of one group; small leftovers are pooled into mixed units.

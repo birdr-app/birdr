@@ -1,0 +1,57 @@
+{
+  "source": "eBird Observation Dataset via GBIF, CC BY 4.0",
+  "url": "https://www.gbif.org/dataset/4fa7b334-ce0d-4e88-aaae-2e0c138d049e",
+  "years": [
+    2016,
+    2026
+  ],
+  "generated": "2026-12-27",
+  "species": {
+    "coheme1": [
+      {
+        "id": "L1468729",
+        "name": "Curi-Cancha Refugio de Vida Silvestre",
+        "region": "Puntarenas",
+        "country": "CR",
+        "records": 5499
+      },
+      {
+        "id": "L436224",
+        "name": "Galeria de Colibrí y Soda Cinchona - Mirador San Fernando",
+        "region": "Alajuela",
+        "country": "CR",
+        "records": 2283
+      },
+      {
+        "id": "L552342",
+        "name": "Reserva Biológica Bosque Nuboso Monteverde",
+        "region": "Puntarenas",
+        "country": "CR",
+        "records": 1360
+      }
+    ],
+    "darpew1": [
+      {
+        "id": "L501858",
+        "name": "Savegre Hotel",
+        "region": "San José",
+        "country": "CR",
+        "records": 534
+      },
+      {
+        "id": "L448041",
+        "name": "San Gerardo de Dota",
+        "region": "San José",
+        "country": "CR",
+        "records": 416
+      },
+      {
+        "id": "L794146",
+        "name": "Monserrat de Coronado (Por favor tratar de usar un hotspot más preciso o localidad precisa al iniciar lista)",
+        "region": "San José",
+        "country": "CR",
+        "records": 276
+      }
+    ]
+  }
+}

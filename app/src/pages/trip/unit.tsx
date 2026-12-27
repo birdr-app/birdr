@@ -1,7 +1,7 @@
-import { Box, Button, Flex, Heading, SimpleGrid, Text } from '@chakra-ui/react';
+import { Box, Button, Flex, Heading, Link, SimpleGrid, Text } from '@chakra-ui/react';
 import { useMemo, useRef, useState } from 'react';
 import { useNavigate, useParams } from 'react-router-dom';
-import { postTripAnswers, updateTripState, withTravelMonth, type Trip, type TripAnswer, type TripSpecies, type TripUnit } from '../../api/trip';
+import { postTripAnswers, updateTripState, withTravelMonth, type Trip, type TripAnswer, type TripSite, type TripSpecies, type TripUnit } from '../../api/trip';
 import { FlagMediaButton } from '../../components/flag-media-button';
 import { MediaCredits } from '../../components/media-credits';
 import { ZoomablePlayImage } from '../../components/zoomable-play-image';
@@ -275,6 +275,8 @@ function Intro({
   );
 }
 
+const SITES_DATASET_URL = 'https://www.gbif.org/dataset/4fa7b334-ce0d-4e88-aaae-2e0c138d049e';
+
 function Card({
   trip,
   bird,
@@ -343,6 +345,7 @@ function Card({
           </Text>
         </Box>
       ) : null}
+      {bird.sites?.length ? <Sites sites={bird.sites} /> : null}
       {bird.images.length > 1 ? (
         <Flex gap={2}>
           {bird.images.slice(1, 3).map((m) => (
@@ -361,6 +364,31 @@ function Card({
         </Button>
       </Flex>
     </Flex>
+  );
+}
+
+/** The eBird hotspots that report this bird most, with the dataset's attribution. */
+function Sites({ sites }: { sites: TripSite[] }) {
+  const t = useTripText();
+  return (
+    <>
+      <Kicker>{t('trip_where_to_see', 'Where to see it')}</Kicker>
+      <Box as="ul" pl={5} m={0} listStyleType="disc">
+        {sites.map((site) => (
+          <Box as="li" key={site.id} mb={1} color="primary.800">
+            <Link href={`https://ebird.org/hotspot/${site.id}`} target="_blank" rel="noreferrer" color="primary.800" textDecoration="underline">
+              {site.name}
+            </Link>
+            {site.region ? ` · ${site.region}` : ''}
+          </Box>
+        ))}
+      </Box>
+      <Text fontSize="xs" color="primary.700" mt={-2}>
+        <Link href={SITES_DATASET_URL} target="_blank" rel="noreferrer" color="primary.700">
+          {t('trip_sites_source', 'eBird hotspots that report it most. Data: eBird Observation Dataset via GBIF (CC BY 4.0)')}
+        </Link>
+      </Text>
+    </>
   );
 }
 

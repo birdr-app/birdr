@@ -1,0 +1,908 @@
+{
+  "source": "eBird Observation Dataset via GBIF, CC BY 4.0",
+  "url": "https://www.gbif.org/dataset/4fa7b334-ce0d-4e88-aaae-2e0c138d049e",
+  "years": [
+    2016,
+    2026
+  ],
+  "generated": "2026-12-27",
+  "species": {
+    "aztthr": [
+      {
+        "id": "L2427704",
+        "name": "Cerro La Bufa",
+        "region": "Jalisco",
+        "country": "MX",
+        "records": 44
+      },
+      {
+        "id": "L2566666",
+        "name": "Reserva de La Chara Pinta (Tufted Jay Preserve)",
+        "region": "Sinaloa",
+        "country": "MX",
+        "records": 25
+      },
+      {
+        "id": "L261828",
+        "name": "PN Volcán Nevado de Colima--Carretera a Nevado de Colima",
+        "region": "Jalisco",
+        "country": "MX",
+        "records": 12
+      }
+    ],
+    "beahum1": [
+      {
+        "id": "L329343",
+        "name": "Zona Arqueológica Yagul",
+        "region": "Oaxaca",
+        "country": "MX",
+        "records": 191
+      },
+      {
+        "id": "L5145809",
+        "name": "Rancho Pitaya B&B",
+        "region": "Oaxaca",
+        "country": "MX",
+        "records": 37
+      },
+      {
+        "id": "L615062",
+        "name": "Ojo de Agua Tolistoque",
+        "region": "Oaxaca",
+        "country": "MX",
+        "records": 35
+      }
+    ],
+    "belfly1": [
+      {
+        "id": "L221275",
+        "name": "PN Cañón del Sumidero (área general, si es posible selecciona un sitio más específico)",
+        "region": "Chiapas",
+        "country": "MX",
+        "records": 131
+      },
+      {
+        "id": "L305887",
+        "name": "PN Cañón del Sumidero--Mirador El Roblar",
+        "region": "Chiapas",
+        "country": "MX",
+        "records": 77
+      },
+      {
+        "id": "L688365",
+        "name": "Zona Arqueológica Tenam Puente",
+        "region": "Chiapas",
+        "country": "MX",
+        "records": 35
+      }
+    ],
+    "belyel1": [
+      {
+        "id": "L277480",
+        "name": "Reserva Ecológica Estero de San José del Cabo",
+        "region": "Baja California Sur",
+        "country": "MX",
+        "records": 1185
+      },
+      {
+        "id": "L510813",
+        "name": "Planta de Tratamiento de Aguas Residuales de La Paz",
+        "region": "Baja California Sur",
+        "country": "MX",
+        "records": 201
+      },
+      {
+        "id": "L4458384",
+        "name": "La Poza de Todos Santos",
+        "region": "Baja California Sur",
+        "country": "MX",
+        "records": 185
+      }
+    ],
+    "bewpar1": [
+      {
+        "id": "L272502",
+        "name": "Camino Cruz Blanca-Las Minas (municipio Villa Aldama)",
+        "region": "Veracruz",
+        "country": "MX",
+        "records": 53
+      },
+      {
+        "id": "L1613371",
+        "name": "Parque Ecológico Cerro de Macuiltépetl",
+        "region": "Veracruz",
+        "country": "MX",
+        "records": 41
+      },
+      {
+        "id": "L9647759",
+        "name": "Centro Ecoturístico Tekilatlakpan",
+        "region": "Veracruz",
+        "country": "MX",
+        "records": 39
+      }
+    ],
+    "blchum2": [
+      {
+        "id": "L10663775",
+        "name": "Café Pluma Oro del Sur",
+        "region": "Oaxaca",
+        "country": "MX",
+        "records": 101
+      },
+      {
+        "id": "L1411199",
+        "name": "Pluma Hidalgo (pueblo)",
+        "region": "Oaxaca",
+        "country": "MX",
+        "records": 89
+      },
+      {
+        "id": "L305864",
+        "name": "Sierra de Miahuatlán--La Soledad",
+        "region": "Oaxaca",
+        "country": "MX",
+        "records": 87
+      }
+    ],
+    "blpyel1": [
+      {
+        "id": "L2188429",
+        "name": "Laguna de Chignahuapan (Almoloya)",
+        "region": "Estado de México",
+        "country": "MX",
+        "records": 98
+      },
+      {
+        "id": "L2142020",
+        "name": "Ciénega del Lerma",
+        "region": "Estado de México",
+        "country": "MX",
+        "records": 94
+      },
+      {
+        "id": "L3943132",
+        "name": "Puente Jaracuaro",
+        "region": "Michoacán",
+        "country": "MX",
+        "records": 40
+      }
+    ],
+    "bouwre1": [
+      {
+        "id": "L329343",
+        "name": "Zona Arqueológica Yagul",
+        "region": "Oaxaca",
+        "country": "MX",
+        "records": 279
+      },
+      {
+        "id": "L305944",
+        "name": "Teotitlán del Valle--La Presita",
+        "region": "Oaxaca",
+        "country": "MX",
+        "records": 212
+      },
+      {
+        "id": "L282510",
+        "name": "Zona Arqueológica Monte Albán",
+        "region": "Oaxaca",
+        "country": "MX",
+        "records": 164
+      }
+    ],
+    "brispa1": [
+      {
+        "id": "L305858",
+        "name": "Presa Piedra Azul",
+        "region": "Oaxaca",
+        "country": "MX",
+        "records": 171
+      },
+      {
+        "id": "L304463",
+        "name": "Teotitlán del Valle--Vuelta Aguda Arriba del Pueblo",
+        "region": "Oaxaca",
+        "country": "MX",
+        "records": 132
+      },
+      {
+        "id": "L329343",
+        "name": "Zona Arqueológica Yagul",
+        "region": "Oaxaca",
+        "country": "MX",
+        "records": 130
+      }
+    ],
+    "bucmot1": [
+      {
+        "id": "L381029",
+        "name": "Parque Ecológico El Haya",
+        "region": "Veracruz",
+        "country": "MX",
+        "records": 1199
+      },
+      {
+        "id": "L1613371",
+        "name": "Parque Ecológico Cerro de Macuiltépetl",
+        "region": "Veracruz",
+        "country": "MX",
+        "records": 366
+      },
+      {
+        "id": "L1355284",
+        "name": "Parque Estatal Francisco Javier Clavijero--Sanctuario del Bosque de Niebla",
+        "region": "Veracruz",
+        "country": "MX",
+        "records": 112
+      }
+    ],
+    "citspa1": [
+      {
+        "id": "L615062",
+        "name": "Ojo de Agua Tolistoque",
+        "region": "Oaxaca",
+        "country": "MX",
+        "records": 224
+      },
+      {
+        "id": "L3534817",
+        "name": "ADVC La Venta",
+        "region": "Oaxaca",
+        "country": "MX",
+        "records": 37
+      },
+      {
+        "id": "L1563487",
+        "name": "Reserva de la Biosfera La Sepultura--Carretera Libre a Arriaga",
+        "region": "Chiapas",
+        "country": "MX",
+        "records": 36
+      }
+    ],
+    "cozeme1": [
+      {
+        "id": "L1973735",
+        "name": "El Cedral (Pueblo)",
+        "region": "Quintana Roo",
+        "country": "MX",
+        "records": 523
+      },
+      {
+        "id": "L4993746",
+        "name": "Planetario Cha'an Ka'an de Cozumel",
+        "region": "Quintana Roo",
+        "country": "MX",
+        "records": 437
+      },
+      {
+        "id": "L454906",
+        "name": "Zona Arqueológica San Gervasio",
+        "region": "Quintana Roo",
+        "country": "MX",
+        "records": 196
+      }
+    ],
+    "cozvir1": [
+      {
+        "id": "L4993746",
+        "name": "Planetario Cha'an Ka'an de Cozumel",
+        "region": "Quintana Roo",
+        "country": "MX",
+        "records": 322
+      },
+      {
+        "id": "L1973735",
+        "name": "El Cedral (Pueblo)",
+        "region": "Quintana Roo",
+        "country": "MX",
+        "records": 239
+      },
+      {
+        "id": "L2439002",
+        "name": "Subdivisión Abandonados",
+        "region": "Quintana Roo",
+        "country": "MX",
+        "records": 115
+      }
+    ],
+    "crcgro": [
+      {
+        "id": "L370624",
+        "name": "PNat La Estanzuela",
+        "region": "Nuevo León",
+        "country": "MX",
+        "records": 221
+      },
+      {
+        "id": "L1889331",
+        "name": "PNat La Estanzuela--Carretera Entrada",
+        "region": "Nuevo León",
+        "country": "MX",
+        "records": 219
+      },
+      {
+        "id": "L6483966",
+        "name": "Pastizales de Santiago",
+        "region": "Nuevo León",
+        "country": "MX",
+        "records": 171
+      }
+    ],
+    "dwajay1": [
+      {
+        "id": "L4283211",
+        "name": "Campamento La Cumbre",
+        "region": "Oaxaca",
+        "country": "MX",
+        "records": 164
+      },
+      {
+        "id": "L282105",
+        "name": "Camino La Cumbre--Corral de Piedras",
+        "region": "Oaxaca",
+        "country": "MX",
+        "records": 130
+      },
+      {
+        "id": "L6607474",
+        "name": "Corral de Piedra",
+        "region": "Oaxaca",
+        "country": "MX",
+        "records": 93
+      }
+    ],
+    "dwavir1": [
+      {
+        "id": "L304463",
+        "name": "Teotitlán del Valle--Vuelta Aguda Arriba del Pueblo",
+        "region": "Oaxaca",
+        "country": "MX",
+        "records": 62
+      },
+      {
+        "id": "L3599333",
+        "name": "Ex-Hacienda El Aranjuez (acceso restringido, zona sujeta a usos y costumbres)",
+        "region": "Oaxaca",
+        "country": "MX",
+        "records": 49
+      },
+      {
+        "id": "L282510",
+        "name": "Zona Arqueológica Monte Albán",
+        "region": "Oaxaca",
+        "country": "MX",
+        "records": 40
+      }
+    ],
+    "earque": [
+      {
+        "id": "L4702901",
+        "name": "Región Prioritaria para la Conservación Madera",
+        "region": "Chihuahua",
+        "country": "MX",
+        "records": 60
+      },
+      {
+        "id": "L2566666",
+        "name": "Reserva de La Chara Pinta (Tufted Jay Preserve)",
+        "region": "Sinaloa",
+        "country": "MX",
+        "records": 15
+      },
+      {
+        "id": "L7353362",
+        "name": "Cabañas Ecológicas Guadalupe Ocotán",
+        "region": "Nayarit",
+        "country": "MX",
+        "records": 14
+      }
+    ],
+    "elequa": [
+      {
+        "id": "L10107692",
+        "name": "Onavas (pueblo)",
+        "region": "Sonora",
+        "country": "MX",
+        "records": 275
+      },
+      {
+        "id": "L895900",
+        "name": "Chacalilla (pueblo)",
+        "region": "Nayarit",
+        "country": "MX",
+        "records": 243
+      },
+      {
+        "id": "L4430812",
+        "name": "Parque La Colorado",
+        "region": "Sonora",
+        "country": "MX",
+        "records": 135
+      }
+    ],
+    "grbwoo1": [
+      {
+        "id": "L5145809",
+        "name": "Rancho Pitaya B&B",
+        "region": "Oaxaca",
+        "country": "MX",
+        "records": 360
+      },
+      {
+        "id": "L329343",
+        "name": "Zona Arqueológica Yagul",
+        "region": "Oaxaca",
+        "country": "MX",
+        "records": 289
+      },
+      {
+        "id": "L2571379",
+        "name": "Jardín Etnobotánico de Oaxaca (acceso restringido)",
+        "region": "Oaxaca",
+        "country": "MX",
+        "records": 211
+      }
+    ],
+    "grcwoo1": [
+      {
+        "id": "L22811267",
+        "name": "Rancho Primavera",
+        "region": "Jalisco",
+        "country": "MX",
+        "records": 434
+      },
+      {
+        "id": "L502887",
+        "name": "Reserva Ecológica Sierra de San Juan--La Noria",
+        "region": "Nayarit",
+        "country": "MX",
+        "records": 156
+      },
+      {
+        "id": "L2170742",
+        "name": "Jardín Botánico Vallarta",
+        "region": "Jalisco",
+        "country": "MX",
+        "records": 115
+      }
+    ],
+    "hooyel1": [
+      {
+        "id": "L2169184",
+        "name": "Jardín Botánico del Instituto de Biología UNAM",
+        "region": "Ciudad de México",
+        "country": "MX",
+        "records": 279
+      },
+      {
+        "id": "L224076",
+        "name": "ANP Bosque de Tlalpan",
+        "region": "Ciudad de México",
+        "country": "MX",
+        "records": 105
+      },
+      {
+        "id": "L2740232",
+        "name": "Cabañas y Restaurante Puesta del Sol",
+        "region": "Oaxaca",
+        "country": "MX",
+        "records": 103
+      }
+    ],
+    "kinrai2": [
+      {
+        "id": "L228559",
+        "name": "Parque Ecológico de Tepic",
+        "region": "Nayarit",
+        "country": "MX",
+        "records": 167
+      },
+      {
+        "id": "L14773494",
+        "name": "Ciénega de San Juan",
+        "region": "Estado de México",
+        "country": "MX",
+        "records": 80
+      },
+      {
+        "id": "L3226880",
+        "name": "Vado de Meoqui",
+        "region": "Chihuahua",
+        "country": "MX",
+        "records": 68
+      }
+    ],
+    "licpar": [
+      {
+        "id": "L6010004",
+        "name": "Macroplaza Monterrey",
+        "region": "Nuevo León",
+        "country": "MX",
+        "records": 55
+      },
+      {
+        "id": "L2405687",
+        "name": "Ciudad Deportiva Francisco I. Madero",
+        "region": "Coahuila",
+        "country": "MX",
+        "records": 47
+      },
+      {
+        "id": "L3502131",
+        "name": "Parque Alameda Zaragoza",
+        "region": "Coahuila",
+        "country": "MX",
+        "records": 24
+      }
+    ],
+    "mexwoo1": [
+      {
+        "id": "L502887",
+        "name": "Reserva Ecológica Sierra de San Juan--La Noria",
+        "region": "Nayarit",
+        "country": "MX",
+        "records": 187
+      },
+      {
+        "id": "L3742247",
+        "name": "Reserva Ecológica Sierra de San Juan--El Cuarenteño",
+        "region": "Nayarit",
+        "country": "MX",
+        "records": 74
+      },
+      {
+        "id": "L5291934",
+        "name": "Reserva Ecológica Sierra de San Juan--Camino a La Noria",
+        "region": "Nayarit",
+        "country": "MX",
+        "records": 73
+      }
+    ],
+    "navwre1": [
+      {
+        "id": "L3130848",
+        "name": "Reserva de la Biosfera Selva El Ocote--Camino a Ejido Armando Zebadua",
+        "region": "Chiapas",
+        "country": "MX",
+        "records": 260
+      },
+      {
+        "id": "L3126483",
+        "name": "ADVC La Esmeralda",
+        "region": "Oaxaca",
+        "country": "MX",
+        "records": 36
+      },
+      {
+        "id": "L7282379",
+        "name": "ADVC La Esmeralda--Sendero Puente Colgante",
+        "region": "Oaxaca",
+        "country": "MX",
+        "records": 17
+      }
+    ],
+    "oaxspa1": [
+      {
+        "id": "L282537",
+        "name": "Carretera 175/Tuxtepec-Oaxaca--Km 200-205",
+        "region": "Oaxaca",
+        "country": "MX",
+        "records": 76
+      },
+      {
+        "id": "L304463",
+        "name": "Teotitlán del Valle--Vuelta Aguda Arriba del Pueblo",
+        "region": "Oaxaca",
+        "country": "MX",
+        "records": 63
+      },
+      {
+        "id": "L3599333",
+        "name": "Ex-Hacienda El Aranjuez (acceso restringido, zona sujeta a usos y costumbres)",
+        "region": "Oaxaca",
+        "country": "MX",
+        "records": 43
+      }
+    ],
+    "ocethr1": [
+      {
+        "id": "L282510",
+        "name": "Zona Arqueológica Monte Albán",
+        "region": "Oaxaca",
+        "country": "MX",
+        "records": 125
+      },
+      {
+        "id": "L2486356",
+        "name": "Zona Arqueológica Monte Albán--Camino Ecológico",
+        "region": "Oaxaca",
+        "country": "MX",
+        "records": 100
+      },
+      {
+        "id": "L3599333",
+        "name": "Ex-Hacienda El Aranjuez (acceso restringido, zona sujeta a usos y costumbres)",
+        "region": "Oaxaca",
+        "country": "MX",
+        "records": 57
+      }
+    ],
+    "pilfly1": [
+      {
+        "id": "L282510",
+        "name": "Zona Arqueológica Monte Albán",
+        "region": "Oaxaca",
+        "country": "MX",
+        "records": 124
+      },
+      {
+        "id": "L2486356",
+        "name": "Zona Arqueológica Monte Albán--Camino Ecológico",
+        "region": "Oaxaca",
+        "country": "MX",
+        "records": 81
+      },
+      {
+        "id": "L329343",
+        "name": "Zona Arqueológica Yagul",
+        "region": "Oaxaca",
+        "country": "MX",
+        "records": 61
+      }
+    ],
+    "pubjay1": [
+      {
+        "id": "L10966864",
+        "name": "Roca Colorada Parque Natural Cerritos",
+        "region": "Sinaloa",
+        "country": "MX",
+        "records": 117
+      },
+      {
+        "id": "L895900",
+        "name": "Chacalilla (pueblo)",
+        "region": "Nayarit",
+        "country": "MX",
+        "records": 94
+      },
+      {
+        "id": "L454901",
+        "name": "Isla del Rey",
+        "region": "Nayarit",
+        "country": "MX",
+        "records": 93
+      }
+    ],
+    "rehtan1": [
+      {
+        "id": "L502887",
+        "name": "Reserva Ecológica Sierra de San Juan--La Noria",
+        "region": "Nayarit",
+        "country": "MX",
+        "records": 234
+      },
+      {
+        "id": "L2566666",
+        "name": "Reserva de La Chara Pinta (Tufted Jay Preserve)",
+        "region": "Sinaloa",
+        "country": "MX",
+        "records": 190
+      },
+      {
+        "id": "L2427704",
+        "name": "Cerro La Bufa",
+        "region": "Jalisco",
+        "country": "MX",
+        "records": 134
+      }
+    ],
+    "sabjay": [
+      {
+        "id": "L2170742",
+        "name": "Jardín Botánico Vallarta",
+        "region": "Jalisco",
+        "country": "MX",
+        "records": 1095
+      },
+      {
+        "id": "L372467",
+        "name": "Playa Yelapa",
+        "region": "Jalisco",
+        "country": "MX",
+        "records": 258
+      },
+      {
+        "id": "L22811267",
+        "name": "Rancho Primavera",
+        "region": "Jalisco",
+        "country": "MX",
+        "records": 213
+      }
+    ],
+    "simspa1": [
+      {
+        "id": "L5269938",
+        "name": "Parque Las Maravillas",
+        "region": "Ciudad de México",
+        "country": "MX",
+        "records": 237
+      },
+      {
+        "id": "L2999153",
+        "name": "Carretera Ciudad de México-Cuernavaca--La Cima II",
+        "region": "Ciudad de México",
+        "country": "MX",
+        "records": 103
+      },
+      {
+        "id": "L1040009",
+        "name": "Carretera Ciudad de México-Cuernavaca--La Cima I",
+        "region": "Ciudad de México",
+        "country": "MX",
+        "records": 48
+      }
+    ],
+    "slavir1": [
+      {
+        "id": "L282510",
+        "name": "Zona Arqueológica Monte Albán",
+        "region": "Oaxaca",
+        "country": "MX",
+        "records": 191
+      },
+      {
+        "id": "L2486356",
+        "name": "Zona Arqueológica Monte Albán--Camino Ecológico",
+        "region": "Oaxaca",
+        "country": "MX",
+        "records": 133
+      },
+      {
+        "id": "L3599333",
+        "name": "Ex-Hacienda El Aranjuez (acceso restringido, zona sujeta a usos y costumbres)",
+        "region": "Oaxaca",
+        "country": "MX",
+        "records": 40
+      }
+    ],
+    "spowre1": [
+      {
+        "id": "L15775563",
+        "name": "El Tejocote (acceso restringido)",
+        "region": "Michoacán",
+        "country": "MX",
+        "records": 394
+      },
+      {
+        "id": "L502887",
+        "name": "Reserva Ecológica Sierra de San Juan--La Noria",
+        "region": "Nayarit",
+        "country": "MX",
+        "records": 248
+      },
+      {
+        "id": "L8870546",
+        "name": "Escuela Nacional de Estudios Superiores Unidad Morelia",
+        "region": "Michoacán",
+        "country": "MX",
+        "records": 122
+      }
+    ],
+    "strwoo": [
+      {
+        "id": "L5269938",
+        "name": "Parque Las Maravillas",
+        "region": "Ciudad de México",
+        "country": "MX",
+        "records": 236
+      },
+      {
+        "id": "L1336382",
+        "name": "Camino Los Pescados-El Conejo",
+        "region": "Veracruz",
+        "country": "MX",
+        "records": 27
+      },
+      {
+        "id": "L1040009",
+        "name": "Carretera Ciudad de México-Cuernavaca--La Cima I",
+        "region": "Ciudad de México",
+        "country": "MX",
+        "records": 26
+      }
+    ],
+    "sumwre1": [
+      {
+        "id": "L3530481",
+        "name": "Santa Maria Jacatepec--Sumichrast's Wren Area",
+        "region": "Oaxaca",
+        "country": "MX",
+        "records": 75
+      },
+      {
+        "id": "L4334649",
+        "name": "Nacimiento del Río Atoyac",
+        "region": "Veracruz",
+        "country": "MX",
+        "records": 51
+      },
+      {
+        "id": "L282110",
+        "name": "Camino La Guadalupe--La Reforma",
+        "region": "Oaxaca",
+        "country": "MX",
+        "records": 45
+      }
+    ],
+    "tufjay1": [
+      {
+        "id": "L2566666",
+        "name": "Reserva de La Chara Pinta (Tufted Jay Preserve)",
+        "region": "Sinaloa",
+        "country": "MX",
+        "records": 146
+      },
+      {
+        "id": "L2190959",
+        "name": "Reserva de La Chara Pinta--(Km 200.5)",
+        "region": "Sinaloa",
+        "country": "MX",
+        "records": 73
+      },
+      {
+        "id": "L2190798",
+        "name": "Reserva de La Chara Pinta--Senda Arroyo",
+        "region": "Sinaloa",
+        "country": "MX",
+        "records": 53
+      }
+    ],
+    "whlgna3": [
+      {
+        "id": "L5913228",
+        "name": "Camino de grava entre el Corchito y Estero de Chicxulub",
+        "region": "Yucatán",
+        "country": "MX",
+        "records": 244
+      },
+      {
+        "id": "L4265640",
+        "name": "Camino a Misnébalam",
+        "region": "Yucatán",
+        "country": "MX",
+        "records": 231
+      },
+      {
+        "id": "L875713",
+        "name": "Reserva de la Biosfera Ría Celestún--Carretera 12",
+        "region": "Yucatán",
+        "country": "MX",
+        "records": 185
+      }
+    ],
+    "yucwre1": [
+      {
+        "id": "L5913228",
+        "name": "Camino de grava entre el Corchito y Estero de Chicxulub",
+        "region": "Yucatán",
+        "country": "MX",
+        "records": 259
+      },
+      {
+        "id": "L6274451",
+        "name": "Playón de Chuburná Puerto",
+        "region": "Yucatán",
+        "country": "MX",
+        "records": 239
+      },
+      {
+        "id": "L3622236",
+        "name": "Ejido San Salvador",
+        "region": "Yucatán",
+        "country": "MX",
+        "records": 209
+      }
+    ]
+  }
+}

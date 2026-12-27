@@ -1,0 +1,517 @@
+{
+  "source": "eBird Observation Dataset via GBIF, CC BY 4.0",
+  "url": "https://www.gbif.org/dataset/4fa7b334-ce0d-4e88-aaae-2e0c138d049e",
+  "years": [
+    2016,
+    2026
+  ],
+  "generated": "2026-12-27",
+  "species": {
+    "ashlau1": [
+      {
+        "id": "L5400563",
+        "name": "Sinharaja NP--Kudawa access",
+        "region": "Ratnapura",
+        "country": "LK",
+        "records": 319
+      },
+      {
+        "id": "L936689",
+        "name": "Sinharaja Forest Reserve",
+        "region": "Ratnapura",
+        "country": "LK",
+        "records": 291
+      },
+      {
+        "id": "L3398820",
+        "name": "Kudawa--Sri Lanka Spurfowl Site",
+        "region": "Ratnapura",
+        "country": "LK",
+        "records": 107
+      }
+    ],
+    "ceybuw1": [
+      {
+        "id": "L3989081",
+        "name": "Horton Plains National Park (General)",
+        "region": "Nuwara",
+        "country": "LK",
+        "records": 373
+      },
+      {
+        "id": "L20957293",
+        "name": "Horton plains",
+        "region": "Nuwara",
+        "country": "LK",
+        "records": 101
+      },
+      {
+        "id": "L4884276",
+        "name": "Horton Plains NP--World's End loop trail",
+        "region": "Nuwara",
+        "country": "LK",
+        "records": 44
+      }
+    ],
+    "ceymag1": [
+      {
+        "id": "L5400563",
+        "name": "Sinharaja NP--Kudawa access",
+        "region": "Ratnapura",
+        "country": "LK",
+        "records": 458
+      },
+      {
+        "id": "L936689",
+        "name": "Sinharaja Forest Reserve",
+        "region": "Ratnapura",
+        "country": "LK",
+        "records": 384
+      },
+      {
+        "id": "L3398827",
+        "name": "Siharaja Forest Reserve--Visitor Centre",
+        "region": "Ratnapura",
+        "country": "LK",
+        "records": 200
+      }
+    ],
+    "ceymyn1": [
+      {
+        "id": "L5400563",
+        "name": "Sinharaja NP--Kudawa access",
+        "region": "Ratnapura",
+        "country": "LK",
+        "records": 335
+      },
+      {
+        "id": "L936689",
+        "name": "Sinharaja Forest Reserve",
+        "region": "Ratnapura",
+        "country": "LK",
+        "records": 316
+      },
+      {
+        "id": "L5515099",
+        "name": "Sinharaja--Kudawa Village area",
+        "region": "Ratnapura",
+        "country": "LK",
+        "records": 221
+      }
+    ],
+    "ceyspu1": [
+      {
+        "id": "L5400563",
+        "name": "Sinharaja NP--Kudawa access",
+        "region": "Ratnapura",
+        "country": "LK",
+        "records": 241
+      },
+      {
+        "id": "L936689",
+        "name": "Sinharaja Forest Reserve",
+        "region": "Ratnapura",
+        "country": "LK",
+        "records": 232
+      },
+      {
+        "id": "L3398820",
+        "name": "Kudawa--Sri Lanka Spurfowl Site",
+        "region": "Ratnapura",
+        "country": "LK",
+        "records": 130
+      }
+    ],
+    "ceywhe1": [
+      {
+        "id": "L3989081",
+        "name": "Horton Plains National Park (General)",
+        "region": "Nuwara",
+        "country": "LK",
+        "records": 584
+      },
+      {
+        "id": "L936705",
+        "name": "Victoria Park",
+        "region": "Nuwara",
+        "country": "LK",
+        "records": 500
+      },
+      {
+        "id": "L20957293",
+        "name": "Horton plains",
+        "region": "Nuwara",
+        "country": "LK",
+        "records": 157
+      }
+    ],
+    "ceywht1": [
+      {
+        "id": "L3989081",
+        "name": "Horton Plains National Park (General)",
+        "region": "Nuwara",
+        "country": "LK",
+        "records": 288
+      },
+      {
+        "id": "L20957293",
+        "name": "Horton plains",
+        "region": "Nuwara",
+        "country": "LK",
+        "records": 95
+      },
+      {
+        "id": "L5605072",
+        "name": "Nuwara Eliya (General)",
+        "region": "Nuwara",
+        "country": "LK",
+        "records": 55
+      }
+    ],
+    "ceywop1": [
+      {
+        "id": "L3989081",
+        "name": "Horton Plains National Park (General)",
+        "region": "Nuwara",
+        "country": "LK",
+        "records": 329
+      },
+      {
+        "id": "L20957293",
+        "name": "Horton plains",
+        "region": "Nuwara",
+        "country": "LK",
+        "records": 89
+      },
+      {
+        "id": "L5400563",
+        "name": "Sinharaja NP--Kudawa access",
+        "region": "Ratnapura",
+        "country": "LK",
+        "records": 85
+      }
+    ],
+    "chbowl1": [
+      {
+        "id": "L5400563",
+        "name": "Sinharaja NP--Kudawa access",
+        "region": "Ratnapura",
+        "country": "LK",
+        "records": 160
+      },
+      {
+        "id": "L6441095",
+        "name": "Kitulgala--Sisira’s River Lounge",
+        "region": "Kegalla",
+        "country": "LK",
+        "records": 139
+      },
+      {
+        "id": "L936689",
+        "name": "Sinharaja Forest Reserve",
+        "region": "Ratnapura",
+        "country": "LK",
+        "records": 123
+      }
+    ],
+    "dubfly3": [
+      {
+        "id": "L3989081",
+        "name": "Horton Plains National Park (General)",
+        "region": "Nuwara",
+        "country": "LK",
+        "records": 452
+      },
+      {
+        "id": "L20957293",
+        "name": "Horton plains",
+        "region": "Nuwara",
+        "country": "LK",
+        "records": 132
+      },
+      {
+        "id": "L4855599",
+        "name": "Nuwara Eliya--Hakgala Botanical Gardens",
+        "region": "Nuwara",
+        "country": "LK",
+        "records": 96
+      }
+    ],
+    "grbcou2": [
+      {
+        "id": "L936689",
+        "name": "Sinharaja Forest Reserve",
+        "region": "Ratnapura",
+        "country": "LK",
+        "records": 223
+      },
+      {
+        "id": "L5400563",
+        "name": "Sinharaja NP--Kudawa access",
+        "region": "Ratnapura",
+        "country": "LK",
+        "records": 214
+      },
+      {
+        "id": "L5515099",
+        "name": "Sinharaja--Kudawa Village area",
+        "region": "Ratnapura",
+        "country": "LK",
+        "records": 134
+      }
+    ],
+    "laypar1": [
+      {
+        "id": "L5515099",
+        "name": "Sinharaja--Kudawa Village area",
+        "region": "Ratnapura",
+        "country": "LK",
+        "records": 321
+      },
+      {
+        "id": "L5400563",
+        "name": "Sinharaja NP--Kudawa access",
+        "region": "Ratnapura",
+        "country": "LK",
+        "records": 296
+      },
+      {
+        "id": "L936689",
+        "name": "Sinharaja Forest Reserve",
+        "region": "Ratnapura",
+        "country": "LK",
+        "records": 284
+      }
+    ],
+    "orbbab1": [
+      {
+        "id": "L5400563",
+        "name": "Sinharaja NP--Kudawa access",
+        "region": "Ratnapura",
+        "country": "LK",
+        "records": 455
+      },
+      {
+        "id": "L936689",
+        "name": "Sinharaja Forest Reserve",
+        "region": "Ratnapura",
+        "country": "LK",
+        "records": 427
+      },
+      {
+        "id": "L5515099",
+        "name": "Sinharaja--Kudawa Village area",
+        "region": "Ratnapura",
+        "country": "LK",
+        "records": 308
+      }
+    ],
+    "refmal1": [
+      {
+        "id": "L5400563",
+        "name": "Sinharaja NP--Kudawa access",
+        "region": "Ratnapura",
+        "country": "LK",
+        "records": 311
+      },
+      {
+        "id": "L936689",
+        "name": "Sinharaja Forest Reserve",
+        "region": "Ratnapura",
+        "country": "LK",
+        "records": 274
+      },
+      {
+        "id": "L3398827",
+        "name": "Siharaja Forest Reserve--Visitor Centre",
+        "region": "Ratnapura",
+        "country": "LK",
+        "records": 94
+      }
+    ],
+    "scathr5": [
+      {
+        "id": "L5400563",
+        "name": "Sinharaja NP--Kudawa access",
+        "region": "Ratnapura",
+        "country": "LK",
+        "records": 216
+      },
+      {
+        "id": "L936689",
+        "name": "Sinharaja Forest Reserve",
+        "region": "Ratnapura",
+        "country": "LK",
+        "records": 140
+      },
+      {
+        "id": "L3989081",
+        "name": "Horton Plains National Park (General)",
+        "region": "Nuwara",
+        "country": "LK",
+        "records": 64
+      }
+    ],
+    "sersco1": [
+      {
+        "id": "L936689",
+        "name": "Sinharaja Forest Reserve",
+        "region": "Ratnapura",
+        "country": "LK",
+        "records": 175
+      },
+      {
+        "id": "L5400563",
+        "name": "Sinharaja NP--Kudawa access",
+        "region": "Ratnapura",
+        "country": "LK",
+        "records": 116
+      },
+      {
+        "id": "L4985570",
+        "name": "Kitulgala--Kelani Valley/Makandawa Forest Reserve",
+        "region": "Kegalla",
+        "country": "LK",
+        "records": 83
+      }
+    ],
+    "spwthr1": [
+      {
+        "id": "L5400563",
+        "name": "Sinharaja NP--Kudawa access",
+        "region": "Ratnapura",
+        "country": "LK",
+        "records": 407
+      },
+      {
+        "id": "L936689",
+        "name": "Sinharaja Forest Reserve",
+        "region": "Ratnapura",
+        "country": "LK",
+        "records": 338
+      },
+      {
+        "id": "L4985570",
+        "name": "Kitulgala--Kelani Valley/Makandawa Forest Reserve",
+        "region": "Kegalla",
+        "country": "LK",
+        "records": 148
+      }
+    ],
+    "srldro1": [
+      {
+        "id": "L5400563",
+        "name": "Sinharaja NP--Kudawa access",
+        "region": "Ratnapura",
+        "country": "LK",
+        "records": 459
+      },
+      {
+        "id": "L936689",
+        "name": "Sinharaja Forest Reserve",
+        "region": "Ratnapura",
+        "country": "LK",
+        "records": 401
+      },
+      {
+        "id": "L5515099",
+        "name": "Sinharaja--Kudawa Village area",
+        "region": "Ratnapura",
+        "country": "LK",
+        "records": 201
+      }
+    ],
+    "srlscb1": [
+      {
+        "id": "L5400563",
+        "name": "Sinharaja NP--Kudawa access",
+        "region": "Ratnapura",
+        "country": "LK",
+        "records": 332
+      },
+      {
+        "id": "L3989081",
+        "name": "Horton Plains National Park (General)",
+        "region": "Nuwara",
+        "country": "LK",
+        "records": 290
+      },
+      {
+        "id": "L936705",
+        "name": "Victoria Park",
+        "region": "Nuwara",
+        "country": "LK",
+        "records": 288
+      }
+    ],
+    "srlwoo1": [
+      {
+        "id": "L1122648",
+        "name": "Yala National Park (General)",
+        "region": "Hambantota",
+        "country": "LK",
+        "records": 466
+      },
+      {
+        "id": "L1078558",
+        "name": "Bundala NP (General)",
+        "region": "Hambantota",
+        "country": "LK",
+        "records": 159
+      },
+      {
+        "id": "L1122655",
+        "name": "Uda Walawe NP",
+        "region": "Monaragala",
+        "country": "LK",
+        "records": 110
+      }
+    ],
+    "whfsta2": [
+      {
+        "id": "L5400563",
+        "name": "Sinharaja NP--Kudawa access",
+        "region": "Ratnapura",
+        "country": "LK",
+        "records": 256
+      },
+      {
+        "id": "L936689",
+        "name": "Sinharaja Forest Reserve",
+        "region": "Ratnapura",
+        "country": "LK",
+        "records": 212
+      },
+      {
+        "id": "L3398827",
+        "name": "Siharaja Forest Reserve--Visitor Centre",
+        "region": "Ratnapura",
+        "country": "LK",
+        "records": 90
+      }
+    ],
+    "yeebul1": [
+      {
+        "id": "L3989081",
+        "name": "Horton Plains National Park (General)",
+        "region": "Nuwara",
+        "country": "LK",
+        "records": 532
+      },
+      {
+        "id": "L936705",
+        "name": "Victoria Park",
+        "region": "Nuwara",
+        "country": "LK",
+        "records": 442
+      },
+      {
+        "id": "L20957293",
+        "name": "Horton plains",
+        "region": "Nuwara",
+        "country": "LK",
+        "records": 149
+      }
+    ]
+  }
+}

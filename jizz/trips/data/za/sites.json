@@ -1,0 +1,487 @@
+{
+  "source": "eBird Observation Dataset via GBIF, CC BY 4.0",
+  "url": "https://www.gbif.org/dataset/4fa7b334-ce0d-4e88-aaae-2e0c138d049e",
+  "years": [
+    2016,
+    2026
+  ],
+  "generated": "2026-12-27",
+  "species": {
+    "blabus3": [
+      {
+        "id": "L930821",
+        "name": "West Coast NP (please consider using more specific locations)",
+        "region": "Western Cape",
+        "country": "ZA",
+        "records": 353
+      },
+      {
+        "id": "L920418",
+        "name": "West Coast NP--Abrahamskraal Hide",
+        "region": "Western Cape",
+        "country": "ZA",
+        "records": 236
+      },
+      {
+        "id": "L3890496",
+        "name": "Darling Hills/Groote Post Road",
+        "region": "Western Cape",
+        "country": "ZA",
+        "records": 171
+      }
+    ],
+    "blubus1": [
+      {
+        "id": "L8134157",
+        "name": "Karoo Gariep NR",
+        "region": "Northern Cape",
+        "country": "ZA",
+        "records": 142
+      },
+      {
+        "id": "L930824",
+        "name": "Wakkerstroom area (please consider more specific locations when appropriate)",
+        "region": "Mpumalanga",
+        "country": "ZA",
+        "records": 76
+      },
+      {
+        "id": "L3633826",
+        "name": "Devon Grasslands IBA (Mpumalanga Province)",
+        "region": "Mpumalanga",
+        "country": "ZA",
+        "records": 74
+      }
+    ],
+    "capcor1": [
+      {
+        "id": "L988998",
+        "name": "Betty's Bay--Stony Point NR",
+        "region": "Western Cape",
+        "country": "ZA",
+        "records": 976
+      },
+      {
+        "id": "L936100",
+        "name": "Boulders Beach",
+        "region": "Western Cape",
+        "country": "ZA",
+        "records": 732
+      },
+      {
+        "id": "L3436030",
+        "name": "Table Mt. NP--Cape of Good Hope (immediate area)",
+        "region": "Western Cape",
+        "country": "ZA",
+        "records": 466
+      }
+    ],
+    "capfra2": [
+      {
+        "id": "L920289",
+        "name": "Kirstenbosch Botanical Garden",
+        "region": "Western Cape",
+        "country": "ZA",
+        "records": 2280
+      },
+      {
+        "id": "L920374",
+        "name": "Strandfontein WTP",
+        "region": "Western Cape",
+        "country": "ZA",
+        "records": 1308
+      },
+      {
+        "id": "L920423",
+        "name": "West Coast NP--Geelbek Hides Vicinity",
+        "region": "Western Cape",
+        "country": "ZA",
+        "records": 543
+      }
+    ],
+    "capsis2": [
+      {
+        "id": "L930832",
+        "name": "Rooi-Els",
+        "region": "Western Cape",
+        "country": "ZA",
+        "records": 456
+      },
+      {
+        "id": "L988987",
+        "name": "Harold Porter Botanical Garden",
+        "region": "Western Cape",
+        "country": "ZA",
+        "records": 229
+      },
+      {
+        "id": "L920289",
+        "name": "Kirstenbosch Botanical Garden",
+        "region": "Western Cape",
+        "country": "ZA",
+        "records": 114
+      }
+    ],
+    "capsug1": [
+      {
+        "id": "L920289",
+        "name": "Kirstenbosch Botanical Garden",
+        "region": "Western Cape",
+        "country": "ZA",
+        "records": 1644
+      },
+      {
+        "id": "L930832",
+        "name": "Rooi-Els",
+        "region": "Western Cape",
+        "country": "ZA",
+        "records": 786
+      },
+      {
+        "id": "L988987",
+        "name": "Harold Porter Botanical Garden",
+        "region": "Western Cape",
+        "country": "ZA",
+        "records": 445
+      }
+    ],
+    "carthr1": [
+      {
+        "id": "L930832",
+        "name": "Rooi-Els",
+        "region": "Western Cape",
+        "country": "ZA",
+        "records": 776
+      },
+      {
+        "id": "L12159412",
+        "name": "Sani Pass (ZA)--low elevation (First 15km +-Sani Backpackers to ZA Border Post)",
+        "region": "Kwazulu-Natal",
+        "country": "ZA",
+        "records": 137
+      },
+      {
+        "id": "L10169199",
+        "name": "Sani Pass (ZA)--high elevation (Final 15km +-ZA Border Post to Lesotho Border Post)",
+        "region": "Kwazulu-Natal",
+        "country": "ZA",
+        "records": 110
+      }
+    ],
+    "drasis2": [
+      {
+        "id": "L10169199",
+        "name": "Sani Pass (ZA)--high elevation (Final 15km +-ZA Border Post to Lesotho Border Post)",
+        "region": "Kwazulu-Natal",
+        "country": "ZA",
+        "records": 170
+      },
+      {
+        "id": "L10169355",
+        "name": "Sani Pass (ZA)--Sani Mountain Lodge",
+        "region": "Kwazulu-Natal",
+        "country": "ZA",
+        "records": 60
+      },
+      {
+        "id": "L1070233",
+        "name": "Naudesnek Pass",
+        "region": "Eastern Cape",
+        "country": "ZA",
+        "records": 10
+      }
+    ],
+    "elblar1": [
+      {
+        "id": "L1482772",
+        "name": "Wakkerstroom--Yellow-breasted Pipit Fields (KZN)",
+        "region": "Kwazulu-Natal",
+        "country": "ZA",
+        "records": 115
+      },
+      {
+        "id": "L991675",
+        "name": "Suikerbosrand NR (Please consider more specific location)",
+        "region": "Gauteng",
+        "country": "ZA",
+        "records": 110
+      },
+      {
+        "id": "L930824",
+        "name": "Wakkerstroom area (please consider more specific locations when appropriate)",
+        "region": "Mpumalanga",
+        "country": "ZA",
+        "records": 71
+      }
+    ],
+    "ferlar2": [
+      {
+        "id": "L936082",
+        "name": "Koa Dunes",
+        "region": "Northern Cape",
+        "country": "ZA",
+        "records": 101
+      },
+      {
+        "id": "L1161977",
+        "name": "Brandvlei--vicinity",
+        "region": "Northern Cape",
+        "country": "ZA",
+        "records": 22
+      },
+      {
+        "id": "L17480922",
+        "name": "Brandvlei--Sak River bridge",
+        "region": "Northern Cape",
+        "country": "ZA",
+        "records": 5
+      }
+    ],
+    "forcan1": [
+      {
+        "id": "L920289",
+        "name": "Kirstenbosch Botanical Garden",
+        "region": "Western Cape",
+        "country": "ZA",
+        "records": 1602
+      },
+      {
+        "id": "L1070301",
+        "name": "Grootvadersbosch NR",
+        "region": "Western Cape",
+        "country": "ZA",
+        "records": 129
+      },
+      {
+        "id": "L1802423",
+        "name": "Karkloof--Benvie Farm",
+        "region": "Kwazulu-Natal",
+        "country": "ZA",
+        "records": 112
+      }
+    ],
+    "growoo1": [
+      {
+        "id": "L930832",
+        "name": "Rooi-Els",
+        "region": "Western Cape",
+        "country": "ZA",
+        "records": 384
+      },
+      {
+        "id": "L12159412",
+        "name": "Sani Pass (ZA)--low elevation (First 15km +-Sani Backpackers to ZA Border Post)",
+        "region": "Kwazulu-Natal",
+        "country": "ZA",
+        "records": 109
+      },
+      {
+        "id": "L10169199",
+        "name": "Sani Pass (ZA)--high elevation (Final 15km +-ZA Border Post to Lesotho Border Post)",
+        "region": "Kwazulu-Natal",
+        "country": "ZA",
+        "records": 108
+      }
+    ],
+    "gywfra1": [
+      {
+        "id": "L930821",
+        "name": "West Coast NP (please consider using more specific locations)",
+        "region": "Western Cape",
+        "country": "ZA",
+        "records": 239
+      },
+      {
+        "id": "L920423",
+        "name": "West Coast NP--Geelbek Hides Vicinity",
+        "region": "Western Cape",
+        "country": "ZA",
+        "records": 107
+      },
+      {
+        "id": "L920431",
+        "name": "West Coast NP--Seeberg Hide",
+        "region": "Western Cape",
+        "country": "ZA",
+        "records": 103
+      }
+    ],
+    "hotbut1": [
+      {
+        "id": "L10336263",
+        "name": "Sandberg Fynbos Reserve",
+        "region": "Western Cape",
+        "country": "ZA",
+        "records": 54
+      },
+      {
+        "id": "L972659",
+        "name": "Sir Lowry's Pass",
+        "region": "Western Cape",
+        "country": "ZA",
+        "records": 28
+      }
+    ],
+    "knswar1": [
+      {
+        "id": "L1070301",
+        "name": "Grootvadersbosch NR",
+        "region": "Western Cape",
+        "country": "ZA",
+        "records": 104
+      },
+      {
+        "id": "L988168",
+        "name": "Wilderness NP--Half-collared Kingfisher Trail",
+        "region": "Western Cape",
+        "country": "ZA",
+        "records": 77
+      },
+      {
+        "id": "L22547224",
+        "name": "Kloof--Msinsi Community Conservancy",
+        "region": "Kwazulu-Natal",
+        "country": "ZA",
+        "records": 39
+      }
+    ],
+    "orbroc1": [
+      {
+        "id": "L10169199",
+        "name": "Sani Pass (ZA)--high elevation (Final 15km +-ZA Border Post to Lesotho Border Post)",
+        "region": "Kwazulu-Natal",
+        "country": "ZA",
+        "records": 195
+      },
+      {
+        "id": "L10169355",
+        "name": "Sani Pass (ZA)--Sani Mountain Lodge",
+        "region": "Kwazulu-Natal",
+        "country": "ZA",
+        "records": 71
+      },
+      {
+        "id": "L12016278",
+        "name": "Sentinel--Car Park to Chain Ladders",
+        "region": "Free State",
+        "country": "ZA",
+        "records": 20
+      }
+    ],
+    "orbsun2": [
+      {
+        "id": "L930832",
+        "name": "Rooi-Els",
+        "region": "Western Cape",
+        "country": "ZA",
+        "records": 1083
+      },
+      {
+        "id": "L920289",
+        "name": "Kirstenbosch Botanical Garden",
+        "region": "Western Cape",
+        "country": "ZA",
+        "records": 948
+      },
+      {
+        "id": "L988987",
+        "name": "Harold Porter Botanical Garden",
+        "region": "Western Cape",
+        "country": "ZA",
+        "records": 474
+      }
+    ],
+    "procan1": [
+      {
+        "id": "L1774805",
+        "name": "Kransvlei Poort",
+        "region": "Western Cape",
+        "country": "ZA",
+        "records": 72
+      },
+      {
+        "id": "L1451479",
+        "name": "Swartberg Pass",
+        "region": "Western Cape",
+        "country": "ZA",
+        "records": 23
+      },
+      {
+        "id": "L3863112",
+        "name": "Gydo Pass",
+        "region": "Western Cape",
+        "country": "ZA",
+        "records": 23
+      }
+    ],
+    "rufroc1": [
+      {
+        "id": "L930832",
+        "name": "Rooi-Els",
+        "region": "Western Cape",
+        "country": "ZA",
+        "records": 996
+      },
+      {
+        "id": "L972659",
+        "name": "Sir Lowry's Pass",
+        "region": "Western Cape",
+        "country": "ZA",
+        "records": 111
+      },
+      {
+        "id": "L7158681",
+        "name": "Blue Hill Escape",
+        "region": "Western Cape",
+        "country": "ZA",
+        "records": 73
+      }
+    ],
+    "viswar1": [
+      {
+        "id": "L988987",
+        "name": "Harold Porter Botanical Garden",
+        "region": "Western Cape",
+        "country": "ZA",
+        "records": 256
+      },
+      {
+        "id": "L972659",
+        "name": "Sir Lowry's Pass",
+        "region": "Western Cape",
+        "country": "ZA",
+        "records": 142
+      },
+      {
+        "id": "L930832",
+        "name": "Rooi-Els",
+        "region": "Western Cape",
+        "country": "ZA",
+        "records": 130
+      }
+    ],
+    "yebpip2": [
+      {
+        "id": "L1482772",
+        "name": "Wakkerstroom--Yellow-breasted Pipit Fields (KZN)",
+        "region": "Kwazulu-Natal",
+        "country": "ZA",
+        "records": 119
+      },
+      {
+        "id": "L930824",
+        "name": "Wakkerstroom area (please consider more specific locations when appropriate)",
+        "region": "Mpumalanga",
+        "country": "ZA",
+        "records": 44
+      },
+      {
+        "id": "L8019242",
+        "name": "Groenvlei",
+        "region": "Kwazulu-Natal",
+        "country": "ZA",
+        "records": 37
+      }
+    ]
+  }
+}
