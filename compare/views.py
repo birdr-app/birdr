@@ -17,7 +17,6 @@ from .serializers import (
     ComparisonRequestSerializer, CreateComparisonRequestSerializer
 )
 from .ai_service import AIComparisonService, ComparisonGenerationError
-from .scraper import BirdsOfTheWorldScraper
 from jizz.models import Species
 
 LOGIN_REQUIRED_MESSAGE = 'Log in to generate a comparison for this pair.'
@@ -306,76 +305,6 @@ class ComparisonRequestView(APIView):
             context={'request': request, 'generate_translation': False},
         )
         return Response(serializer.data)
-
-
-class ScrapeSpeciesView(APIView):
-    """
-    API endpoint for scraping species data from Birds of the World.
-    """
-    permission_classes = [AllowAny]
-    authentication_classes = []  # No authentication required
-    
-    def post(self, request):
-        """Scrape species data."""
-        species_id = request.data.get('species_id')
-        species_code = request.data.get('species_code')
-        url = request.data.get('url')
-        
-        if not species_id and not species_code:
-            return Response(
-                {'error': 'Either species_id or species_code is required'},
-                status=status.HTTP_400_BAD_REQUEST
-            )
-        
-        # Get species
-        if species_id:
-            species = get_object_or_404(Species, id=species_id)
-        else:
-            species = get_object_or_404(Species, code=species_code)
-        
-        # Scrape data
-        scraper = BirdsOfTheWorldScraper()
-        scraped_data = scraper.scrape_species(
-            species.code, 
-            url=url,
-            species_name=species.name,
-            scientific_name=species.name_latin
-        )
-        
-        if not scraped_data or 'traits' not in scraped_data:
-            return Response(
-                {'error': 'Failed to scrape data or no data found'},
-                status=status.HTTP_404_NOT_FOUND
-            )
-        
-        # Save traits
-        created_traits = []
-        for category, trait_data in scraped_data['traits'].items():
-            trait, created = SpeciesTrait.objects.get_or_create(
-                species=species,
-                category=category,
-                title=trait_data['title'],
-                defaults={
-                    'content': trait_data['content'],
-                    'source_url': scraped_data.get('source_url'),
-                    'section': trait_data.get('section')
-                }
-            )
-            if not created:
-                # Update existing trait
-                trait.content = trait_data['content']
-                trait.source_url = scraped_data.get('source_url')
-                trait.section = trait_data.get('section')
-                trait.save()
-            
-            created_traits.append(trait)
-        
-        return Response({
-            'species_id': species.id,
-            'species_name': species.name,
-            'traits_created': len(created_traits),
-            'traits': SpeciesTraitSerializer(created_traits, many=True).data
-        }, status=status.HTTP_201_CREATED)
 
 
 class CommunityComparisonSubmitView(APIView):

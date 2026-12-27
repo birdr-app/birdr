@@ -147,7 +147,7 @@ class CountryDetailView(DetailView):
         return context
 
 
-class CountryViewSet(viewsets.ModelViewSet):
+class CountryViewSet(viewsets.ReadOnlyModelViewSet):
     serializer_class = CountrySerializer
     queryset = Country.objects.exclude(countryspecies__isnull=True).all()
     pagination_class = None
