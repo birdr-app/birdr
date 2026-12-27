@@ -4,7 +4,7 @@ from django.db import migrations, models
 class Migration(migrations.Migration):
 
     dependencies = [
-        ('jizz', '0170_fundinggoal'),
+        ('jizz', '0171_shared_cache_table'),
     ]
 
     operations = [

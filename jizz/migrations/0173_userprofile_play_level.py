@@ -4,7 +4,7 @@ from django.db import migrations, models
 class Migration(migrations.Migration):
 
     dependencies = [
-        ('jizz', '0171_game_type_placement'),
+        ('jizz', '0172_game_type_placement'),
     ]
 
     operations = [
