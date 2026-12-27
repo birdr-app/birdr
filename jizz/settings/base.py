@@ -212,6 +212,16 @@ else:
         },
     }
 
+# For things that are slow to build and the same for everyone: unlike the default cache without
+# Redis (in-process memory), every web process sees it. The table comes from a migration.
+if REDIS_URL:
+    CACHES['shared'] = CACHES['default']
+else:
+    CACHES = {
+        'default': {'BACKEND': 'django.core.cache.backends.locmem.LocMemCache'},
+        'shared': {'BACKEND': 'django.core.cache.backends.db.DatabaseCache', 'LOCATION': 'django_shared_cache'},
+    }
+
 
 DATABASES = {
     'default': {
