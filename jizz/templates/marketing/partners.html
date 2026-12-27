@@ -1,0 +1,97 @@
+{% extends "marketing/base.html" %}
+{% block content %}
+<section class="hero">
+  <p class="kicker">For funders and partners</p>
+  <h1>Help people learn to know birds themselves</h1>
+  <p class="lead">Motmot is a free, open-source app for iPhone, Android and the web that trains bird identification with photos, video and sound.</p>
+  <div class="cta-row">
+    <a class="btn" href="mailto:info@motmot.club?subject=Funding%20or%20partnership">Get in touch</a>
+    <a class="btn secondary" href="/play">Try Motmot</a>
+  </div>
+</section>
+
+<section class="prose">
+  <h2>Mission</h2>
+  <p>An app can now name a bird for you. That is useful, but it does not teach you the bird. Field surveys, citizen science and conservation depend on people who can recognise what they see and hear, and who can judge whether a suggested name is right. Motmot is built to train that skill.</p>
+</section>
+
+<section class="prose">
+  <h2>Impact</h2>
+  <p>In {{ impact.month|date:"F Y" }}:</p>
+  <ul>
+    <li><strong>{{ impact.games }}</strong> games played</li>
+    <li><strong>{{ impact.players }}</strong> players</li>
+    <li>games on the bird lists of <strong>{{ impact.countries }}</strong> countries and regions</li>
+    <li>available in <strong>8</strong> languages</li>
+  </ul>
+  <p><a href="/data/games-played/">See the live usage data</a></p>
+</section>
+
+{% if pairs %}
+<section class="prose">
+  <h2>Research: which birds do people confuse?</h2>
+  <p>Every wrong answer shows which species someone mistook for which. Across many players this shows where identification is hard, which can inform teaching material and research into how people learn to identify species. These are the pairs confused most often:</p>
+  <ul>
+    {% for pair in pairs %}
+    <li>{% if pair.url %}<a href="{{ pair.url }}">{{ pair.low_name }} and {{ pair.high_name }}</a>{% else %}{{ pair.low_name }} and {{ pair.high_name }}{% endif %} ({{ pair.total_wrong }} wrong answers)</li>
+    {% endfor %}
+  </ul>
+  <p><a href="/data/quiz-mistakes/pairs/">All confusion pairs</a></p>
+</section>
+{% endif %}
+
+<section class="prose">
+  <h2>Education</h2>
+  <p>Motmot has <a href="/site/courses/">bird courses</a> that build up from common species to lookalikes, and <a href="/site/flocks/">Flocks</a>, which give a group its own quizzes, challenges and private leaderboard.</p>
+  <p>For bird clubs, observatories and educators this can mean a course for new members, preparation for an excursion or survey, or a training module for the species in your monitoring scheme.</p>
+</section>
+
+<section class="prose">
+  <h2>Open source</h2>
+  <p>All code is public on <a href="https://github.com/birdr-app/birdr">GitHub</a> under the GNU General Public License v3.</p>
+  <ul>
+    <li>Back end and API: Django</li>
+    <li>Web app: React</li>
+    <li>iPhone and Android apps: React Native</li>
+    <li>Species lists and names: eBird</li>
+    <li>Media: Creative Commons photos, video and sound from iNaturalist, Wikimedia Commons, GBIF, Observation.org and Xeno-canto</li>
+  </ul>
+</section>
+
+<section class="prose">
+  <h2>Roadmap for the next two years</h2>
+  <h3>2027: content you can trust</h3>
+  <ul>
+    <li>Expert review of photos and recordings, starting with the UK and the Western Palearctic</li>
+    <li>Identification notes for the most confused pairs</li>
+    <li>More recordings per species, including calls</li>
+  </ul>
+  <h3>2028: learning that adapts</h3>
+  <ul>
+    <li>Courses that follow each birder's learning curve</li>
+    <li>Training modules made together with bird organisations</li>
+    <li>Sharing what the confusion data shows about learning to identify birds</li>
+  </ul>
+</section>
+
+<section class="prose">
+  <h2>Projects you can fund</h2>
+  <p>Each project can be funded on its own. Ask for a plan and budget.</p>
+  <h3>Verified media</h3>
+  <p>Experienced birders check photos and recordings and remove wrong or unsuitable ones.</p>
+  <h3>Lookalike notes</h3>
+  <p>Short notes on how to separate pairs such as Willow Warbler and Chiffchaff, written or checked by experts and shown after an answer.</p>
+  <h3>Sound training</h3>
+  <p>More recordings per species, with calls and regional variants.</p>
+  <h3>A course or module for your organisation</h3>
+  <p>Commission training for your own region, species group or volunteers.</p>
+  <h3>Keeping Motmot free</h3>
+  <p>Cover hosting and media screening, so the app stays free and without ads.</p>
+</section>
+
+<section class="prose">
+  <h2>About the founder</h2>
+  <p>I am Loek van Gent: biologist, former university lecturer, birder and software developer. I started Motmot while preparing for a birding trip to Costa Rica. <a href="/site/page/about/">Read the story</a>.</p>
+  <p>Write to <a href="mailto:info@motmot.club?subject=Funding%20or%20partnership">info@motmot.club</a>.</p>
+</section>
+{% endblock %}

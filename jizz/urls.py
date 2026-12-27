@@ -30,6 +30,7 @@ from jizz.marketing.views import (
     survival_page,
 )
 from jizz.marketing import static_pages
+from jizz.marketing.partners import partners_page
 from jizz.marketing.api import SpeciesDescriptionView
 from jizz.marketing import sitemaps as marketing_sitemaps
 from jizz.marketing import course as marketing_course
@@ -379,6 +380,7 @@ urlpatterns = [
     path('site/my-tricky-birds/', intent_page, {'slug': 'my-tricky-birds'}, name='marketing-my-tricky-birds'),
     path('site/national-league/', national_league_page, name='marketing-national-league'),
     path('site/survival/', survival_page, name='marketing-survival'),
+    path('site/partners/', partners_page, name='marketing-partners'),
     path('site/courses/', marketing_course.courses_overview, name='marketing-courses'),
     path('site/vogelcursus/', marketing_course.course_index, name='marketing-course'),
     path('site/vogelcursus/les-<int:week>-<slug:slug>/', marketing_course.course_lesson, name='marketing-course-lesson'),
