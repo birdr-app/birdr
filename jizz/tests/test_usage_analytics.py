@@ -509,3 +509,10 @@ class UsageEventAdminTests(TestCase):
         self.assertIn('app_build', UsageEventAdmin.list_filter)
         self.assertIn('os_version', UsageEventAdmin.list_display)
 
+    def test_staff_api_includes_top_ips(self):
+        User.objects.create_user('boss', password='x', is_staff=True)
+        client = Client()
+        client.force_login(User.objects.get(username='boss'))
+        UsageEvent.objects.create(path='/a', ip_address='10.0.0.7')
+        response = client.get(reverse('staff-usage-api'))
+        self.assertEqual(response.json()['top_ips'][0]['ip_address'], '10.0.0.7')
