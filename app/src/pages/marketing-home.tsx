@@ -300,6 +300,7 @@ export function MarketingHomePage() {
                 <Link href="/site/flocks/">Flocks</Link>
                 <Link href="/site/faq/">FAQ</Link>
                 <Link href="/site/community/">Community</Link>
+                <Link href="https://buy.stripe.com/9B63cxbog6bzgWJ1gv7Vm00" target="_blank" rel="noopener noreferrer">Support Motmot</Link>
                 <Link href="/site/page/about/">About</Link>
                 <Link href="/site/page/privacy/">Privacy</Link>
                 <Link href="mailto:info@goedloek.nl">Contact</Link>

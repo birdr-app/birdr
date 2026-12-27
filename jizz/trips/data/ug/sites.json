@@ -1,0 +1,34 @@
+{
+  "source": "eBird Observation Dataset via GBIF, CC BY 4.0",
+  "url": "https://www.gbif.org/dataset/4fa7b334-ce0d-4e88-aaae-2e0c138d049e",
+  "years": [
+    2016,
+    2026
+  ],
+  "generated": "2026-12-27",
+  "species": {
+    "foxwea1": [
+      {
+        "id": "L10833409",
+        "name": "Pian Upe Wildlife Reserve--Mbale-Moroto Rd",
+        "region": "Northern",
+        "country": "UG",
+        "records": 59
+      },
+      {
+        "id": "L14765271",
+        "name": "Pian Upe Wildlife Reserve--Headquarters",
+        "region": "Northern",
+        "country": "UG",
+        "records": 31
+      },
+      {
+        "id": "L4529351",
+        "name": "Pian Upe Wildlife Reserve",
+        "region": "Northern",
+        "country": "UG",
+        "records": 14
+      }
+    ]
+  }
+}

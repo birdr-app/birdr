@@ -201,6 +201,12 @@ export const UserMenu = ({ onOpenLoginModal, isOpen = true }: UserMenuProps) => 
           <Link href="/course-photos" textDecoration="none">
             <FormattedMessage id="course_photos_title" defaultMessage="Select course photos" />
           </Link>
+          <Link href="/course-photos?course=uk-beginners" textDecoration="none">
+            <FormattedMessage id="course_photos_uk" defaultMessage="Select photos: UK beginners" />
+          </Link>
+          <Link href="/course-photos?course=nw-europe-advanced" textDecoration="none">
+            <FormattedMessage id="course_photos_advanced" defaultMessage="Select photos: NW Europe advanced" />
+          </Link>
           <Link href="/trip-photos" textDecoration="none">
             <FormattedMessage id="trip_photos_title" defaultMessage="Select trip photos" />
           </Link>

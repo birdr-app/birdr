@@ -1,0 +1,280 @@
+{
+  "source": "eBird Observation Dataset via GBIF, CC BY 4.0",
+  "url": "https://www.gbif.org/dataset/4fa7b334-ce0d-4e88-aaae-2e0c138d049e",
+  "years": [
+    2016,
+    2026
+  ],
+  "generated": "2026-12-27",
+  "species": {
+    "amawoo1": [
+      {
+        "id": "L1667891",
+        "name": "奄美大島--龍郷町--奄美自然観察の森 (Amami--Tatsugo--Amami Nature Forest)",
+        "region": "Kagoshima",
+        "country": "JP",
+        "records": 67
+      },
+      {
+        "id": "L7030521",
+        "name": "奄美大島--大和村--奄美フォレストポリス公園 (Amami--Yamato--Amami Forestpolis Park)",
+        "region": "Kagoshima",
+        "country": "JP",
+        "records": 53
+      },
+      {
+        "id": "L3936217",
+        "name": "奄美大島--奄美市--金作原原生林 (Amami--Amami City--Kinsakubaru Virgin Forest Reserve)",
+        "region": "Kagoshima",
+        "country": "JP",
+        "records": 32
+      }
+    ],
+    "bonhon1": [
+      {
+        "id": "L2428735",
+        "name": "母島--沖村/沖港 (Hahajima--Oki (village and port))",
+        "region": "Tokyo",
+        "country": "JP",
+        "records": 42
+      },
+      {
+        "id": "L1483669",
+        "name": "母島IBA (Hahajima (island) IBA)",
+        "region": "Tokyo",
+        "country": "JP",
+        "records": 15
+      },
+      {
+        "id": "L26427316",
+        "name": "母島--フルーツロード (Hahajima--Fruit Road)",
+        "region": "Tokyo",
+        "country": "JP",
+        "records": 9
+      }
+    ],
+    "izuthr1": [
+      {
+        "id": "L1494147",
+        "name": "三宅島--大路池 (Miyakejima--Tairo-ike)",
+        "region": "Tokyo",
+        "country": "JP",
+        "records": 162
+      },
+      {
+        "id": "L6843389",
+        "name": "三宅島--三宅島自然ふれあいセンター・アカコッコ館 (Miyakejima--Miyake Nature Center Akakokko Station (Akakokko-kan))",
+        "region": "Tokyo",
+        "country": "JP",
+        "records": 117
+      },
+      {
+        "id": "L28708365",
+        "name": "三宅島--大路池--アカコッコ館 (Miyakejima--Tairo Pond--Akakokko-kan)",
+        "region": "Tokyo",
+        "country": "JP",
+        "records": 60
+      }
+    ],
+    "japrob3": [
+      {
+        "id": "L1494147",
+        "name": "三宅島--大路池 (Miyakejima--Tairo-ike)",
+        "region": "Tokyo",
+        "country": "JP",
+        "records": 150
+      },
+      {
+        "id": "L6843389",
+        "name": "三宅島--三宅島自然ふれあいセンター・アカコッコ館 (Miyakejima--Miyake Nature Center Akakokko Station (Akakokko-kan))",
+        "region": "Tokyo",
+        "country": "JP",
+        "records": 109
+      },
+      {
+        "id": "L28708365",
+        "name": "三宅島--大路池--アカコッコ館 (Miyakejima--Tairo Pond--Akakokko-kan)",
+        "region": "Tokyo",
+        "country": "JP",
+        "records": 57
+      }
+    ],
+    "lidjay1": [
+      {
+        "id": "L1667891",
+        "name": "奄美大島--龍郷町--奄美自然観察の森 (Amami--Tatsugo--Amami Nature Forest)",
+        "region": "Kagoshima",
+        "country": "JP",
+        "records": 279
+      },
+      {
+        "id": "L3936217",
+        "name": "奄美大島--奄美市--金作原原生林 (Amami--Amami City--Kinsakubaru Virgin Forest Reserve)",
+        "region": "Kagoshima",
+        "country": "JP",
+        "records": 86
+      },
+      {
+        "id": "L7030521",
+        "name": "奄美大島--大和村--奄美フォレストポリス公園 (Amami--Yamato--Amami Forestpolis Park)",
+        "region": "Kagoshima",
+        "country": "JP",
+        "records": 29
+      }
+    ],
+    "okirai1": [
+      {
+        "id": "L5434363",
+        "name": "国頭村--アダ・ガーデンホテル沖縄 (Kunigami--Ada Garden Hotel Okinawa)",
+        "region": "Okinawa",
+        "country": "JP",
+        "records": 319
+      },
+      {
+        "id": "L1904708",
+        "name": "国頭村--やんばる学びの森 (Kunigami--Yanbaru Discovery Center)",
+        "region": "Okinawa",
+        "country": "JP",
+        "records": 63
+      },
+      {
+        "id": "L1482172",
+        "name": "国頭村--辺野喜ダム (Kunigami--Benoki Dam)",
+        "region": "Okinawa",
+        "country": "JP",
+        "records": 61
+      }
+    ],
+    "okiwoo1": [
+      {
+        "id": "L5434363",
+        "name": "国頭村--アダ・ガーデンホテル沖縄 (Kunigami--Ada Garden Hotel Okinawa)",
+        "region": "Okinawa",
+        "country": "JP",
+        "records": 105
+      },
+      {
+        "id": "L1667875",
+        "name": "国頭村--比地大滝 (Kunigami--Hiji Falls)",
+        "region": "Okinawa",
+        "country": "JP",
+        "records": 92
+      },
+      {
+        "id": "L1482172",
+        "name": "国頭村--辺野喜ダム (Kunigami--Benoki Dam)",
+        "region": "Okinawa",
+        "country": "JP",
+        "records": 55
+      }
+    ],
+    "ryurob2": [
+      {
+        "id": "L1667891",
+        "name": "奄美大島--龍郷町--奄美自然観察の森 (Amami--Tatsugo--Amami Nature Forest)",
+        "region": "Kagoshima",
+        "country": "JP",
+        "records": 275
+      },
+      {
+        "id": "L3936217",
+        "name": "奄美大島--奄美市--金作原原生林 (Amami--Amami City--Kinsakubaru Virgin Forest Reserve)",
+        "region": "Kagoshima",
+        "country": "JP",
+        "records": 74
+      },
+      {
+        "id": "L8882789",
+        "name": "奄美大島--龍郷町--奄美自然観察の森 展望台 (Amami--Tatsugo--Amami Nature Forest Observatory)",
+        "region": "Kagoshima",
+        "country": "JP",
+        "records": 19
+      }
+    ],
+    "ryurob3": [
+      {
+        "id": "L1667875",
+        "name": "国頭村--比地大滝 (Kunigami--Hiji Falls)",
+        "region": "Okinawa",
+        "country": "JP",
+        "records": 119
+      },
+      {
+        "id": "L5434363",
+        "name": "国頭村--アダ・ガーデンホテル沖縄 (Kunigami--Ada Garden Hotel Okinawa)",
+        "region": "Okinawa",
+        "country": "JP",
+        "records": 118
+      },
+      {
+        "id": "L1482172",
+        "name": "国頭村--辺野喜ダム (Kunigami--Benoki Dam)",
+        "region": "Okinawa",
+        "country": "JP",
+        "records": 79
+      }
+    ],
+    "scathr6": [
+      {
+        "id": "L1667891",
+        "name": "奄美大島--龍郷町--奄美自然観察の森 (Amami--Tatsugo--Amami Nature Forest)",
+        "region": "Kagoshima",
+        "country": "JP",
+        "records": 98
+      },
+      {
+        "id": "L3936217",
+        "name": "奄美大島--奄美市--金作原原生林 (Amami--Amami City--Kinsakubaru Virgin Forest Reserve)",
+        "region": "Kagoshima",
+        "country": "JP",
+        "records": 53
+      },
+      {
+        "id": "L14428665",
+        "name": "奄美大島--奄美市--三太郎峠 (Amami--Amami City--Santaro Pass)",
+        "region": "Kagoshima",
+        "country": "JP",
+        "records": 17
+      }
+    ],
+    "vartit2": [
+      {
+        "id": "L8899547",
+        "name": "西表島--西表島トレイルスタート (Iriomote--Iriomote Cross Island Trailhead)",
+        "region": "Okinawa",
+        "country": "JP",
+        "records": 14
+      },
+      {
+        "id": "L9810121",
+        "name": "石垣市--林道嵩田線 (Ishigaki--Kasada Forest Road)",
+        "region": "Okinawa",
+        "country": "JP",
+        "records": 8
+      }
+    ],
+    "vartit4": [
+      {
+        "id": "L1494147",
+        "name": "三宅島--大路池 (Miyakejima--Tairo-ike)",
+        "region": "Tokyo",
+        "country": "JP",
+        "records": 153
+      },
+      {
+        "id": "L6843389",
+        "name": "三宅島--三宅島自然ふれあいセンター・アカコッコ館 (Miyakejima--Miyake Nature Center Akakokko Station (Akakokko-kan))",
+        "region": "Tokyo",
+        "country": "JP",
+        "records": 86
+      },
+      {
+        "id": "L28708365",
+        "name": "三宅島--大路池--アカコッコ館 (Miyakejima--Tairo Pond--Akakokko-kan)",
+        "region": "Tokyo",
+        "country": "JP",
+        "records": 49
+      }
+    ]
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "source": "eBird Observation Dataset via GBIF, CC BY 4.0",
+  "url": "https://www.gbif.org/dataset/4fa7b334-ce0d-4e88-aaae-2e0c138d049e",
+  "years": [
+    2016,
+    2026
+  ],
+  "generated": "2026-12-27",
+  "species": {
+    "camlau1": [
+      {
+        "id": "L3172002",
+        "name": "Phnom Aural National Park (Hotspot Group, please use more specific location)",
+        "region": "Kâmpóng Spœ",
+        "country": "KH",
+        "records": 92
+      }
+    ],
+    "camtai1": [
+      {
+        "id": "L31708629",
+        "name": "Wat Pich Mkot (Wat Ta Kot), Arey Ksat",
+        "region": "Kândal",
+        "country": "KH",
+        "records": 327
+      },
+      {
+        "id": "L10071007",
+        "name": "7NG Road (Skyland)",
+        "region": "Kândal",
+        "country": "KH",
+        "records": 299
+      },
+      {
+        "id": "L6651966",
+        "name": "Boeng Tumpun/Boeng Choeung Ek (Hun Sen Blvd)",
+        "region": "Phnum Pénh",
+        "country": "KH",
+        "records": 293
+      }
+    ],
+    "fibflo3": [
+      {
+        "id": "L3172002",
+        "name": "Phnom Aural National Park (Hotspot Group, please use more specific location)",
+        "region": "Kâmpóng Spœ",
+        "country": "KH",
+        "records": 60
+      },
+      {
+        "id": "L1865896",
+        "name": "Bokor National Park (Hotspot Group only, please use more specific location)",
+        "region": "Kâmpôt",
+        "country": "KH",
+        "records": 28
+      },
+      {
+        "id": "L3517470",
+        "name": "Kirirom National Park (Hotspot Group, please use more specific location)",
+        "region": "Kaôh Kong",
+        "country": "KH",
+        "records": 13
+      }
+    ]
+  }
+}

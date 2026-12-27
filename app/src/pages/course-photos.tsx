@@ -49,7 +49,14 @@ const Select = chakra('select');
 
 const FIELD_TITLE: Record<PlumageField, string> = { sex: 'Sex', stage: 'Age', season: 'Season' };
 
-/** Staff page: choose the main, card and quiz photos of every bird in the beginners course. */
+/** Shown after the page title so staff can see which course they are editing. */
+const COURSE_NAMES: Record<string, string> = {
+  'nl-beginners': 'NL beginners',
+  'uk-beginners': 'UK beginners',
+  'nw-europe-advanced': 'NW Europe advanced',
+};
+
+/** Staff page: choose the main, card and quiz photos of every bird in a course (`?course=<slug>`). */
 export function CoursePhotosPage() {
   const courseSlug = photoCourseSlug();
   const weekKey = courseSlug === 'nl-beginners' ? 'course-photos-week' : `course-photos-week:${courseSlug}`;
@@ -122,6 +129,7 @@ export function CoursePhotosPage() {
       <Page.Header>
         <Heading color="gray.800" size="2xl">
           <FormattedMessage id="course_photos_title" defaultMessage="Select course photos" />
+          {COURSE_NAMES[courseSlug] ? ` · ${COURSE_NAMES[courseSlug]}` : ''}
         </Heading>
       </Page.Header>
       <Page.Body>

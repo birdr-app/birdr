@@ -1,0 +1,1956 @@
+{
+  "source": "eBird Observation Dataset via GBIF, CC BY 4.0",
+  "url": "https://www.gbif.org/dataset/4fa7b334-ce0d-4e88-aaae-2e0c138d049e",
+  "years": [
+    2016,
+    2026
+  ],
+  "generated": "2026-12-27",
+  "species": {
+    "ammrot1": [
+      {
+        "id": "L1856075",
+        "name": "Amber Mountain NP",
+        "region": "Antsiranana",
+        "country": "MG",
+        "records": 56
+      }
+    ],
+    "apptet1": [
+      {
+        "id": "L920160",
+        "name": "Zombitse-Vohibasia NP",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 331
+      }
+    ],
+    "arcnew1": [
+      {
+        "id": "L920191",
+        "name": "Ifaty--spiny forest reserves",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 310
+      },
+      {
+        "id": "L2238730",
+        "name": "Lac Tsimanampetsotsa",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 18
+      },
+      {
+        "id": "L11329231",
+        "name": "Ifaty--dry forest",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 12
+      }
+    ],
+    "ashcus2": [
+      {
+        "id": "L8122794",
+        "name": "PN Analamazoatra",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 194
+      },
+      {
+        "id": "L10960986",
+        "name": "Ranomafana NP",
+        "region": "Fianarantsoa",
+        "country": "MG",
+        "records": 189
+      },
+      {
+        "id": "L10941424",
+        "name": "PN Andasibe-Mantadia",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 119
+      }
+    ],
+    "bankes1": [
+      {
+        "id": "L920160",
+        "name": "Zombitse-Vohibasia NP",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 28
+      },
+      {
+        "id": "L4970058",
+        "name": "Ankarafantsika--Circuit Coquereli",
+        "region": "Mahajanga",
+        "country": "MG",
+        "records": 20
+      },
+      {
+        "id": "L958941",
+        "name": "Ankarafantsika NP (please use more precise locations)",
+        "region": "Mahajanga",
+        "country": "MG",
+        "records": 13
+      }
+    ],
+    "bervan1": [
+      {
+        "id": "L6489758",
+        "name": "Iaroka Forest",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 30
+      },
+      {
+        "id": "L4533040",
+        "name": "Ambodiforaha",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 9
+      },
+      {
+        "id": "L2574349",
+        "name": "Masoala NP (Antsiranana province)",
+        "region": "Antsiranana",
+        "country": "MG",
+        "records": 7
+      }
+    ],
+    "blucou1": [
+      {
+        "id": "L8122794",
+        "name": "PN Analamazoatra",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 264
+      },
+      {
+        "id": "L10960986",
+        "name": "Ranomafana NP",
+        "region": "Fianarantsoa",
+        "country": "MG",
+        "records": 219
+      },
+      {
+        "id": "L10941424",
+        "name": "PN Andasibe-Mantadia",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 203
+      }
+    ],
+    "bluvan3": [
+      {
+        "id": "L8122794",
+        "name": "PN Analamazoatra",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 217
+      },
+      {
+        "id": "L10960986",
+        "name": "Ranomafana NP",
+        "region": "Fianarantsoa",
+        "country": "MG",
+        "records": 181
+      },
+      {
+        "id": "L920160",
+        "name": "Zombitse-Vohibasia NP",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 132
+      }
+    ],
+    "bromes1": [
+      {
+        "id": "L10960986",
+        "name": "Ranomafana NP",
+        "region": "Fianarantsoa",
+        "country": "MG",
+        "records": 105
+      },
+      {
+        "id": "L10007555",
+        "name": "Ranomafana NP--Sahamalaotra Track",
+        "region": "Fianarantsoa",
+        "country": "MG",
+        "records": 60
+      },
+      {
+        "id": "L6342105",
+        "name": "Ranomafana NP--Varibolo",
+        "region": "Fianarantsoa",
+        "country": "MG",
+        "records": 54
+      }
+    ],
+    "chavan2": [
+      {
+        "id": "L920191",
+        "name": "Ifaty--spiny forest reserves",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 355
+      },
+      {
+        "id": "L8122794",
+        "name": "PN Analamazoatra",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 183
+      },
+      {
+        "id": "L3840135",
+        "name": "Hotel Feon'ny Ala",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 124
+      }
+    ],
+    "colnig1": [
+      {
+        "id": "L8122794",
+        "name": "PN Analamazoatra",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 149
+      },
+      {
+        "id": "L10941424",
+        "name": "PN Andasibe-Mantadia",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 67
+      },
+      {
+        "id": "L4943092",
+        "name": "V.O.I. M.M.A (Community Reserve)",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 50
+      }
+    ],
+    "comjer1": [
+      {
+        "id": "L920191",
+        "name": "Ifaty--spiny forest reserves",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 486
+      },
+      {
+        "id": "L920160",
+        "name": "Zombitse-Vohibasia NP",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 225
+      },
+      {
+        "id": "L8083407",
+        "name": "Parc de Tsarasaotra (Lac Alarobia)",
+        "region": "Antananarivo",
+        "country": "MG",
+        "records": 144
+      }
+    ],
+    "comnew1": [
+      {
+        "id": "L920191",
+        "name": "Ifaty--spiny forest reserves",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 356
+      },
+      {
+        "id": "L920160",
+        "name": "Zombitse-Vohibasia NP",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 272
+      },
+      {
+        "id": "L8122794",
+        "name": "PN Analamazoatra",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 271
+      }
+    ],
+    "coqcou1": [
+      {
+        "id": "L920160",
+        "name": "Zombitse-Vohibasia NP",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 255
+      },
+      {
+        "id": "L4970058",
+        "name": "Ankarafantsika--Circuit Coquereli",
+        "region": "Mahajanga",
+        "country": "MG",
+        "records": 179
+      },
+      {
+        "id": "L4970018",
+        "name": "Ankarafantsika--Circuit Retendrika",
+        "region": "Mahajanga",
+        "country": "MG",
+        "records": 80
+      }
+    ],
+    "crecou1": [
+      {
+        "id": "L920191",
+        "name": "Ifaty--spiny forest reserves",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 512
+      },
+      {
+        "id": "L4970058",
+        "name": "Ankarafantsika--Circuit Coquereli",
+        "region": "Mahajanga",
+        "country": "MG",
+        "records": 220
+      },
+      {
+        "id": "L920160",
+        "name": "Zombitse-Vohibasia NP",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 175
+      }
+    ],
+    "crobab1": [
+      {
+        "id": "L10960986",
+        "name": "Ranomafana NP",
+        "region": "Fianarantsoa",
+        "country": "MG",
+        "records": 104
+      },
+      {
+        "id": "L8122794",
+        "name": "PN Analamazoatra",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 69
+      },
+      {
+        "id": "L6342105",
+        "name": "Ranomafana NP--Varibolo",
+        "region": "Fianarantsoa",
+        "country": "MG",
+        "records": 65
+      }
+    ],
+    "crywar1": [
+      {
+        "id": "L6489758",
+        "name": "Iaroka Forest",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 85
+      },
+      {
+        "id": "L10007555",
+        "name": "Ranomafana NP--Sahamalaotra Track",
+        "region": "Fianarantsoa",
+        "country": "MG",
+        "records": 56
+      },
+      {
+        "id": "L10960986",
+        "name": "Ranomafana NP",
+        "region": "Fianarantsoa",
+        "country": "MG",
+        "records": 42
+      }
+    ],
+    "darnew1": [
+      {
+        "id": "L10007555",
+        "name": "Ranomafana NP--Sahamalaotra Track",
+        "region": "Fianarantsoa",
+        "country": "MG",
+        "records": 116
+      },
+      {
+        "id": "L6489758",
+        "name": "Iaroka Forest",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 90
+      },
+      {
+        "id": "L10960986",
+        "name": "Ranomafana NP",
+        "region": "Fianarantsoa",
+        "country": "MG",
+        "records": 78
+      }
+    ],
+    "giacou1": [
+      {
+        "id": "L920160",
+        "name": "Zombitse-Vohibasia NP",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 393
+      },
+      {
+        "id": "L920181",
+        "name": "Berenty Reserve",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 113
+      },
+      {
+        "id": "L11430148",
+        "name": "Kirindy Forest Reserve",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 58
+      }
+    ],
+    "gyhlov1": [
+      {
+        "id": "L920191",
+        "name": "Ifaty--spiny forest reserves",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 275
+      },
+      {
+        "id": "L1264880",
+        "name": "Anja Community Reserve",
+        "region": "Fianarantsoa",
+        "country": "MG",
+        "records": 112
+      },
+      {
+        "id": "L3350363",
+        "name": "Le Relais de la Reine/Le Jardin du Roy",
+        "region": "Fianarantsoa",
+        "country": "MG",
+        "records": 98
+      }
+    ],
+    "helvan1": [
+      {
+        "id": "L6466409",
+        "name": "Marojejy NP",
+        "region": "Antsiranana",
+        "country": "MG",
+        "records": 48
+      },
+      {
+        "id": "L6489758",
+        "name": "Iaroka Forest",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 47
+      },
+      {
+        "id": "L9336708",
+        "name": "Ecolodge chez Arol",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 24
+      }
+    ],
+    "hobvan1": [
+      {
+        "id": "L920191",
+        "name": "Ifaty--spiny forest reserves",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 183
+      },
+      {
+        "id": "L8122794",
+        "name": "PN Analamazoatra",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 101
+      },
+      {
+        "id": "L920160",
+        "name": "Zombitse-Vohibasia NP",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 92
+      }
+    ],
+    "humher1": [
+      {
+        "id": "L8083407",
+        "name": "Parc de Tsarasaotra (Lac Alarobia)",
+        "region": "Antananarivo",
+        "country": "MG",
+        "records": 166
+      },
+      {
+        "id": "L10968078",
+        "name": "Ankarafantsika NP--Lac Ravelobe",
+        "region": "Mahajanga",
+        "country": "MG",
+        "records": 72
+      },
+      {
+        "id": "L3099280",
+        "name": "Ifaty--salt pans",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 72
+      }
+    ],
+    "lafvan1": [
+      {
+        "id": "L920191",
+        "name": "Ifaty--spiny forest reserves",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 122
+      },
+      {
+        "id": "L8022895",
+        "name": "Aire protégée Tsinjoriake",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 54
+      },
+      {
+        "id": "L1250601",
+        "name": "La Table",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 39
+      }
+    ],
+    "litrot1": [
+      {
+        "id": "L2573962",
+        "name": "Anakao",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 165
+      },
+      {
+        "id": "L2238730",
+        "name": "Lac Tsimanampetsotsa",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 24
+      },
+      {
+        "id": "L2573953",
+        "name": "Nosy Ve",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 19
+      }
+    ],
+    "lobber1": [
+      {
+        "id": "L920160",
+        "name": "Zombitse-Vohibasia NP",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 219
+      },
+      {
+        "id": "L4970058",
+        "name": "Ankarafantsika--Circuit Coquereli",
+        "region": "Mahajanga",
+        "country": "MG",
+        "records": 181
+      },
+      {
+        "id": "L8122794",
+        "name": "PN Analamazoatra",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 171
+      }
+    ],
+    "ltgrol1": [
+      {
+        "id": "L920191",
+        "name": "Ifaty--spiny forest reserves",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 462
+      },
+      {
+        "id": "L11329231",
+        "name": "Ifaty--dry forest",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 21
+      }
+    ],
+    "mabpig1": [
+      {
+        "id": "L8122794",
+        "name": "PN Analamazoatra",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 170
+      },
+      {
+        "id": "L10960986",
+        "name": "Ranomafana NP",
+        "region": "Fianarantsoa",
+        "country": "MG",
+        "records": 157
+      },
+      {
+        "id": "L3840135",
+        "name": "Hotel Feon'ny Ala",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 136
+      }
+    ],
+    "madbut1": [
+      {
+        "id": "L920191",
+        "name": "Ifaty--spiny forest reserves",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 178
+      },
+      {
+        "id": "L10474778",
+        "name": "Arboretum d'Antsokay",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 89
+      },
+      {
+        "id": "L4111548",
+        "name": "Isalo NP--Namaza Canyon",
+        "region": "Fianarantsoa",
+        "country": "MG",
+        "records": 61
+      }
+    ],
+    "madcuh1": [
+      {
+        "id": "L920191",
+        "name": "Ifaty--spiny forest reserves",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 79
+      },
+      {
+        "id": "L920181",
+        "name": "Berenty Reserve",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 28
+      },
+      {
+        "id": "L920160",
+        "name": "Zombitse-Vohibasia NP",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 26
+      }
+    ],
+    "madflu1": [
+      {
+        "id": "L8122794",
+        "name": "PN Analamazoatra",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 135
+      },
+      {
+        "id": "L10941424",
+        "name": "PN Andasibe-Mantadia",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 100
+      },
+      {
+        "id": "L10007555",
+        "name": "Ranomafana NP--Sahamalaotra Track",
+        "region": "Fianarantsoa",
+        "country": "MG",
+        "records": 77
+      }
+    ],
+    "madgrp1": [
+      {
+        "id": "L4970018",
+        "name": "Ankarafantsika--Circuit Retendrika",
+        "region": "Mahajanga",
+        "country": "MG",
+        "records": 127
+      },
+      {
+        "id": "L4943092",
+        "name": "V.O.I. M.M.A (Community Reserve)",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 59
+      },
+      {
+        "id": "L10968078",
+        "name": "Ankarafantsika NP--Lac Ravelobe",
+        "region": "Mahajanga",
+        "country": "MG",
+        "records": 39
+      }
+    ],
+    "madhoo1": [
+      {
+        "id": "L920191",
+        "name": "Ifaty--spiny forest reserves",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 316
+      },
+      {
+        "id": "L4970058",
+        "name": "Ankarafantsika--Circuit Coquereli",
+        "region": "Mahajanga",
+        "country": "MG",
+        "records": 151
+      },
+      {
+        "id": "L3350363",
+        "name": "Le Relais de la Reine/Le Jardin du Roy",
+        "region": "Fianarantsoa",
+        "country": "MG",
+        "records": 149
+      }
+    ],
+    "madibi1": [
+      {
+        "id": "L4943092",
+        "name": "V.O.I. M.M.A (Community Reserve)",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 135
+      },
+      {
+        "id": "L8122794",
+        "name": "PN Analamazoatra",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 74
+      },
+      {
+        "id": "L10941424",
+        "name": "PN Andasibe-Mantadia",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 69
+      }
+    ],
+    "madjac1": [
+      {
+        "id": "L10968078",
+        "name": "Ankarafantsika NP--Lac Ravelobe",
+        "region": "Mahajanga",
+        "country": "MG",
+        "records": 93
+      },
+      {
+        "id": "L8083380",
+        "name": "Amboromdolo Pond",
+        "region": "Mahajanga",
+        "country": "MG",
+        "records": 39
+      },
+      {
+        "id": "L4970071",
+        "name": "Ankarafantsika Park Headquarters",
+        "region": "Mahajanga",
+        "country": "MG",
+        "records": 20
+      }
+    ],
+    "madpar2": [
+      {
+        "id": "L3350363",
+        "name": "Le Relais de la Reine/Le Jardin du Roy",
+        "region": "Fianarantsoa",
+        "country": "MG",
+        "records": 47
+      },
+      {
+        "id": "L1067579",
+        "name": "Isalo NP",
+        "region": "Fianarantsoa",
+        "country": "MG",
+        "records": 26
+      },
+      {
+        "id": "L10997311",
+        "name": "Musee d'Isalo",
+        "region": "Fianarantsoa",
+        "country": "MG",
+        "records": 16
+      }
+    ],
+    "madrai1": [
+      {
+        "id": "L10941424",
+        "name": "PN Andasibe-Mantadia",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 41
+      },
+      {
+        "id": "L4968088",
+        "name": "Vakona marsh",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 36
+      },
+      {
+        "id": "L11360178",
+        "name": "Andasibe-Mantadia National Park,Taomasina, Madagascar.",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 18
+      }
+    ],
+    "madsan1": [
+      {
+        "id": "L9659297",
+        "name": "Sandgrouse spot (ask at market for local guides)",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 72
+      },
+      {
+        "id": "L920181",
+        "name": "Berenty Reserve",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 54
+      },
+      {
+        "id": "L2238730",
+        "name": "Lac Tsimanampetsotsa",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 27
+      }
+    ],
+    "madsni1": [
+      {
+        "id": "L10151665",
+        "name": "D’Ankazomivada Community Reserve",
+        "region": "Fianarantsoa",
+        "country": "MG",
+        "records": 66
+      },
+      {
+        "id": "L8036373",
+        "name": "Torotorofotsy Wetland",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 39
+      },
+      {
+        "id": "L959078",
+        "name": "Amboditanimena Trail",
+        "region": "Fianarantsoa",
+        "country": "MG",
+        "records": 35
+      }
+    ],
+    "madspa1": [
+      {
+        "id": "L920191",
+        "name": "Ifaty--spiny forest reserves",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 120
+      },
+      {
+        "id": "L10941424",
+        "name": "PN Andasibe-Mantadia",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 23
+      },
+      {
+        "id": "L4970058",
+        "name": "Ankarafantsika--Circuit Coquereli",
+        "region": "Mahajanga",
+        "country": "MG",
+        "records": 22
+      }
+    ],
+    "madsta1": [
+      {
+        "id": "L10960986",
+        "name": "Ranomafana NP",
+        "region": "Fianarantsoa",
+        "country": "MG",
+        "records": 74
+      },
+      {
+        "id": "L8122794",
+        "name": "PN Analamazoatra",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 73
+      },
+      {
+        "id": "L10941424",
+        "name": "PN Andasibe-Mantadia",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 68
+      }
+    ],
+    "madwag1": [
+      {
+        "id": "L8122794",
+        "name": "PN Analamazoatra",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 257
+      },
+      {
+        "id": "L10960986",
+        "name": "Ranomafana NP",
+        "region": "Fianarantsoa",
+        "country": "MG",
+        "records": 230
+      },
+      {
+        "id": "L10941424",
+        "name": "PN Andasibe-Mantadia",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 195
+      }
+    ],
+    "madwor1": [
+      {
+        "id": "L8122794",
+        "name": "PN Analamazoatra",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 143
+      },
+      {
+        "id": "L4943092",
+        "name": "V.O.I. M.M.A (Community Reserve)",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 136
+      },
+      {
+        "id": "L10960986",
+        "name": "Ranomafana NP",
+        "region": "Fianarantsoa",
+        "country": "MG",
+        "records": 96
+      }
+    ],
+    "mafeag1": [
+      {
+        "id": "L10968078",
+        "name": "Ankarafantsika NP--Lac Ravelobe",
+        "region": "Mahajanga",
+        "country": "MG",
+        "records": 253
+      },
+      {
+        "id": "L4970071",
+        "name": "Ankarafantsika Park Headquarters",
+        "region": "Mahajanga",
+        "country": "MG",
+        "records": 36
+      },
+      {
+        "id": "L958941",
+        "name": "Ankarafantsika NP (please use more precise locations)",
+        "region": "Mahajanga",
+        "country": "MG",
+        "records": 34
+      }
+    ],
+    "mahhaw1": [
+      {
+        "id": "L920191",
+        "name": "Ifaty--spiny forest reserves",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 293
+      },
+      {
+        "id": "L10941424",
+        "name": "PN Andasibe-Mantadia",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 51
+      },
+      {
+        "id": "L2573338",
+        "name": "Bombetoka Bay",
+        "region": "Mahajanga",
+        "country": "MG",
+        "records": 27
+      }
+    ],
+    "mamrob1": [
+      {
+        "id": "L920191",
+        "name": "Ifaty--spiny forest reserves",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 441
+      },
+      {
+        "id": "L8122794",
+        "name": "PN Analamazoatra",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 339
+      },
+      {
+        "id": "L10960986",
+        "name": "Ranomafana NP",
+        "region": "Fianarantsoa",
+        "country": "MG",
+        "records": 303
+      }
+    ],
+    "mapkin1": [
+      {
+        "id": "L10941424",
+        "name": "PN Andasibe-Mantadia",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 93
+      },
+      {
+        "id": "L8122794",
+        "name": "PN Analamazoatra",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 90
+      },
+      {
+        "id": "L4943092",
+        "name": "V.O.I. M.M.A (Community Reserve)",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 85
+      }
+    ],
+    "marowl1": [
+      {
+        "id": "L4967865",
+        "name": "Lac Matsaborimena",
+        "region": "Mahajanga",
+        "country": "MG",
+        "records": 27
+      },
+      {
+        "id": "L4083984",
+        "name": "Bemanevika",
+        "region": "Mahajanga",
+        "country": "MG",
+        "records": 11
+      },
+      {
+        "id": "L11549072",
+        "name": "Bepaipaiky Camp (Peregrine Fund)",
+        "region": "Mahajanga",
+        "country": "MG",
+        "records": 5
+      }
+    ],
+    "maswar1": [
+      {
+        "id": "L8083407",
+        "name": "Parc de Tsarasaotra (Lac Alarobia)",
+        "region": "Antananarivo",
+        "country": "MG",
+        "records": 210
+      },
+      {
+        "id": "L2595790",
+        "name": "Belalanda Wetlands",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 136
+      },
+      {
+        "id": "L10941424",
+        "name": "PN Andasibe-Mantadia",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 55
+      }
+    ],
+    "mleowl1": [
+      {
+        "id": "L8122794",
+        "name": "PN Analamazoatra",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 79
+      },
+      {
+        "id": "L4943092",
+        "name": "V.O.I. M.M.A (Community Reserve)",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 48
+      },
+      {
+        "id": "L3936735",
+        "name": "Analamazaotra Forest Station",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 40
+      }
+    ],
+    "nuthat2": [
+      {
+        "id": "L8122794",
+        "name": "PN Analamazoatra",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 156
+      },
+      {
+        "id": "L10941424",
+        "name": "PN Andasibe-Mantadia",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 105
+      },
+      {
+        "id": "L4943092",
+        "name": "V.O.I. M.M.A (Community Reserve)",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 85
+      }
+    ],
+    "plgrol1": [
+      {
+        "id": "L10960986",
+        "name": "Ranomafana NP",
+        "region": "Fianarantsoa",
+        "country": "MG",
+        "records": 253
+      },
+      {
+        "id": "L6342105",
+        "name": "Ranomafana NP--Varibolo",
+        "region": "Fianarantsoa",
+        "country": "MG",
+        "records": 146
+      },
+      {
+        "id": "L10007555",
+        "name": "Ranomafana NP--Sahamalaotra Track",
+        "region": "Fianarantsoa",
+        "country": "MG",
+        "records": 132
+      }
+    ],
+    "polvan1": [
+      {
+        "id": "L10007555",
+        "name": "Ranomafana NP--Sahamalaotra Track",
+        "region": "Fianarantsoa",
+        "country": "MG",
+        "records": 114
+      },
+      {
+        "id": "L10960986",
+        "name": "Ranomafana NP",
+        "region": "Fianarantsoa",
+        "country": "MG",
+        "records": 110
+      },
+      {
+        "id": "L6342105",
+        "name": "Ranomafana NP--Varibolo",
+        "region": "Fianarantsoa",
+        "country": "MG",
+        "records": 61
+      }
+    ],
+    "ranwar1": [
+      {
+        "id": "L10960986",
+        "name": "Ranomafana NP",
+        "region": "Fianarantsoa",
+        "country": "MG",
+        "records": 103
+      },
+      {
+        "id": "L8122794",
+        "name": "PN Analamazoatra",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 103
+      },
+      {
+        "id": "L10941424",
+        "name": "PN Andasibe-Mantadia",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 90
+      }
+    ],
+    "rebcou1": [
+      {
+        "id": "L8122794",
+        "name": "PN Analamazoatra",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 88
+      },
+      {
+        "id": "L4943092",
+        "name": "V.O.I. M.M.A (Community Reserve)",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 84
+      },
+      {
+        "id": "L10941424",
+        "name": "PN Andasibe-Mantadia",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 46
+      }
+    ],
+    "reccou2": [
+      {
+        "id": "L920191",
+        "name": "Ifaty--spiny forest reserves",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 363
+      },
+      {
+        "id": "L4970058",
+        "name": "Ankarafantsika--Circuit Coquereli",
+        "region": "Mahajanga",
+        "country": "MG",
+        "records": 220
+      },
+      {
+        "id": "L10474778",
+        "name": "Arboretum d'Antsokay",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 125
+      }
+    ],
+    "redfod1": [
+      {
+        "id": "L8083407",
+        "name": "Parc de Tsarasaotra (Lac Alarobia)",
+        "region": "Antananarivo",
+        "country": "MG",
+        "records": 565
+      },
+      {
+        "id": "L920191",
+        "name": "Ifaty--spiny forest reserves",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 263
+      },
+      {
+        "id": "L6438347",
+        "name": "Relais de Plateux Hotel",
+        "region": "Antananarivo",
+        "country": "MG",
+        "records": 229
+      }
+    ],
+    "refcou1": [
+      {
+        "id": "L10960986",
+        "name": "Ranomafana NP",
+        "region": "Fianarantsoa",
+        "country": "MG",
+        "records": 139
+      },
+      {
+        "id": "L10007555",
+        "name": "Ranomafana NP--Sahamalaotra Track",
+        "region": "Fianarantsoa",
+        "country": "MG",
+        "records": 119
+      },
+      {
+        "id": "L8122794",
+        "name": "PN Analamazoatra",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 94
+      }
+    ],
+    "resvan1": [
+      {
+        "id": "L1250601",
+        "name": "La Table",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 100
+      },
+      {
+        "id": "L8022895",
+        "name": "Aire protégée Tsinjoriake",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 81
+      },
+      {
+        "id": "L2439115",
+        "name": "Road to St. Augustine",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 22
+      }
+    ],
+    "retvan1": [
+      {
+        "id": "L8122794",
+        "name": "PN Analamazoatra",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 254
+      },
+      {
+        "id": "L10960986",
+        "name": "Ranomafana NP",
+        "region": "Fianarantsoa",
+        "country": "MG",
+        "records": 205
+      },
+      {
+        "id": "L10941424",
+        "name": "PN Andasibe-Mantadia",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 160
+      }
+    ],
+    "rhgrol1": [
+      {
+        "id": "L10007555",
+        "name": "Ranomafana NP--Sahamalaotra Track",
+        "region": "Fianarantsoa",
+        "country": "MG",
+        "records": 123
+      },
+      {
+        "id": "L6489758",
+        "name": "Iaroka Forest",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 85
+      },
+      {
+        "id": "L10960986",
+        "name": "Ranomafana NP",
+        "region": "Fianarantsoa",
+        "country": "MG",
+        "records": 56
+      }
+    ],
+    "rufvan1": [
+      {
+        "id": "L4970058",
+        "name": "Ankarafantsika--Circuit Coquereli",
+        "region": "Mahajanga",
+        "country": "MG",
+        "records": 193
+      },
+      {
+        "id": "L920160",
+        "name": "Zombitse-Vohibasia NP",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 178
+      },
+      {
+        "id": "L10960986",
+        "name": "Ranomafana NP",
+        "region": "Fianarantsoa",
+        "country": "MG",
+        "records": 93
+      }
+    ],
+    "runcou1": [
+      {
+        "id": "L920191",
+        "name": "Ifaty--spiny forest reserves",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 505
+      },
+      {
+        "id": "L1250601",
+        "name": "La Table",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 29
+      },
+      {
+        "id": "L920181",
+        "name": "Berenty Reserve",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 29
+      }
+    ],
+    "sakrai1": [
+      {
+        "id": "L4084199",
+        "name": "Kinkony--Sakalava Rail site",
+        "region": "Mahajanga",
+        "country": "MG",
+        "records": 20
+      }
+    ],
+    "sakwea1": [
+      {
+        "id": "L920191",
+        "name": "Ifaty--spiny forest reserves",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 479
+      },
+      {
+        "id": "L10474778",
+        "name": "Arboretum d'Antsokay",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 161
+      },
+      {
+        "id": "L920181",
+        "name": "Berenty Reserve",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 132
+      }
+    ],
+    "scagrr1": [
+      {
+        "id": "L10941424",
+        "name": "PN Andasibe-Mantadia",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 101
+      },
+      {
+        "id": "L10960986",
+        "name": "Ranomafana NP",
+        "region": "Fianarantsoa",
+        "country": "MG",
+        "records": 94
+      },
+      {
+        "id": "L6342105",
+        "name": "Ranomafana NP--Varibolo",
+        "region": "Fianarantsoa",
+        "country": "MG",
+        "records": 70
+      }
+    ],
+    "schasi1": [
+      {
+        "id": "L4970018",
+        "name": "Ankarafantsika--Circuit Retendrika",
+        "region": "Mahajanga",
+        "country": "MG",
+        "records": 187
+      },
+      {
+        "id": "L958941",
+        "name": "Ankarafantsika NP (please use more precise locations)",
+        "region": "Mahajanga",
+        "country": "MG",
+        "records": 49
+      },
+      {
+        "id": "L4970071",
+        "name": "Ankarafantsika Park Headquarters",
+        "region": "Mahajanga",
+        "country": "MG",
+        "records": 27
+      }
+    ],
+    "sibvan1": [
+      {
+        "id": "L920191",
+        "name": "Ifaty--spiny forest reserves",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 292
+      },
+      {
+        "id": "L4970071",
+        "name": "Ankarafantsika Park Headquarters",
+        "region": "Mahajanga",
+        "country": "MG",
+        "records": 147
+      },
+      {
+        "id": "L4970058",
+        "name": "Ankarafantsika--Circuit Coquereli",
+        "region": "Mahajanga",
+        "country": "MG",
+        "records": 121
+      }
+    ],
+    "slgrol1": [
+      {
+        "id": "L10941424",
+        "name": "PN Andasibe-Mantadia",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 83
+      },
+      {
+        "id": "L9338205",
+        "name": "PN Mantadia--Circuit Eulophia",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 38
+      },
+      {
+        "id": "L11360178",
+        "name": "Andasibe-Mantadia National Park,Taomasina, Madagascar.",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 33
+      }
+    ],
+    "spetet1": [
+      {
+        "id": "L10960986",
+        "name": "Ranomafana NP",
+        "region": "Fianarantsoa",
+        "country": "MG",
+        "records": 205
+      },
+      {
+        "id": "L8122794",
+        "name": "PN Analamazoatra",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 198
+      },
+      {
+        "id": "L4943092",
+        "name": "V.O.I. M.M.A (Community Reserve)",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 131
+      }
+    ],
+    "sttjer1": [
+      {
+        "id": "L920191",
+        "name": "Ifaty--spiny forest reserves",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 362
+      },
+      {
+        "id": "L8122794",
+        "name": "PN Analamazoatra",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 120
+      },
+      {
+        "id": "L10941424",
+        "name": "PN Andasibe-Mantadia",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 94
+      }
+    ],
+    "subbrw1": [
+      {
+        "id": "L920191",
+        "name": "Ifaty--spiny forest reserves",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 179
+      },
+      {
+        "id": "L2573962",
+        "name": "Anakao",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 117
+      },
+      {
+        "id": "L10474778",
+        "name": "Arboretum d'Antsokay",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 80
+      }
+    ],
+    "submes1": [
+      {
+        "id": "L920191",
+        "name": "Ifaty--spiny forest reserves",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 406
+      },
+      {
+        "id": "L11329231",
+        "name": "Ifaty--dry forest",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 15
+      }
+    ],
+    "sunasi1": [
+      {
+        "id": "L10007555",
+        "name": "Ranomafana NP--Sahamalaotra Track",
+        "region": "Fianarantsoa",
+        "country": "MG",
+        "records": 162
+      },
+      {
+        "id": "L10960986",
+        "name": "Ranomafana NP",
+        "region": "Fianarantsoa",
+        "country": "MG",
+        "records": 113
+      },
+      {
+        "id": "L6489758",
+        "name": "Iaroka Forest",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 70
+      }
+    ],
+    "thamno2": [
+      {
+        "id": "L920191",
+        "name": "Ifaty--spiny forest reserves",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 255
+      },
+      {
+        "id": "L11329231",
+        "name": "Ifaty--dry forest",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 9
+      },
+      {
+        "id": "L2238730",
+        "name": "Lac Tsimanampetsotsa",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 8
+      }
+    ],
+    "tylvan1": [
+      {
+        "id": "L10960986",
+        "name": "Ranomafana NP",
+        "region": "Fianarantsoa",
+        "country": "MG",
+        "records": 225
+      },
+      {
+        "id": "L8122794",
+        "name": "PN Analamazoatra",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 177
+      },
+      {
+        "id": "L10007555",
+        "name": "Ranomafana NP--Sahamalaotra Track",
+        "region": "Fianarantsoa",
+        "country": "MG",
+        "records": 145
+      }
+    ],
+    "vadvan1": [
+      {
+        "id": "L4970058",
+        "name": "Ankarafantsika--Circuit Coquereli",
+        "region": "Mahajanga",
+        "country": "MG",
+        "records": 176
+      },
+      {
+        "id": "L958941",
+        "name": "Ankarafantsika NP (please use more precise locations)",
+        "region": "Mahajanga",
+        "country": "MG",
+        "records": 57
+      },
+      {
+        "id": "L4970071",
+        "name": "Ankarafantsika Park Headquarters",
+        "region": "Mahajanga",
+        "country": "MG",
+        "records": 45
+      }
+    ],
+    "velasi1": [
+      {
+        "id": "L10960986",
+        "name": "Ranomafana NP",
+        "region": "Fianarantsoa",
+        "country": "MG",
+        "records": 207
+      },
+      {
+        "id": "L10007555",
+        "name": "Ranomafana NP--Sahamalaotra Track",
+        "region": "Fianarantsoa",
+        "country": "MG",
+        "records": 153
+      },
+      {
+        "id": "L6342105",
+        "name": "Ranomafana NP--Varibolo",
+        "region": "Fianarantsoa",
+        "country": "MG",
+        "records": 107
+      }
+    ],
+    "vercou1": [
+      {
+        "id": "L1250601",
+        "name": "La Table",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 99
+      },
+      {
+        "id": "L8022895",
+        "name": "Aire protégée Tsinjoriake",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 89
+      },
+      {
+        "id": "L1894177",
+        "name": "Tsimanampetsotsa NP",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 38
+      }
+    ],
+    "warfly1": [
+      {
+        "id": "L10960986",
+        "name": "Ranomafana NP",
+        "region": "Fianarantsoa",
+        "country": "MG",
+        "records": 156
+      },
+      {
+        "id": "L8122794",
+        "name": "PN Analamazoatra",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 117
+      },
+      {
+        "id": "L10941424",
+        "name": "PN Andasibe-Mantadia",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 102
+      }
+    ],
+    "wetjer2": [
+      {
+        "id": "L10960986",
+        "name": "Ranomafana NP",
+        "region": "Fianarantsoa",
+        "country": "MG",
+        "records": 87
+      },
+      {
+        "id": "L10007555",
+        "name": "Ranomafana NP--Sahamalaotra Track",
+        "region": "Fianarantsoa",
+        "country": "MG",
+        "records": 65
+      },
+      {
+        "id": "L10941424",
+        "name": "PN Andasibe-Mantadia",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 40
+      }
+    ],
+    "whbmes2": [
+      {
+        "id": "L4970058",
+        "name": "Ankarafantsika--Circuit Coquereli",
+        "region": "Mahajanga",
+        "country": "MG",
+        "records": 155
+      },
+      {
+        "id": "L4970018",
+        "name": "Ankarafantsika--Circuit Retendrika",
+        "region": "Mahajanga",
+        "country": "MG",
+        "records": 100
+      },
+      {
+        "id": "L958941",
+        "name": "Ankarafantsika NP (please use more precise locations)",
+        "region": "Mahajanga",
+        "country": "MG",
+        "records": 61
+      }
+    ],
+    "whbowl1": [
+      {
+        "id": "L920160",
+        "name": "Zombitse-Vohibasia NP",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 304
+      },
+      {
+        "id": "L920181",
+        "name": "Berenty Reserve",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 120
+      },
+      {
+        "id": "L4111548",
+        "name": "Isalo NP--Namaza Canyon",
+        "region": "Fianarantsoa",
+        "country": "MG",
+        "records": 68
+      }
+    ],
+    "whhvan1": [
+      {
+        "id": "L920191",
+        "name": "Ifaty--spiny forest reserves",
+        "region": "Toliara",
+        "country": "MG",
+        "records": 145
+      },
+      {
+        "id": "L8122794",
+        "name": "PN Analamazoatra",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 97
+      },
+      {
+        "id": "L10960986",
+        "name": "Ranomafana NP",
+        "region": "Fianarantsoa",
+        "country": "MG",
+        "records": 83
+      }
+    ],
+    "whtoxy1": [
+      {
+        "id": "L10960986",
+        "name": "Ranomafana NP",
+        "region": "Fianarantsoa",
+        "country": "MG",
+        "records": 115
+      },
+      {
+        "id": "L10007555",
+        "name": "Ranomafana NP--Sahamalaotra Track",
+        "region": "Fianarantsoa",
+        "country": "MG",
+        "records": 78
+      },
+      {
+        "id": "L6489758",
+        "name": "Iaroka Forest",
+        "region": "Toamasina",
+        "country": "MG",
+        "records": 59
+      }
+    ],
+    "yebasi1": [
+      {
+        "id": "L10960986",
+        "name": "Ranomafana NP",
+        "region": "Fianarantsoa",
+        "country": "MG",
+        "records": 16
+      },
+      {
+        "id": "L959015",
+        "name": "Ranomafana NP--Vohiparara",
+        "region": "Fianarantsoa",
+        "country": "MG",
+        "records": 12
+      },
+      {
+        "id": "L10007555",
+        "name": "Ranomafana NP--Sahamalaotra Track",
+        "region": "Fianarantsoa",
+        "country": "MG",
+        "records": 7
+      }
+    ],
+    "yeboxy1": [
+      {
+        "id": "L10007555",
+        "name": "Ranomafana NP--Sahamalaotra Track",
+        "region": "Fianarantsoa",
+        "country": "MG",
+        "records": 87
+      },
+      {
+        "id": "L959015",
+        "name": "Ranomafana NP--Vohiparara",
+        "region": "Fianarantsoa",
+        "country": "MG",
+        "records": 42
+      },
+      {
+        "id": "L10960986",
+        "name": "Ranomafana NP",
+        "region": "Fianarantsoa",
+        "country": "MG",
+        "records": 25
+      }
+    ]
+  }
+}

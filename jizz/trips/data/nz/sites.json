@@ -1,0 +1,494 @@
+{
+  "source": "eBird Observation Dataset via GBIF, CC BY 4.0",
+  "url": "https://www.gbif.org/dataset/4fa7b334-ce0d-4e88-aaae-2e0c138d049e",
+  "years": [
+    2016,
+    2026
+  ],
+  "generated": "2026-12-27",
+  "species": {
+    "blasti1": [
+      {
+        "id": "L620463",
+        "name": "Ashley Estuary south end",
+        "region": "Canterbury",
+        "country": "NZ",
+        "records": 209
+      },
+      {
+        "id": "L2547530",
+        "name": "Glentanner",
+        "region": "Canterbury",
+        "country": "NZ",
+        "records": 192
+      },
+      {
+        "id": "L2345793",
+        "name": "Tasman Delta",
+        "region": "Canterbury",
+        "country": "NZ",
+        "records": 102
+      }
+    ],
+    "bluduc1": [
+      {
+        "id": "L4610658",
+        "name": "Turangi--Taupehi Scenic Reserve: Majors Bridge",
+        "region": "Waikato",
+        "country": "NZ",
+        "records": 244
+      },
+      {
+        "id": "L4610888",
+        "name": "Turangi--Red Hut Bridge river access",
+        "region": "Waikato",
+        "country": "NZ",
+        "records": 115
+      },
+      {
+        "id": "L615365",
+        "name": "Fiordland NP--Monkey Creek",
+        "region": "Southland",
+        "country": "NZ",
+        "records": 104
+      }
+    ],
+    "brosha1": [
+      {
+        "id": "L1917288",
+        "name": "Taiaroa Head--Royal Albatross Centre",
+        "region": "Otago",
+        "country": "NZ",
+        "records": 681
+      },
+      {
+        "id": "L847031",
+        "name": "Foveaux Strait (Stewart Island Ferry)",
+        "region": "Southland",
+        "country": "NZ",
+        "records": 539
+      },
+      {
+        "id": "L523092",
+        "name": "Rakiura NP--Ulva Island",
+        "region": "Southland",
+        "country": "NZ",
+        "records": 394
+      }
+    ],
+    "brotea1": [
+      {
+        "id": "L1344738",
+        "name": "Zealandia Te Mara a Tane Wildlife Sanctuary--General",
+        "region": "Wellington",
+        "country": "NZ",
+        "records": 748
+      },
+      {
+        "id": "L521267",
+        "name": "Tawharanui Regional Park",
+        "region": "Auckland",
+        "country": "NZ",
+        "records": 611
+      },
+      {
+        "id": "L1014714",
+        "name": "Tiritiri Matangi Scientific Reserve",
+        "region": "Auckland",
+        "country": "NZ",
+        "records": 538
+      }
+    ],
+    "kakapo2": [
+      {
+        "id": "L6673171",
+        "name": "Codfish Island/Whenua Hou (General)",
+        "region": "Southland",
+        "country": "NZ",
+        "records": 24
+      },
+      {
+        "id": "L3073141",
+        "name": "Fiordland NP--Anchor Island",
+        "region": "Southland",
+        "country": "NZ",
+        "records": 12
+      },
+      {
+        "id": "L2416262",
+        "name": "Codfish Island--Sealers Bay Hut & vicinity",
+        "region": "Southland",
+        "country": "NZ",
+        "records": 9
+      }
+    ],
+    "kokako3": [
+      {
+        "id": "L1014714",
+        "name": "Tiritiri Matangi Scientific Reserve",
+        "region": "Auckland",
+        "country": "NZ",
+        "records": 864
+      },
+      {
+        "id": "L521243",
+        "name": "Tiritiri Matangi--Wattle Track",
+        "region": "Auckland",
+        "country": "NZ",
+        "records": 294
+      },
+      {
+        "id": "L783465",
+        "name": "Tiritiri Matangi--Ridge Track",
+        "region": "Auckland",
+        "country": "NZ",
+        "records": 127
+      }
+    ],
+    "liskiw1": [
+      {
+        "id": "L1344738",
+        "name": "Zealandia Te Mara a Tane Wildlife Sanctuary--General",
+        "region": "Wellington",
+        "country": "NZ",
+        "records": 244
+      },
+      {
+        "id": "L1014714",
+        "name": "Tiritiri Matangi Scientific Reserve",
+        "region": "Auckland",
+        "country": "NZ",
+        "records": 149
+      },
+      {
+        "id": "L3339551",
+        "name": "Kapiti Island Lodge",
+        "region": "Wellington",
+        "country": "NZ",
+        "records": 104
+      }
+    ],
+    "nezrob2": [
+      {
+        "id": "L1344738",
+        "name": "Zealandia Te Mara a Tane Wildlife Sanctuary--General",
+        "region": "Wellington",
+        "country": "NZ",
+        "records": 1272
+      },
+      {
+        "id": "L1014714",
+        "name": "Tiritiri Matangi Scientific Reserve",
+        "region": "Auckland",
+        "country": "NZ",
+        "records": 1025
+      },
+      {
+        "id": "L521243",
+        "name": "Tiritiri Matangi--Wattle Track",
+        "region": "Auckland",
+        "country": "NZ",
+        "records": 423
+      }
+    ],
+    "nezstp1": [
+      {
+        "id": "L2899058",
+        "name": "Poor Knights Shelf Area",
+        "region": "Northland",
+        "country": "NZ",
+        "records": 165
+      },
+      {
+        "id": "L811676",
+        "name": "Hauraki Gulf Pelagic",
+        "region": "Auckland",
+        "country": "NZ",
+        "records": 105
+      },
+      {
+        "id": "L38460892",
+        "name": "Waters north of Hen and Chickens",
+        "region": "Northland",
+        "country": "NZ",
+        "records": 15
+      }
+    ],
+    "nibkiw1": [
+      {
+        "id": "L521267",
+        "name": "Tawharanui Regional Park",
+        "region": "Auckland",
+        "country": "NZ",
+        "records": 248
+      },
+      {
+        "id": "L4577809",
+        "name": "Tawharanui Regional Park--Mangatawhiri Track",
+        "region": "Auckland",
+        "country": "NZ",
+        "records": 86
+      },
+      {
+        "id": "L4153512",
+        "name": "Rangihoua Heritage Park, Bay of Islands",
+        "region": "Northland",
+        "country": "NZ",
+        "records": 79
+      }
+    ],
+    "okbkiw1": [
+      {
+        "id": "L630736",
+        "name": "Okarito--Pakihi Walk (Big Swamp)",
+        "region": "West Coast",
+        "country": "NZ",
+        "records": 125
+      },
+      {
+        "id": "L4298785",
+        "name": "Okarito Road",
+        "region": "West Coast",
+        "country": "NZ",
+        "records": 68
+      },
+      {
+        "id": "L615499",
+        "name": "Okarito (township area)",
+        "region": "West Coast",
+        "country": "NZ",
+        "records": 25
+      }
+    ],
+    "refpar4": [
+      {
+        "id": "L1014714",
+        "name": "Tiritiri Matangi Scientific Reserve",
+        "region": "Auckland",
+        "country": "NZ",
+        "records": 1029
+      },
+      {
+        "id": "L523092",
+        "name": "Rakiura NP--Ulva Island",
+        "region": "Southland",
+        "country": "NZ",
+        "records": 960
+      },
+      {
+        "id": "L1344738",
+        "name": "Zealandia Te Mara a Tane Wildlife Sanctuary--General",
+        "region": "Wellington",
+        "country": "NZ",
+        "records": 720
+      }
+    ],
+    "rofsha1": [
+      {
+        "id": "L1014678",
+        "name": "Queen Charlotte Sound",
+        "region": "Marlborough",
+        "country": "NZ",
+        "records": 290
+      },
+      {
+        "id": "L2033990",
+        "name": "Blumine Island | Oruawairua",
+        "region": "Marlborough",
+        "country": "NZ",
+        "records": 108
+      },
+      {
+        "id": "L3533862",
+        "name": "Marlborough Sounds--Tory Channel",
+        "region": "Marlborough",
+        "country": "NZ",
+        "records": 61
+      }
+    ],
+    "saddle2": [
+      {
+        "id": "L1344738",
+        "name": "Zealandia Te Mara a Tane Wildlife Sanctuary--General",
+        "region": "Wellington",
+        "country": "NZ",
+        "records": 1368
+      },
+      {
+        "id": "L1014714",
+        "name": "Tiritiri Matangi Scientific Reserve",
+        "region": "Auckland",
+        "country": "NZ",
+        "records": 1100
+      },
+      {
+        "id": "L521267",
+        "name": "Tawharanui Regional Park",
+        "region": "Auckland",
+        "country": "NZ",
+        "records": 500
+      }
+    ],
+    "saddle3": [
+      {
+        "id": "L1344738",
+        "name": "Zealandia Te Mara a Tane Wildlife Sanctuary--General",
+        "region": "Wellington",
+        "country": "NZ",
+        "records": 1368
+      },
+      {
+        "id": "L1014714",
+        "name": "Tiritiri Matangi Scientific Reserve",
+        "region": "Auckland",
+        "country": "NZ",
+        "records": 1100
+      },
+      {
+        "id": "L523092",
+        "name": "Rakiura NP--Ulva Island",
+        "region": "Southland",
+        "country": "NZ",
+        "records": 904
+      }
+    ],
+    "sobkiw1": [
+      {
+        "id": "L1014689",
+        "name": "Stewart Island--Oban & Halfmoon Bay",
+        "region": "Southland",
+        "country": "NZ",
+        "records": 184
+      },
+      {
+        "id": "L523092",
+        "name": "Rakiura NP--Ulva Island",
+        "region": "Southland",
+        "country": "NZ",
+        "records": 127
+      },
+      {
+        "id": "L8440261",
+        "name": "Oban--Traill Park/Raroa Walk",
+        "region": "Southland",
+        "country": "NZ",
+        "records": 88
+      }
+    ],
+    "stitch1": [
+      {
+        "id": "L1014714",
+        "name": "Tiritiri Matangi Scientific Reserve",
+        "region": "Auckland",
+        "country": "NZ",
+        "records": 1083
+      },
+      {
+        "id": "L1344738",
+        "name": "Zealandia Te Mara a Tane Wildlife Sanctuary--General",
+        "region": "Wellington",
+        "country": "NZ",
+        "records": 887
+      },
+      {
+        "id": "L521243",
+        "name": "Tiritiri Matangi--Wattle Track",
+        "region": "Auckland",
+        "country": "NZ",
+        "records": 433
+      }
+    ],
+    "takahe3": [
+      {
+        "id": "L1344738",
+        "name": "Zealandia Te Mara a Tane Wildlife Sanctuary--General",
+        "region": "Wellington",
+        "country": "NZ",
+        "records": 819
+      },
+      {
+        "id": "L1014714",
+        "name": "Tiritiri Matangi Scientific Reserve",
+        "region": "Auckland",
+        "country": "NZ",
+        "records": 624
+      },
+      {
+        "id": "L2520106",
+        "name": "Orokonui Ecosanctuary",
+        "region": "Otago",
+        "country": "NZ",
+        "records": 475
+      }
+    ],
+    "wrybil1": [
+      {
+        "id": "L3081837",
+        "name": "Miranda--main hide/Limeworks",
+        "region": "Waikato",
+        "country": "NZ",
+        "records": 921
+      },
+      {
+        "id": "L3448871",
+        "name": "Miranda--'Stilt Hide' & pools",
+        "region": "Waikato",
+        "country": "NZ",
+        "records": 612
+      },
+      {
+        "id": "L607213",
+        "name": "Miranda Shorebird Centre (Hides, ponds, and general area)",
+        "region": "Waikato",
+        "country": "NZ",
+        "records": 433
+      }
+    ],
+    "yeepen1": [
+      {
+        "id": "L31613645",
+        "name": "Katiki Point",
+        "region": "Otago",
+        "country": "NZ",
+        "records": 294
+      },
+      {
+        "id": "L847066",
+        "name": "Oamaru--Bushy Beach Scenic Reserve",
+        "region": "Otago",
+        "country": "NZ",
+        "records": 170
+      },
+      {
+        "id": "L3742757",
+        "name": "Penguin Place (Wild birds only--Paid Tours)",
+        "region": "Otago",
+        "country": "NZ",
+        "records": 140
+      }
+    ],
+    "yellow3": [
+      {
+        "id": "L523092",
+        "name": "Rakiura NP--Ulva Island",
+        "region": "Southland",
+        "country": "NZ",
+        "records": 906
+      },
+      {
+        "id": "L10091256",
+        "name": "Ulva Island West End",
+        "region": "Southland",
+        "country": "NZ",
+        "records": 214
+      },
+      {
+        "id": "L6673171",
+        "name": "Codfish Island/Whenua Hou (General)",
+        "region": "Southland",
+        "country": "NZ",
+        "records": 81
+      }
+    ]
+  }
+}

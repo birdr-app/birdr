@@ -334,6 +334,16 @@ The species list becomes the birds reported at those hotspots in that month, and
 to it; the texts stay the same. Progress could also be shown per stop ("Ready for Sinharaja: 81%").
 The endemics chapter's "where to find them" cards are the first place to link hotspots.
 
+## Where to see it
+
+Cards of endemics (and `regional_specialities` from `scope.json`) list up to three public eBird
+hotspots. `trip_prep_sites --country CO` (or `--all`) writes `jizz/trips/data/<cc>/sites.json`,
+shared by the country trip and its packs: record counts per location over the last ten years from
+eBird's GBIF dataset (CC BY 4.0, show the attribution), names from the eBird API (needs
+`EBIRD_API_TOKEN`; non-commercial use). A bird whose top hotspots hold under 15% of its records is
+widespread and gets none. Counts show where people report a bird, not the chance of seeing it, and
+cover all months. Rerun after adding endemics to a trip.
+
 ## Open questions
 
 1. Do rare endemics count towards the main percentage, or only towards the endemics counter?

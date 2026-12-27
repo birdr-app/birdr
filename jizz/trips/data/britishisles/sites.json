@@ -1,0 +1,34 @@
+{
+  "source": "eBird Observation Dataset via GBIF, CC BY 4.0",
+  "url": "https://www.gbif.org/dataset/4fa7b334-ce0d-4e88-aaae-2e0c138d049e",
+  "years": [
+    2016,
+    2026
+  ],
+  "generated": "2026-12-27",
+  "species": {
+    "scocro1": [
+      {
+        "id": "L1222037",
+        "name": "Linn of Dee",
+        "region": "Scotland",
+        "country": "GB",
+        "records": 9
+      },
+      {
+        "id": "L1868470",
+        "name": "Muir of Dinnet NNR",
+        "region": "Scotland",
+        "country": "GB",
+        "records": 6
+      },
+      {
+        "id": "L6218957",
+        "name": "Cairngorms NP (General; please use more specific hotspot if possible)",
+        "region": "Scotland",
+        "country": "GB",
+        "records": 6
+      }
+    ]
+  }
+}

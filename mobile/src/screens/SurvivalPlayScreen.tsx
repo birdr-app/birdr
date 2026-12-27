@@ -33,6 +33,7 @@ import {
 } from '../components/AnswerFeedback';
 import { SpeciesViewButton } from '../components/SpeciesViewButton';
 import { ComparisonButton } from '../components/ComparisonButton';
+import { SpeciesMediaModal, type SpeciesMediaData } from '../components/SpeciesMediaModal';
 import { QuestionMediaView } from '../components/QuestionMediaView';
 import { QuestionLoadingFeather } from '../components/QuestionLoadingFeather';
 import { SpeedChallengeTimer } from '../components/SpeedChallengeTimer';
@@ -91,6 +92,7 @@ export function SurvivalPlayScreen() {
   const [runOver, setRunOver] = useState(false);
   const [flagModalVisible, setFlagModalVisible] = useState(false);
   const [flagMediaInfo, setFlagMediaInfo] = useState<FlagMediaInfo | null>(null);
+  const [mediaSpecies, setMediaSpecies] = useState<SpeciesMediaData | null>(null);
   // Bumped when a reported photo is replaced: the new photo gets the full time again.
   const [photoSwaps, setPhotoSwaps] = useState(0);
   const [milestone, setMilestone] = useState<{ id: number; kind: SurvivalMilestoneKind; streak: number } | null>(null);
@@ -452,7 +454,11 @@ export function SurvivalPlayScreen() {
                   <SpeciesViewButton
                     key={opt.id}
                     label={displayName(opt, lang)}
-                    onPress={() => {}}
+                    onPress={() => {
+                      // Only after a miss: a correct answer moves on to the next bird within a second.
+                      if (!answerResult.correct) setMediaSpecies(opt as SpeciesMediaData);
+                    }}
+                    viewLabel={answerResult.correct ? '' : undefined}
                     variant={isCorrect ? 'correct' : isWrong ? 'wrong' : 'revealed'}
                     icon={isCorrect ? 'correct' : isWrong ? 'wrong' : undefined}
                     testID={`survivalPlay.option.${opt.id}`}
@@ -483,6 +489,13 @@ export function SurvivalPlayScreen() {
         </View>
         {!runOver && !advancing ? <FlagMediaLink onPress={openFlagModal} label={t('this_seems_wrong')} /> : null}
       </ScrollView>
+      <SpeciesMediaModal
+        visible={!!mediaSpecies}
+        onClose={() => setMediaSpecies(null)}
+        species={mediaSpecies}
+        language={lang}
+        playerToken={playerToken}
+      />
       <FlagMediaModal
         visible={flagModalVisible}
         onClose={() => {

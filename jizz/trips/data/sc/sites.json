@@ -1,0 +1,282 @@
+{
+  "source": "eBird Observation Dataset via GBIF, CC BY 4.0",
+  "url": "https://www.gbif.org/dataset/4fa7b334-ce0d-4e88-aaae-2e0c138d049e",
+  "years": [
+    2016,
+    2026
+  ],
+  "generated": "2026-12-27",
+  "species": {
+    "alddro1": [
+      {
+        "id": "L4314006",
+        "name": "Picard",
+        "region": "Aldabra",
+        "country": "SC",
+        "records": 19
+      },
+      {
+        "id": "L19064637",
+        "name": "Aldabra Atoll",
+        "region": "Aldabra",
+        "country": "SC",
+        "records": 5
+      }
+    ],
+    "aldwhe1": [
+      {
+        "id": "L4314006",
+        "name": "Picard",
+        "region": "Aldabra",
+        "country": "SC",
+        "records": 11
+      }
+    ],
+    "rehfod3": [
+      {
+        "id": "L4314006",
+        "name": "Picard",
+        "region": "Aldabra",
+        "country": "SC",
+        "records": 18
+      },
+      {
+        "id": "L19064637",
+        "name": "Aldabra Atoll",
+        "region": "Aldabra",
+        "country": "SC",
+        "records": 5
+      }
+    ],
+    "sebpig1": [
+      {
+        "id": "L1820940",
+        "name": "Aride",
+        "region": "La Digue",
+        "country": "SC",
+        "records": 152
+      },
+      {
+        "id": "L1071924",
+        "name": "Vallée de Mai NR",
+        "region": "Baie Sainte Anne",
+        "country": "SC",
+        "records": 88
+      },
+      {
+        "id": "L6129099",
+        "name": "Île du Nord / North Island",
+        "region": "La Digue",
+        "country": "SC",
+        "records": 57
+      }
+    ],
+    "sebwar1": [
+      {
+        "id": "L1820940",
+        "name": "Aride",
+        "region": "La Digue",
+        "country": "SC",
+        "records": 167
+      },
+      {
+        "id": "L1004394",
+        "name": "Cousin Island NR",
+        "region": "Grand'Anse Praslin",
+        "country": "SC",
+        "records": 120
+      },
+      {
+        "id": "L1071914",
+        "name": "Frégate",
+        "region": "La Digue",
+        "country": "SC",
+        "records": 14
+      }
+    ],
+    "semrob1": [
+      {
+        "id": "L1820940",
+        "name": "Aride",
+        "region": "La Digue",
+        "country": "SC",
+        "records": 170
+      },
+      {
+        "id": "L1004394",
+        "name": "Cousin Island NR",
+        "region": "Grand'Anse Praslin",
+        "country": "SC",
+        "records": 132
+      },
+      {
+        "id": "L1071914",
+        "name": "Frégate",
+        "region": "La Digue",
+        "country": "SC",
+        "records": 14
+      }
+    ],
+    "sepfly1": [
+      {
+        "id": "L1084791",
+        "name": "Veuve NR",
+        "region": "La Digue",
+        "country": "SC",
+        "records": 160
+      },
+      {
+        "id": "L16471230",
+        "name": "La Digue--Grand Anse",
+        "region": "La Digue",
+        "country": "SC",
+        "records": 21
+      },
+      {
+        "id": "L16482169",
+        "name": "La Digue--Anse Source d'Argent",
+        "region": "La Digue",
+        "country": "SC",
+        "records": 17
+      }
+    ],
+    "sesowl1": [
+      {
+        "id": "L18918279",
+        "name": "Morne Seychelles NP--Sans Soucis",
+        "region": "Port Glaud",
+        "country": "SC",
+        "records": 35
+      },
+      {
+        "id": "L10355323",
+        "name": "Morne Seychelles NP--Salazie Trail",
+        "region": "Port Glaud",
+        "country": "SC",
+        "records": 13
+      },
+      {
+        "id": "L3145794",
+        "name": "Morne Seychelles NP--Mission Lodge View Point",
+        "region": "Port Glaud",
+        "country": "SC",
+        "records": 13
+      }
+    ],
+    "seybul1": [
+      {
+        "id": "L1071924",
+        "name": "Vallée de Mai NR",
+        "region": "Baie Sainte Anne",
+        "country": "SC",
+        "records": 138
+      },
+      {
+        "id": "L1084791",
+        "name": "Veuve NR",
+        "region": "La Digue",
+        "country": "SC",
+        "records": 115
+      },
+      {
+        "id": "L6529607",
+        "name": "National Botanical Gardens",
+        "region": "Bel Air",
+        "country": "SC",
+        "records": 46
+      }
+    ],
+    "seyfod1": [
+      {
+        "id": "L1820940",
+        "name": "Aride",
+        "region": "La Digue",
+        "country": "SC",
+        "records": 175
+      },
+      {
+        "id": "L1004394",
+        "name": "Cousin Island NR",
+        "region": "Grand'Anse Praslin",
+        "country": "SC",
+        "records": 118
+      },
+      {
+        "id": "L1071914",
+        "name": "Frégate",
+        "region": "La Digue",
+        "country": "SC",
+        "records": 14
+      }
+    ],
+    "seypar1": [
+      {
+        "id": "L1071924",
+        "name": "Vallée de Mai NR",
+        "region": "Baie Sainte Anne",
+        "country": "SC",
+        "records": 140
+      },
+      {
+        "id": "L28348256",
+        "name": "Vallée de Mai NR--Glacis Noire Nature Trail",
+        "region": "Baie Sainte Anne",
+        "country": "SC",
+        "records": 34
+      },
+      {
+        "id": "L10640216",
+        "name": "Grand Anse",
+        "region": "Grand'Anse Praslin",
+        "country": "SC",
+        "records": 16
+      }
+    ],
+    "seyswi1": [
+      {
+        "id": "L1084791",
+        "name": "Veuve NR",
+        "region": "La Digue",
+        "country": "SC",
+        "records": 47
+      },
+      {
+        "id": "L1071924",
+        "name": "Vallée de Mai NR",
+        "region": "Baie Sainte Anne",
+        "country": "SC",
+        "records": 46
+      },
+      {
+        "id": "L1122780",
+        "name": "Beau Vallon Beach",
+        "region": "Beau Vallon",
+        "country": "SC",
+        "records": 22
+      }
+    ],
+    "seywhe1": [
+      {
+        "id": "L6129099",
+        "name": "Île du Nord / North Island",
+        "region": "La Digue",
+        "country": "SC",
+        "records": 57
+      },
+      {
+        "id": "L3145802",
+        "name": "La Misère",
+        "region": "Grand'Anse Mahé",
+        "country": "SC",
+        "records": 20
+      },
+      {
+        "id": "L8103352",
+        "name": "Kennedy Rd near Closed La Misère Garden Centre",
+        "region": "Grand'Anse Mahé",
+        "country": "SC",
+        "records": 19
+      }
+    ]
+  }
+}

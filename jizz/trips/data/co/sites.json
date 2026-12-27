@@ -1,0 +1,1388 @@
+{
+  "source": "eBird Observation Dataset via GBIF, CC BY 4.0",
+  "url": "https://www.gbif.org/dataset/4fa7b334-ce0d-4e88-aaae-2e0c138d049e",
+  "years": [
+    2016,
+    2026
+  ],
+  "generated": "2026-12-27",
+  "species": {
+    "alptap1": [
+      {
+        "id": "L5041374",
+        "name": "Camino Montezuma--La Clarita (acceso restringido)",
+        "region": "Risaralda",
+        "country": "CO",
+        "records": 591
+      },
+      {
+        "id": "L3856029",
+        "name": "PNN Tatamá--Camino Montezuma (area general; acceso restringido)",
+        "region": "Risaralda",
+        "country": "CO",
+        "records": 383
+      },
+      {
+        "id": "L856448",
+        "name": "Las Tangaras ProAves Reserve",
+        "region": "Chocó",
+        "country": "CO",
+        "records": 329
+      }
+    ],
+    "antant1": [
+      {
+        "id": "L751363",
+        "name": "Colibrí del Sol ProAves Reserve",
+        "region": "Antioquia",
+        "country": "CO",
+        "records": 255
+      }
+    ],
+    "antbrf1": [
+      {
+        "id": "L5831512",
+        "name": "Vereda Cerezales",
+        "region": "Antioquia",
+        "country": "CO",
+        "records": 108
+      },
+      {
+        "id": "L12763421",
+        "name": "Llanos de Cuivá--Yarumal",
+        "region": "Antioquia",
+        "country": "CO",
+        "records": 89
+      },
+      {
+        "id": "L23912492",
+        "name": "El Hallazgo—Reserva Natural Tororoi Antioqueño",
+        "region": "Antioquia",
+        "country": "CO",
+        "records": 27
+      }
+    ],
+    "antwre2": [
+      {
+        "id": "L10125643",
+        "name": "Bosques de Quebrada Sinifaná",
+        "region": "Antioquia",
+        "country": "CO",
+        "records": 217
+      },
+      {
+        "id": "L1402843",
+        "name": "Grayish Piculet Quarry",
+        "region": "Antioquia",
+        "country": "CO",
+        "records": 36
+      },
+      {
+        "id": "L4566387",
+        "name": "Restaurante La Mayoria",
+        "region": "Antioquia",
+        "country": "CO",
+        "records": 10
+      }
+    ],
+    "apowre1": [
+      {
+        "id": "L2758310",
+        "name": "PNN Sumapaz--Laguna Chisacá",
+        "region": "Distrito Capital de Bogotá",
+        "country": "CO",
+        "records": 556
+      },
+      {
+        "id": "L656882",
+        "name": "Parque La Florida",
+        "region": "Cundinamarca",
+        "country": "CO",
+        "records": 178
+      },
+      {
+        "id": "L654305",
+        "name": "Laguna de Fúquene - Sector Occidental (Muelle)",
+        "region": "Cundinamarca",
+        "country": "CO",
+        "records": 139
+      }
+    ],
+    "bagtan2": [
+      {
+        "id": "L5041374",
+        "name": "Camino Montezuma--La Clarita (acceso restringido)",
+        "region": "Risaralda",
+        "country": "CO",
+        "records": 669
+      },
+      {
+        "id": "L856448",
+        "name": "Las Tangaras ProAves Reserve",
+        "region": "Chocó",
+        "country": "CO",
+        "records": 630
+      },
+      {
+        "id": "L3856029",
+        "name": "PNN Tatamá--Camino Montezuma (area general; acceso restringido)",
+        "region": "Risaralda",
+        "country": "CO",
+        "records": 603
+      }
+    ],
+    "bauoro2": [
+      {
+        "id": "L11166154",
+        "name": "Titi Cabeciblanco ProAves Reserve",
+        "region": "Chocó",
+        "country": "CO",
+        "records": 113
+      },
+      {
+        "id": "L2830159",
+        "name": "Reserva La Bonga",
+        "region": "Antioquia",
+        "country": "CO",
+        "records": 45
+      },
+      {
+        "id": "L2711479",
+        "name": "RN San Cipriano-Escalerete",
+        "region": "Valle del Cauca",
+        "country": "CO",
+        "records": 44
+      }
+    ],
+    "beawoo2": [
+      {
+        "id": "L5668662",
+        "name": "El Paujil Proaves Reserve",
+        "region": "Boyacá",
+        "country": "CO",
+        "records": 320
+      },
+      {
+        "id": "L2339182",
+        "name": "RN Cañon del Río Claro",
+        "region": "Antioquia",
+        "country": "CO",
+        "records": 275
+      },
+      {
+        "id": "L22132962",
+        "name": "Refugio de las aves - La Piñuela",
+        "region": "Antioquia",
+        "country": "CO",
+        "records": 225
+      }
+    ],
+    "bkcmot1": [
+      {
+        "id": "L2146871",
+        "name": "Cuchilla San Lorenzo",
+        "region": "Magdalena",
+        "country": "CO",
+        "records": 983
+      },
+      {
+        "id": "L652746",
+        "name": "El Dorado ProAves Reserve",
+        "region": "Magdalena",
+        "country": "CO",
+        "records": 772
+      },
+      {
+        "id": "L4603955",
+        "name": "Cuchilla de San Lorenzo--Torres",
+        "region": "Magdalena",
+        "country": "CO",
+        "records": 348
+      }
+    ],
+    "blainc1": [
+      {
+        "id": "L1925997",
+        "name": "Reinita Cielo Azul ProAves Reserve",
+        "region": "Santander",
+        "country": "CO",
+        "records": 460
+      },
+      {
+        "id": "L23874322",
+        "name": "RNSC Rogitama Biodiversidad (Acceso Restringido)",
+        "region": "Boyacá",
+        "country": "CO",
+        "records": 366
+      },
+      {
+        "id": "L1612184",
+        "name": "Parque Natural Chicaque",
+        "region": "Cundinamarca",
+        "country": "CO",
+        "records": 285
+      }
+    ],
+    "blbtho1": [
+      {
+        "id": "L2146871",
+        "name": "Cuchilla San Lorenzo",
+        "region": "Magdalena",
+        "country": "CO",
+        "records": 187
+      },
+      {
+        "id": "L652746",
+        "name": "El Dorado ProAves Reserve",
+        "region": "Magdalena",
+        "country": "CO",
+        "records": 65
+      },
+      {
+        "id": "L2240319",
+        "name": "Cuchilla de San Lorenzo--Estacion Experimental San Lorenzo PNN",
+        "region": "Magdalena",
+        "country": "CO",
+        "records": 53
+      }
+    ],
+    "brbant1": [
+      {
+        "id": "L1252500",
+        "name": "Reserva Ecológica Río Blanco--Lodge y parte alta",
+        "region": "Caldas",
+        "country": "CO",
+        "records": 2163
+      },
+      {
+        "id": "L11918683",
+        "name": "Owl's Watch",
+        "region": "Caldas",
+        "country": "CO",
+        "records": 195
+      },
+      {
+        "id": "L7630492",
+        "name": "Reserva Ecológica Río Blanco--Entrada",
+        "region": "Caldas",
+        "country": "CO",
+        "records": 78
+      }
+    ],
+    "brbpar2": [
+      {
+        "id": "L4221043",
+        "name": "Reserva Bosque Guajira",
+        "region": "Cundinamarca",
+        "country": "CO",
+        "records": 263
+      },
+      {
+        "id": "L8164312",
+        "name": "Sendero La Herrería",
+        "region": "Cundinamarca",
+        "country": "CO",
+        "records": 231
+      },
+      {
+        "id": "L28055635",
+        "name": "Observatorio de Aves Los Andes",
+        "region": "Cundinamarca",
+        "country": "CO",
+        "records": 130
+      }
+    ],
+    "brrtap1": [
+      {
+        "id": "L2146871",
+        "name": "Cuchilla San Lorenzo",
+        "region": "Magdalena",
+        "country": "CO",
+        "records": 648
+      },
+      {
+        "id": "L652746",
+        "name": "El Dorado ProAves Reserve",
+        "region": "Magdalena",
+        "country": "CO",
+        "records": 407
+      },
+      {
+        "id": "L2240319",
+        "name": "Cuchilla de San Lorenzo--Estacion Experimental San Lorenzo PNN",
+        "region": "Magdalena",
+        "country": "CO",
+        "records": 144
+      }
+    ],
+    "bubhel1": [
+      {
+        "id": "L6794553",
+        "name": "Lagunas de Sevilla",
+        "region": "Magdalena",
+        "country": "CO",
+        "records": 92
+      }
+    ],
+    "bufhel1": [
+      {
+        "id": "L5069164",
+        "name": "PNN Los Nevados - Centro de Visitantes Brisas (4138msnm)",
+        "region": "Tolima",
+        "country": "CO",
+        "records": 1307
+      },
+      {
+        "id": "L1252507",
+        "name": "PNN Los Nevados--Cerro Gualí",
+        "region": "Tolima",
+        "country": "CO",
+        "records": 294
+      },
+      {
+        "id": "L1252511",
+        "name": "Bosque de San Carlos/La Virginia",
+        "region": "Caldas",
+        "country": "CO",
+        "records": 122
+      }
+    ],
+    "buwpar1": [
+      {
+        "id": "L15083845",
+        "name": "Agrícola Camelias",
+        "region": "Bolívar",
+        "country": "CO",
+        "records": 518
+      },
+      {
+        "id": "L2141044",
+        "name": "Palermo--Camino Km 4",
+        "region": "Magdalena",
+        "country": "CO",
+        "records": 266
+      },
+      {
+        "id": "L782416",
+        "name": "Jardín Botánico Guillermo Piñeres",
+        "region": "Bolívar",
+        "country": "CO",
+        "records": 114
+      }
+    ],
+    "caugua1": [
+      {
+        "id": "L1433708",
+        "name": "SFF Otún Quimbaya",
+        "region": "Risaralda",
+        "country": "CO",
+        "records": 1122
+      },
+      {
+        "id": "L2042218",
+        "name": "SFF Otún Quimbaya--Lodge",
+        "region": "Risaralda",
+        "country": "CO",
+        "records": 578
+      },
+      {
+        "id": "L6171634",
+        "name": "Parque Regional Ucumari--Otun Quimbaya al Cedral",
+        "region": "Risaralda",
+        "country": "CO",
+        "records": 354
+      }
+    ],
+    "chaant4": [
+      {
+        "id": "L604060",
+        "name": "RNA Loro Orejiamarillo (Yellow-eared Parrot Reserve)",
+        "region": "Antioquia",
+        "country": "CO",
+        "records": 332
+      },
+      {
+        "id": "L8210776",
+        "name": "Reserva Mirador El Roble--Cebadero de Grallarias",
+        "region": "Caldas",
+        "country": "CO",
+        "records": 272
+      },
+      {
+        "id": "L5718944",
+        "name": "PNN Tatamá--Base Militar Montezuma (acceso restringido)",
+        "region": "Risaralda",
+        "country": "CO",
+        "records": 177
+      }
+    ],
+    "chbflo1": [
+      {
+        "id": "L5718944",
+        "name": "PNN Tatamá--Base Militar Montezuma (acceso restringido)",
+        "region": "Risaralda",
+        "country": "CO",
+        "records": 869
+      },
+      {
+        "id": "L3856029",
+        "name": "PNN Tatamá--Camino Montezuma (area general; acceso restringido)",
+        "region": "Risaralda",
+        "country": "CO",
+        "records": 340
+      },
+      {
+        "id": "L751363",
+        "name": "Colibrí del Sol ProAves Reserve",
+        "region": "Antioquia",
+        "country": "CO",
+        "records": 170
+      }
+    ],
+    "chbhum1": [
+      {
+        "id": "L11434300",
+        "name": "Estancia Bajosombra",
+        "region": "Santander",
+        "country": "CO",
+        "records": 61
+      },
+      {
+        "id": "L762079",
+        "name": "Pauxi pauxi ProAves Reserve",
+        "region": "Santander",
+        "country": "CO",
+        "records": 31
+      },
+      {
+        "id": "L1925997",
+        "name": "Reinita Cielo Azul ProAves Reserve",
+        "region": "Santander",
+        "country": "CO",
+        "records": 30
+      }
+    ],
+    "chcpih1": [
+      {
+        "id": "L603931",
+        "name": "Arrierito Antioqueño ProAves Reserve",
+        "region": "Antioquia",
+        "country": "CO",
+        "records": 413
+      },
+      {
+        "id": "L1252526",
+        "name": "RNA Proaves Arrierito Antioqueño--Casa",
+        "region": "Antioquia",
+        "country": "CO",
+        "records": 47
+      }
+    ],
+    "cunant1": [
+      {
+        "id": "L8164312",
+        "name": "Sendero La Herrería",
+        "region": "Cundinamarca",
+        "country": "CO",
+        "records": 540
+      },
+      {
+        "id": "L20410563",
+        "name": "Reserva Natural Refugio del Tororoi",
+        "region": "Cundinamarca",
+        "country": "CO",
+        "records": 91
+      },
+      {
+        "id": "L1924758",
+        "name": "Monterredondo",
+        "region": "Cundinamarca",
+        "country": "CO",
+        "records": 89
+      }
+    ],
+    "dhbfin1": [
+      {
+        "id": "L5654916",
+        "name": "El Encanto Nature Reserve",
+        "region": "Huila",
+        "country": "CO",
+        "records": 281
+      },
+      {
+        "id": "L27775283",
+        "name": "La Drymophila Nature Reserve (El Encanto)",
+        "region": "Huila",
+        "country": "CO",
+        "records": 200
+      },
+      {
+        "id": "L5712360",
+        "name": "RN Fundación Merenberg",
+        "region": "Huila",
+        "country": "CO",
+        "records": 63
+      }
+    ],
+    "dussta1": [
+      {
+        "id": "L751363",
+        "name": "Colibrí del Sol ProAves Reserve",
+        "region": "Antioquia",
+        "country": "CO",
+        "records": 251
+      },
+      {
+        "id": "L5718944",
+        "name": "PNN Tatamá--Base Militar Montezuma (acceso restringido)",
+        "region": "Risaralda",
+        "country": "CO",
+        "records": 95
+      },
+      {
+        "id": "L3856029",
+        "name": "PNN Tatamá--Camino Montezuma (area general; acceso restringido)",
+        "region": "Risaralda",
+        "country": "CO",
+        "records": 39
+      }
+    ],
+    "gnbhel1": [
+      {
+        "id": "L2758310",
+        "name": "PNN Sumapaz--Laguna Chisacá",
+        "region": "Distrito Capital de Bogotá",
+        "country": "CO",
+        "records": 485
+      },
+      {
+        "id": "L5879952",
+        "name": "PNN Sumapaz (Distrito Capital de Bogotá)",
+        "region": "Distrito Capital de Bogotá",
+        "country": "CO",
+        "records": 143
+      },
+      {
+        "id": "L7523158",
+        "name": "PNN Sumapaz--Laguna La Virginia",
+        "region": "Distrito Capital de Bogotá",
+        "country": "CO",
+        "records": 71
+      }
+    ],
+    "gobsta1": [
+      {
+        "id": "L1612184",
+        "name": "Parque Natural Chicaque",
+        "region": "Cundinamarca",
+        "country": "CO",
+        "records": 779
+      },
+      {
+        "id": "L16769351",
+        "name": "Campo Tangara Birding & Coffe",
+        "region": "Cundinamarca",
+        "country": "CO",
+        "records": 109
+      },
+      {
+        "id": "L9784272",
+        "name": "Reserva Natural Fute",
+        "region": "Cundinamarca",
+        "country": "CO",
+        "records": 96
+      }
+    ],
+    "gortan1": [
+      {
+        "id": "L5718946",
+        "name": "Camino Montezuma--Los Cajones (acceso restringido)",
+        "region": "Risaralda",
+        "country": "CO",
+        "records": 1060
+      },
+      {
+        "id": "L6109719",
+        "name": "PNN Tatamá--Cerro Montezuma-Los Chorros (acceso restringido)",
+        "region": "Risaralda",
+        "country": "CO",
+        "records": 655
+      },
+      {
+        "id": "L3856029",
+        "name": "PNN Tatamá--Camino Montezuma (area general; acceso restringido)",
+        "region": "Risaralda",
+        "country": "CO",
+        "records": 617
+      }
+    ],
+    "gybwow3": [
+      {
+        "id": "L2146871",
+        "name": "Cuchilla San Lorenzo",
+        "region": "Magdalena",
+        "country": "CO",
+        "records": 830
+      },
+      {
+        "id": "L652746",
+        "name": "El Dorado ProAves Reserve",
+        "region": "Magdalena",
+        "country": "CO",
+        "records": 469
+      },
+      {
+        "id": "L4603955",
+        "name": "Cuchilla de San Lorenzo--Torres",
+        "region": "Magdalena",
+        "country": "CO",
+        "records": 164
+      }
+    ],
+    "inwpar1": [
+      {
+        "id": "L1037517",
+        "name": "Giles Fuertesi Proaves Reserve",
+        "region": "Tolima",
+        "country": "CO",
+        "records": 432
+      },
+      {
+        "id": "L7847079",
+        "name": "Reserva WILD Campo Alegre",
+        "region": "Risaralda",
+        "country": "CO",
+        "records": 247
+      },
+      {
+        "id": "L1104511",
+        "name": "Reserva Municipal El Mirador",
+        "region": "Quindío",
+        "country": "CO",
+        "records": 99
+      }
+    ],
+    "lotant1": [
+      {
+        "id": "L27775283",
+        "name": "La Drymophila Nature Reserve (El Encanto)",
+        "region": "Huila",
+        "country": "CO",
+        "records": 237
+      },
+      {
+        "id": "L6833465",
+        "name": "Reserva Natural Los Ariscos",
+        "region": "Huila",
+        "country": "CO",
+        "records": 24
+      },
+      {
+        "id": "L17449416",
+        "name": "Finca El Tablón, vereda Santa Cruz, San Andrés",
+        "region": "Santander",
+        "country": "CO",
+        "records": 11
+      }
+    ],
+    "multan1": [
+      {
+        "id": "L10440585",
+        "name": "La Florida - Bosque de Las Aves",
+        "region": "Valle del Cauca",
+        "country": "CO",
+        "records": 1366
+      },
+      {
+        "id": "L2057859",
+        "name": "Finca Alejandría \"El Paraiso de Los Colibries\"",
+        "region": "Valle del Cauca",
+        "country": "CO",
+        "records": 705
+      },
+      {
+        "id": "L5573619",
+        "name": "Ecolodge La Minga (acceso restringido)",
+        "region": "Valle del Cauca",
+        "country": "CO",
+        "records": 469
+      }
+    ],
+    "munwow1": [
+      {
+        "id": "L5718944",
+        "name": "PNN Tatamá--Base Militar Montezuma (acceso restringido)",
+        "region": "Risaralda",
+        "country": "CO",
+        "records": 815
+      },
+      {
+        "id": "L6109719",
+        "name": "PNN Tatamá--Cerro Montezuma-Los Chorros (acceso restringido)",
+        "region": "Risaralda",
+        "country": "CO",
+        "records": 505
+      },
+      {
+        "id": "L3856029",
+        "name": "PNN Tatamá--Camino Montezuma (area general; acceso restringido)",
+        "region": "Risaralda",
+        "country": "CO",
+        "records": 377
+      }
+    ],
+    "parant2": [
+      {
+        "id": "L3218682",
+        "name": "Hotel Tinamú Birding Nature Reserve",
+        "region": "Caldas",
+        "country": "CO",
+        "records": 744
+      },
+      {
+        "id": "L603931",
+        "name": "Arrierito Antioqueño ProAves Reserve",
+        "region": "Antioquia",
+        "country": "CO",
+        "records": 380
+      },
+      {
+        "id": "L23256292",
+        "name": "SUEE Birding",
+        "region": "Valle del Cauca",
+        "country": "CO",
+        "records": 214
+      }
+    ],
+    "rebgra1": [
+      {
+        "id": "L2328561",
+        "name": "RN La Romera",
+        "region": "Antioquia",
+        "country": "CO",
+        "records": 934
+      },
+      {
+        "id": "L20269613",
+        "name": "RN Jardín de Rocas",
+        "region": "Antioquia",
+        "country": "CO",
+        "records": 597
+      },
+      {
+        "id": "L856448",
+        "name": "Las Tangaras ProAves Reserve",
+        "region": "Chocó",
+        "country": "CO",
+        "records": 535
+      }
+    ],
+    "rufant5": [
+      {
+        "id": "L2146871",
+        "name": "Cuchilla San Lorenzo",
+        "region": "Magdalena",
+        "country": "CO",
+        "records": 473
+      },
+      {
+        "id": "L652746",
+        "name": "El Dorado ProAves Reserve",
+        "region": "Magdalena",
+        "country": "CO",
+        "records": 145
+      },
+      {
+        "id": "L4603955",
+        "name": "Cuchilla de San Lorenzo--Torres",
+        "region": "Magdalena",
+        "country": "CO",
+        "records": 54
+      }
+    ],
+    "rufpar1": [
+      {
+        "id": "L4057071",
+        "name": "Hotel Termales del Ruíz",
+        "region": "Caldas",
+        "country": "CO",
+        "records": 173
+      },
+      {
+        "id": "L1252507",
+        "name": "PNN Los Nevados--Cerro Gualí",
+        "region": "Tolima",
+        "country": "CO",
+        "records": 95
+      },
+      {
+        "id": "L1252511",
+        "name": "Bosque de San Carlos/La Virginia",
+        "region": "Caldas",
+        "country": "CO",
+        "records": 81
+      }
+    ],
+    "ruhspi1": [
+      {
+        "id": "L2146871",
+        "name": "Cuchilla San Lorenzo",
+        "region": "Magdalena",
+        "country": "CO",
+        "records": 890
+      },
+      {
+        "id": "L652746",
+        "name": "El Dorado ProAves Reserve",
+        "region": "Magdalena",
+        "country": "CO",
+        "records": 769
+      },
+      {
+        "id": "L4603955",
+        "name": "Cuchilla de San Lorenzo--Torres",
+        "region": "Magdalena",
+        "country": "CO",
+        "records": 201
+      }
+    ],
+    "sabhum1": [
+      {
+        "id": "L1856337",
+        "name": "Via Parque Isla de Salamanca--Centro Administrativo Los Cocos",
+        "region": "Magdalena",
+        "country": "CO",
+        "records": 383
+      },
+      {
+        "id": "L2141044",
+        "name": "Palermo--Camino Km 4",
+        "region": "Magdalena",
+        "country": "CO",
+        "records": 76
+      },
+      {
+        "id": "L7532916",
+        "name": "Via Parque Isla de Salamanca",
+        "region": "Magdalena",
+        "country": "CO",
+        "records": 49
+      }
+    ],
+    "samant1": [
+      {
+        "id": "L652746",
+        "name": "El Dorado ProAves Reserve",
+        "region": "Magdalena",
+        "country": "CO",
+        "records": 684
+      },
+      {
+        "id": "L2146871",
+        "name": "Cuchilla San Lorenzo",
+        "region": "Magdalena",
+        "country": "CO",
+        "records": 616
+      },
+      {
+        "id": "L2240319",
+        "name": "Cuchilla de San Lorenzo--Estacion Experimental San Lorenzo PNN",
+        "region": "Magdalena",
+        "country": "CO",
+        "records": 253
+      }
+    ],
+    "samant2": [
+      {
+        "id": "L652746",
+        "name": "El Dorado ProAves Reserve",
+        "region": "Magdalena",
+        "country": "CO",
+        "records": 195
+      },
+      {
+        "id": "L11802673",
+        "name": "El Campano",
+        "region": "Magdalena",
+        "country": "CO",
+        "records": 155
+      },
+      {
+        "id": "L2773496",
+        "name": "Bellavista--La Yey",
+        "region": "Magdalena",
+        "country": "CO",
+        "records": 118
+      }
+    ],
+    "samblo1": [
+      {
+        "id": "L21092721",
+        "name": "Mountain House-Bird Lodge",
+        "region": "Magdalena",
+        "country": "CO",
+        "records": 333
+      },
+      {
+        "id": "L2146838",
+        "name": "Bellavista--Vereda",
+        "region": "Magdalena",
+        "country": "CO",
+        "records": 234
+      },
+      {
+        "id": "L652746",
+        "name": "El Dorado ProAves Reserve",
+        "region": "Magdalena",
+        "country": "CO",
+        "records": 152
+      }
+    ],
+    "samfog1": [
+      {
+        "id": "L652746",
+        "name": "El Dorado ProAves Reserve",
+        "region": "Magdalena",
+        "country": "CO",
+        "records": 207
+      },
+      {
+        "id": "L2146838",
+        "name": "Bellavista--Vereda",
+        "region": "Magdalena",
+        "country": "CO",
+        "records": 127
+      },
+      {
+        "id": "L11802673",
+        "name": "El Campano",
+        "region": "Magdalena",
+        "country": "CO",
+        "records": 107
+      }
+    ],
+    "sampar1": [
+      {
+        "id": "L2146871",
+        "name": "Cuchilla San Lorenzo",
+        "region": "Magdalena",
+        "country": "CO",
+        "records": 670
+      },
+      {
+        "id": "L652746",
+        "name": "El Dorado ProAves Reserve",
+        "region": "Magdalena",
+        "country": "CO",
+        "records": 269
+      },
+      {
+        "id": "L4603955",
+        "name": "Cuchilla de San Lorenzo--Torres",
+        "region": "Magdalena",
+        "country": "CO",
+        "records": 85
+      }
+    ],
+    "samsco1": [
+      {
+        "id": "L2141124",
+        "name": "RNA Proaves El Dorado--Lodge",
+        "region": "Magdalena",
+        "country": "CO",
+        "records": 275
+      },
+      {
+        "id": "L652746",
+        "name": "El Dorado ProAves Reserve",
+        "region": "Magdalena",
+        "country": "CO",
+        "records": 234
+      },
+      {
+        "id": "L2146871",
+        "name": "Cuchilla San Lorenzo",
+        "region": "Magdalena",
+        "country": "CO",
+        "records": 188
+      }
+    ],
+    "samtap1": [
+      {
+        "id": "L652746",
+        "name": "El Dorado ProAves Reserve",
+        "region": "Magdalena",
+        "country": "CO",
+        "records": 493
+      },
+      {
+        "id": "L2146838",
+        "name": "Bellavista--Vereda",
+        "region": "Magdalena",
+        "country": "CO",
+        "records": 248
+      },
+      {
+        "id": "L2141124",
+        "name": "RNA Proaves El Dorado--Lodge",
+        "region": "Magdalena",
+        "country": "CO",
+        "records": 115
+      }
+    ],
+    "samwar1": [
+      {
+        "id": "L2146871",
+        "name": "Cuchilla San Lorenzo",
+        "region": "Magdalena",
+        "country": "CO",
+        "records": 784
+      },
+      {
+        "id": "L652746",
+        "name": "El Dorado ProAves Reserve",
+        "region": "Magdalena",
+        "country": "CO",
+        "records": 307
+      },
+      {
+        "id": "L4603955",
+        "name": "Cuchilla de San Lorenzo--Torres",
+        "region": "Magdalena",
+        "country": "CO",
+        "records": 126
+      }
+    ],
+    "samwre1": [
+      {
+        "id": "L6794553",
+        "name": "Lagunas de Sevilla",
+        "region": "Magdalena",
+        "country": "CO",
+        "records": 61
+      }
+    ],
+    "smbfin1": [
+      {
+        "id": "L652746",
+        "name": "El Dorado ProAves Reserve",
+        "region": "Magdalena",
+        "country": "CO",
+        "records": 1723
+      },
+      {
+        "id": "L2141124",
+        "name": "RNA Proaves El Dorado--Lodge",
+        "region": "Magdalena",
+        "country": "CO",
+        "records": 1168
+      },
+      {
+        "id": "L2146871",
+        "name": "Cuchilla San Lorenzo",
+        "region": "Magdalena",
+        "country": "CO",
+        "records": 943
+      }
+    ],
+    "smbtyr1": [
+      {
+        "id": "L2146871",
+        "name": "Cuchilla San Lorenzo",
+        "region": "Magdalena",
+        "country": "CO",
+        "records": 428
+      },
+      {
+        "id": "L652746",
+        "name": "El Dorado ProAves Reserve",
+        "region": "Magdalena",
+        "country": "CO",
+        "records": 123
+      },
+      {
+        "id": "L4603955",
+        "name": "Cuchilla de San Lorenzo--Torres",
+        "region": "Magdalena",
+        "country": "CO",
+        "records": 55
+      }
+    ],
+    "socpuf1": [
+      {
+        "id": "L3170856",
+        "name": "Bocas del Atrato",
+        "region": "Antioquia",
+        "country": "CO",
+        "records": 33
+      },
+      {
+        "id": "L5838176",
+        "name": "PNN Los Katíos--Cabaña de Sautatá",
+        "region": "Chocó",
+        "country": "CO",
+        "records": 17
+      },
+      {
+        "id": "L29642008",
+        "name": "RN Surikí",
+        "region": "Antioquia",
+        "country": "CO",
+        "records": 11
+      }
+    ],
+    "sthbrf4": [
+      {
+        "id": "L652746",
+        "name": "El Dorado ProAves Reserve",
+        "region": "Magdalena",
+        "country": "CO",
+        "records": 820
+      },
+      {
+        "id": "L2141124",
+        "name": "RNA Proaves El Dorado--Lodge",
+        "region": "Magdalena",
+        "country": "CO",
+        "records": 672
+      },
+      {
+        "id": "L2146838",
+        "name": "Bellavista--Vereda",
+        "region": "Magdalena",
+        "country": "CO",
+        "records": 177
+      }
+    ],
+    "stitap1": [
+      {
+        "id": "L2328561",
+        "name": "RN La Romera",
+        "region": "Antioquia",
+        "country": "CO",
+        "records": 424
+      },
+      {
+        "id": "L603931",
+        "name": "Arrierito Antioqueño ProAves Reserve",
+        "region": "Antioquia",
+        "country": "CO",
+        "records": 393
+      },
+      {
+        "id": "L1433708",
+        "name": "SFF Otún Quimbaya",
+        "region": "Risaralda",
+        "country": "CO",
+        "records": 235
+      }
+    ],
+    "tawant2": [
+      {
+        "id": "L2758310",
+        "name": "PNN Sumapaz--Laguna Chisacá",
+        "region": "Distrito Capital de Bogotá",
+        "country": "CO",
+        "records": 581
+      },
+      {
+        "id": "L5879952",
+        "name": "PNN Sumapaz (Distrito Capital de Bogotá)",
+        "region": "Distrito Capital de Bogotá",
+        "country": "CO",
+        "records": 167
+      },
+      {
+        "id": "L7523158",
+        "name": "PNN Sumapaz--Laguna La Virginia",
+        "region": "Distrito Capital de Bogotá",
+        "country": "CO",
+        "records": 100
+      }
+    ],
+    "tolblo1": [
+      {
+        "id": "L3607803",
+        "name": "Ukuku Rural Lodge",
+        "region": "Tolima",
+        "country": "CO",
+        "records": 413
+      },
+      {
+        "id": "L18584289",
+        "name": "RN Retorno del Colibrí",
+        "region": "Tolima",
+        "country": "CO",
+        "records": 334
+      },
+      {
+        "id": "L27775283",
+        "name": "La Drymophila Nature Reserve (El Encanto)",
+        "region": "Huila",
+        "country": "CO",
+        "records": 296
+      }
+    ],
+    "turdac1": [
+      {
+        "id": "L1925997",
+        "name": "Reinita Cielo Azul ProAves Reserve",
+        "region": "Santander",
+        "country": "CO",
+        "records": 334
+      },
+      {
+        "id": "L9266000",
+        "name": "Parque Temático Cafetero Finca La Pedregoza",
+        "region": "Cundinamarca",
+        "country": "CO",
+        "records": 169
+      },
+      {
+        "id": "L3582397",
+        "name": "Jardín Botánico Universidad Tecnológica de Pereira",
+        "region": "Risaralda",
+        "country": "CO",
+        "records": 162
+      }
+    ],
+    "upmtap1": [
+      {
+        "id": "L1925997",
+        "name": "Reinita Cielo Azul ProAves Reserve",
+        "region": "Santander",
+        "country": "CO",
+        "records": 294
+      },
+      {
+        "id": "L5712360",
+        "name": "RN Fundación Merenberg",
+        "region": "Huila",
+        "country": "CO",
+        "records": 60
+      },
+      {
+        "id": "L6833465",
+        "name": "Reserva Natural Los Ariscos",
+        "region": "Huila",
+        "country": "CO",
+        "records": 34
+      }
+    ],
+    "whlwar1": [
+      {
+        "id": "L652746",
+        "name": "El Dorado ProAves Reserve",
+        "region": "Magdalena",
+        "country": "CO",
+        "records": 1308
+      },
+      {
+        "id": "L2141124",
+        "name": "RNA Proaves El Dorado--Lodge",
+        "region": "Magdalena",
+        "country": "CO",
+        "records": 728
+      },
+      {
+        "id": "L6641779",
+        "name": "RNA Proaves El Dorado--Sendero Giles",
+        "region": "Magdalena",
+        "country": "CO",
+        "records": 229
+      }
+    ],
+    "whmbar1": [
+      {
+        "id": "L22132962",
+        "name": "Refugio de las aves - La Piñuela",
+        "region": "Antioquia",
+        "country": "CO",
+        "records": 488
+      },
+      {
+        "id": "L4465017",
+        "name": "RN Bellavista (AICA)",
+        "region": "Caldas",
+        "country": "CO",
+        "records": 425
+      },
+      {
+        "id": "L2339182",
+        "name": "RN Cañon del Río Claro",
+        "region": "Antioquia",
+        "country": "CO",
+        "records": 261
+      }
+    ],
+    "whtsta1": [
+      {
+        "id": "L2141124",
+        "name": "RNA Proaves El Dorado--Lodge",
+        "region": "Magdalena",
+        "country": "CO",
+        "records": 686
+      },
+      {
+        "id": "L652746",
+        "name": "El Dorado ProAves Reserve",
+        "region": "Magdalena",
+        "country": "CO",
+        "records": 667
+      },
+      {
+        "id": "L2146871",
+        "name": "Cuchilla San Lorenzo",
+        "region": "Magdalena",
+        "country": "CO",
+        "records": 555
+      }
+    ],
+    "yecred1": [
+      {
+        "id": "L2146871",
+        "name": "Cuchilla San Lorenzo",
+        "region": "Magdalena",
+        "country": "CO",
+        "records": 922
+      },
+      {
+        "id": "L652746",
+        "name": "El Dorado ProAves Reserve",
+        "region": "Magdalena",
+        "country": "CO",
+        "records": 777
+      },
+      {
+        "id": "L2240319",
+        "name": "Cuchilla de San Lorenzo--Estacion Experimental San Lorenzo PNN",
+        "region": "Magdalena",
+        "country": "CO",
+        "records": 240
+      }
+    ],
+    "yehbrf1": [
+      {
+        "id": "L3607803",
+        "name": "Ukuku Rural Lodge",
+        "region": "Tolima",
+        "country": "CO",
+        "records": 314
+      },
+      {
+        "id": "L18584289",
+        "name": "RN Retorno del Colibrí",
+        "region": "Tolima",
+        "country": "CO",
+        "records": 79
+      },
+      {
+        "id": "L783417",
+        "name": "Cañón del Río Combeima - Juntas",
+        "region": "Tolima",
+        "country": "CO",
+        "records": 79
+      }
+    ]
+  }
+}

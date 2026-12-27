@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { ScrollView, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
+import { Linking, ScrollView, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useNavigation, useRoute, type RouteProp } from '@react-navigation/native';
 import type { NativeStackNavigationProp } from '@react-navigation/native-stack';
@@ -62,6 +62,8 @@ export function TripUnitScreen() {
   if (!unit) return <TripLoading error onRetry={reload} />;
   return <UnitFlow key={unit.slug} trip={withPlus(trip)} unit={unit} data={data} travel={travel} />;
 }
+
+const SITES_DATASET_URL = 'https://www.gbif.org/dataset/4fa7b334-ce0d-4e88-aaae-2e0c138d049e';
 
 function UnitFlow({ trip, unit, data, travel }: { trip: Trip; unit: TripUnit; data: TripData; travel: ReturnType<typeof useTripMonth> }) {
   const { t, locale } = useTranslation();
@@ -324,6 +326,25 @@ function Card({
           <Text style={tripStyles.small}>{bird.here}</Text>
         </View>
       ) : null}
+      {bird.sites?.length ? (
+        <>
+          <Kicker>{t('trip_where_to_see')}</Kicker>
+          <View style={styles.lookList}>
+            {bird.sites.map((site) => (
+              <View key={site.id} style={styles.lookRow}>
+                <Text style={styles.lookDot}>•</Text>
+                <Text style={styles.lookText} accessibilityRole="link" onPress={() => Linking.openURL(`https://ebird.org/hotspot/${site.id}`)}>
+                  <Text style={styles.siteName}>{site.name}</Text>
+                  {site.region ? ` · ${site.region}` : ''}
+                </Text>
+              </View>
+            ))}
+          </View>
+          <Text style={tripStyles.credit} accessibilityRole="link" onPress={() => Linking.openURL(SITES_DATASET_URL)}>
+            {t('trip_sites_source')}
+          </Text>
+        </>
+      ) : null}
       {bird.images.length > 1 ? (
         <View style={styles.extraPhotos}>
           {bird.images.slice(1, 3).map((m) => (
@@ -519,6 +540,7 @@ const styles = StyleSheet.create({
   nameRow: { flexDirection: 'row', alignItems: 'center', flexWrap: 'wrap', gap: 8 },
   name: { fontSize: 24, fontWeight: '700', color: colors.primary[800] },
   latin: { fontSize: 15, fontStyle: 'italic', color: colors.primary[700], marginTop: 2 },
+  siteName: { textDecorationLine: 'underline' },
   lookList: { gap: 4 },
   lookRow: { flexDirection: 'row', gap: 8 },
   lookDot: { fontSize: 16, color: colors.secondary[500], lineHeight: 23 },

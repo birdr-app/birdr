@@ -1,0 +1,563 @@
+{
+  "source": "eBird Observation Dataset via GBIF, CC BY 4.0",
+  "url": "https://www.gbif.org/dataset/4fa7b334-ce0d-4e88-aaae-2e0c138d049e",
+  "years": [
+    2016,
+    2026
+  ],
+  "generated": "2026-12-27",
+  "species": {
+    "anteup2": [
+      {
+        "id": "L296450",
+        "name": "Rabo de Gato",
+        "region": "Independencia",
+        "country": "DO",
+        "records": 163
+      },
+      {
+        "id": "L296437",
+        "name": "Zapotén",
+        "region": "Pedernales",
+        "country": "DO",
+        "records": 136
+      },
+      {
+        "id": "L27934369",
+        "name": "Centro Ecoturistico Bosque de las Nubes - Reservas a 8097531388",
+        "region": "Barahona",
+        "country": "DO",
+        "records": 45
+      }
+    ],
+    "antpic1": [
+      {
+        "id": "L296465",
+        "name": "Paraíso Caño Hondo",
+        "region": "Hato Mayor",
+        "country": "DO",
+        "records": 271
+      },
+      {
+        "id": "L296437",
+        "name": "Zapotén",
+        "region": "Pedernales",
+        "country": "DO",
+        "records": 155
+      },
+      {
+        "id": "L352485",
+        "name": "P.N. del Este",
+        "region": "La Altagracia",
+        "country": "DO",
+        "records": 90
+      }
+    ],
+    "antsis1": [
+      {
+        "id": "L296437",
+        "name": "Zapotén",
+        "region": "Pedernales",
+        "country": "DO",
+        "records": 146
+      },
+      {
+        "id": "L296450",
+        "name": "Rabo de Gato",
+        "region": "Independencia",
+        "country": "DO",
+        "records": 97
+      },
+      {
+        "id": "L1053528",
+        "name": "Puerto Escondido",
+        "region": "Independencia",
+        "country": "DO",
+        "records": 44
+      }
+    ],
+    "asfowl1": [
+      {
+        "id": "L296465",
+        "name": "Paraíso Caño Hondo",
+        "region": "Hato Mayor",
+        "country": "DO",
+        "records": 68
+      },
+      {
+        "id": "L296450",
+        "name": "Rabo de Gato",
+        "region": "Independencia",
+        "country": "DO",
+        "records": 21
+      },
+      {
+        "id": "L296437",
+        "name": "Zapotén",
+        "region": "Pedernales",
+        "country": "DO",
+        "records": 20
+      }
+    ],
+    "babcuc4": [
+      {
+        "id": "L296450",
+        "name": "Rabo de Gato",
+        "region": "Independencia",
+        "country": "DO",
+        "records": 111
+      },
+      {
+        "id": "L296440",
+        "name": "PN Sierra de Baoruco--Near Park Sign",
+        "region": "Independencia",
+        "country": "DO",
+        "records": 38
+      },
+      {
+        "id": "L296437",
+        "name": "Zapotén",
+        "region": "Pedernales",
+        "country": "DO",
+        "records": 36
+      }
+    ],
+    "brbtod1": [
+      {
+        "id": "L296450",
+        "name": "Rabo de Gato",
+        "region": "Independencia",
+        "country": "DO",
+        "records": 366
+      },
+      {
+        "id": "L296465",
+        "name": "Paraíso Caño Hondo",
+        "region": "Hato Mayor",
+        "country": "DO",
+        "records": 276
+      },
+      {
+        "id": "L352485",
+        "name": "P.N. del Este",
+        "region": "La Altagracia",
+        "country": "DO",
+        "records": 207
+      }
+    ],
+    "eactan1": [
+      {
+        "id": "L2334577",
+        "name": "Monumento Natural Miguel Domingo Fuerte",
+        "region": "Barahona",
+        "country": "DO",
+        "records": 85
+      },
+      {
+        "id": "L713754",
+        "name": "Cachote",
+        "region": "Barahona",
+        "country": "DO",
+        "records": 76
+      },
+      {
+        "id": "L10167205",
+        "name": "Reserva Bosque de las Nubes",
+        "region": "Barahona",
+        "country": "DO",
+        "records": 11
+      }
+    ],
+    "flbvir1": [
+      {
+        "id": "L296450",
+        "name": "Rabo de Gato",
+        "region": "Independencia",
+        "country": "DO",
+        "records": 172
+      },
+      {
+        "id": "L352485",
+        "name": "P.N. del Este",
+        "region": "La Altagracia",
+        "country": "DO",
+        "records": 114
+      },
+      {
+        "id": "L1053528",
+        "name": "Puerto Escondido",
+        "region": "Independencia",
+        "country": "DO",
+        "records": 33
+      }
+    ],
+    "graori1": [
+      {
+        "id": "L296450",
+        "name": "Rabo de Gato",
+        "region": "Independencia",
+        "country": "DO",
+        "records": 137
+      },
+      {
+        "id": "L1053528",
+        "name": "Puerto Escondido",
+        "region": "Independencia",
+        "country": "DO",
+        "records": 69
+      },
+      {
+        "id": "L296465",
+        "name": "Paraíso Caño Hondo",
+        "region": "Hato Mayor",
+        "country": "DO",
+        "records": 26
+      }
+    ],
+    "grtwar1": [
+      {
+        "id": "L296437",
+        "name": "Zapotén",
+        "region": "Pedernales",
+        "country": "DO",
+        "records": 218
+      },
+      {
+        "id": "L352510",
+        "name": "Reserva Científica Ebano Verde",
+        "region": "La Vega",
+        "country": "DO",
+        "records": 77
+      },
+      {
+        "id": "L296450",
+        "name": "Rabo de Gato",
+        "region": "Independencia",
+        "country": "DO",
+        "records": 73
+      }
+    ],
+    "hiscro": [
+      {
+        "id": "L296437",
+        "name": "Zapotén",
+        "region": "Pedernales",
+        "country": "DO",
+        "records": 154
+      },
+      {
+        "id": "L4426366",
+        "name": "PN Sierra de Bahoruco--Aceitilla Entrance Gate",
+        "region": "Pedernales",
+        "country": "DO",
+        "records": 53
+      },
+      {
+        "id": "L18214365",
+        "name": "Zapotén--guard station area",
+        "region": "Pedernales",
+        "country": "DO",
+        "records": 38
+      }
+    ],
+    "hiseme1": [
+      {
+        "id": "L296437",
+        "name": "Zapotén",
+        "region": "Pedernales",
+        "country": "DO",
+        "records": 195
+      },
+      {
+        "id": "L296450",
+        "name": "Rabo de Gato",
+        "region": "Independencia",
+        "country": "DO",
+        "records": 115
+      },
+      {
+        "id": "L352510",
+        "name": "Reserva Científica Ebano Verde",
+        "region": "La Vega",
+        "country": "DO",
+        "records": 105
+      }
+    ],
+    "hispew1": [
+      {
+        "id": "L296437",
+        "name": "Zapotén",
+        "region": "Pedernales",
+        "country": "DO",
+        "records": 190
+      },
+      {
+        "id": "L296450",
+        "name": "Rabo de Gato",
+        "region": "Independencia",
+        "country": "DO",
+        "records": 169
+      },
+      {
+        "id": "L352510",
+        "name": "Reserva Científica Ebano Verde",
+        "region": "La Vega",
+        "country": "DO",
+        "records": 70
+      }
+    ],
+    "hisspi": [
+      {
+        "id": "L296437",
+        "name": "Zapotén",
+        "region": "Pedernales",
+        "country": "DO",
+        "records": 220
+      },
+      {
+        "id": "L352510",
+        "name": "Reserva Científica Ebano Verde",
+        "region": "La Vega",
+        "country": "DO",
+        "records": 87
+      },
+      {
+        "id": "L18214365",
+        "name": "Zapotén--guard station area",
+        "region": "Pedernales",
+        "country": "DO",
+        "records": 62
+      }
+    ],
+    "histro1": [
+      {
+        "id": "L296437",
+        "name": "Zapotén",
+        "region": "Pedernales",
+        "country": "DO",
+        "records": 220
+      },
+      {
+        "id": "L352510",
+        "name": "Reserva Científica Ebano Verde",
+        "region": "La Vega",
+        "country": "DO",
+        "records": 77
+      },
+      {
+        "id": "L18214365",
+        "name": "Zapotén--guard station area",
+        "region": "Pedernales",
+        "country": "DO",
+        "records": 50
+      }
+    ],
+    "lasthr1": [
+      {
+        "id": "L296437",
+        "name": "Zapotén",
+        "region": "Pedernales",
+        "country": "DO",
+        "records": 200
+      },
+      {
+        "id": "L18214365",
+        "name": "Zapotén--guard station area",
+        "region": "Pedernales",
+        "country": "DO",
+        "records": 45
+      },
+      {
+        "id": "L2417291",
+        "name": "Sierra de Bahoruco--Los Arroyos",
+        "region": "Pedernales",
+        "country": "DO",
+        "records": 25
+      }
+    ],
+    "leapau1": [
+      {
+        "id": "L296450",
+        "name": "Rabo de Gato",
+        "region": "Independencia",
+        "country": "DO",
+        "records": 109
+      },
+      {
+        "id": "L1053528",
+        "name": "Puerto Escondido",
+        "region": "Independencia",
+        "country": "DO",
+        "records": 44
+      },
+      {
+        "id": "L18209021",
+        "name": "Rabo de Gato--Villa Barrancolí Ecolodge",
+        "region": "Independencia",
+        "country": "DO",
+        "records": 36
+      }
+    ],
+    "nabtod1": [
+      {
+        "id": "L296437",
+        "name": "Zapotén",
+        "region": "Pedernales",
+        "country": "DO",
+        "records": 205
+      },
+      {
+        "id": "L296450",
+        "name": "Rabo de Gato",
+        "region": "Independencia",
+        "country": "DO",
+        "records": 175
+      },
+      {
+        "id": "L352510",
+        "name": "Reserva Científica Ebano Verde",
+        "region": "La Vega",
+        "country": "DO",
+        "records": 99
+      }
+    ],
+    "palcro1": [
+      {
+        "id": "L18208409",
+        "name": "Lago Enriquillo--shoreline W of Los Baitoas",
+        "region": "Independencia",
+        "country": "DO",
+        "records": 106
+      },
+      {
+        "id": "L4426366",
+        "name": "PN Sierra de Bahoruco--Aceitilla Entrance Gate",
+        "region": "Pedernales",
+        "country": "DO",
+        "records": 83
+      },
+      {
+        "id": "L352475",
+        "name": "Lago Enriquillo",
+        "region": "Independencia",
+        "country": "DO",
+        "records": 33
+      }
+    ],
+    "ridhaw1": [
+      {
+        "id": "L296465",
+        "name": "Paraíso Caño Hondo",
+        "region": "Hato Mayor",
+        "country": "DO",
+        "records": 261
+      },
+      {
+        "id": "L1866406",
+        "name": "Punta Cana Ecological Foundation",
+        "region": "La Altagracia",
+        "country": "DO",
+        "records": 178
+      },
+      {
+        "id": "L18315712",
+        "name": "P. N. Los Haitises (Caño Hondo area)",
+        "region": "Hato Mayor",
+        "country": "DO",
+        "records": 42
+      }
+    ],
+    "wectan1": [
+      {
+        "id": "L296437",
+        "name": "Zapotén",
+        "region": "Pedernales",
+        "country": "DO",
+        "records": 212
+      },
+      {
+        "id": "L18214365",
+        "name": "Zapotén--guard station area",
+        "region": "Pedernales",
+        "country": "DO",
+        "records": 48
+      },
+      {
+        "id": "L2417291",
+        "name": "Sierra de Bahoruco--Los Arroyos",
+        "region": "Pedernales",
+        "country": "DO",
+        "records": 27
+      }
+    ],
+    "wfqdov": [
+      {
+        "id": "L296450",
+        "name": "Rabo de Gato",
+        "region": "Independencia",
+        "country": "DO",
+        "records": 102
+      },
+      {
+        "id": "L296437",
+        "name": "Zapotén",
+        "region": "Pedernales",
+        "country": "DO",
+        "records": 75
+      },
+      {
+        "id": "L713754",
+        "name": "Cachote",
+        "region": "Barahona",
+        "country": "DO",
+        "records": 38
+      }
+    ],
+    "whncro1": [
+      {
+        "id": "L296465",
+        "name": "Paraíso Caño Hondo",
+        "region": "Hato Mayor",
+        "country": "DO",
+        "records": 444
+      },
+      {
+        "id": "L296450",
+        "name": "Rabo de Gato",
+        "region": "Independencia",
+        "country": "DO",
+        "records": 378
+      },
+      {
+        "id": "L352485",
+        "name": "P.N. del Este",
+        "region": "La Altagracia",
+        "country": "DO",
+        "records": 188
+      }
+    ],
+    "whwwar1": [
+      {
+        "id": "L296437",
+        "name": "Zapotén",
+        "region": "Pedernales",
+        "country": "DO",
+        "records": 196
+      },
+      {
+        "id": "L18214365",
+        "name": "Zapotén--guard station area",
+        "region": "Pedernales",
+        "country": "DO",
+        "records": 47
+      },
+      {
+        "id": "L2417291",
+        "name": "Sierra de Bahoruco--Los Arroyos",
+        "region": "Pedernales",
+        "country": "DO",
+        "records": 27
+      }
+    ]
+  }
+}
