@@ -549,8 +549,12 @@ YANDEX_VERIFICATION = os.environ.get('YANDEX_VERIFICATION', '')
 INDEXNOW_KEY = os.environ.get('INDEXNOW_KEY', '8e743f8dc9801973f11d858d59a58d74')
 
 # Optional MaxMind GeoLite2-Country.mmdb for offline IP geolocation (staff usage dashboard).
-# When unset, staff IP lookup falls back to ip-api.com for public addresses.
-GEOIP_COUNTRY_DB = os.environ.get('GEOIP_COUNTRY_DB', '')
+# Defaults to the file geoipupdate keeps on the server. Without one, staff IP lookup falls back
+# to ip-api.com for public addresses.
+_SYSTEM_GEOIP_DB = '/var/lib/GeoIP/GeoLite2-Country.mmdb'
+GEOIP_COUNTRY_DB = os.environ.get('GEOIP_COUNTRY_DB') or (
+    _SYSTEM_GEOIP_DB if os.path.isfile(_SYSTEM_GEOIP_DB) else ''
+)
 # MaxMind account id + licence key for `manage.py update_geoip_db` (free GeoLite2 account).
 MAXMIND_ACCOUNT_ID = os.environ.get('MAXMIND_ACCOUNT_ID', '')
 MAXMIND_LICENSE_KEY = os.environ.get('MAXMIND_LICENSE_KEY', '')
