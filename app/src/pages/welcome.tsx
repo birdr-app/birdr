@@ -33,7 +33,6 @@ import { playPreviewSrc } from '../utils/play-image-url';
 
 type Step = 'welcome' | 'setup' | 'quiz' | 'between' | 'verdict' | 'next';
 
-const ANSWER_PAUSE_MS = 1500;
 
 async function postJson(path: string, body: unknown, authorization?: string) {
   const response = await fetch(apiUrl(path), {
@@ -109,9 +108,7 @@ function Block({
   const [attempt, setAttempt] = useState(0);
   const score = useRef(0);
   const started = useRef(-1);
-  const timer = useRef<number>();
-
-  useEffect(() => () => window.clearTimeout(timer.current), []);
+  const [feedback, setFeedback] = useState<{ correct: boolean; name: string } | null>(null);
 
   const loadQuestion = useCallback(
     async (token: string) => {
@@ -119,6 +116,7 @@ function Block({
       if (!next) throw new Error('No question');
       setReady(false);
       setPicked(null);
+      setFeedback(null);
       setQuestion(next);
     },
     [playerToken],
@@ -173,15 +171,21 @@ function Block({
       );
       if (result.correct) score.current += 1;
       setPicked({ answer: option.id, correct: result.species?.id ?? 0 });
-      const done = answered + 1;
-      timer.current = window.setTimeout(() => {
-        setAnswered(done);
-        if (done >= BLOCK_LENGTH) onDone(score.current);
-        else loadQuestion(gameToken).catch(() => setFailed(true));
-      }, ANSWER_PAUSE_MS);
+      setFeedback({
+        correct: !!result.correct,
+        name: result.species?.name_translated || result.species?.name || '',
+      });
     } catch {
       setFailed(true);
     }
+  };
+
+  /** The player decides when to move on, so there is time to look at the right answer. */
+  const next = () => {
+    const done = answered + 1;
+    setAnswered(done);
+    if (done >= BLOCK_LENGTH) onDone(score.current);
+    else loadQuestion(gameToken).catch(() => setFailed(true));
   };
 
   if (failed) {
@@ -236,6 +240,22 @@ function Block({
           </Button>
         ))}
       </SimpleGrid>
+      {feedback ? (
+        <>
+          <Text fontWeight="700" aria-live="polite">
+            {feedback.correct ? (
+              <FormattedMessage id="correct" defaultMessage="Correct" />
+            ) : (
+              <>
+                <FormattedMessage id="incorrect" defaultMessage="Incorrect" />: {feedback.name}
+              </>
+            )}
+          </Text>
+          <Primary onClick={next}>
+            <FormattedMessage id="continue" defaultMessage="Continue" />
+          </Primary>
+        </>
+      ) : null}
     </Screen>
   );
 }

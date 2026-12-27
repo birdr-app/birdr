@@ -22,6 +22,7 @@ import { getMoodImage } from '../constants/birdrMoodImages';
 import { matchCountry, resolveDefaultCountry } from '../lib/countryPreference';
 import { deviceRegion, markOnboardingSeen } from '../lib/onboarding';
 import { BLOCK_LENGTH, FIRST_BLOCK_LEVEL, generatedPlayerName, secondBlockLevel, verdictLevel } from '../game/placement';
+import { CachedRemoteImage, remotePlayImageSource } from '../components/CachedRemoteImage';
 import { PLAY_LEVEL_ORDER, settingsFromPlayLevel, type PlayLevel } from '../game/playLevel';
 import { mediaArrayLengthForQuestion, mediaSlotIndexFromQuestion } from '../utils/questionMediaIndex';
 import { playPreviewSrc } from '../utils/playImageUrl';
@@ -29,7 +30,8 @@ import { colors } from '../theme';
 
 type Step = 'welcome' | 'setup' | 'quiz' | 'between' | 'verdict' | 'next';
 
-const ANSWER_PAUSE_MS = 1500;
+/** Photos to try before giving up on a question's picture. */
+const PHOTO_ATTEMPTS = 3;
 
 function Primary({ label, onPress, disabled, testID }: { label: string; onPress: () => void; disabled?: boolean; testID: string }) {
   return (
@@ -64,10 +66,9 @@ function Block({ level, playerToken, onDone }: { level: PlayLevel; playerToken: 
   const [picked, setPicked] = useState<{ answer: number; correct: number } | null>(null);
   const [failed, setFailed] = useState(false);
   const score = useRef(0);
-  const timer = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
+  const [feedback, setFeedback] = useState<{ correct: boolean; name: string } | null>(null);
+  const [brokenPhotos, setBrokenPhotos] = useState(0);
   const started = useRef(false);
-
-  useEffect(() => () => clearTimeout(timer.current), []);
 
   const loadQuestion = useCallback(async () => {
     setFailed(false);
@@ -89,6 +90,8 @@ function Block({ level, playerToken, onDone }: { level: PlayLevel; playerToken: 
       if (!next) throw new Error('No question');
       setReady(false);
       setPicked(null);
+      setFeedback(null);
+      setBrokenPhotos(0);
       setQuestion(next);
     } catch {
       setQuestion(null);
@@ -116,17 +119,21 @@ function Block({ level, playerToken, onDone }: { level: PlayLevel; playerToken: 
         playerToken,
       );
       if (result?.correct) score.current += 1;
-      setPicked({ answer: option.id, correct: (result?.species as QuestionOption | undefined)?.id ?? 0 });
-      const done = answered + 1;
-      timer.current = setTimeout(() => {
-        setAnswered(done);
-        if (done >= BLOCK_LENGTH) onDone(score.current);
-        else void loadQuestion();
-      }, ANSWER_PAUSE_MS);
+      const species = result?.species as QuestionOption | undefined;
+      setPicked({ answer: option.id, correct: species?.id ?? 0 });
+      setFeedback({ correct: !!result?.correct, name: species?.name_translated || species?.name || '' });
     } catch {
       setQuestion(null);
       setFailed(true);
     }
+  };
+
+  /** The player decides when to move on, so there is time to look at the right answer. */
+  const next = () => {
+    const done = answered + 1;
+    setAnswered(done);
+    if (done >= BLOCK_LENGTH) onDone(score.current);
+    else void loadQuestion();
   };
 
   if (failed) {
@@ -139,10 +146,14 @@ function Block({ level, playerToken, onDone }: { level: PlayLevel; playerToken: 
   }
   if (!question) return <QuestionLoadingFeather height={260} testID="welcome.loading" />;
 
-  const slot = mediaSlotIndexFromQuestion(
-    { number: question.number ?? 0 },
-    mediaArrayLengthForQuestion(question, 'images'),
-  );
+  const photos = mediaArrayLengthForQuestion(question, 'images');
+  const first = mediaSlotIndexFromQuestion({ number: question.number ?? 0 }, photos);
+  // A photo that doesn't load makes way for the next one.
+  const slot = photos ? (first + brokenPhotos) % photos : first;
+  const imageFailed = () => {
+    if (brokenPhotos + 1 < Math.min(PHOTO_ATTEMPTS, photos)) setBrokenPhotos(brokenPhotos + 1);
+    else imageReady();
+  };
   const url = question.images?.[slot]?.url;
 
   return (
@@ -151,13 +162,13 @@ function Block({ level, playerToken, onDone }: { level: PlayLevel; playerToken: 
         {t('onb_question', { n: Math.min(answered + 1, BLOCK_LENGTH), total: BLOCK_LENGTH })}
       </Text>
       {url ? (
-        <Image
-          key={question.id}
-          source={{ uri: playPreviewSrc(url.startsWith('http') ? url : apiUrl(url)) }}
+        <CachedRemoteImage
+          key={`${question.id}-${slot}`}
+          source={remotePlayImageSource(playPreviewSrc(url.startsWith('http') ? url : apiUrl(url)))}
           style={styles.photo}
-          resizeMode="contain"
+          contentFit="contain"
           onLoad={imageReady}
-          onError={imageReady}
+          onError={imageFailed}
         />
       ) : null}
       {(question.options ?? []).map((option) => (
@@ -177,6 +188,14 @@ function Block({ level, playerToken, onDone }: { level: PlayLevel; playerToken: 
           <Text style={styles.primaryText}>{option.name_translated || option.name}</Text>
         </TouchableOpacity>
       ))}
+      {feedback ? (
+        <>
+          <Text style={styles.text}>
+            {feedback.correct ? t('correct') : `${t('incorrect')}: ${feedback.name}`}
+          </Text>
+          <Primary label={t('continue')} onPress={next} testID="welcome.next" />
+        </>
+      ) : null}
     </>
   );
 }
