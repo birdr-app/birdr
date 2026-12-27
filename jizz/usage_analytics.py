@@ -682,6 +682,10 @@ def _ranked(counter, label: str) -> list[dict[str, Any]]:
     ]
 
 
+def _top_ip_rows(totals, limit: int) -> list[dict[str, Any]]:
+    return [{'ip_address': ip, 'events': n} for ip, n in totals.top('ip', 'ip_address', limit)]
+
+
 def _build_usage_dashboard(
     start: date,
     end: date,
@@ -733,16 +737,22 @@ def _build_usage_dashboard(
         top_paths = [{'path': path, 'events': n} for path, n in totals.top('path', 'path', 20)]
         by_platform_counts, by_device_counts, by_event_type_counts = totals.breakdowns()
 
-        # One pass for both the country breakdown and the Top IP addresses table.
-        ip_limit = None if mmdb_available() else IP_COUNTRY_LIMIT_WITHOUT_MMDB
-        ip_rows = [{'ip_address': ip, 'events': n} for ip, n in totals.top('ip', 'ip_address', ip_limit)]
+        if mmdb_available():
+            # Stored days already hold their countries; only the live IPs need a lookup.
+            countries = totals.stored_countries()
+            countries.update(dict(_country_events_from_ip_rows(totals.live_ips())))
+            country_events = sorted(countries.items(), key=lambda item: (-item[1], item[0]))
+            ip_rows = _top_ip_rows(totals, TOP_IPS_LIMIT)
+        else:
+            # Without GeoIP each IP costs a cache or web lookup: only the busiest count.
+            ip_rows = _top_ip_rows(totals, IP_COUNTRY_LIMIT_WITHOUT_MMDB)
+            country_events = None
         unique_sessions = totals.unique_sessions()
         traffic = totals.traffic()
 
-    by_country = [
-        {'country_code': code, 'events': count}
-        for code, count in _country_events_from_ip_rows(ip_rows)[:50]
-    ]
+    if country_events is None:
+        country_events = _country_events_from_ip_rows(ip_rows)
+    by_country = [{'country_code': code, 'events': count} for code, count in country_events[:50]]
     top_ips = enrich_ip_rows(ip_rows[:TOP_IPS_LIMIT])
 
     payload = {

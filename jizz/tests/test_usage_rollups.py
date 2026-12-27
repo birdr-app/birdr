@@ -22,6 +22,8 @@ def _event(day, *, path, ip='84.85.68.210', session='s1', **fields):
 
 @override_settings(USAGE_STATS_CACHE_SECONDS=0)
 @patch('jizz.ip_geo.mmdb_available', return_value=True)
+@patch('jizz.usage_rollups.mmdb_available', lambda: True)
+@patch('jizz.usage_rollups.lookup_ip_country_mmdb', lambda ip: {'country_code': 'NL'})
 @patch('jizz.ip_geo.lookup_ip_country_mmdb', lambda ip: {'country_code': 'NL'})
 @patch('jizz.ip_geo.enrich_ip_rows', lambda rows: rows)
 class UsageRollupTests(TestCase):
@@ -70,6 +72,14 @@ class UsageRollupTests(TestCase):
         paths = UsageDailyRollup.objects.filter(kind='path').values_list('key', flat=True)
         self.assertEqual(list(paths), ['/a'])
         self.assertEqual(usage_dashboard(DAY_ONE, DAY_ONE)[0]['total_events'], 2)
+
+    def test_stored_countries_need_no_lookup_on_page_load(self, _mmdb):
+        build_day(DAY_ONE)
+        build_day(DAY_TWO)
+        with patch('jizz.ip_geo.lookup_ip_country_mmdb') as lookup:
+            payload, _ips = usage_dashboard(DAY_ONE, DAY_TWO)
+        lookup.assert_not_called()
+        self.assertEqual(payload['by_country'], [{'country_code': 'NL', 'events': 3}])
 
     def test_building_twice_adds_nothing(self, _mmdb):
         self.assertTrue(build_day(DAY_ONE))

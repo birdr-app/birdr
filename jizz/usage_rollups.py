@@ -18,6 +18,7 @@ from django.db.models import Count, Min, Q, Sum
 from django.db.models.functions import TruncDay
 from django.utils import timezone
 
+from jizz.ip_geo import lookup_ip_country_mmdb, mmdb_available
 from jizz.models import UsageDailyRollup, UsageEvent, UsageRollupDay
 
 DIMENSIONS = ('platform', 'device_type', 'event_type', 'country_code')
@@ -61,6 +62,21 @@ def _kind_rows(events, kind: str):
         }
 
 
+def _day_rows(events):
+    """Every total for one day. Countries are looked up here, once, when GeoIP is set up."""
+    countries: Counter[tuple[str, ...]] = Counter()
+    geo = mmdb_available()
+    for kind in ('path', 'ip', 'session', 'traffic'):
+        for row in _kind_rows(events, kind):
+            yield row
+            if kind == 'ip' and geo:
+                code = (lookup_ip_country_mmdb(row['key']).get('country_code') or '').upper()
+                if code:
+                    countries[(*(row[name] for name in DIMENSIONS), code)] += row['events']
+    for (*dims, code), n in countries.items():
+        yield {**dict(zip(DIMENSIONS, dims)), 'kind': 'country', 'key': code, 'events': n}
+
+
 def build_day(day: date) -> bool:
     """Summarise one finished day. Returns False if it was already (or is being) summarised."""
     if day >= timezone.localdate():
@@ -73,12 +89,11 @@ def build_day(day: date) -> bool:
             # The unique marker comes first, so two processes cannot both add this day.
             UsageRollupDay.objects.create(day=day)
             batch: list[UsageDailyRollup] = []
-            for kind in ('path', 'ip', 'session', 'traffic'):
-                for fields in _kind_rows(events, kind):
-                    batch.append(UsageDailyRollup(day=day, **fields))
-                    if len(batch) >= _BATCH:
-                        UsageDailyRollup.objects.bulk_create(batch)
-                        batch = []
+            for fields in _day_rows(events):
+                batch.append(UsageDailyRollup(day=day, **fields))
+                if len(batch) >= _BATCH:
+                    UsageDailyRollup.objects.bulk_create(batch)
+                    batch = []
             UsageDailyRollup.objects.bulk_create(batch)
     except IntegrityError:
         if UsageRollupDay.objects.filter(day=day).exists():
@@ -176,6 +191,18 @@ class UsageTotals:
                 stored_counts[row['key']] = row['n']
         counts.update(stored_counts)
         return sorted(counts.items(), key=lambda item: (-item[1], item[0]))[:limit]
+
+    def stored_countries(self) -> Counter:
+        """Events per GeoIP country on the stored days."""
+        rows = self.stored.filter(kind='country').values('key').annotate(n=Sum('events'))
+        return Counter({row['key']: row['n'] for row in rows.order_by()})
+
+    def live_ips(self) -> list[dict[str, Any]]:
+        live = self.live.exclude(ip_address__isnull=True).values('ip_address')
+        return [
+            {'ip_address': str(row['ip_address']), 'events': row['n']}
+            for row in live.annotate(n=Count('id')).order_by()
+        ]
 
     def unique_sessions(self) -> int:
         stored = self.stored.filter(kind='session').values_list('key').order_by()
