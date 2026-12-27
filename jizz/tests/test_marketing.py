@@ -504,14 +504,16 @@ class MarketingPagesTests(TestCase):
         self.assertIn('Country Challenge', html)
         self.assertIn('National League', html)
         self.assertIn('/league/NL', html)
-        self.assertIn('No one has played this week', html)
-        self.assertIn('Play today’s National League quiz', html)
+        # An empty league card is the same text on every page: only the header button stays.
+        self.assertNotIn('No one has played this week', html)
+        self.assertNotIn('Full National League standings', html)
         self.assertIn('/media-review/NL', html)
         self.assertIn('Review Netherlands photos', html)
         self.assertIn('Spread the word', html)
         self.assertIn('/site/newsletter/', html)
         self.assertNotIn('Example newsletter item', html)
-        self.assertIn('How people play in Netherlands', html)
+        # Nobody has played here yet, so the empty "How people play" section is left out.
+        self.assertNotIn('How people play in Netherlands', html)
         self.assertNotIn('High scores', html)
         self.assertEqual(self.client.get('/site/countries/world/').status_code, 404)
         self.assertEqual(self.client.get('/site/countries/north-holland/').status_code, 404)
@@ -1748,6 +1750,68 @@ class MarketingPagesTests(TestCase):
         # nginx serves app/public at the site root; IndexNow fetches the key from there.
         key_file = Path(__file__).resolve().parents[2] / 'app' / 'public' / f'{settings.INDEXNOW_KEY}.txt'
         self.assertEqual(key_file.read_text().strip(), settings.INDEXNOW_KEY)
+
+    def test_country_page_profile_is_built_from_the_list(self):
+        from jizz.models import TaxonomicFamily, TaxonomicGenus, TaxonomicOrder
+
+        order = TaxonomicOrder.objects.create(name_latin='Passeriformes', name_en='Songbirds', name_nl='Zangvogels')
+        larks = TaxonomicFamily.objects.create(
+            name_latin='Alaudidae', name_en='Larks', name_nl='Leeuweriken', taxonomic_order=order,
+        )
+        others = TaxonomicFamily.objects.create(
+            name_latin='Paridae', name_en='Tits', name_nl='Mezen', taxonomic_order=order,
+        )
+        genus = TaxonomicGenus.objects.create(name_latin='Alauda', taxonomic_family=larks)
+        be, _ = Country.objects.get_or_create(code='BE', defaults={'name': 'Belgium'})
+        de, _ = Country.objects.get_or_create(code='DE', defaults={'name': 'Germany'})
+
+        def bird(latin, family, country_status):
+            species = Species.objects.create(
+                name=latin, name_latin=latin, code=latin[:10].lower(), taxonomic_family=family,
+                taxonomic_genus=genus if family == larks else None,
+            )
+            Media.objects.create(
+                species=species, type='image', hide=False,
+                url=f'https://upload.wikimedia.org/wikipedia/commons/z/z9/{latin}.jpg'.replace(' ', '_'),
+            )
+            for country, status in country_status:
+                CountrySpecies.objects.create(country=country, species=species, status=status)
+            return species
+
+        # Five larks on the Dutch list; one is on three lists, the rest on fewer.
+        bird('Alauda one', larks, [(self.nl, 'native'), (be, 'native'), (de, 'native')])
+        bird('Alauda two', larks, [(self.nl, 'native'), (be, 'native')])
+        for n in ('three', 'four', 'five'):
+            bird(f'Alauda {n}', larks, [(self.nl, 'native')])
+        # A stray visitor must not count as a speciality, nor as a regular bird.
+        bird('Alauda stray', larks, [(self.nl, 'unknown')])
+        # Tits are plentiful worldwide but absent from the Dutch list.
+        for n in range(15):
+            bird(f'Parus n{n}', others, [(de, 'native')])
+        CountrySpecies.objects.filter(country=self.nl, species__in=[self.sparrow, self.goshawk]).update(status='native')
+        cache.clear()
+
+        html = self.client.get('/site/countries/netherlands/').content.decode()
+        self.assertIn('id="at-a-glance"', html)
+        self.assertIn('Netherlands at a glance', html)
+        self.assertIn('Regular species', html)
+        self.assertIn('Families that stand out', html)
+        self.assertIn('href="/site/families/alaudidae/">Larks</a>', html)
+        self.assertIn('× the world average', html)
+        self.assertIn('Birds with a small range', html)
+        self.assertIn('Alauda four', html)
+        glance = html.split('id="at-a-glance"')[1].split('</section>')[0]
+        self.assertNotIn('Alauda stray', glance)
+        self.assertIn('Countries with a similar bird list', html)
+        self.assertIn('href="/site/countries/belgium/">Belgium</a>', html)
+        self.assertIn('Where lookalikes cluster', html)
+        self.assertIn('<strong class="latin">Alauda</strong>', html)
+
+        nl = self.client.get('/nl/site/countries/netherlands/').content.decode()
+        self.assertIn('Nederland in het kort', nl)
+        self.assertIn('Opvallende families', nl)
+        self.assertIn('href="/nl/site/countries/belgium/">', nl)
+        self.assertNotIn('at a glance', nl)
 
 
 class MarketingStaticPagesTests(TestCase):

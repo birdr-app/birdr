@@ -67,6 +67,7 @@ from jizz.marketing.slugs import (
     region_slug,
 )
 from jizz.marketing.community import community_context, home_organisations
+from jizz.marketing.country_profile import country_profile
 from jizz.marketing.country_stats import confusion_pairs, country_page_stats, missed_birds
 from jizz.marketing.mode_countries import national_league_countries, survival_countries
 from jizz.marketing.html import markdown_to_safe_html, sanitize_html
@@ -554,6 +555,13 @@ def _country_response(request, country, species_count, *, country_name, path, br
     if is_region:
         # The National League is played per country, not per state or region.
         stats['show_league'] = False
+    # An empty league card is the same sentence on every country page; the button in the
+    # page header already leads to the league.
+    stats['show_league'] = stats['show_league'] and bool(stats['league_rows'])
+    link_countries = None if is_region else {
+        row['code']: {'name': country_display_name(row, locale), 'url': row['url']}
+        for row in _indexable_countries()
+    }
     context = base_context(
         request,
         title=title,
@@ -567,6 +575,7 @@ def _country_response(request, country, species_count, *, country_name, path, br
         challenge_href='/journey/intro',
         is_region=is_region,
         **_trip_prep_context(country.code, locale),
+        **country_profile(country, locale, link_countries=link_countries),
         **country_species_by_family(country, locale),
         **extra,
         **stats,

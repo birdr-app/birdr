@@ -1,0 +1,6 @@
+<ul class="species-results">
+  {% for s in species %}
+  <li><a href="{{ '/site/birds/'|mpath }}{{ s.slug }}/">{{ s.name }}</a> <span class="latin">{{ s.latin }}</span>{% if s.tip %}<span class="tip">{{ s.tip }}</span>{% endif %}</li>
+  {% endfor %}
+  {% if more %}<li><span class="latin">+{{ more }}</span></li>{% endif %}
+</ul>

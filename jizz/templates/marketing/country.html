@@ -33,6 +33,93 @@
     <a href="/play">{% mt "Open Motmot" %}</a>
   </p>
 </section>
+{% if profile %}
+<section id="at-a-glance">
+  <h2>{% mt "{name} at a glance" name=country_name %}</h2>
+  <table class="stats">
+    <tbody>
+      <tr><td>{% mt "Species on the list" %}</td><td class="num">{{ species_count }}</td></tr>
+      {% if profile.facts.regular %}<tr><td>{% mt "Regular species" %}</td><td class="num">{{ profile.facts.regular }}</td></tr>{% endif %}
+      {% if profile.facts.rare %}<tr><td>{% mt "Rare visitors and vagrants" %}</td><td class="num">{{ profile.facts.rare }}</td></tr>{% endif %}
+      {% if profile.facts.introduced %}<tr><td>{% mt "Introduced species" %}</td><td class="num">{{ profile.facts.introduced }}</td></tr>{% endif %}
+      {% if species_family_count %}<tr><td>{% mt "Families" %}</td><td class="num">{{ species_family_count }}</td></tr>{% endif %}
+    </tbody>
+  </table>
+  {% if profile.standout_families %}
+  <h3>{% mt "Families that stand out" %}</h3>
+  <p>{% mt "These families make up a much bigger share of the {name} list than of all birds in the world." name=country_name %}</p>
+  <ul class="species-results">
+    {% for f in profile.standout_families %}
+    <li><a href="{{ f.url|mpath }}">{{ f.name }}</a> <span class="latin">{{ f.count }} · {% mt "{ratio}× the world average" ratio=f.ratio %}</span></li>
+    {% endfor %}
+  </ul>
+  {% endif %}
+  {% if profile.restricted_birds %}
+  <h3>{% mt "Birds with a small range" %}</h3>
+  <p>{% mt "These birds are on the Motmot list of only {limit} countries or fewer, so {name} is one of the few places to find them." limit=profile.restricted_max name=country_name %}</p>
+  <ul class="species-results">
+    {% for s in profile.restricted_birds %}
+    <li><a href="{{ '/site/birds/'|mpath }}{{ s.slug }}/">{{ s.name }}</a> <span class="latin">{{ s.latin }}</span></li>
+    {% endfor %}
+  </ul>
+  {% endif %}
+  {% if profile.shared_with %}
+  <h3>{% mt "Countries with a similar bird list" %}</h3>
+  <p>{% mt "A quiz on the {name} list also prepares you for these countries, which have the most birds in common with it." name=country_name %}</p>
+  <table class="stats">
+    <thead>
+      <tr><th>{% mt "Country" %}</th><th class="num">{% mt "Shared species" %}</th></tr>
+    </thead>
+    <tbody>
+      {% for c in profile.shared_with %}
+      <tr>
+        <td><a href="{{ c.url|mpath }}">{{ c.name }}</a></td>
+        <td class="num">{{ c.shared }} <span class="latin">{{ c.percent }}%</span></td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  {% endif %}
+  {% if profile.lookalike_genera %}
+  <h3>{% mt "Where lookalikes cluster" %}</h3>
+  <p>{% mt "The genera with the most species on the {name} list. Many close relatives in one place make for the hardest quiz questions." name=country_name %}</p>
+  {% for g in profile.lookalike_genera %}
+  <p><strong class="latin">{{ g.genus }}</strong> <span class="latin">· {% mt "{count} species" count=g.count %}</span></p>
+  <ul class="species-results">
+    {% for s in g.species %}
+    <li><a href="{{ '/site/birds/'|mpath }}{{ s.slug }}/">{{ s.name }}</a> <span class="latin">{{ s.latin }}</span></li>
+    {% endfor %}
+    {% if g.more %}<li><span class="latin">+{{ g.more }}</span></li>{% endif %}
+  </ul>
+  {% endfor %}
+  {% endif %}
+</section>
+{% endif %}
+{% if profile.prose.intro or profile.first_birds or profile.endemics.only or profile.endemics.regional %}
+<section id="key-birds">
+  <h2>{% mt "Key birds of {name}" name=country_name %}</h2>
+  {% if profile.prose.intro %}<p>{{ profile.prose.intro }}</p>{% endif %}
+  {% if profile.first_birds %}
+  <h3>{% mt "Birds you meet on your first day" %}</h3>
+  {% if profile.prose.first_day_intro %}<p>{{ profile.prose.first_day_intro }}</p>{% endif %}
+  {% include "marketing/_species_tips.html" with species=profile.first_birds more=0 %}
+  {% endif %}
+  {% if profile.endemics.only %}
+  <h3>{% mt "Endemic birds of {name}" name=country_name %}</h3>
+  <p>{% mt "Found only in {name}: {count} species on the Motmot list." name=country_name count=profile.endemics.only_total %}</p>
+  {% if profile.prose.why_endemic %}<p>{{ profile.prose.why_endemic }}</p>{% endif %}
+  {% for w in profile.prose.where %}
+  <p><strong>{{ w.title }}.</strong> {{ w.text }}</p>
+  {% endfor %}
+  {% include "marketing/_species_tips.html" with species=profile.endemics.only more=profile.endemics.only_more %}
+  {% endif %}
+  {% if profile.endemics.regional %}
+  <h3>{% mt "Regional endemics" %}</h3>
+  <p>{% mt "These birds live in {name} and a few neighbouring countries, and nowhere else: {count} species on the Motmot list." name=country_name count=profile.endemics.regional_total %}</p>
+  {% include "marketing/_species_tips.html" with species=profile.endemics.regional more=profile.endemics.regional_more %}
+  {% endif %}
+</section>
+{% endif %}
 {% if trip_href %}
 <section>
   <h2>{% mt "Trip prep for {name}" name=country_name %}</h2>
