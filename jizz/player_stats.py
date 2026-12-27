@@ -32,6 +32,8 @@ def completed_games_count(*, user=None, player=None) -> int:
         return 0
     return (
         scores.filter(game__isnull=False)
+        # Level-check blocks don't count: they must not unlock game modes for a new player.
+        .exclude(game__game_type=Game.GAME_TYPE_PLACEMENT)
         .annotate(answered=Count('answers', distinct=True))
         .filter(Q(game__force_ended=True) | Q(game__length__gt=0, answered__gte=F('game__length')))
         .values('game_id')

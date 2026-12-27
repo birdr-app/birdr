@@ -834,7 +834,7 @@ class UserProfileSerializer(serializers.ModelSerializer):
 
     class Meta:
         model = UserProfile
-        fields = ('home_region', 'home_region_effective', 'username', 'email', 'first_name', 'last_name', 'avatar', 'avatar_url', 'receive_updates', 'language', 'app_language', 'timezone', 'visual_style', 'show_all_modes', 'games_played', 'country_code', 'country_name', 'is_staff', 'is_superuser')
+        fields = ('home_region', 'home_region_effective', 'username', 'email', 'first_name', 'last_name', 'avatar', 'avatar_url', 'receive_updates', 'language', 'app_language', 'timezone', 'visual_style', 'show_all_modes', 'play_level', 'games_played', 'country_code', 'country_name', 'is_staff', 'is_superuser')
         read_only_fields = ('home_region_effective', 'avatar_url', 'games_played', 'country_code', 'country_name', 'is_staff', 'is_superuser')
 
     def get_home_region_effective(self, obj):
@@ -882,6 +882,9 @@ class UserProfileUpdateSerializer(serializers.Serializer):
         choices=('tody', 'classic', 'stylish', 'none'),
     )
     show_all_modes = serializers.BooleanField(required=False)
+    play_level = serializers.ChoiceField(
+        required=False, choices=('', 'beginner', 'novice', 'advanced', 'pro', 'expert'), allow_blank=True,
+    )
     home_region = serializers.ChoiceField(required=False, choices=('', 'na', 'eu', 'other'), allow_blank=True)
     country_code = serializers.CharField(required=False, max_length=10, allow_blank=True, allow_null=True)
 
@@ -987,6 +990,9 @@ class UserProfileUpdateSerializer(serializers.Serializer):
 
         if 'show_all_modes' in validated_data:
             instance.show_all_modes = validated_data['show_all_modes']
+
+        if 'play_level' in validated_data:
+            instance.play_level = validated_data['play_level']
 
         if 'home_region' in validated_data:
             instance.home_region = validated_data['home_region']
@@ -1306,6 +1312,9 @@ class GameSerializer(serializers.ModelSerializer):
         country_code = validated_data.pop('country', None)
         if country_code:
             validated_data['country'] = Country.objects.get(code=country_code)
+        if validated_data.get('game_type') == Game.GAME_TYPE_PLACEMENT:
+            validated_data['length'] = Game.PLACEMENT_LENGTH
+            validated_data['multiplayer'] = False
         return super().create(validated_data)
     
     def to_representation(self, instance):

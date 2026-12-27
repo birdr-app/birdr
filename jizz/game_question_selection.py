@@ -901,6 +901,18 @@ def create_mixup_practice_question(game: Game) -> Question:
     return question
 
 
+def _without_earlier_placement_birds(game: Game, pool: list[int]) -> list[int]:
+    """The second block of the level check shows other birds than the first."""
+    if not game.host_id:
+        return pool
+    seen = set(
+        Question.objects.filter(
+            game__host_id=game.host_id, game__game_type=Game.GAME_TYPE_PLACEMENT,
+        ).values_list('species_id', flat=True)
+    )
+    return [species_id for species_id in pool if species_id not in seen] or pool
+
+
 def create_question_for_game(game: Game) -> Question:
     """Build next question + options; caller holds game lock."""
     if game.game_type == Game.GAME_TYPE_PAIR_PRACTICE:
@@ -919,6 +931,8 @@ def create_question_for_game(game: Game) -> Question:
 
     sequence, question_count = _next_sequence_and_question_count(game)
     pool, used_ids = _pick_target_pool(game, target_ids, question_count)
+    if game.game_type == Game.GAME_TYPE_PLACEMENT:
+        pool = _without_earlier_placement_birds(game, pool)
     species, number = pick_species_with_eligible_media(game, pool, used_ids)
 
     if game.level == 'advanced':

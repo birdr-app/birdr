@@ -19,6 +19,8 @@ export interface UserProfile {
   visual_style?: string;
   /** Show every game mode full size, even before 3 finished games. */
   show_all_modes?: boolean;
+  /** Level preselected for a new game; '' until the player chose one. */
+  play_level?: string;
   /** Finished games across all of this user's players (read-only). */
   games_played?: number;
   /** Chosen home region; '' = inferred from the preferred country. */
@@ -51,6 +53,7 @@ export interface ProfileUpdateData {
   timezone?: string;
   visual_style?: string;
   show_all_modes?: boolean;
+  play_level?: string;
   home_region?: HomeRegionSetting;
   country_code?: string | null;
 }
@@ -129,6 +132,9 @@ class ProfileService {
       }
       if (data.show_all_modes !== undefined) {
         formData.append('show_all_modes', data.show_all_modes.toString());
+      }
+      if (data.play_level !== undefined) {
+        formData.append('play_level', data.play_level);
       }
       if (data.country_code !== undefined) {
         formData.append('country_code', data.country_code || '');

@@ -23,7 +23,8 @@ import org.junit.runner.RunWith
 import java.util.concurrent.TimeoutException
 
 /**
- * Minimal CI smoke test: the release APK must reach the home screen.
+ * Minimal CI smoke test: the release APK must reach its first screen: the level check on a fresh
+ * install (as in CI), the home screen for someone who already played.
  * Run: cd mobile/android && CI=true ./gradlew :app:connectedReleaseAndroidTest
  */
 @RunWith(AndroidJUnit4::class)
@@ -35,6 +36,8 @@ class HomeSmokeTest {
     @Test
     fun homeScreenLoads() {
         val home = anyOf(
+            withText("Let's see what level fits you"),
+            withText("Eens kijken welk niveau bij je past"),
             withText("Welcome"),
             withText("Welkom"),
             withContentDescription("Start a new game"),
@@ -71,7 +74,7 @@ class HomeSmokeTest {
                     .withViewDescription(HumanReadables.describe(view))
                     .withCause(
                         TimeoutException(
-                            "Home UI not found."
+                            "First screen not found."
                         )
                     )
                     .build()

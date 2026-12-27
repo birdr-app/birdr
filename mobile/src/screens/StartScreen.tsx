@@ -38,6 +38,9 @@ import {
 } from '../api/taxonomy';
 import { speciesGroupDisplayName, speciesGroupSearchHaystack } from '../lib/speciesGroupName';
 import type { PlayLevel } from '../game/playLevel';
+import { generatedPlayerName } from '../game/placement';
+import { sawOnboarding } from '../lib/onboarding';
+import { useGameModes } from '../context/GameModesContext';
 import FontAwesome5 from '@expo/vector-icons/FontAwesome5';
 import {
   createSharedGame,
@@ -235,6 +238,25 @@ export function StartScreen() {
     );
   }, [speciesGroups, groupSearch]);
 
+  const gameModes = useGameModes();
+  /** Came through Welcome; null while still being read. */
+  const [welcomed, setWelcomed] = useState<boolean | null>(null);
+  const [unfolded, setUnfolded] = useState(false);
+  // Until the first finished game, someone who came through Welcome only picks birds
+  // and starts; the rest waits behind "More game settings".
+  const simple = !!welcomed && gameModes.gamesPlayed === 0 && !gameModes.showAll && !unfolded;
+
+  useEffect(() => {
+    sawOnboarding()
+      .then(setWelcomed)
+      .catch(() => setWelcomed(false));
+  }, []);
+
+  // Someone who skipped Welcome shouldn't have to type a name before the first bird.
+  useEffect(() => {
+    if (welcomed && !player) trySetInitialPlayerName(generatedPlayerName());
+  }, [welcomed, player, trySetInitialPlayerName]);
+
   const differsFromProfile = useMemo(() => {
     if (!isAuthenticated || !profile) return false;
     const profileCountry = profile.country_code?.trim()?.toUpperCase() || '';
@@ -352,7 +374,7 @@ export function StartScreen() {
     }
   };
 
-  if (!countriesLoaded) {
+  if (!countriesLoaded || welcomed === null || !gameModes.ready) {
     return (
       <View style={styles.centered}>
         <ActivityIndicator size="large" color={colors.primary[500]} />
@@ -363,6 +385,8 @@ export function StartScreen() {
   return (
     <ScrollView style={styles.container} contentContainerStyle={styles.content}>
       <Text style={styles.title} testID="start.title" accessibilityLabel={t('start_new_game')}>{t('start_new_game')}</Text>
+      {!simple && (
+        <>
       <Text style={styles.hint}>
         {t('start_hint')}
       </Text>
@@ -377,6 +401,8 @@ export function StartScreen() {
         testID="start.playerName"
         accessibilityLabel={t('player_name')}
       />
+        </>
+      )}
 
       <Text style={styles.label}>{t('select_country')}</Text>
       <CountryRegionSelect
@@ -479,7 +505,7 @@ export function StartScreen() {
         </TouchableOpacity>
       </AccessibleSheetModal>
 
-      {differsFromProfile ? (
+      {differsFromProfile && !simple ? (
         <TouchableOpacity
           style={styles.saveProfileRow}
           onPress={() => setSaveToProfile((v) => !v)}
@@ -711,6 +737,8 @@ export function StartScreen() {
         </TouchableOpacity>
       </AccessibleSheetModal>
 
+      {!simple && (
+        <>
       <Text style={styles.label}>{t('play_mode_heading')}</Text>
       <View style={styles.row} accessibilityRole="radiogroup" accessibilityLabel={t('play_mode_heading')}>
         {PLAY_MODES.map(({ value: mode, labelKey }) => {
@@ -802,6 +830,8 @@ export function StartScreen() {
           </View>
         )
       ) : null}
+        </>
+      )}
 
       {(() => {
         const sharing = playMode === 'share';
@@ -825,149 +855,161 @@ export function StartScreen() {
         );
       })()}
 
-      <Text style={styles.label}>{t('questions')}</Text>
-      <View style={styles.pickerRow}>
-        {LENGTHS.map((l) => (
-          <TouchableOpacity
-            key={l}
-            style={[styles.chip, length === l && styles.chipSelected]}
-            onPress={() => setLength(l)}
-          >
-            <Text style={[styles.chipText, length === l && styles.chipTextSelected]}>{l}</Text>
-          </TouchableOpacity>
-        ))}
-      </View>
-
-      <Text style={styles.label}>{t('level')}</Text>
-      {PLAY_LEVELS.map((l) => (
+      {simple ? (
         <TouchableOpacity
-          key={l.value}
-          style={[styles.levelRow, playLevel === l.value && styles.levelRowSelected]}
-          onPress={() => setPlayLevel(l.value)}
+          style={styles.moreSettingsLink}
+          onPress={() => setUnfolded(true)}
+          testID="start.moreSettings"
+          accessibilityRole="button"
         >
-          <Text style={[styles.levelLabel, playLevel === l.value && styles.levelLabelSelected]}>
-            {t(l.labelKey)}
-          </Text>
-          <Text style={[styles.levelSub, playLevel === l.value && styles.levelSubSelected]}>
-            {t(l.subKey)}
-          </Text>
+          <Text style={styles.moreInfoLinkText}>{t('onb_more_settings')}</Text>
         </TouchableOpacity>
-      ))}
-
-      <Text style={styles.label}>{t('media')}</Text>
-      <View style={styles.mediaRow}>
-        {MEDIA.map((m) => (
-          <TouchableOpacity
-            key={m.value}
-            style={[styles.chip, mediaType === m.value && styles.chipSelected]}
-            onPress={() => {
-              setMediaType(m.value);
-              if (m.value !== 'audio') setSoundsScope('all');
-            }}
-          >
-            <Text style={[styles.chipText, mediaType === m.value && styles.chipTextSelected]}>{t(m.labelKey)}</Text>
-            {m.beta ? (
-              <Text style={[styles.betaBadge, mediaType === m.value && styles.betaBadgeSelected]}>
-                {t('beta')}
-              </Text>
-            ) : null}
-          </TouchableOpacity>
-        ))}
-      </View>
-
-      {mediaType === 'audio' && (
+      ) : (
         <>
-          <Text style={styles.label}>{t('sounds')}</Text>
+          <Text style={styles.label}>{t('questions')}</Text>
           <View style={styles.pickerRow}>
-            <TouchableOpacity
-              style={[styles.chip, soundsScope === 'all' && styles.chipSelected]}
-              onPress={() => setSoundsScope('all')}
-            >
-              <Text style={[styles.chipText, soundsScope === 'all' && styles.chipTextSelected]}>{t('all_birds')}</Text>
-            </TouchableOpacity>
-            <TouchableOpacity
-              style={[styles.chip, soundsScope === 'passerines' && styles.chipSelected]}
-              onPress={() => setSoundsScope('passerines')}
-            >
-              <Text style={[styles.chipText, soundsScope === 'passerines' && styles.chipTextSelected]}>{t('passerines')}</Text>
-            </TouchableOpacity>
+            {LENGTHS.map((l) => (
+              <TouchableOpacity
+                key={l}
+                style={[styles.chip, length === l && styles.chipSelected]}
+                onPress={() => setLength(l)}
+              >
+                <Text style={[styles.chipText, length === l && styles.chipTextSelected]}>{l}</Text>
+              </TouchableOpacity>
+            ))}
           </View>
+
+          <Text style={styles.label}>{t('level')}</Text>
+          {PLAY_LEVELS.map((l) => (
+            <TouchableOpacity
+              key={l.value}
+              style={[styles.levelRow, playLevel === l.value && styles.levelRowSelected]}
+              onPress={() => setPlayLevel(l.value)}
+            >
+              <Text style={[styles.levelLabel, playLevel === l.value && styles.levelLabelSelected]}>
+                {t(l.labelKey)}
+              </Text>
+              <Text style={[styles.levelSub, playLevel === l.value && styles.levelSubSelected]}>
+                {t(l.subKey)}
+              </Text>
+            </TouchableOpacity>
+          ))}
+
+          <Text style={styles.label}>{t('media')}</Text>
+          <View style={styles.mediaRow}>
+            {MEDIA.map((m) => (
+              <TouchableOpacity
+                key={m.value}
+                style={[styles.chip, mediaType === m.value && styles.chipSelected]}
+                onPress={() => {
+                  setMediaType(m.value);
+                  if (m.value !== 'audio') setSoundsScope('all');
+                }}
+              >
+                <Text style={[styles.chipText, mediaType === m.value && styles.chipTextSelected]}>{t(m.labelKey)}</Text>
+                {m.beta ? (
+                  <Text style={[styles.betaBadge, mediaType === m.value && styles.betaBadgeSelected]}>
+                    {t('beta')}
+                  </Text>
+                ) : null}
+              </TouchableOpacity>
+            ))}
+          </View>
+
+          {mediaType === 'audio' && (
+            <>
+              <Text style={styles.label}>{t('sounds')}</Text>
+              <View style={styles.pickerRow}>
+                <TouchableOpacity
+                  style={[styles.chip, soundsScope === 'all' && styles.chipSelected]}
+                  onPress={() => setSoundsScope('all')}
+                >
+                  <Text style={[styles.chipText, soundsScope === 'all' && styles.chipTextSelected]}>{t('all_birds')}</Text>
+                </TouchableOpacity>
+                <TouchableOpacity
+                  style={[styles.chip, soundsScope === 'passerines' && styles.chipSelected]}
+                  onPress={() => setSoundsScope('passerines')}
+                >
+                  <Text style={[styles.chipText, soundsScope === 'passerines' && styles.chipTextSelected]}>{t('passerines')}</Text>
+                </TouchableOpacity>
+              </View>
+            </>
+          )}
+
+          <Text style={styles.label}>{t('tax_order')}</Text>
+          <TouchableOpacity
+            style={styles.selectButton}
+            onPress={() => {
+              setOrderSearch('');
+              setOrderModalVisible(true);
+            }}
+            accessibilityLabel={t('tax_order')}
+          >
+            <Text style={styles.selectButtonText} numberOfLines={2}>
+              {taxOrder ? `${taxOrder.tax_order} (${taxOrder.count})` : t('select_tax_order')}
+            </Text>
+          </TouchableOpacity>
+          {taxOrder != null && (
+            <TouchableOpacity
+              onPress={() => setTaxOrder(undefined)}
+              style={styles.clearTaxLink}
+              accessibilityLabel={t('clear_tax_filter')}
+            >
+              <Text style={styles.clearTaxLinkText}>{t('clear_tax_filter')}</Text>
+            </TouchableOpacity>
+          )}
+
+          <Text style={styles.label}>{t('tax_family')}</Text>
+          <TouchableOpacity
+            style={styles.selectButton}
+            onPress={() => {
+              setFamilySearch('');
+              setFamilyModalVisible(true);
+            }}
+            accessibilityLabel={t('tax_family')}
+          >
+            <Text style={styles.selectButtonText} numberOfLines={2}>
+              {taxFamily
+                ? `${taxFamily.tax_family} - ${taxFamily.tax_family_en} (${taxFamily.count})`
+                : t('select_tax_family')}
+            </Text>
+          </TouchableOpacity>
+          {taxFamily != null && (
+            <TouchableOpacity
+              onPress={() => setTaxFamily(undefined)}
+              style={styles.clearTaxLink}
+              accessibilityLabel={t('clear_tax_filter')}
+            >
+              <Text style={styles.clearTaxLinkText}>{t('clear_tax_filter')}</Text>
+            </TouchableOpacity>
+          )}
+
+          <Text style={styles.label}>{t('species_group')}</Text>
+          <TouchableOpacity
+            style={styles.selectButton}
+            onPress={() => {
+              setGroupSearch('');
+              setGroupModalVisible(true);
+            }}
+            accessibilityLabel={t('species_group')}
+          >
+            <Text style={styles.selectButtonText} numberOfLines={2}>
+              {speciesGroup ? groupLabel(speciesGroup) : t('select_species_group')}
+            </Text>
+          </TouchableOpacity>
+          {speciesGroup != null && (
+            <TouchableOpacity
+              onPress={() => setSpeciesGroup(undefined)}
+              style={styles.clearTaxLink}
+              accessibilityLabel={t('clear_tax_filter')}
+            >
+              <Text style={styles.clearTaxLinkText}>{t('clear_tax_filter')}</Text>
+            </TouchableOpacity>
+          )}
+
+          <Text style={styles.taxHint}>{t('tax_filter_hint')}</Text>
         </>
       )}
-
-      <Text style={styles.label}>{t('tax_order')}</Text>
-      <TouchableOpacity
-        style={styles.selectButton}
-        onPress={() => {
-          setOrderSearch('');
-          setOrderModalVisible(true);
-        }}
-        accessibilityLabel={t('tax_order')}
-      >
-        <Text style={styles.selectButtonText} numberOfLines={2}>
-          {taxOrder ? `${taxOrder.tax_order} (${taxOrder.count})` : t('select_tax_order')}
-        </Text>
-      </TouchableOpacity>
-      {taxOrder != null && (
-        <TouchableOpacity
-          onPress={() => setTaxOrder(undefined)}
-          style={styles.clearTaxLink}
-          accessibilityLabel={t('clear_tax_filter')}
-        >
-          <Text style={styles.clearTaxLinkText}>{t('clear_tax_filter')}</Text>
-        </TouchableOpacity>
-      )}
-
-      <Text style={styles.label}>{t('tax_family')}</Text>
-      <TouchableOpacity
-        style={styles.selectButton}
-        onPress={() => {
-          setFamilySearch('');
-          setFamilyModalVisible(true);
-        }}
-        accessibilityLabel={t('tax_family')}
-      >
-        <Text style={styles.selectButtonText} numberOfLines={2}>
-          {taxFamily
-            ? `${taxFamily.tax_family} - ${taxFamily.tax_family_en} (${taxFamily.count})`
-            : t('select_tax_family')}
-        </Text>
-      </TouchableOpacity>
-      {taxFamily != null && (
-        <TouchableOpacity
-          onPress={() => setTaxFamily(undefined)}
-          style={styles.clearTaxLink}
-          accessibilityLabel={t('clear_tax_filter')}
-        >
-          <Text style={styles.clearTaxLinkText}>{t('clear_tax_filter')}</Text>
-        </TouchableOpacity>
-      )}
-
-      <Text style={styles.label}>{t('species_group')}</Text>
-      <TouchableOpacity
-        style={styles.selectButton}
-        onPress={() => {
-          setGroupSearch('');
-          setGroupModalVisible(true);
-        }}
-        accessibilityLabel={t('species_group')}
-      >
-        <Text style={styles.selectButtonText} numberOfLines={2}>
-          {speciesGroup ? groupLabel(speciesGroup) : t('select_species_group')}
-        </Text>
-      </TouchableOpacity>
-      {speciesGroup != null && (
-        <TouchableOpacity
-          onPress={() => setSpeciesGroup(undefined)}
-          style={styles.clearTaxLink}
-          accessibilityLabel={t('clear_tax_filter')}
-        >
-          <Text style={styles.clearTaxLinkText}>{t('clear_tax_filter')}</Text>
-        </TouchableOpacity>
-      )}
-
-      <Text style={styles.taxHint}>{t('tax_filter_hint')}</Text>
-
     </ScrollView>
   );
 }
@@ -1003,6 +1045,7 @@ const styles = StyleSheet.create({
   },
   playModeChip: { flex: 1, justifyContent: 'center', paddingVertical: 12 },
   playModeHint: { fontSize: 14, color: colors.primary[700], marginTop: 8 },
+  moreSettingsLink: { alignItems: 'center', paddingVertical: 16 },
   moreInfoLink: { alignSelf: 'flex-start', paddingVertical: 6 },
   moreInfoLinkText: { fontSize: 14, fontWeight: '600', color: colors.primary[700]},
   modeInfoBlock: { marginBottom: 14 },

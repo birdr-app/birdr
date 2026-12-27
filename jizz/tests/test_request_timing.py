@@ -47,6 +47,11 @@ class RequestTimingTests(TestCase):
         try:
             with self.assertLogs('jizz.slow', level='ERROR') as logs:
                 request_timing.start_long_request_watchdog(1, interval=0.05)
+                # Wait for the report (slow CI machines need a while), then a few more
+                # rounds to see that it isn't repeated.
+                deadline = time.time() + 10
+                while not logs.output and time.time() < deadline:
+                    time.sleep(0.05)
                 time.sleep(0.3)
         finally:
             request_timing._inflight.pop(tid, None)

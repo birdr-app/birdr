@@ -732,6 +732,9 @@ class Game(models.Model):
     GAME_TYPE_SURVIVAL = 'survival'
     GAME_TYPE_LEAGUE = 'league'
     GAME_TYPE_TRIP_PREP = 'trip_prep'
+    # One block of the first-run level check. Not a game in statistics or high scores.
+    GAME_TYPE_PLACEMENT = 'placement'
+    PLACEMENT_LENGTH = 4
     GAME_TYPE_CHOICES = [
         (GAME_TYPE_STANDARD, 'Standard'),
         (GAME_TYPE_EXTREME, 'Extreme'),
@@ -742,6 +745,7 @@ class Game(models.Model):
         (GAME_TYPE_SURVIVAL, 'Survival'),
         (GAME_TYPE_LEAGUE, 'National league'),
         (GAME_TYPE_TRIP_PREP, 'Trip prep'),
+        (GAME_TYPE_PLACEMENT, 'Level check'),
     ]
     game_type = models.CharField(
         max_length=20,
@@ -1086,6 +1090,20 @@ class UserProfile(models.Model):
         default=False,
         help_text='Show every game mode full size, even before 3 finished games.',
     )
+    PLAY_LEVEL_CHOICES = [
+        ('beginner', 'Beginner'),
+        ('novice', 'Novice'),
+        ('advanced', 'Advanced'),
+        ('pro', 'Pro'),
+        ('expert', 'Expert'),
+    ]
+    play_level = models.CharField(
+        max_length=10,
+        choices=PLAY_LEVEL_CHOICES,
+        blank=True,
+        default='',
+        help_text='Level preselected for a new game; empty until the player chose one.',
+    )
     created = models.DateTimeField(auto_now_add=True)
     updated = models.DateTimeField(auto_now=True)
 
@@ -1144,7 +1162,9 @@ class PlayerScore(models.Model):
             game__media=media,
             game__length=length,
         ).exclude(
-            game__game_type__in=[Game.GAME_TYPE_SURVIVAL, Game.GAME_TYPE_LEAGUE]
+            game__game_type__in=[
+                Game.GAME_TYPE_SURVIVAL, Game.GAME_TYPE_LEAGUE, Game.GAME_TYPE_PLACEMENT,
+            ]
         ).filter(game__shared_attempt__isnull=True)
         if rarity is not None:
             qs = qs.filter(game__rarity=rarity)
@@ -1161,6 +1181,7 @@ class PlayerScore(models.Model):
         Game.GAME_TYPE_SURVIVAL,
         Game.GAME_TYPE_LEAGUE,
         Game.GAME_TYPE_TRIP_PREP,
+        Game.GAME_TYPE_PLACEMENT,
     )
 
     @classmethod

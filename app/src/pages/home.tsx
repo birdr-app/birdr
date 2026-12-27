@@ -1,7 +1,7 @@
 import { Box, Button, Flex, Image, Link, SimpleGrid, Spinner, Text } from '@chakra-ui/react';
 import { useContext, useEffect, useState, useCallback, type ReactNode } from 'react';
 import { FormattedMessage } from 'react-intl';
-import { useNavigate } from 'react-router-dom';
+import { Navigate, useNavigate } from 'react-router-dom';
 import {
   countryCodeToFlag,
   findInProgressBirdrJourney,
@@ -18,6 +18,7 @@ import { LeagueHomeCard } from '../components/league-home-card';
 import { getLeagueOverview } from '../api/league';
 import { readSurvivalSession } from '../api/survival';
 import { modeVisibility } from '../core/game-modes';
+import { isNewVisitor, sawOnboarding } from '../core/placement';
 import { useGameModes } from '../core/use-game-modes';
 import { UpdateListItemCard } from '../components/updates/update-list-item';
 import { Loading } from '../components/loading';
@@ -112,6 +113,12 @@ const HomePage = () => {
     unlockSeen: modes.unlockSeen,
   });
 
+  // A first visit starts at the welcome screen instead of this page.
+  if (isNewVisitor()) return <Navigate to="/welcome" replace />;
+
+  // Until the first finished game, someone who came through the welcome screen gets one thing to do.
+  const newcomer = sawOnboarding() && modes.gamesPlayed === 0 && !modes.showAll && !inLeague && !activeJourney;
+
   return (
     <Page>
       <Page.Header>
@@ -158,6 +165,23 @@ const HomePage = () => {
               </Flex>
             </Button>
 
+            {newcomer ? (
+              <>
+                <Button variant="outline" colorPalette="primary" onClick={() => navigate('/welcome')}>
+                  <FormattedMessage id="onb_check_level" defaultMessage="Check my level" />
+                </Button>
+                <Button
+                  size="sm"
+                  variant="ghost"
+                  colorPalette="primary"
+                  textDecoration="underline"
+                  onClick={() => modes.setShowAll(true)}
+                >
+                  <FormattedMessage id="home_show_all_modes" defaultMessage="Show all game modes" />
+                </Button>
+              </>
+            ) : (
+              <>
             {vis.showUnlockBanner ? (
               <Box bg="#fffbeb" borderWidth="2px" borderColor="#fcd34d" borderRadius="xl" px={4} py={3}>
                 <Flex justify="space-between" align="start" gap={3}>
@@ -448,6 +472,8 @@ const HomePage = () => {
             <Button variant="ghost" colorPalette="primary" onClick={() => navigate('/updates')}>
               <FormattedMessage id="more updates" defaultMessage="More updates" />
             </Button>
+              </>
+            )}
           </Flex>
         )}
       </Page.Body>
