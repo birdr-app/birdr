@@ -66,6 +66,7 @@ from jizz.marketing.slugs import (
     region_short_name,
     region_slug,
 )
+from jizz.marketing.community import community_context, home_organisations
 from jizz.marketing.country_stats import confusion_pairs, country_page_stats, missed_birds
 from jizz.marketing.mode_countries import national_league_countries, survival_countries
 from jizz.marketing.html import markdown_to_safe_html, sanitize_html
@@ -314,6 +315,7 @@ def landing(request):
             'for birders worldwide.'
         ),
         countries=_countries_for_request(request, 12),
+        home_organisations=home_organisations(locale_from_request(request)),
         funding=_funding_goal(),
     )
     return render(request, 'marketing/landing.html', context)
@@ -395,6 +397,7 @@ def intent_page(request, slug: str):
     if slug == 'community':
         extra['countries'] = _countries_for_request(request, 12)
         extra.update(store_review_context())
+        extra.update(community_context(locale_from_request(request)))
     elif page.get('show_countries'):
         extra['countries'] = _countries_for_request(request)
         extra['region_groups'] = _region_groups_for_request(request)
@@ -415,7 +418,9 @@ def intent_page(request, slug: str):
             pairs_href='/data/quiz-mistakes/pairs/',
         )
     crumbs = [('Home', SITE_HOME), (page['heading'], path)]
-    if slug == 'newsletter':
+    if slug == 'community':
+        crumbs = [('Home', SITE_HOME), ('Community', path)]
+    elif slug == 'newsletter':
         crumbs = [
             ('Home', SITE_HOME),
             ('Community', site_path('community')),

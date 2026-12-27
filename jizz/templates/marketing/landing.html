@@ -229,6 +229,19 @@
 </section>
 {% endif %}
 
+<section id="community">
+  <h2>{% mt "Built with the birding community" %}</h2>
+  <p>{% mt "From Lithuania to Samoa, birders around the world are helping shape Motmot." %}</p>
+  <ul class="org-grid compact">
+    {% for org in home_organisations %}
+    {% include "marketing/_org_tile.html" %}
+    {% endfor %}
+  </ul>
+  <p><a href="{{ '/site/community/'|mpath }}">{% mt "Meet our community" %} →</a></p>
+</section>
+
+{% include "marketing/_work_together.html" %}
+
 <section>
   <h2>{% mt "What birders say" %}</h2>
   <div class="quotes">

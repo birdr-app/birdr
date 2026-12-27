@@ -1023,6 +1023,31 @@
       box-shadow: var(--shadow-ledge);
     }
     .quote p { margin: 0 0 10px; }
+    .org-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+      gap: 10px;
+      list-style: none;
+      padding: 0;
+      margin: 0 0 20px;
+    }
+    .org-grid.compact { grid-template-columns: repeat(auto-fill, minmax(min(15rem, 45%), 1fr)); }
+    .org-grid li {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: var(--radius-lg);
+      padding: 12px 14px;
+    }
+    .org-grid a { display: block; font-weight: 700; overflow-wrap: anywhere; }
+    .org-grid small { display: block; color: var(--birdr-800); }
+    .org-flag { font-size: 1.4rem; line-height: 1.2; }
+    @media (max-width: 640px) {
+      .org-grid.compact li { flex-direction: column; gap: 4px; padding: 10px; }
+      .org-grid.compact a { font-size: 0.95rem; }
+    }
     .crumbs { font-size: 0.9rem; margin: 16px 0 0; }
     .crumbs ol { list-style: none; padding: 0; display: flex; gap: 8px; flex-wrap: wrap; }
     .crumbs li:not(:last-child)::after { content: " /"; color: var(--birdr-500); }

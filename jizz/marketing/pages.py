@@ -401,10 +401,11 @@ INTENT_PAGES = {
             'Help Motmot by sending feedback, reviewing quiz photos, writing '
             'species comparisons, or sharing it in a bird club newsletter.'
         ),
-        'heading': 'Community',
+        'heading': 'A worldwide community of birders',
         'lead': (
-            'Motmot is a small project. Feedback, photo review, comparison '
-            'descriptions, and spreading the word to other birders all help.'
+            'Motmot is shaped by birders, ornithological societies, researchers and conservation '
+            'organisations around the world. Their feedback, expertise and enthusiasm help make bird '
+            'identification more accessible to everyone, from curious beginners to experienced birders.'
         ),
         'cta_href': '/play',
         'cta_label': 'Play a quiz',

@@ -4,6 +4,36 @@
   {% if mascot %}<img class="tody hero-mascot" src="{{ mascot.src }}" width="{{ mascot.width }}" height="{{ mascot.height }}" alt="">{% endif %}
   <h1>{{ heading }}</h1>
   <p class="lead">{{ lead }}</p>
+</section>
+
+<section id="organisations">
+  <h2>{% mt "Meet some of the organisations that have helped test, improve or share Motmot." %}</h2>
+  {% for region in organisation_regions %}
+  <h3>{% mt region.name %}</h3>
+  <ul class="org-grid">
+    {% for org in region.organisations %}
+    {% include "marketing/_org_tile.html" %}
+    {% endfor %}
+  </ul>
+  {% endfor %}
+</section>
+
+<section>
+  <h2>{% mt "What birders say" %}</h2>
+  <div class="quotes">
+    {% for item in community_quotes %}
+    <blockquote class="quote">
+      <p>{% mt item.quote %}</p>
+      <footer>— {% mt item.attribution %}</footer>
+    </blockquote>
+    {% endfor %}
+  </div>
+</section>
+
+{% include "marketing/_work_together.html" %}
+
+<section id="join-in">
+  <h2>{% mt "Join in" %}</h2>
   <p>
     {% mt "The <a href=\"https://www.facebook.com/groups/birdrcommunity\">Facebook group</a> is the place to have discussions with other birders." %}
   </p>
