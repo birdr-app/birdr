@@ -348,11 +348,18 @@ class ApiGamesTestCase(TestCase):
             host=self.player,
         )
 
-    def test_games_list_returns_200(self):
+    def test_games_list_is_not_available(self):
         response = self.client.get('/api/games/')
-        self.assertEqual(response.status_code, status.HTTP_200_OK)
-        self.assertIn('results', response.data)
-        self.assertIsInstance(response.data['results'], list)
+        self.assertEqual(response.status_code, status.HTTP_405_METHOD_NOT_ALLOWED)
+
+    def test_current_highscore_leaves_out_answers(self):
+        PlayerScore.objects.create(player=self.player, game=self.game, score=100)
+        response = self.client.get(f'/api/games/{self.game.token}/')
+        highscore = response.data['current_highscore']
+        self.assertEqual(highscore['score'], 100)
+        self.assertEqual(highscore['name'], 'Host')
+        self.assertNotIn('answers', highscore)
+        self.assertNotIn('last_answer', highscore)
 
     def test_games_create_returns_201_with_player_token(self):
         _player_auth(self.client, self.player)

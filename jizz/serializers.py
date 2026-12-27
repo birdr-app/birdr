@@ -1211,6 +1211,15 @@ class PlayerScoreSerializer(serializers.ModelSerializer):
         )
 
 
+class CurrentHighscoreSerializer(PlayerScoreSerializer):
+    """The score to beat, without its answers: a long run has thousands of them."""
+
+    class Meta(PlayerScoreSerializer.Meta):
+        fields = tuple(
+            f for f in PlayerScoreSerializer.Meta.fields if f not in ('answers', 'last_answer')
+        )
+
+
 class PlayerScoreListSerializer(serializers.ModelSerializer):
     """Minimal serializer for hiscores list: player name, country code, media, length, score (+ ranking, level for table)."""
     name = serializers.CharField(source='player.name', read_only=True)
@@ -1280,7 +1289,7 @@ class GameSerializer(serializers.ModelSerializer):
     country = serializers.CharField(write_only=True, required=False)
     country_data = CountrySerializer(source='country', read_only=True)
     host = MultiPlayerSerializer(read_only=True)
-    current_highscore = PlayerScoreSerializer(read_only=True)
+    current_highscore = CurrentHighscoreSerializer(read_only=True)
     tax_order, tax_family, species_group = _taxonomy_fields().values()
     scores = PlayerScoreSerializer(
         many=True, 

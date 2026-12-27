@@ -730,11 +730,11 @@ class MediaReviewSpeciesListView(APIView):
         return paginator.get_paginated_response(serializer.data)
 
 
-class GameListView(ListCreateAPIView, GetPlayerMixin):
+class GameCreateView(CreateAPIView, GetPlayerMixin):
+    """POST only. A list would hand out every game token."""
+
     serializer_class = GameSerializer
     queryset = Game.objects.all()
-    filter_backends = [DjangoFilterBackend]
-    filterset_fields = ["country"]
 
     def perform_create(self, serializer):
         player = self.get_player_from_request(self.request)

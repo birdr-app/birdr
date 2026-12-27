@@ -36,7 +36,7 @@ from jizz.marketing import sitemaps as marketing_sitemaps
 from jizz.marketing import course as marketing_course
 from jizz.marketing import taxa as marketing_taxa
 
-from jizz.views import CountryDetailView, CountryViewSet, SpeciesListView, SpeciesDetailView, SpeciesBySlugView, SpeciesCoverView, GameListView, \
+from jizz.views import CountryDetailView, CountryViewSet, SpeciesListView, SpeciesDetailView, SpeciesBySlugView, SpeciesCoverView, GameCreateView, \
     GameDetailView, GameDetailWithAnswersByPlayerTokenView, QuestionDetailView, QuestionMediaReadyView, QuestionNextMediaView, PlayerCreateView, PlayerView, PlayerLinkView, AnswerView, AnswerDetail, \
     PlayerScoreListView, \
     PlayerStatsView, MemberStatsView, FeedbackListView, QuestionView, \
@@ -558,7 +558,7 @@ urlpatterns = [
     re_path(r"^api/species/(?P<pk>\w+)/cover/$", SpeciesCoverView.as_view(), name="species-cover"),
     re_path(r"^api/species/(?P<pk>\w+)/$", SpeciesDetailView.as_view(), name="species-detail"),
 
-    re_path(r"^api/games/$", GameListView.as_view(), name="game-list"),
+    re_path(r"^api/games/$", GameCreateView.as_view(), name="game-list"),
     re_path(
         r"^api/games/(?P<token>[\w-]+)/share/$",
         GamePublicShareView.as_view(),
