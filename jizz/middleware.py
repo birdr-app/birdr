@@ -17,6 +17,7 @@ from django.views.generic import RedirectView
 from django.utils.deprecation import MiddlewareMixin
 
 from jizz.api_event_labels import resolve_api_event_label
+from jizz.safe_redirects import is_allowed_oauth_redirect
 from jizz.marketing.i18n import (
     DEFAULT_LOCALE,
     parse_locale_prefix,
@@ -149,6 +150,11 @@ class SocialAuthRedirectUriMiddleware:
     def __call__(self, request):
         if request.path.startswith("/auth/login/") and request.GET.get("redirect_uri"):
             redirect_uri = request.GET["redirect_uri"]
+            # A new sign-in never inherits the target of an earlier attempt.
+            request.session.pop("social_auth_redirect_uri", None)
+            request.session.pop("social_auth_app_callback", None)
+            if not is_allowed_oauth_redirect(redirect_uri):
+                return self.get_response(request)
             request.session["social_auth_redirect_uri"] = redirect_uri
             # Apple only accepts HTTPS redirect URIs; use our HTTPS callback and send user to app after
             if "/apple" in request.path and redirect_uri and not redirect_uri.lower().startswith("https://"):

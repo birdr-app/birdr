@@ -6,6 +6,8 @@ import secrets
 from datetime import timedelta
 
 from django.conf import settings
+from django.core.exceptions import ValidationError as DjangoValidationError
+from django.core.files.uploadedfile import UploadedFile
 from django.db import IntegrityError, transaction
 from django.db.models import Count, F, Q
 from django.http import HttpResponse
@@ -19,6 +21,7 @@ from rest_framework.response import Response
 from rest_framework.views import APIView
 from rest_framework_simplejwt.authentication import JWTAuthentication
 
+from jizz.avatar import resize_logo_upload
 from jizz.daily_challenge_views import _get_or_create_player_for_user
 from jizz.flock_challenge import (
     CLUB_MIX_LENGTH,
@@ -507,13 +510,18 @@ class FlockDetailView(APIView):
         if 'logo' in request.data:
             logo = request.data.get('logo')
             if logo in (None, '', 'null'):
-                if flock.logo:
-                    flock.logo.delete(save=False)
-                flock.logo = None
+                new_logo = None
+            elif isinstance(logo, UploadedFile):
+                try:
+                    new_logo = resize_logo_upload(logo)
+                except DjangoValidationError as exc:
+                    raise ValidationError({'logo': exc.messages})
             else:
-                if flock.logo:
-                    flock.logo.delete(save=False)
-                flock.logo = logo
+                # A string would point the field (and the next delete) at any stored file.
+                raise ValidationError({'logo': 'Upload an image file.'})
+            if flock.logo:
+                flock.logo.delete(save=False)
+            flock.logo = new_logo
         flock.save()
         return Response(_serialize_flock(flock, request, include_invite=True))
 

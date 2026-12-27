@@ -50,12 +50,12 @@ class SocialAuthRedirectUriMiddlewareTestCase(TestCase):
 
     def test_login_path_with_redirect_uri_stores_in_session(self):
         middleware = SocialAuthRedirectUriMiddleware(self.get_response)
-        request = self.factory.get('/auth/login/apple/', {'redirect_uri': 'https://app.example/callback'})
+        request = self.factory.get('/auth/login/apple/', {'redirect_uri': 'https://motmot.club/login/google'})
         request.session = {}
 
         middleware(request)
 
-        self.assertEqual(request.session.get('social_auth_redirect_uri'), 'https://app.example/callback')
+        self.assertEqual(request.session.get('social_auth_redirect_uri'), 'https://motmot.club/login/google')
 
     def test_login_path_without_redirect_uri_does_not_set_session(self):
         middleware = SocialAuthRedirectUriMiddleware(self.get_response)

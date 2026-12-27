@@ -25,6 +25,7 @@ from rest_framework_simplejwt.exceptions import AuthenticationFailed
 from rest_framework_simplejwt.tokens import RefreshToken
 from rest_framework_simplejwt.authentication import JWTAuthentication
 from jizz.authentication import PlayerTokenAuthentication
+from jizz.safe_redirects import is_allowed_oauth_redirect, web_origin_for_mail
 from rest_framework_social_oauth2.views import ConvertTokenView
 from django.conf import settings
 from django.shortcuts import redirect
@@ -1352,6 +1353,9 @@ class OAuthCompleteView(APIView):
         # Apple: we stored the app callback (birdr://) separately; redirect user there with tokens
         if request.session.get('social_auth_app_callback'):
             redirect_uri = request.session['social_auth_app_callback']
+        # The GET parameter is the client's to choose, so check whatever we ended up with.
+        if redirect_uri != settings.SOCIAL_AUTH_LOGIN_REDIRECT_URL and not is_allowed_oauth_redirect(redirect_uri):
+            redirect_uri = settings.SOCIAL_AUTH_LOGIN_REDIRECT_URL
         
         # Call the social_django complete view to finish OAuth
         # This will authenticate the user and create/update the social auth association
@@ -1578,9 +1582,7 @@ class RegisterView(APIView):
                 UserProfile.objects.get_or_create(user=user)
                 
                 # Send welcome email
-                frontend_url = request.data.get('frontend_url', request.build_absolute_uri('/').rstrip('/'))
-                if 'localhost' in frontend_url or '127.0.0.1' in frontend_url:
-                    frontend_url = 'http://localhost:3000'
+                frontend_url = web_origin_for_mail(request.data.get('frontend_url'))
                 from jizz.notifications import send_welcome_email
                 send_welcome_email(user, site_url=frontend_url)
                 
@@ -1896,7 +1898,7 @@ class PasswordResetRequestView(APIView):
                 uid = urlsafe_base64_encode(force_bytes(user.pk))
                 
                 # Create reset URL
-                frontend_url = request.data.get('frontend_url', 'http://localhost:3000')
+                frontend_url = web_origin_for_mail(request.data.get('frontend_url'))
                 reset_url = f"{frontend_url}/reset-password/{uid}/{token}/"
                 
                 # Send HTML email

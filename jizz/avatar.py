@@ -6,6 +6,7 @@ from django.core.files.uploadedfile import InMemoryUploadedFile
 from PIL import Image, UnidentifiedImageError
 
 AVATAR_MAX_PX = 256
+LOGO_MAX_PX = 512
 
 
 def resize_avatar_upload(uploaded):
@@ -39,4 +40,30 @@ def resize_avatar_upload(uploaded):
         'image/jpeg',
         buf.getbuffer().nbytes,
         None,
+    )
+
+
+def resize_logo_upload(uploaded):
+    """Re-encode an uploaded logo, keeping transparency.
+
+    The stored file gets our own name and an image extension: nginx picks the content
+    type of /media/ from the extension, so a kept ``.html`` would run as a page.
+    """
+    try:
+        image = Image.open(uploaded)
+        image.load()
+    except (UnidentifiedImageError, OSError, SyntaxError, ValueError, Image.DecompressionBombError) as exc:
+        raise ValidationError("Invalid image.") from exc
+
+    transparent = image.mode in ('RGBA', 'LA') or 'transparency' in image.info
+    image = image.convert('RGBA' if transparent else 'RGB')
+    image.thumbnail((LOGO_MAX_PX, LOGO_MAX_PX), Image.Resampling.LANCZOS)
+    fmt, extension, content_type = (
+        ('PNG', 'png', 'image/png') if transparent else ('JPEG', 'jpg', 'image/jpeg')
+    )
+    buf = BytesIO()
+    image.save(buf, format=fmt, optimize=True)
+    buf.seek(0)
+    return InMemoryUploadedFile(
+        buf, 'ImageField', f'logo.{extension}', content_type, buf.getbuffer().nbytes, None,
     )
