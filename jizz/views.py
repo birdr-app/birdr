@@ -25,6 +25,7 @@ from rest_framework_simplejwt.exceptions import AuthenticationFailed
 from rest_framework_simplejwt.tokens import RefreshToken
 from rest_framework_simplejwt.authentication import JWTAuthentication
 from jizz.authentication import PlayerTokenAuthentication
+from jizz.game_access import is_host
 from jizz.safe_redirects import is_allowed_oauth_redirect, web_origin_for_mail
 from rest_framework_social_oauth2.views import ConvertTokenView
 from django.conf import settings
@@ -94,7 +95,6 @@ from jizz.serializers import (
     SpeciesReviewStatsSerializer,
     SpeciesWithMediaReviewSerializer,
     PlayerSerializer,
-    QuestionSerializer,
     QuestionPlaySerializer,
     SpeciesCoverSerializer,
     SpeciesDetailSerializer,
@@ -852,9 +852,12 @@ class AnswerView(CreateAPIView):
 
     def perform_create(self, serializer):
         answer = serializer.save()
+        game = answer.question.game
+        # Only the host's answer closes the round; it must not end it for everyone else.
+        if not is_host(answer.player_score.player, game):
+            return
         answer.question.done = True
         answer.question.save()
-        game = answer.question.game
         if not answer.correct and _stop_game_if_jokers_exhausted(game):
             return
         game.add_question()
@@ -941,11 +944,6 @@ class QuestionNextMediaView(APIView):
                 'sounds': data['sounds'][:1],
             }
         )
-
-
-class QuestionDetailView(RetrieveUpdateAPIView):
-    serializer_class = QuestionSerializer
-    queryset = Question.objects.all()
 
 
 class PlayerScorePagination(PageNumberPagination):

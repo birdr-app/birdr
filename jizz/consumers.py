@@ -19,6 +19,13 @@ from typing import Optional
 from channels.db import database_sync_to_async
 from channels.generic.websocket import AsyncWebsocketConsumer
 
+from jizz.game_access import (
+    GameAccessError,
+    check_can_answer,
+    check_can_end,
+    check_can_join,
+    check_can_steer,
+)
 from jizz.usage_analytics import record_websocket_usage_event
 
 logger = logging.getLogger(__name__)
@@ -67,7 +74,7 @@ class QuizConsumer(AsyncWebsocketConsumer):
         # Player token from the last join_game on this connection (for send_current_answer)
         self._player_token: Optional[str] = None
         self._app_identity: dict = {}
-        await self.channel_layer.group_add(self.game_group_name, self.channel_name)
+        # No broadcasts until join_game: the token in the URL alone says nothing about who this is.
         await self.accept()
 
     async def disconnect(self, close_code):
@@ -84,6 +91,10 @@ class QuizConsumer(AsyncWebsocketConsumer):
 
         action = data.get("action")
         if not action:
+            return
+
+        if action != "join_game" and not getattr(self, "_player_token", None):
+            await self._send_error("Join the game first")
             return
 
         try:
@@ -107,6 +118,26 @@ class QuizConsumer(AsyncWebsocketConsumer):
                 )
             )
 
+    async def _send_error(self, message: str):
+        await self.send(text_data=json.dumps({"action": "error", "message": message}))
+
+    async def _host_only(self) -> bool:
+        """True when the joined player may start or advance this game; otherwise tells them."""
+        from jizz.models import Game, Player
+
+        def check():
+            check_can_steer(
+                Player.objects.get(token=self._player_token),
+                Game.objects.get(token=self.game_token),
+            )
+
+        try:
+            await database_sync_to_async(check)()
+        except GameAccessError as e:
+            await self._send_error(str(e))
+            return False
+        return True
+
     async def _log_websocket_action(self, action: str):
         try:
             identity = getattr(self, '_app_identity', None) or {}
@@ -125,20 +156,13 @@ class QuizConsumer(AsyncWebsocketConsumer):
     # --- Handlers ---
 
     async def _handle_end_game(self, data):
-        """Any player in the game may end the session: finished games broadcast as-is; otherwise force end."""
+        """The host ends the session; others can too once it is finished or on its last round."""
         from django.core.exceptions import ObjectDoesNotExist
 
         from .models import Game, Player, PlayerScore
         from .serializers import GameSerializer
 
-        player_token = (data.get("player_token") or "").strip()
-        if not player_token:
-            await self.send(
-                text_data=json.dumps(
-                    {"action": "error", "message": "player_token required"}
-                )
-            )
-            return
+        player_token = self._player_token
 
         def load_game_and_payload():
             game = Game.objects.select_related("host", "country").get(
@@ -146,6 +170,7 @@ class QuizConsumer(AsyncWebsocketConsumer):
             )
             player = Player.objects.get(token=player_token)
             PlayerScore.objects.get(player=player, game=game)
+            check_can_end(player, game)
             if not game.ended:
                 # Close any in-progress question so current-question APIs are consistent.
                 game.questions.filter(done=False).update(done=True)
@@ -192,6 +217,7 @@ class QuizConsumer(AsyncWebsocketConsumer):
         def do_join():
             game = Game.objects.get(token=self.game_token)
             player = Player.objects.get(token=player_token)
+            check_can_join(player, game)
             from jizz.client_info import client_info_from_mapping, record_player_score_client
             from jizz.usage_analytics import app_identity_from_mapping
 
@@ -209,6 +235,9 @@ class QuizConsumer(AsyncWebsocketConsumer):
             player_name, game_ended, current_question_id = await database_sync_to_async(
                 do_join
             )()
+        except GameAccessError as e:
+            await self._send_error(str(e))
+            return
         except ObjectDoesNotExist:
             await self.send(
                 text_data=json.dumps(
@@ -218,6 +247,7 @@ class QuizConsumer(AsyncWebsocketConsumer):
             return
 
         self._player_token = player_token
+        await self.channel_layer.group_add(self.game_group_name, self.channel_name)
         await self.channel_layer.group_send(
             self.game_group_name,
             {"type": "player_joined", "player_name": player_name},
@@ -235,6 +265,9 @@ class QuizConsumer(AsyncWebsocketConsumer):
 
     async def _handle_start_game(self, data):
         from .models import Game
+
+        if not await self._host_only():
+            return
 
         def prepare_start():
             game = Game.objects.get(token=self.game_token)
@@ -260,6 +293,9 @@ class QuizConsumer(AsyncWebsocketConsumer):
 
     async def _handle_next_question(self, data):
         from .models import Game
+
+        if not await self._host_only():
+            return
 
         def can_advance():
             game = Game.objects.get(token=self.game_token)
@@ -287,12 +323,8 @@ class QuizConsumer(AsyncWebsocketConsumer):
             )
             return
 
-        if not player_token:
-            await self.send(
-                text_data=json.dumps(
-                    {"action": "error", "message": "player_token required"}
-                )
-            )
+        if player_token != self._player_token:
+            await self._send_error("player_token does not match the joined player")
             return
 
         def submit_and_serialize():
@@ -329,6 +361,7 @@ class QuizConsumer(AsyncWebsocketConsumer):
                 row.checklist_added = False
                 row.checklist_missed = False
             else:
+                check_can_answer(player, question, answer_id)
                 row = Answer.objects.create(
                     answer_id=answer_id,
                     player_score=player_score,
@@ -364,14 +397,7 @@ class QuizConsumer(AsyncWebsocketConsumer):
         await self._log_websocket_action("submit_answer")
 
     async def _handle_rematch(self, data):
-        player_token = (data.get("player_token") or "").strip()
-        if not player_token:
-            await self.send(
-                text_data=json.dumps(
-                    {"action": "error", "message": "player_token is required for rematch"}
-                )
-            )
-            return
+        player_token = self._player_token
         try:
             from jizz.rematch import create_rematch_game as do_create_rematch
 

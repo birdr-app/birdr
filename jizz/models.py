@@ -949,6 +949,9 @@ class Game(models.Model):
                 return nxt
 
             game.questions.filter(done=False).update(done=True)
+            # Only survival runs have no last round; never deal questions past the length.
+            if game.game_type != Game.GAME_TYPE_SURVIVAL and game.length and game.questions.count() >= game.length:
+                return None
             return Game._add_question_body(game)
 
     @staticmethod
@@ -2864,7 +2867,7 @@ def complete_shared_game_attempt(sender, instance, created, **kwargs):
         .filter(game_id=instance.question.game_id, completed_at__isnull=True)
         .first()
     )
-    if attempt is None:
+    if attempt is None or instance.player_score.player_id != attempt.player_id:
         return
     answers = Answer.objects.filter(player_score=instance.player_score)
     if answers.count() < attempt.game.length:

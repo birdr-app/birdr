@@ -3,7 +3,9 @@ from urllib.parse import urlparse
 from django.contrib.auth.models import User
 from django.core.exceptions import ObjectDoesNotExist
 from rest_framework import serializers
+from rest_framework.exceptions import PermissionDenied
 
+from jizz.game_access import GameAccessError, check_can_answer, is_member
 from jizz.models import Country, CountrySpecies, Species, Game, Question, Answer, Player, QuestionOption, PlayerScore, QuestionMediaReady, FlagQuestion, \
     Feedback, Update, Reaction, Language, Page, SpeciesName, UserProfile, BirdrJourney, BirdrJourneyGame, \
     JourneyLevel, JourneyStep, TaxonomicOrder, TaxonomicFamily, SpeciesGroup, \
@@ -448,30 +450,6 @@ class QuestionPlaySerializer(serializers.ModelSerializer):
         )
 
 
-class QuestionSerializer(serializers.ModelSerializer):
-    images = QuestionMediaSerializer(source='species.images', many=True)
-    videos = QuestionMediaSerializer(source='species.videos', many=True)
-    sounds = QuestionMediaSerializer(source='species.sounds', many=True)
-    options = serializers.SerializerMethodField()
-    game = serializers.SerializerMethodField()
-
-    def get_options(self, obj):
-        option_orders = QuestionOption.objects.filter(question=obj).order_by('order')
-        return SpeciesDetailSerializer(
-            [op.species for op in option_orders],
-            many=True,
-            context={'game': obj.game, **self.context},
-        ).data
-
-    def get_game(self, obj):
-        # Include game token so frontend can verify question belongs to current game
-        return {'token': obj.game.token}
-
-    class Meta:
-        model = Question
-        fields = ('id', 'done', 'options', 'images', 'videos', 'sounds', 'number', 'sequence', 'game')
-
-
 def current_question_media(question):
     """Media item currently shown for this question in play."""
     locked = getattr(question, 'media', None)
@@ -568,6 +546,8 @@ class AnswerSerializer(serializers.ModelSerializer):
         else:
             answer = Species.objects.get(id=validated_data.pop('answer_id'))
             correct = answer == question.species
+        if not is_member(player, question.game):
+            raise PermissionDenied("You are not in this game.")
         player_score, _created = PlayerScore.objects.get_or_create(player=player, game=question.game)
         request = self.context.get('request')
         if request is not None:
@@ -579,6 +559,10 @@ class AnswerSerializer(serializers.ModelSerializer):
             existing.checklist_added = False
             existing.checklist_missed = False
             return existing
+        try:
+            check_can_answer(player, question, answer.id)
+        except GameAccessError as exc:
+            raise PermissionDenied(str(exc))
         from jizz.services.checklist import compute_checklist_added, compute_checklist_missed
 
         checklist_added = compute_checklist_added(

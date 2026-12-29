@@ -371,7 +371,7 @@ class WebSocketConsumerTestCase(TransactionTestCase):
             await communicator.send_json_to({'action': 'rematch'})
             msg = await communicator.receive_json_from(timeout=5.0)
             self.assertEqual(msg.get('action'), 'error')
-            self.assertIn('player_token', msg.get('message', ''))
+            self.assertIn('Join', msg.get('message', ''))
             await communicator.disconnect()
 
         _run_async(async_test())
@@ -795,6 +795,7 @@ class WebSocketConsumerTestCase(TransactionTestCase):
             consumer.send = AsyncMock()
             consumer.scope = {}
             consumer._log_websocket_action = AsyncMock()
+            consumer._player_token = str(self.player1.token)  # joined
 
             await consumer._handle_end_game({
                 'player_token': str(self.player1.token),
