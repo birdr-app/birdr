@@ -35,6 +35,8 @@ import { FaArrowAltCircleRight, FaChevronDown, FaChevronRight, FaTrophy } from "
 import { FaQuestion, FaUserSecret } from "react-icons/fa";
 import Confetti from "react-confetti";
 import { keyframes } from "@emotion/react";
+import { useAuthProfile } from '../core/auth-profile-context';
+import { CollectPhotos } from '../components/collect-photos';
 
 const {
   Root: DialogRoot,
@@ -159,6 +161,8 @@ export const MediaReviewPage = () => {
   }, [selectedCountry]);
 
   const { countries } = UseCountries();
+  const { profile } = useAuthProfile();
+  const isStaff = !!(profile?.is_staff || profile?.is_superuser);
   const { player, speciesLanguage } = useContext(AppContext);
   const intl = useIntl();
   const languageParam = speciesLanguage === 'nl' ? 'nl' : speciesLanguage === 'la' ? 'la' : (speciesLanguage ?? 'en');
@@ -286,6 +290,8 @@ export const MediaReviewPage = () => {
         setCurrentPage(page);
       } catch (error) {
         console.error('Error loading media:', error);
+        // Otherwise the scroll handler asks again straight away, over and over.
+        setHasNextPage(false);
         toaster.create({
           title: intl.formatMessage({ id: 'error loading media', defaultMessage: 'Error loading media' }),
           colorPalette: 'error',
@@ -298,6 +304,26 @@ export const MediaReviewPage = () => {
     },
     [intl, languageParam]
   );
+
+  /** After a photo search: show that species with its new photos, without reloading the others. */
+  const reloadSpecies = async (speciesId: number) => {
+    const data = await mediaService.getMediaReviewSpecies(
+      selectedMediaType, 1, selectedCountry || undefined, languageParam, speciesId, reviewLevel, selectedSource || undefined
+    );
+    const fresh = data.results.find((s) => s.id === speciesId);
+    if (!fresh) return;
+    setSpeciesWithMedia((prev) =>
+      prev.some((s) => s.id === speciesId) ? prev.map((s) => (s.id === speciesId ? fresh : s)) : [...prev, fresh]
+    );
+  };
+
+  const collectFor = (speciesId: number) => async () => {
+    const added = await mediaService.collectPhotos(speciesId);
+    if (added) await reloadSpecies(speciesId);
+    return added;
+  };
+
+  const canCollect = isStaff && selectedMediaType === 'image';
 
   useEffect(() => {
     if (!urlSpeciesReady) return;
@@ -344,7 +370,8 @@ export const MediaReviewPage = () => {
   useEffect(() => {
     const handleScroll = () => {
       // Don't load if already loading or no more pages
-      if (loadingMore || !hasNextPage) {
+      // Not before the first page is in: page 2 would be added to (or race) a different list.
+      if (loading || !urlSpeciesReady || loadingMore || !hasNextPage) {
         return;
       }
 
@@ -376,7 +403,7 @@ export const MediaReviewPage = () => {
     handleScroll();
     
     return () => window.removeEventListener('scroll', throttledHandleScroll);
-  }, [loadMore, loadingMore, hasNextPage]);
+  }, [loadMore, loading, urlSpeciesReady, loadingMore, hasNextPage]);
 
   const handleImageClick = (item: MediaItem) => {
     setMachineOverrideNotice(false);
@@ -1036,6 +1063,7 @@ export const MediaReviewPage = () => {
                       }}
                     />
                   </Text>
+                  {canCollect && <CollectPhotos collect={collectFor(group.id)} />}
                   <SimpleGrid columns={{ base: 2, md: 3, lg: 4 }} gap={4}>
                     {group.media.map((item) => {
                 const reviewTypeRaw = reviewedItems.get(item.id) ?? item.review_type ?? undefined;
@@ -1262,6 +1290,12 @@ export const MediaReviewPage = () => {
               <Text textAlign="center" mt={8}>
                 <FormattedMessage id={'no media found'} defaultMessage={'No media found'} />
               </Text>
+            )}
+            {/* A species with no photos (or enough approved ones) is not in the list: offer the search anyway. */}
+            {canCollect && selectedSpecies && !speciesWithMedia.some((s) => s.id === selectedSpecies.id) && (
+              <Flex justify="center" mt={4}>
+                <CollectPhotos key={selectedSpecies.id} collect={collectFor(selectedSpecies.id)} />
+              </Flex>
             )}
             {loadingMore && (
               <Text textAlign="center" mt={4} mb={4}>

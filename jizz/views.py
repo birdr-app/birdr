@@ -18,7 +18,7 @@ from rest_framework.generics import (
     RetrieveUpdateAPIView,
 )
 from rest_framework.pagination import PageNumberPagination
-from rest_framework.permissions import AllowAny, IsAuthenticated
+from rest_framework.permissions import AllowAny, IsAdminUser, IsAuthenticated
 from rest_framework.response import Response
 from rest_framework.views import APIView
 from rest_framework_simplejwt.exceptions import AuthenticationFailed
@@ -78,6 +78,7 @@ from jizz.models import (
     DailyChallengeRound,
     DeviceToken,
 )
+from media.collect import collect_more_photos
 from media.models import IMAGE_SOURCES, Media, MediaReview, FlagMedia
 from jizz.serializers import (
     AnswerSerializer,
@@ -539,6 +540,16 @@ class FirstAssertionReviewView(CreateAPIView):
         return Response(out.data, status=status.HTTP_201_CREATED)
 
 
+class MediaReviewCollectView(APIView):
+    """Staff: search the photo sources again for a species, like "Get pics" in the admin. Takes a while."""
+
+    permission_classes = [IsAdminUser]
+
+    def post(self, request, species_id):
+        new = collect_more_photos(get_object_or_404(Species, id=species_id))
+        return Response({'added': sum(1 for media in new if not media.hide)})
+
+
 class FlagMediaView(ListCreateAPIView):
     """View for flagging media items."""
     serializer_class = FlagMediaSerializer
@@ -661,24 +672,26 @@ class MediaReviewSpeciesListView(APIView):
         source = _review_source_param(request)
         language = (request.query_params.get('language') or '').strip()
 
-        if country_code:
-            country_species_ids = set(
-                CountrySpecies.objects.exclude(
-                    status__in=['introduced', 'extirpated', 'uncertain', 'unknown']
-                ).filter(country__code=country_code.upper()).values_list('species_id', flat=True)
-            )
-            stats = get_species_media_review_stats(media_type, country_species_ids, source=source)
-        else:
-            stats = get_species_media_review_stats(media_type, source=source)
-
-        species_ids = species_ids_for_review_level(stats, level)
+        only_id = None
         if species_id_param:
             try:
                 only_id = int(species_id_param)
             except (ValueError, TypeError):
-                only_id = None
-            if only_id is not None:
-                species_ids = [species_id for species_id in species_ids if species_id == only_id]
+                pass
+
+        scope = None
+        if country_code:
+            scope = set(
+                CountrySpecies.objects.exclude(
+                    status__in=['introduced', 'extirpated', 'uncertain', 'unknown']
+                ).filter(country__code=country_code.upper()).values_list('species_id', flat=True)
+            )
+        # One species is counted fresh (not from the cache), so photos just collected for it show at once.
+        if only_id is not None:
+            scope = {only_id} if scope is None else scope & {only_id}
+        stats = get_species_media_review_stats(media_type, scope, source=source)
+
+        species_ids = species_ids_for_review_level(stats, level)
 
         paginator = self.pagination_class()
         page_ids = paginator.paginate_queryset(species_ids, request, view=self)
