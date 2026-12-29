@@ -2,7 +2,6 @@ import { Box, Button, chakra, Flex, Heading, Image, Input, Link, SimpleGrid, Spi
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { FormattedMessage, useIntl } from 'react-intl';
 import {
-  addCommonsPhoto,
   collectSpeciesPhotos,
   fetchCoursePhotos,
   fetchPlumageBackfill,
@@ -186,7 +185,6 @@ export function CoursePhotosPage() {
               key={`${lesson.week}-${bird.species_id}-${reload}`}
               api={{
                 fetchPhotos: fetchSpeciesPhotos,
-                addCommons: addCommonsPhoto,
                 collect: collectSpeciesPhotos,
                 save: (speciesId, pick) => savePhotoPick(lesson.week, speciesId, pick),
                 setPlumage: savePhotoPlumage,
@@ -313,7 +311,8 @@ export function Centered({ children }: { children: React.ReactNode }) {
 /** What the bird photo picker needs from its page: where photos come from and where picks go. */
 export type PhotoPickApi = {
   fetchPhotos: (speciesId: number) => Promise<CandidatePhoto[]>;
-  addCommons: (speciesId: number, link: string) => Promise<CandidatePhoto>;
+  /** Add a photo by its Commons link; without it there is no input for one. */
+  addCommons?: (speciesId: number, link: string) => Promise<CandidatePhoto>;
   /** Search the sources for more photos; returns the new ones. Without it there is no button. */
   collect?: (speciesId: number) => Promise<CandidatePhoto[]>;
   save: (speciesId: number, pick: PhotoPick) => Promise<PhotoPick>;
@@ -374,7 +373,7 @@ export function BirdPhotos({
   };
 
   const addFromCommons = async () => {
-    if (!commonsLink.trim()) return;
+    if (!api.addCommons || !commonsLink.trim()) return;
     setAdding(true);
     setAddError('');
     try {
@@ -534,20 +533,24 @@ export function BirdPhotos({
               <input type="checkbox" checked={approvedOnly} onChange={(e) => setApprovedOnly(e.target.checked)} />
               <FormattedMessage id="course_photos_approved_only" defaultMessage="Approved only" />
             </label>
-            <Input
-              size="sm"
-              maxW="420px"
-              value={commonsLink}
-              onChange={(e) => setCommonsLink(e.target.value)}
-              onKeyDown={(e) => {
-                if (e.key === 'Enter') void addFromCommons();
-              }}
-              placeholder={intl.formatMessage({ id: 'course_photos_commons_placeholder', defaultMessage: 'Link to a photo on Wikimedia Commons' })}
-              aria-label={intl.formatMessage({ id: 'course_photos_commons_placeholder', defaultMessage: 'Link to a photo on Wikimedia Commons' })}
-            />
-            <Button size="sm" colorPalette="primary" onClick={() => void addFromCommons()} loading={adding} disabled={!commonsLink.trim()}>
-              <FormattedMessage id="course_photos_commons_add" defaultMessage="Add photo" />
-            </Button>
+            {api.addCommons ? (
+              <>
+                <Input
+                  size="sm"
+                  maxW="420px"
+                  value={commonsLink}
+                  onChange={(e) => setCommonsLink(e.target.value)}
+                  onKeyDown={(e) => {
+                    if (e.key === 'Enter') void addFromCommons();
+                  }}
+                  placeholder={intl.formatMessage({ id: 'course_photos_commons_placeholder', defaultMessage: 'Link to a photo on Wikimedia Commons' })}
+                  aria-label={intl.formatMessage({ id: 'course_photos_commons_placeholder', defaultMessage: 'Link to a photo on Wikimedia Commons' })}
+                />
+                <Button size="sm" colorPalette="primary" onClick={() => void addFromCommons()} loading={adding} disabled={!commonsLink.trim()}>
+                  <FormattedMessage id="course_photos_commons_add" defaultMessage="Add photo" />
+                </Button>
+              </>
+            ) : null}
             {api.collect ? (
               <Button size="sm" variant="outline" colorPalette="primary" onClick={() => void collectMore()} loading={collecting}>
                 <FormattedMessage id="course_photos_collect" defaultMessage="Collect more photos" />
