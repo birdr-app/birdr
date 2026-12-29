@@ -12,6 +12,7 @@ from rest_framework.views import APIView
 
 from jizz.courses.content import COURSES, clear_cache, course_lessons, photo_picks, text
 from jizz.models import CoursePhotoPick, Species
+from media.collect import collect_more_photos
 from media.display_urls import media_object_display_url
 from media.models import Media
 from media.plumage import FIELD_VALUES, FIELDS, set_human_plumage
@@ -152,6 +153,20 @@ class CourseCommonsPhotoView(APIView):
             {'photo': _candidate(media), 'created': created},
             status=status.HTTP_201_CREATED if created else status.HTTP_200_OK,
         )
+
+
+class CourseCollectPhotosView(APIView):
+    """Search the photo sources again for a species, like "Get pics" in the admin. Takes a while."""
+
+    permission_classes = [IsAdminUser]
+
+    def post(self, request, slug, species_id):
+        _course(slug)
+        species = Species.objects.filter(id=species_id).first()
+        if species is None:
+            raise Http404
+        new = collect_more_photos(species)
+        return Response({'added': [_candidate(m) for m in new if not m.hide]})
 
 
 class CoursePhotoPickView(APIView):

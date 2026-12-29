@@ -3,6 +3,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { FormattedMessage, useIntl } from 'react-intl';
 import {
   addCommonsPhoto,
+  collectSpeciesPhotos,
   fetchCoursePhotos,
   fetchPlumageBackfill,
   fetchSpeciesPhotos,
@@ -186,6 +187,7 @@ export function CoursePhotosPage() {
               api={{
                 fetchPhotos: fetchSpeciesPhotos,
                 addCommons: addCommonsPhoto,
+                collect: collectSpeciesPhotos,
                 save: (speciesId, pick) => savePhotoPick(lesson.week, speciesId, pick),
                 setPlumage: savePhotoPlumage,
               }}
@@ -312,6 +314,8 @@ export function Centered({ children }: { children: React.ReactNode }) {
 export type PhotoPickApi = {
   fetchPhotos: (speciesId: number) => Promise<CandidatePhoto[]>;
   addCommons: (speciesId: number, link: string) => Promise<CandidatePhoto>;
+  /** Search the sources for more photos; returns the new ones. Without it there is no button. */
+  collect?: (speciesId: number) => Promise<CandidatePhoto[]>;
   save: (speciesId: number, pick: PhotoPick) => Promise<PhotoPick>;
   /** Confirm or correct a photo's plumage (a human label). Without it the plumage is shown, not editable. */
   setPlumage?: (mediaId: number, fields: Partial<Record<PlumageField, string>>) => Promise<PlumageFields>;
@@ -346,6 +350,28 @@ export function BirdPhotos({
   const [plumageError, setPlumageError] = useState(false);
   // A bird that is done folds away; the owner can unfold it again.
   const [folded, setFolded] = useState(() => !!startingPick(bird).done);
+
+  const [collecting, setCollecting] = useState(false);
+  // null: not asked yet; -1: the search failed
+  const [collected, setCollected] = useState<number | null>(null);
+
+  const collectMore = async () => {
+    if (!api.collect) return;
+    setCollecting(true);
+    setCollected(null);
+    try {
+      const fresh = await api.collect(bird.species_id);
+      setPhotos((all) => [...(all ?? []), ...fresh.filter((p) => !all?.some((a) => a.id === p.id))]);
+      setAdded((list) => [...fresh, ...list.filter((p) => !fresh.some((f) => f.id === p.id))]);
+      // New photos have no review yet, so "Approved only" would hide them.
+      if (fresh.length) setApprovedOnly(false);
+      setCollected(fresh.length);
+    } catch {
+      setCollected(-1);
+    } finally {
+      setCollecting(false);
+    }
+  };
 
   const addFromCommons = async () => {
     if (!commonsLink.trim()) return;
@@ -522,7 +548,27 @@ export function BirdPhotos({
             <Button size="sm" colorPalette="primary" onClick={() => void addFromCommons()} loading={adding} disabled={!commonsLink.trim()}>
               <FormattedMessage id="course_photos_commons_add" defaultMessage="Add photo" />
             </Button>
+            {api.collect ? (
+              <Button size="sm" variant="outline" colorPalette="primary" onClick={() => void collectMore()} loading={collecting}>
+                <FormattedMessage id="course_photos_collect" defaultMessage="Collect more photos" />
+              </Button>
+            ) : null}
           </Flex>
+          {collecting || collected !== null ? (
+            <Text fontSize="sm" color={collected === -1 ? 'error.500' : 'primary.700'} mb={2}>
+              {collecting ? (
+                <FormattedMessage id="course_photos_collecting" defaultMessage="Searching the photo sources. This can take half a minute." />
+              ) : collected === -1 ? (
+                <FormattedMessage id="course_photos_collect_error" defaultMessage="Collecting photos failed. Try again." />
+              ) : (
+                <FormattedMessage
+                  id="course_photos_collected"
+                  defaultMessage="{count, plural, =0 {No new photos found.} one {# new photo added.} other {# new photos added.}}"
+                  values={{ count: collected }}
+                />
+              )}
+            </Text>
+          ) : null}
           {addError ? (
             <Text fontSize="sm" color="error.500" mb={2}>
               {addError}

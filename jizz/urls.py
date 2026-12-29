@@ -88,7 +88,7 @@ from jizz.birdr_journey_views import (
 from jizz.checklist_views import ChecklistView
 from jizz.app_version_views import AppVersionView
 from jizz.courses.views import CourseDetailView, CourseLessonView, CoursePracticeBirdsView, CourseProgressView, CourseSrsView
-from jizz.courses.admin_views import CourseCommonsPhotoView, CoursePhotoPickView, CoursePhotoPlumageView, CoursePhotosView, CoursePlumageBackfillView, CourseSpeciesMediaView
+from jizz.courses.admin_views import CourseCollectPhotosView, CourseCommonsPhotoView, CoursePhotoPickView, CoursePhotoPlumageView, CoursePhotosView, CoursePlumageBackfillView, CourseSpeciesMediaView
 from jizz.trips.admin_views import TripCommonsPhotoView, TripPhotoPickView, TripPhotosView, TripSpeciesMediaView
 from jizz.trips.views import TripAnswersView, TripDetailView, TripListView, TripProgressView, TripSeasonalityView
 from jizz.geo_views import GeoCountryView
@@ -610,6 +610,7 @@ urlpatterns = [
     path('api/courses/<slug:slug>/photos/', CoursePhotosView.as_view(), name='course-photos'),
     path('api/courses/<slug:slug>/photos/species/<int:species_id>/', CourseSpeciesMediaView.as_view(), name='course-photos-species'),
     path('api/courses/<slug:slug>/photos/species/<int:species_id>/commons/', CourseCommonsPhotoView.as_view(), name='course-photos-commons'),
+    path('api/courses/<slug:slug>/photos/species/<int:species_id>/collect/', CourseCollectPhotosView.as_view(), name='course-photos-collect'),
     path('api/courses/<slug:slug>/photos/<int:week>/<int:species_id>/', CoursePhotoPickView.as_view(), name='course-photo-pick'),
     path('api/courses/<slug:slug>/photos/media/<int:media_id>/plumage/', CoursePhotoPlumageView.as_view(), name='course-photo-plumage'),
     path('api/courses/<slug:slug>/photos/plumage-backfill/', CoursePlumageBackfillView.as_view(), name='course-plumage-backfill'),

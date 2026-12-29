@@ -95,6 +95,12 @@ export async function addCommonsPhoto(speciesId: number, link: string): Promise<
   }
 }
 
+/** Search the photo sources for more photos of a species (like "Get pics" in the admin). */
+export async function collectSpeciesPhotos(speciesId: number): Promise<CandidatePhoto[]> {
+  const res = await axios.post<{ added: CandidatePhoto[] }>(`${base()}/species/${speciesId}/collect/`);
+  return res.data.added;
+}
+
 export async function fetchPlumageBackfill(): Promise<BackfillStatus> {
   return (await axios.get<BackfillStatus>(`${base()}/plumage-backfill/`)).data;
 }
