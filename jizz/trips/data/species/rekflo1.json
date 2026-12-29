@@ -1,0 +1,22 @@
+{
+  "code": "rekflo1",
+  "name": {
+    "en": "Black-belted Flowerpecker",
+    "nl": "Zwartgordelhoningvogel"
+  },
+  "latin": "Dicaeum haematostictum",
+  "look_for": [
+    {
+      "en": "Black band across the **breast**",
+      "nl": "Zwarte band over de **borst**"
+    },
+    {
+      "en": "Bright red patch below the band",
+      "nl": "Felrode vlek onder de band"
+    },
+    {
+      "en": "Dark above, white and grey below",
+      "nl": "Donker boven, wit en grijs onder"
+    }
+  ]
+}

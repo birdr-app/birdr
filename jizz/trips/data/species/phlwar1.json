@@ -1,0 +1,22 @@
+{
+  "code": "phlwar1",
+  "name": {
+    "en": "Philippine Leaf Warbler",
+    "nl": "Morseleyboszanger"
+  },
+  "latin": "Phylloscopus olivaceus",
+  "look_for": [
+    {
+      "en": "Dark **crown** and eye-stripe, pale yellow **brow**",
+      "nl": "Donkere **kruin** en oogstreep, lichtgele **wenkbrauw**"
+    },
+    {
+      "en": "Whitish **throat** and **belly**, no wing bars",
+      "nl": "Witachtige **keel** en **buik**, geen vleugelstrepen"
+    },
+    {
+      "en": "Dark pink **legs**, orange lower **bill**",
+      "nl": "Donkerroze **poten**, oranje **ondersnavel**"
+    }
+  ]
+}

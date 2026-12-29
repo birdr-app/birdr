@@ -1,0 +1,150 @@
+{
+  "country": "PH-PALAWAN",
+  "intro": {
+    "en": "Palawan is a long, narrow island between Borneo and the rest of the Philippines, with limestone forest, mangroves and quiet coasts. Its birds have a Bornean flavour, and a good number live only here. This pack adds 66 birds, including those of the Calamian islands.",
+    "nl": "Palawan is een lang, smal eiland tussen Borneo en de rest van de Filipijnen, met kalksteenbos, mangroves en rustige kusten. De vogelwereld doet aan Borneo denken, en een flink aantal soorten leeft alleen hier. Dit pakket voegt 66 vogels toe, ook die van de Calamianeilanden."
+  },
+  "units": {
+    "megapodes": {
+      "title": {
+        "en": "Peacock-pheasant, megapode, pigeons",
+        "nl": "Spiegelpauw, boshoen en duiven"
+      },
+      "intro": {
+        "en": "Two shy ground birds of the forest floor, and three big pigeons to look for in trees and on small islands.",
+        "nl": "Twee schuwe vogels van de bosbodem, en drie forse duiven om in bomen en op kleine eilanden te zoeken."
+      }
+    },
+    "cuckoos": {
+      "title": {
+        "en": "Palawan's cuckoos",
+        "nl": "De koekoeken van Palawan"
+      },
+      "intro": {
+        "en": "A coucal, a malkoha and two small cuckoos. Their calls help you find them.",
+        "nl": "Een spoorkoekoek, een malkoha en twee kleine koekoeken. Aan hun roep vind je ze."
+      }
+    },
+    "nightjars": {
+      "title": {
+        "en": "Night birds and swifts",
+        "nl": "Nachtvogels en gierzwaluwen"
+      },
+      "intro": {
+        "en": "The nightjar and frogmouth are active after dark. The needletail and swiftlet fly all day.",
+        "nl": "De nachtzwaluw en kikkerbek zijn na zonsondergang actief. De gierzwaluwen vliegen de hele dag."
+      }
+    },
+    "shorebirds": {
+      "title": {
+        "en": "Coast and grassland birds",
+        "nl": "Vogels van kust en grasland"
+      },
+      "intro": {
+        "en": "Booby and frigatebird are birds of open sea, the big heron stalks quiet shores and the buttonquail runs through dry grass.",
+        "nl": "Gent en fregatvogel zijn vogels van open zee, de grote reiger sluipt langs stille kusten en de vechtkwartel rent door droog gras."
+      }
+    },
+    "kingfishers": {
+      "title": {
+        "en": "Forest and river kingfishers",
+        "nl": "IJsvogels van bos en rivier"
+      },
+      "intro": {
+        "en": "From a tiny dwarf-kingfisher to the big Stork-billed. Check shaded streams and mangrove creeks.",
+        "nl": "Van een heel kleine dwergijsvogel tot de grote ooievaarsbekijsvogel. Kijk bij beschaduwde beken en mangrovekreken."
+      }
+    },
+    "woodpeckers": {
+      "title": {
+        "en": "Woodpeckers and the cockatoo",
+        "nl": "Spechten en de kaketoe"
+      },
+      "intro": {
+        "en": "Three woodpeckers, one of them huge, and the rare white Philippine Cockatoo, now mainly on protected islets.",
+        "nl": "Drie spechten, waarvan een heel grote, en de zeldzame witte Filipijnse kaketoe, nu vooral op beschermde eilandjes."
+      }
+    },
+    "parrots-parakeets-and-allies": {
+      "title": {
+        "en": "Racquet-tail, minivet and more",
+        "nl": "Vlagstaartpapegaai, menievogel en meer"
+      },
+      "intro": {
+        "en": "Four treetop and mangrove birds with little in common but colour and voice to find them by.",
+        "nl": "Vier vogels van boomtoppen en mangroves, die je aan kleur en stem vindt."
+      }
+    },
+    "ioras": {
+      "title": {
+        "en": "Drongos, monarch and iora",
+        "nl": "Drongo's, monarch en iora"
+      },
+      "intro": {
+        "en": "Two drongos, a long-tailed blue monarch and a small yellow iora. Check forest edges and mangroves.",
+        "nl": "Twee drongo's, een blauwe monarch met een lange staart en een kleine gele iora. Kijk langs bosranden en mangroves."
+      }
+    },
+    "jays-magpies-crows-and-ravens": {
+      "title": {
+        "en": "Palawan crow, tit and tailorbird",
+        "nl": "Kraai, mees en snijdervogel"
+      },
+      "intro": {
+        "en": "Three birds of very different size that are all easiest to pick up by their calls.",
+        "nl": "Drie vogels van heel verschillend formaat, die je alle drie het makkelijkst op geluid vindt."
+      }
+    },
+    "bulbuls": {
+      "title": {
+        "en": "Palawan's bulbuls",
+        "nl": "De buulbuuls van Palawan"
+      },
+      "intro": {
+        "en": "Four bulbuls of forest and scrub. Compare the head, throat and belly.",
+        "nl": "Vier buulbuuls van bos en struikgewas. Vergelijk kop, keel en buik."
+      }
+    },
+    "white-eyes-yuhinas-and-allies": {
+      "title": {
+        "en": "Babblers, myna and nuthatch",
+        "nl": "Timalia's, beo en boomklever"
+      },
+      "intro": {
+        "en": "Babblers move low in small groups. The hill myna calls from treetops and the nuthatch climbs the trunks.",
+        "nl": "Timalia's trekken laag in groepjes rond. De beo roept uit boomtoppen en de boomklever klimt over stammen."
+      }
+    },
+    "old-world-flycatchers": {
+      "title": {
+        "en": "Flycatchers, shama and flowerpeckers",
+        "nl": "Vliegenvangers en honingvogels"
+      },
+      "intro": {
+        "en": "Small birds of the forest, several found only on Palawan. Blue males are the easiest to sort.",
+        "nl": "Kleine bosvogels, waarvan enkele alleen op Palawan. De blauwe mannetjes zijn het makkelijkst te herkennen."
+      }
+    },
+    "sunbirds-and-spiderhunters": {
+      "title": {
+        "en": "Sunbirds, fairy-bluebird and leafbird",
+        "nl": "Honingzuigers, blauwrug en bladvogel"
+      },
+      "intro": {
+        "en": "Visitors to flowers and fruit. The spiderhunter has a very long curved bill; the leafbird hides well among leaves.",
+        "nl": "Bezoekers van bloemen en vruchten. De spinnenjager heeft een heel lange gebogen snavel; de bladvogel valt weg tussen de bladeren."
+      }
+    },
+    "vultures-hawks-and-allies": {
+      "title": {
+        "en": "Raptors, owls and a hornbill",
+        "nl": "Roofvogels, uilen en een neushoornvogel"
+      },
+      "intro": {
+        "en": "Eagles to watch for overhead, three owls that call after dark and the Palawan Hornbill, often loud in fruiting trees.",
+        "nl": "Arenden om boven je te zoeken, drie uilen die na zonsondergang roepen en de Palawanneushoornvogel, vaak luidruchtig in vruchtdragende bomen."
+      }
+    }
+  },
+  "species": {}
+}

@@ -1,0 +1,22 @@
+{
+  "code": "palspi2",
+  "name": {
+    "en": "Pale Spiderhunter",
+    "nl": "Palawanspinnenjager"
+  },
+  "latin": "Arachnothera dilutior",
+  "look_for": [
+    {
+      "en": "Very long, downcurved dark **bill**",
+      "nl": "Zeer lange, omlaag gebogen donkere **snavel**"
+    },
+    {
+      "en": "Grey **throat** and breast, pale yellow belly",
+      "nl": "Grijze **keel** en borst, bleekgele buik"
+    },
+    {
+      "en": "Bold yellow ring around the **eye**",
+      "nl": "Opvallende gele ring om het **oog**"
+    }
+  ]
+}

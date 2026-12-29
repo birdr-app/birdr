@@ -1,0 +1,35 @@
+{
+ "note": "Places a birding visitor goes, typed by hand, for GeoModel scores.",
+ "areas": [
+  {
+   "name": "Iwahig and Puerto Princesa",
+   "lat": 9.74,
+   "lon": 118.66,
+   "weight": 1
+  },
+  {
+   "name": "Sabang, Underground River",
+   "lat": 10.19,
+   "lon": 118.89,
+   "weight": 1
+  },
+  {
+   "name": "Narra lowlands",
+   "lat": 9.27,
+   "lon": 118.41,
+   "weight": 0.7
+  },
+  {
+   "name": "El Nido",
+   "lat": 11.2,
+   "lon": 119.4,
+   "weight": 0.8
+  },
+  {
+   "name": "Coron, Busuanga",
+   "lat": 12.0,
+   "lon": 120.2,
+   "weight": 0.5
+  }
+ ]
+}

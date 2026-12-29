@@ -1,0 +1,220 @@
+{
+  "country": "PH-MINDANAO",
+  "intro": {
+    "en": "Mindanao, with Bohol, Leyte and Samar, has mountain forest, lowland forest and a long list of birds found nowhere else, among them the Philippine Eagle. This pack adds 103 birds. Parts of Mindanao, especially the west and the Sulu islands, carry serious travel warnings, so check your government's advice first.",
+    "nl": "Mindanao heeft, samen met Bohol, Leyte en Samar, bergbos, laaglandbos en een lange lijst vogels die nergens anders voorkomen, waaronder de apenarend. Dit pakket voegt 103 vogels toe. Voor delen van Mindanao, vooral het westen en de Sulu-eilanden, gelden ernstige reiswaarschuwingen, dus bekijk eerst het advies van je overheid."
+  },
+  "units": {
+    "grouse-quail-and-allies": {
+      "title": {
+        "en": "Pigeons, doves and a quail",
+        "nl": "Duiven en een dwergkwartel"
+      },
+      "intro": {
+        "en": "Forest pigeons from the ground to the canopy, and a tiny quail in wet grassland.",
+        "nl": "Bosduiven van bodem tot kroon, en een heel kleine kwartel in nat grasland."
+      }
+    },
+    "cuckoos": {
+      "title": {
+        "en": "Cuckoos and a frogmouth",
+        "nl": "Koekoeken en een kikkerbek"
+      },
+      "intro": {
+        "en": "Three cuckoos you will mostly hear, and a night bird that looks like a broken branch by day.",
+        "nl": "Drie koekoeken die je vooral hoort, en een nachtvogel die overdag op een afgebroken tak lijkt."
+      }
+    },
+    "swifts": {
+      "title": {
+        "en": "Swifts, a stilt and a woodcock",
+        "nl": "Gierzwaluwen, steltkluut en houtsnip"
+      },
+      "intro": {
+        "en": "Two fliers to watch overhead, a stilt of wetlands and a woodcock that displays over mountain forest at dusk.",
+        "nl": "Twee vliegers boven je hoofd, een steltkluut van wetlands en een houtsnip die in de schemering boven bergbos baltst."
+      }
+    },
+    "vultures-hawks-and-allies": {
+      "title": {
+        "en": "Eagles and other raptors",
+        "nl": "Arenden en andere roofvogels"
+      },
+      "intro": {
+        "en": "The huge Philippine Eagle and three smaller raptors. Watch over forest from a viewpoint in the morning.",
+        "nl": "De enorme apenarend en drie kleinere roofvogels. Kijk 's ochtends vanaf een uitzichtpunt over het bos."
+      }
+    },
+    "owls": {
+      "title": {
+        "en": "Owls of Mindanao and its islands",
+        "nl": "Uilen van Mindanao en omgeving"
+      },
+      "intro": {
+        "en": "Scops owls, boobooks and a grass-owl. Voice and place are the best guides.",
+        "nl": "Dwergooruilen, valkuilen en een grasuil. Stem en plek zijn de beste aanwijzingen."
+      }
+    },
+    "kingfishers": {
+      "title": {
+        "en": "Small and forest kingfishers",
+        "nl": "Kleine ijsvogels en bosijsvogels"
+      },
+      "intro": {
+        "en": "Three tiny kingfishers along streams and two larger ones inside the forest.",
+        "nl": "Drie heel kleine ijsvogels langs beken en twee grotere in het bos."
+      }
+    },
+    "woodpeckers": {
+      "title": {
+        "en": "Woodpeckers and parrots",
+        "nl": "Spechten en papegaaien"
+      },
+      "intro": {
+        "en": "Two woodpeckers on the trunks and three parrots that are often seen flying over.",
+        "nl": "Twee spechten op de stammen en drie papegaaien die je vaak ziet overvliegen."
+      }
+    },
+    "asian-and-grauers-broadbills": {
+      "title": {
+        "en": "Broadbills, pitta and cuckooshrikes",
+        "nl": "Hapvogels, pitta en rupsvogels"
+      },
+      "intro": {
+        "en": "Sought-after forest birds. The broadbills sit quietly in the middle of the trees; the pitta keeps low.",
+        "nl": "Gewilde bosvogels. De hapvogels zitten stil halverwege de bomen; de pitta blijft laag."
+      }
+    },
+    "whistlers-and-allies": {
+      "title": {
+        "en": "Fantails, whistler and oriole",
+        "nl": "Waaierstaarten, fluiter en wielewaal"
+      },
+      "intro": {
+        "en": "Restless fantails that often lead mixed flocks, with a whistler and an oriole among them.",
+        "nl": "Rusteloze waaierstaarten die vaak gemengde groepen aanvoeren, met een fluiter en een wielewaal erbij."
+      }
+    },
+    "drongos": {
+      "title": {
+        "en": "Monarchs and a drongo",
+        "nl": "Monarchen en een drongo"
+      },
+      "intro": {
+        "en": "Blue and rufous flycatching birds of lowland forest, and a short-tailed black drongo.",
+        "nl": "Blauwe en rosse vliegenvangende vogels van laaglandbos, en een zwarte drongo met een korte staart."
+      }
+    },
+    "cisticolas-and-allies": {
+      "title": {
+        "en": "Tailorbirds and plumed warblers",
+        "nl": "Snijdervogels en boszangertimalia's"
+      },
+      "intro": {
+        "en": "Tiny birds of the undergrowth with loud voices. Where you are narrows down which one you see.",
+        "nl": "Kleine vogels van de ondergroei met luide stemmen. De plek waar je bent beperkt de keuze al flink."
+      }
+    },
+    "bulbuls": {
+      "title": {
+        "en": "Bulbuls and small forest birds",
+        "nl": "Buulbuuls en kleine bosvogels"
+      },
+      "intro": {
+        "en": "Four bulbuls, several from small areas, plus a leaf warbler and a tailorbird from the mountains or forest.",
+        "nl": "Vier buulbuuls, enkele uit een klein gebied, plus een boszanger en een snijdervogel van berg of bos."
+      }
+    },
+    "white-eyes-yuhinas-and-allies": {
+      "title": {
+        "en": "Babblers and white-eyes",
+        "nl": "Timalia's en brilvogels"
+      },
+      "intro": {
+        "en": "Small, social birds that move quickly through leaves. Look at the head and throat.",
+        "nl": "Kleine, sociale vogels die snel door het blad trekken. Let op kop en keel."
+      }
+    },
+    "tree-babblers-scimitar-babblers-and-allies": {
+      "title": {
+        "en": "Babblers, thrushes and starlings",
+        "nl": "Timalia's, lijsters en spreeuwen"
+      },
+      "intro": {
+        "en": "A mixed set, from skulking babblers in the undergrowth to starlings in the treetops.",
+        "nl": "Een gemengd gezelschap, van verscholen timalia's in de ondergroei tot spreeuwen in de boomtoppen."
+      }
+    },
+    "old-world-flycatchers-1": {
+      "title": {
+        "en": "Flycatchers and the Bagobo Robin",
+        "nl": "Vliegenvangers en Bagobomuistimalia"
+      },
+      "intro": {
+        "en": "Small birds of shaded mountain forest. The Mugimaki Flycatcher is a winter visitor.",
+        "nl": "Kleine vogels van schaduwrijk bergbos. De mugimakivliegenvanger is een wintergast."
+      }
+    },
+    "old-world-flycatchers-2": {
+      "title": {
+        "en": "More forest flycatchers",
+        "nl": "Nog meer bosvliegenvangers"
+      },
+      "intro": {
+        "en": "Quiet and easy to overlook. Look in the lower levels of forest.",
+        "nl": "Stil en makkelijk over het hoofd te zien. Kijk in de lage lagen van het bos."
+      }
+    },
+    "flowerpeckers": {
+      "title": {
+        "en": "Mindanao's flowerpeckers",
+        "nl": "De honingvogels van Mindanao"
+      },
+      "intro": {
+        "en": "Very small birds of flowers and fruit, mostly in the hills. Look for colour on the crown and throat.",
+        "nl": "Heel kleine vogels van bloemen en vruchten, vooral in de heuvels. Let op kleur op kruin en keel."
+      }
+    },
+    "sunbirds-and-spiderhunters-1": {
+      "title": {
+        "en": "Sunbirds, part one",
+        "nl": "Honingzuigers, deel een"
+      },
+      "intro": {
+        "en": "Glossy little nectar feeders. Note the colour of the head and throat.",
+        "nl": "Glanzende kleine nectareters. Let op de kleur van kop en keel."
+      }
+    },
+    "sunbirds-and-spiderhunters-2": {
+      "title": {
+        "en": "Sunbirds and spiderhunters",
+        "nl": "Honingzuigers en spinnenjagers"
+      },
+      "intro": {
+        "en": "Two sunbirds from the mountains and two spiderhunters with very long curved bills.",
+        "nl": "Twee honingzuigers uit de bergen en twee spinnenjagers met heel lange gebogen snavels."
+      }
+    },
+    "leafbirds": {
+      "title": {
+        "en": "Leafbird, finches and ibon",
+        "nl": "Bladvogel, vinken en ibon"
+      },
+      "intro": {
+        "en": "A green leafbird and three birds of the hills and mountains: a parrotfinch, the ibon and a bullfinch.",
+        "nl": "Een groene bladvogel en drie vogels van heuvels en bergen: een papegaaiamadine, de ibon en een goudvink."
+      }
+    },
+    "hornbills": {
+      "title": {
+        "en": "Trogon and hornbills",
+        "nl": "Trogon en neushoornvogels"
+      },
+      "intro": {
+        "en": "The trogon sits very still in shaded forest. The hornbills are hard to miss once they call.",
+        "nl": "De trogon zit doodstil in schaduwrijk bos. De neushoornvogels zijn niet te missen zodra ze roepen."
+      }
+    }
+  },
+  "species": {}
+}

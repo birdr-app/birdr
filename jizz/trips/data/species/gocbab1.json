@@ -1,0 +1,22 @@
+{
+  "code": "gocbab1",
+  "name": {
+    "en": "Golden-crowned Babbler",
+    "nl": "Goudkruinboomtimalia"
+  },
+  "latin": "Sterrhoptilus dennistouni",
+  "look_for": [
+    {
+      "en": "Bright golden **crown** and **throat**",
+      "nl": "Felgouden **kruin** en **keel**"
+    },
+    {
+      "en": "Greyish **back** with faint streaks",
+      "nl": "Grijzige **rug** met vage strepen"
+    },
+    {
+      "en": "White **underparts** and outer tail feathers",
+      "nl": "Witte **onderzijde** en buitenste staartpennen"
+    }
+  ]
+}

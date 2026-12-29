@@ -1,0 +1,22 @@
+{
+  "code": "metpig1",
+  "name": {
+    "en": "Metallic Pigeon",
+    "nl": "Witkeelduif"
+  },
+  "latin": "Columba vitiensis",
+  "look_for": [
+    {
+      "en": "Large dark pigeon with a glossy sheen",
+      "nl": "Grote donkere duif met glanzende weerschijn"
+    },
+    {
+      "en": "Pale triangular patch on the **throat**",
+      "nl": "Lichte driehoekige vlek op de **keel**"
+    },
+    {
+      "en": "Yellow **bill**, red skin around the **eye**",
+      "nl": "Gele **snavel**, rode huid rond het **oog**"
+    }
+  ]
+}

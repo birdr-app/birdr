@@ -1,0 +1,22 @@
+{
+  "code": "minboo2",
+  "name": {
+    "en": "Mindoro Boobook",
+    "nl": "Mindorovalkuil"
+  },
+  "latin": "Ninox mindorensis",
+  "look_for": [
+    {
+      "en": "Round head without **ear tufts**",
+      "nl": "Ronde kop zonder **oorpluimen**"
+    },
+    {
+      "en": "Dark brown with finely barred **underparts**",
+      "nl": "Donkerbruin met fijn gebandeerde **onderzijde**"
+    },
+    {
+      "en": "Dull yellow **eyes**",
+      "nl": "Doffe gele **ogen**"
+    }
+  ]
+}

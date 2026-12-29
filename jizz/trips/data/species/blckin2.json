@@ -1,0 +1,22 @@
+{
+  "code": "blckin2",
+  "name": {
+    "en": "Blue-capped Kingfisher",
+    "nl": "Mindanaobosijsvogel"
+  },
+  "latin": "Actenoides hombroni",
+  "look_for": [
+    {
+      "en": "Large all-red **bill**, white throat",
+      "nl": "Grote helemaal rode **snavel**, witte keel"
+    },
+    {
+      "en": "Scaly rufous underparts, pale spots on **wings**",
+      "nl": "Geschubd roestbruine onderdelen, lichte vlekjes op **vleugels**"
+    },
+    {
+      "en": "Male dark blue **cap**; female blue-green",
+      "nl": "Man donkerblauwe **pet**; vrouw blauwgroene"
+    }
+  ]
+}

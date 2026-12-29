@@ -1,0 +1,22 @@
+{
+  "code": "whiflo1",
+  "name": {
+    "en": "Whiskered Flowerpecker",
+    "nl": "Grijsborsthoningvogel"
+  },
+  "latin": "Pachyglossa propria",
+  "look_for": [
+    {
+      "en": "White **moustache** stripe bordered by black",
+      "nl": "Witte **snorstreep** met zwarte rand eronder"
+    },
+    {
+      "en": "Glossy black above, greyish-brown below",
+      "nl": "Glanzend zwart van boven, grijsbruin van onder"
+    },
+    {
+      "en": "Thin white **throat** patch, mountain forest",
+      "nl": "Smalle witte **keelvlek**, in bergbos"
+    }
+  ]
+}

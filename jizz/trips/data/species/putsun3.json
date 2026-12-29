@@ -1,0 +1,22 @@
+{
+  "code": "putsun3",
+  "name": {
+    "en": "Purple-throated Sunbird",
+    "nl": "Purperkeelhoningzuiger"
+  },
+  "latin": "Leptocoma sperata",
+  "look_for": [
+    {
+      "en": "Male has deep purple **throat**, red chest",
+      "nl": "Man met dieppaarse **keel** en rode borst"
+    },
+    {
+      "en": "Dark back, glossy green **crown** and **rump**",
+      "nl": "Donkere rug, glanzend groene **kruin** en **stuit**"
+    },
+    {
+      "en": "Female olive with yellow chest and brown **wings**",
+      "nl": "Vrouw olijfkleurig, gele borst, bruine **vleugels**"
+    }
+  ]
+}

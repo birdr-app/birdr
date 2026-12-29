@@ -1,0 +1,22 @@
+{
+  "code": "negsco1",
+  "name": {
+    "en": "Negros Scops Owl",
+    "nl": "Negrosdwergooruil"
+  },
+  "latin": "Otus nigrorum",
+  "look_for": [
+    {
+      "en": "Small, pale scops owl with orange **eyes**",
+      "nl": "Kleine, lichte dwergooruil met oranje **ogen**"
+    },
+    {
+      "en": "Rufous **crown** and face, white **eyebrow**",
+      "nl": "Roestrode **kruin** en gezicht, witte **wenkbrauw**"
+    },
+    {
+      "en": "Pale grey **belly**",
+      "nl": "Heel lichtgrijze **buik**"
+    }
+  ]
+}

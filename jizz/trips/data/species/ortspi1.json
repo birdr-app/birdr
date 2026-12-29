@@ -1,0 +1,22 @@
+{
+  "code": "ortspi1",
+  "name": {
+    "en": "Orange-tufted Spiderhunter",
+    "nl": "Mindanaospinnenjager"
+  },
+  "latin": "Arachnothera flammifera",
+  "look_for": [
+    {
+      "en": "Very long, down-curved **bill**",
+      "nl": "Heel lange, omlaag gebogen **snavel**"
+    },
+    {
+      "en": "Olive above, pale grey **throat**, yellow **belly**",
+      "nl": "Olijfgroen boven, lichtgrijze **keel**, gele **onderbuik**"
+    },
+    {
+      "en": "Small orange tufts on the **flanks**",
+      "nl": "Kleine oranje pluimpjes op de **flanken**"
+    }
+  ]
+}

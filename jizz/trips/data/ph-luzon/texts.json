@@ -1,0 +1,150 @@
+{
+  "country": "PH-LUZON",
+  "intro": {
+    "en": "Luzon is the largest island of the Philippines, with rice fields and marshes in the lowlands and pine and mossy forest high in the north. Many of its birds live nowhere else. This pack adds 65 birds.",
+    "nl": "Luzon is het grootste eiland van de Filipijnen, met rijstvelden en moerassen in het laagland en dennen- en mosbos hoog in het noorden. Veel vogels hier leven nergens anders. Dit pakket voegt 65 vogels toe."
+  },
+  "units": {
+    "waterfowl": {
+      "title": {
+        "en": "Two ducks and four forest pigeons",
+        "nl": "Twee eenden en vier bosduiven"
+      },
+      "intro": {
+        "en": "The ducks are winter visitors to lakes and marshes. The pigeons stay in forest: the bleeding-heart on the ground, the others high up.",
+        "nl": "De eenden zijn wintergasten op meren en moerassen. De duiven blijven in het bos: de dolksteekduif op de grond, de andere hoog in de bomen."
+      }
+    },
+    "cuckoos": {
+      "title": {
+        "en": "Malkohas, coucal, swamphen and rail",
+        "nl": "Malkoha's, koekoek en moerasvogels"
+      },
+      "intro": {
+        "en": "Malkohas are long-tailed cuckoos that creep through leafy trees. The swamphen and rail are birds of wet places.",
+        "nl": "Malkoha's zijn koekoeken met een lange staart die door bladerrijke bomen sluipen. De purperkoet en ral zijn vogels van natte plekken."
+      }
+    },
+    "shorebirds": {
+      "title": {
+        "en": "Jacana, painted-snipe and more",
+        "nl": "Jacana, goudsnip en meer"
+      },
+      "intro": {
+        "en": "Four birds of wetlands and grassland, each with its own shape. Look on floating plants, muddy edges and dry tracks.",
+        "nl": "Vier vogels van moerassen en grasland, elk met een eigen vorm. Kijk op drijfplanten, modderige oevers en droge paden."
+      }
+    },
+    "gulls-terns-and-skimmers": {
+      "title": {
+        "en": "Water birds and two raptors",
+        "nl": "Watervogels en twee roofvogels"
+      },
+      "intro": {
+        "en": "A tern, a grebe and a bittern for the wetlands, a harrier over the fields and a hawk-eagle over the forest.",
+        "nl": "Een stern, een dodaars en een woudaap voor de wetlands, een kiekendief boven de velden en een kuifarend boven het bos."
+      }
+    },
+    "owls": {
+      "title": {
+        "en": "Owls and the Luzon Hornbill",
+        "nl": "Uilen en de Luzonneushoornvogel"
+      },
+      "intro": {
+        "en": "The owls call after dark, so go out with a guide. The hornbill is loud by day and visits fruiting trees.",
+        "nl": "De uilen roepen in het donker, dus ga met een gids op pad. De neushoornvogel is overdag luidruchtig en bezoekt vruchtdragende bomen."
+      }
+    },
+    "kingfishers": {
+      "title": {
+        "en": "Woodpeckers, parrots and a kingfisher",
+        "nl": "Spechten, papegaaien en een ijsvogel"
+      },
+      "intro": {
+        "en": "Bright flamebacks and a dark sooty woodpecker on the trunks, parrots overhead and a tiny kingfisher by streams.",
+        "nl": "Felgekleurde goudrugspechten en een donkere treurspecht op de stammen, papegaaien in de lucht en een heel kleine ijsvogel bij beekjes."
+      }
+    },
+    "old-world-pittas": {
+      "title": {
+        "en": "Pitta, oriole and canopy birds",
+        "nl": "Pitta, wielewaal en boomvogels"
+      },
+      "intro": {
+        "en": "Forest birds from the floor to the canopy. The pitta is shy and often heard before it is seen.",
+        "nl": "Bosvogels van bodem tot kroon. De pitta is schuw en vaak eerder te horen dan te zien."
+      }
+    },
+    "fantails": {
+      "title": {
+        "en": "Tit, fantail, shrike and skylark",
+        "nl": "Mees, waaierstaart, klauwier, leeuwerik"
+      },
+      "intro": {
+        "en": "The skylark sings over open grassland. The fantail, tit and shrike are birds of forest and its edges.",
+        "nl": "De leeuwerik zingt boven open grasland. De waaierstaart, mees en klauwier zijn vogels van bos en bosrand."
+      }
+    },
+    "cisticolas-and-allies": {
+      "title": {
+        "en": "Tailorbirds and a reed warbler",
+        "nl": "Snijdervogels en een karekiet"
+      },
+      "intro": {
+        "en": "Tailorbirds are tiny, with a cocked tail and a loud voice. The reed warbler is a winter visitor to marshes.",
+        "nl": "Snijdervogels zijn piepklein, met een opgewipte staart en een luide stem. De karekiet is een wintergast in moerassen."
+      }
+    },
+    "martins-and-swallows": {
+      "title": {
+        "en": "Small brown warblers and a martin",
+        "nl": "Kleine zangers en een oeverzwaluw"
+      },
+      "intro": {
+        "en": "A martin over rivers, and three small birds that keep to leaves and scrub, mostly in the hills.",
+        "nl": "Een oeverzwaluw boven rivieren, en drie kleine vogels in gebladerte en struiken, vooral in de heuvels."
+      }
+    },
+    "white-eyes-yuhinas-and-allies": {
+      "title": {
+        "en": "Luzon's babblers",
+        "nl": "De boomtimalia's van Luzon"
+      },
+      "intro": {
+        "en": "Lively forest birds that travel in small groups. The head pattern tells them apart.",
+        "nl": "Levendige bosvogels die in groepjes rondtrekken. Aan de koptekening houd je ze uit elkaar."
+      }
+    },
+    "starlings-and-mynas": {
+      "title": {
+        "en": "Thrushes and a rhabdornis",
+        "nl": "Lijsters en een kruiper"
+      },
+      "intro": {
+        "en": "Two thrushes that feed quietly on the forest floor, and a creeper-like bird that gathers in treetops.",
+        "nl": "Twee lijsters die stil op de bosbodem eten, en een kruiperachtige vogel die zich in boomtoppen verzamelt."
+      }
+    },
+    "old-world-flycatchers": {
+      "title": {
+        "en": "Flycatchers, redstart and shama",
+        "nl": "Vliegenvangers, roodstaart en shama"
+      },
+      "intro": {
+        "en": "Mostly shy birds of shaded forest. Sit still near a stream or an open patch and wait.",
+        "nl": "Meestal schuwe vogels van schaduwrijk bos. Ga stil bij een beek of open plek zitten en wacht."
+      }
+    },
+    "flowerpeckers": {
+      "title": {
+        "en": "Flowerpecker, crossbill and more",
+        "nl": "Honingvogel, kruisbek en meer"
+      },
+      "intro": {
+        "en": "A mixed set: flowerpecker, sunbird, fairy-bluebird, parrotfinch, crossbill and pipit. Flowers, fruit, bamboo and pines are the places to check.",
+        "nl": "Een gemengd gezelschap: honingvogel, honingzuiger, blauwrug, papegaaiamadine, kruisbek en pieper. Kijk bij bloemen, vruchten, bamboe en dennen."
+      }
+    }
+  },
+  "species": {}
+}

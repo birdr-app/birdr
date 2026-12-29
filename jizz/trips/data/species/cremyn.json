@@ -1,0 +1,22 @@
+{
+  "code": "cremyn",
+  "name": {
+    "en": "Crested Myna",
+    "nl": "Kuifmaina"
+  },
+  "latin": "Acridotheres cristatellus",
+  "look_for": [
+    {
+      "en": "Bushy **crest** above the bill",
+      "nl": "Ruige **kuif** boven de snavel"
+    },
+    {
+      "en": "Ivory-yellow **bill**, orange eyes",
+      "nl": "Ivoorgele **snavel**, oranje ogen"
+    },
+    {
+      "en": "Black with white **wing patches** in flight",
+      "nl": "Zwart met witte **vleugelvlekken** in vlucht"
+    }
+  ]
+}

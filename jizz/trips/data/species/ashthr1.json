@@ -1,0 +1,22 @@
+{
+  "code": "ashthr1",
+  "name": {
+    "en": "Ashy Thrush",
+    "nl": "Mindorolijster"
+  },
+  "latin": "Geokichla cinerea",
+  "look_for": [
+    {
+      "en": "Slaty grey above, black spots below",
+      "nl": "Leigrijs boven, zwarte vlekken onder"
+    },
+    {
+      "en": "Black vertical stripe down the **face**",
+      "nl": "Zwarte verticale streep over het **gezicht**"
+    },
+    {
+      "en": "Two white **wing bars**",
+      "nl": "Twee witte **vleugelstrepen**"
+    }
+  ]
+}

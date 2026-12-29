@@ -1,0 +1,22 @@
+{
+  "code": "minhor1",
+  "name": {
+    "en": "Mindanao Hornbill",
+    "nl": "Mindanaoneushoornvogel"
+  },
+  "latin": "Penelopides affinis",
+  "look_for": [
+    {
+      "en": "Small hornbill with black bands on the **bill**",
+      "nl": "Kleine neushoornvogel met zwarte banden op de **snavel**"
+    },
+    {
+      "en": "Male pale **head** and underparts, black cheek",
+      "nl": "Man lichte **kop** en onderdelen, zwarte wang"
+    },
+    {
+      "en": "Female all black with buffy **tail** band",
+      "nl": "Vrouw helemaal zwart met beige band op **staart**"
+    }
+  ]
+}

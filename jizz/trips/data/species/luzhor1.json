@@ -1,0 +1,22 @@
+{
+  "code": "luzhor1",
+  "name": {
+    "en": "Luzon Hornbill",
+    "nl": "Luzonneushoornvogel"
+  },
+  "latin": "Penelopides manillae",
+  "look_for": [
+    {
+      "en": "Small hornbill with dark bands on **bill**",
+      "nl": "Kleine neushoornvogel met donkere banden op **snavel**"
+    },
+    {
+      "en": "Male pale-headed with black **cheek**; female black",
+      "nl": "Man lichte kop, zwarte **wang**; vrouw zwart"
+    },
+    {
+      "en": "Black **tail** with a pale band",
+      "nl": "Zwarte **staart** met een lichte band"
+    }
+  ]
+}

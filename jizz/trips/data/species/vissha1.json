@@ -1,0 +1,22 @@
+{
+  "code": "vissha1",
+  "name": {
+    "en": "Visayan Shama",
+    "nl": "Visayashama"
+  },
+  "latin": "Copsychus superciliaris",
+  "look_for": [
+    {
+      "en": "Long white **eyebrow**, no wing patch",
+      "nl": "Lange witte **wenkbrauwstreep**, geen vleugelvlek"
+    },
+    {
+      "en": "Black above with long **tail**, white belly",
+      "nl": "Zwart boven, lange **staart**, witte buik"
+    },
+    {
+      "en": "Male black **chest**; female white throat",
+      "nl": "Man zwarte **borst**; vrouw witte keel"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "code": "bunfly1",
+  "name": {
+    "en": "Bundok Flycatcher",
+    "nl": "Bundokvliegenvanger"
+  },
+  "latin": "Ficedula luzoniensis",
+  "look_for": [
+    {
+      "en": "Sooty grey above, orange **throat** and **chest**",
+      "nl": "Roetgrijs van boven, oranje **keel** en **borst**"
+    },
+    {
+      "en": "Short thin white **eyebrow** in most forms",
+      "nl": "Meestal een kort, dun wit **wenkbrauwstreepje**"
+    },
+    {
+      "en": "Pinkish **legs**, no white in the **wing**",
+      "nl": "Roze **poten**, geen wit in de **vleugel**"
+    }
+  ]
+}

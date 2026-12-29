@@ -1,0 +1,348 @@
+{
+  "country": "PH-VISAYAS",
+  "groups": [
+    {
+      "slug": "owls",
+      "name": {
+        "en": "Owls",
+        "nl": "Uilen"
+      },
+      "species": [
+        "negsco1",
+        "minboo2",
+        "cebboo1"
+      ],
+      "endemics": [
+        "negsco1",
+        "minboo2",
+        "cebboo1"
+      ]
+    },
+    {
+      "slug": "hornbills",
+      "name": {
+        "en": "Hornbills",
+        "nl": "Hoornraven en Neushoornvogels"
+      },
+      "species": [
+        "tarhor1",
+        "minhor2"
+      ],
+      "endemics": [
+        "tarhor1",
+        "minhor2"
+      ]
+    },
+    {
+      "slug": "kingfishers",
+      "name": {
+        "en": "Kingfishers",
+        "nl": "IJsvogels"
+      },
+      "species": [
+        "vardwk1"
+      ],
+      "endemics": [
+        "vardwk1"
+      ]
+    },
+    {
+      "slug": "woodpeckers",
+      "name": {
+        "en": "Woodpeckers",
+        "nl": "Spechten"
+      },
+      "species": [
+        "yeffla1"
+      ],
+      "endemics": [
+        "yeffla1"
+      ]
+    },
+    {
+      "slug": "parrots-parakeets-and-allies",
+      "name": {
+        "en": "Parrots, Parakeets, and Allies",
+        "nl": "Papegaaien, Parkieten en aanverwanten"
+      },
+      "species": [
+        "bcrtai1"
+      ],
+      "endemics": [
+        "bcrtai1"
+      ]
+    },
+    {
+      "slug": "cuckooshrikes",
+      "name": {
+        "en": "Cuckooshrikes",
+        "nl": "Cuckooshrikes"
+      },
+      "species": [
+        "whwcus1"
+      ],
+      "endemics": [
+        "whwcus1"
+      ]
+    },
+    {
+      "slug": "whistlers-and-allies",
+      "name": {
+        "en": "Whistlers and Allies",
+        "nl": "Whistlers and Allies"
+      },
+      "species": [
+        "whvwhi1"
+      ],
+      "endemics": [
+        "whvwhi1"
+      ]
+    },
+    {
+      "slug": "fantails",
+      "name": {
+        "en": "Fantails",
+        "nl": "Fantails"
+      },
+      "species": [
+        "visfan1"
+      ],
+      "endemics": [
+        "visfan1"
+      ]
+    },
+    {
+      "slug": "cisticolas-and-allies",
+      "name": {
+        "en": "Cisticolas and Allies",
+        "nl": "Graszangers, Prinia's en aanverwanten"
+      },
+      "species": [
+        "phitai1"
+      ],
+      "endemics": [
+        "phitai1"
+      ]
+    },
+    {
+      "slug": "bulbuls",
+      "name": {
+        "en": "Bulbuls",
+        "nl": "Buulbuuls"
+      },
+      "species": [
+        "minbul1",
+        "stbbul1",
+        "visbul1"
+      ],
+      "endemics": [
+        "minbul1",
+        "stbbul1",
+        "visbul1"
+      ]
+    },
+    {
+      "slug": "leaf-warblers",
+      "name": {
+        "en": "Leaf Warblers",
+        "nl": "Boszangers"
+      },
+      "species": [
+        "letwar1"
+      ],
+      "endemics": [
+        "letwar1"
+      ]
+    },
+    {
+      "slug": "white-eyes-yuhinas-and-allies",
+      "name": {
+        "en": "White-eyes, Yuhinas, and Allies",
+        "nl": "White-eyes, Yuhinas, and Allies"
+      },
+      "species": [
+        "fltbab1",
+        "pasbab2",
+        "nesbab1"
+      ],
+      "endemics": [
+        "fltbab1",
+        "pasbab2",
+        "nesbab1"
+      ]
+    },
+    {
+      "slug": "starlings-and-mynas",
+      "name": {
+        "en": "Starlings and Mynas",
+        "nl": "Spreeuwen en Glansspreeuwen"
+      },
+      "species": [
+        "visrha1"
+      ],
+      "endemics": [
+        "visrha1"
+      ]
+    },
+    {
+      "slug": "old-world-flycatchers",
+      "name": {
+        "en": "Old World Flycatchers",
+        "nl": "Vliegenvangers van de Oude Wereld"
+      },
+      "species": [
+        "vissha1",
+        "negjuf1",
+        "blasha1"
+      ],
+      "endemics": [
+        "vissha1",
+        "negjuf1",
+        "blasha1"
+      ]
+    },
+    {
+      "slug": "flowerpeckers",
+      "name": {
+        "en": "Flowerpeckers",
+        "nl": "Flowerpeckers"
+      },
+      "species": [
+        "rekflo1",
+        "sccflo1"
+      ],
+      "endemics": [
+        "rekflo1",
+        "sccflo1"
+      ]
+    },
+    {
+      "slug": "sunbirds-and-spiderhunters",
+      "name": {
+        "en": "Sunbirds and Spiderhunters",
+        "nl": "Honingzuigers"
+      },
+      "species": [
+        "magsun1",
+        "mansun1"
+      ],
+      "endemics": [
+        "magsun1",
+        "mansun1"
+      ]
+    }
+  ],
+  "first_day": [],
+  "units": [
+    {
+      "slug": "owls",
+      "title": {
+        "en": "Owls",
+        "nl": "Uilen"
+      },
+      "groups": [
+        "owls",
+        "hornbills"
+      ],
+      "species": [
+        "negsco1",
+        "minboo2",
+        "cebboo1",
+        "tarhor1",
+        "minhor2"
+      ]
+    },
+    {
+      "slug": "kingfishers",
+      "title": {
+        "en": "Kingfishers, Woodpeckers, Parrots, Parakeets, and Allies and Cuckooshrikes",
+        "nl": "IJsvogels, Spechten, Papegaaien, Parkieten en aanverwanten en Cuckooshrikes"
+      },
+      "groups": [
+        "kingfishers",
+        "woodpeckers",
+        "parrots-parakeets-and-allies",
+        "cuckooshrikes"
+      ],
+      "species": [
+        "vardwk1",
+        "yeffla1",
+        "bcrtai1",
+        "whwcus1"
+      ]
+    },
+    {
+      "slug": "whistlers-and-allies",
+      "title": {
+        "en": "Whistlers and Allies, Fantails, Cisticolas and Allies and Bulbuls",
+        "nl": "Whistlers and Allies, Fantails, Graszangers, Prinia's en aanverwanten en Buulbuuls"
+      },
+      "groups": [
+        "whistlers-and-allies",
+        "fantails",
+        "cisticolas-and-allies",
+        "bulbuls"
+      ],
+      "species": [
+        "whvwhi1",
+        "visfan1",
+        "phitai1",
+        "minbul1",
+        "stbbul1",
+        "visbul1"
+      ]
+    },
+    {
+      "slug": "leaf-warblers",
+      "title": {
+        "en": "Leaf Warblers and White-eyes, Yuhinas, and Allies",
+        "nl": "Boszangers en White-eyes, Yuhinas, and Allies"
+      },
+      "groups": [
+        "leaf-warblers",
+        "white-eyes-yuhinas-and-allies"
+      ],
+      "species": [
+        "letwar1",
+        "fltbab1",
+        "pasbab2",
+        "nesbab1"
+      ]
+    },
+    {
+      "slug": "starlings-and-mynas",
+      "title": {
+        "en": "Starlings and Mynas and Old World Flycatchers",
+        "nl": "Spreeuwen en Glansspreeuwen en Vliegenvangers van de Oude Wereld"
+      },
+      "groups": [
+        "starlings-and-mynas",
+        "old-world-flycatchers"
+      ],
+      "species": [
+        "visrha1",
+        "vissha1",
+        "negjuf1",
+        "blasha1"
+      ]
+    },
+    {
+      "slug": "flowerpeckers",
+      "title": {
+        "en": "Flowerpeckers and Sunbirds and Spiderhunters",
+        "nl": "Flowerpeckers en Honingzuigers"
+      },
+      "groups": [
+        "flowerpeckers",
+        "sunbirds-and-spiderhunters"
+      ],
+      "species": [
+        "rekflo1",
+        "sccflo1",
+        "magsun1",
+        "mansun1"
+      ]
+    }
+  ],
+  "endemic_units": []
+}

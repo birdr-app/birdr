@@ -1,0 +1,22 @@
+{
+  "code": "mineao1",
+  "name": {
+    "en": "Giant Scops Owl",
+    "nl": "Grote dwergooruil"
+  },
+  "latin": "Otus gurneyi",
+  "look_for": [
+    {
+      "en": "Very large scops owl with long **ear tufts**",
+      "nl": "Zeer grote dwergooruil met lange **oorpluimen**"
+    },
+    {
+      "en": "Rufous **upperparts** boldly streaked black",
+      "nl": "Roestbruine **bovendelen** met forse zwarte strepen"
+    },
+    {
+      "en": "Whitish **underparts** with bold black marks",
+      "nl": "Witachtige **onderzijde** met forse zwarte tekening"
+    }
+  ]
+}

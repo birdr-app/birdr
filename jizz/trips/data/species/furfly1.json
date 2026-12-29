@@ -1,0 +1,22 @@
+{
+  "code": "furfly1",
+  "name": {
+    "en": "Furtive Flycatcher",
+    "nl": "Luzonvliegenvanger"
+  },
+  "latin": "Ficedula disposita",
+  "look_for": [
+    {
+      "en": "Dark brown with a grey **chest**",
+      "nl": "Donkerbruin met een grijze **borst**"
+    },
+    {
+      "en": "Orange **tail** with a dark tip",
+      "nl": "Oranje **staart** met een donkere punt"
+    },
+    {
+      "en": "Hides in dense bamboo",
+      "nl": "Verstopt zich in dicht bamboe"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "code": "pomgrp1",
+  "name": {
+    "en": "Philippine Green-Pigeon",
+    "nl": "Filipijnse papegaaiduif"
+  },
+  "latin": "Treron axillaris",
+  "look_for": [
+    {
+      "en": "Male has maroon **back** and shoulders",
+      "nl": "Man met kastanjebruine **rug** en schouders"
+    },
+    {
+      "en": "Yellow **wingbars** on dark wings, grey crown",
+      "nl": "Gele **vleugelstrepen** op donkere vleugels, grijze kruin"
+    },
+    {
+      "en": "Whitish **bill** with red base, blue eyes",
+      "nl": "Witachtige **snavel** met rode basis, blauwe ogen"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "code": "philea1",
+  "name": {
+    "en": "Philippine Leafbird",
+    "nl": "Geelvleugelbladvogel"
+  },
+  "latin": "Chloropsis flavipennis",
+  "look_for": [
+    {
+      "en": "Bright green all over, paler **face** and **chest**",
+      "nl": "Helemaal felgroen, lichter op **gezicht** en **borst**"
+    },
+    {
+      "en": "Yellowish **throat** and **eye-ring**, brownish **bill**",
+      "nl": "Gelige **keel** en **oogring**, bruine **snavel**"
+    },
+    {
+      "en": "Black **wingtips**; keeps to the treetops",
+      "nl": "Zwarte **vleugelpunten**; blijft in de boomtoppen"
+    }
+  ]
+}

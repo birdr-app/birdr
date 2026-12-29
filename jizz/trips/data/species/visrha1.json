@@ -1,0 +1,22 @@
+{
+  "code": "visrha1",
+  "name": {
+    "en": "Visayan Rhabdornis",
+    "nl": "Visayakruiper"
+  },
+  "latin": "Rhabdornis rabori",
+  "look_for": [
+    {
+      "en": "Thin curved **bill**, brownish-grey **mask**",
+      "nl": "Dunne gebogen **snavel**, bruingrijs **masker**"
+    },
+    {
+      "en": "Striped **flanks**, spotted neck sides",
+      "nl": "Gestreepte **flanken**, gevlekte halszijden"
+    },
+    {
+      "en": "Climbs along branches and trunks",
+      "nl": "Klautert langs takken en stammen"
+    }
+  ]
+}

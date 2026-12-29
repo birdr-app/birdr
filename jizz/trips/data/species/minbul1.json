@@ -1,0 +1,22 @@
+{
+  "code": "minbul1",
+  "name": {
+    "en": "Mindoro Bulbul",
+    "nl": "Mindorobuulbuul"
+  },
+  "latin": "Hypsipetes mindorensis",
+  "look_for": [
+    {
+      "en": "Fairly dark bulbul with a large **bill**",
+      "nl": "Vrij donkere buulbuul met grote **snavel**"
+    },
+    {
+      "en": "No white on the **face**",
+      "nl": "Geen wit in het **gezicht**"
+    },
+    {
+      "en": "Noisy, harsh calls and slurred whistles",
+      "nl": "Luidruchtig, rauwe roepen en slepende fluittonen"
+    }
+  ]
+}

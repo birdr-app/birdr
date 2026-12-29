@@ -1,0 +1,22 @@
+{
+  "code": "visfan1",
+  "name": {
+    "en": "Visayan Fantail",
+    "nl": "West-Visayawaaierstaart"
+  },
+  "latin": "Rhipidura albiventris",
+  "look_for": [
+    {
+      "en": "Blue **head** and breast, white **belly**",
+      "nl": "Blauwe **kop** en borst, witte **buik**"
+    },
+    {
+      "en": "Rufous **back** and tail",
+      "nl": "Roestrode **rug** en staart"
+    },
+    {
+      "en": "Flicks and fans its tail restlessly",
+      "nl": "Waaiert en zwiept onrustig met zijn staart"
+    }
+  ]
+}

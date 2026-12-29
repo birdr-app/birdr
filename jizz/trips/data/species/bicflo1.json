@@ -1,0 +1,22 @@
+{
+  "code": "bicflo1",
+  "name": {
+    "en": "Bicoloured Flowerpecker",
+    "nl": "Tweekleurige honingvogel"
+  },
+  "latin": "Dicaeum bicolor",
+  "look_for": [
+    {
+      "en": "Male glossy blue-black above, white below",
+      "nl": "Man van boven glanzend blauwzwart, onder wit"
+    },
+    {
+      "en": "Female dull olive-brown above, paler below",
+      "nl": "Vrouw van boven dof olijfbruin, onder lichter"
+    },
+    {
+      "en": "Tiny with a short, stubby **bill**",
+      "nl": "Piepklein met een kort, stevig **snaveltje**"
+    }
+  ]
+}

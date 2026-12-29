@@ -1,0 +1,22 @@
+{
+  "code": "whetai1",
+  "name": {
+    "en": "White-eared Tailorbird",
+    "nl": "Grijskopsnijdervogel"
+  },
+  "latin": "Orthotomus cinereiceps",
+  "look_for": [
+    {
+      "en": "Black **hood** with a white ear spot",
+      "nl": "Zwarte **kap** met een witte oorvlek"
+    },
+    {
+      "en": "Female has a white **throat** patch",
+      "nl": "Vrouw met een witte **keelvlek**"
+    },
+    {
+      "en": "Olive **back**, pale grey **belly**, cocked **tail**",
+      "nl": "Olijfgroene **rug**, lichtgrijze **buik**, opgewipte **staart**"
+    }
+  ]
+}

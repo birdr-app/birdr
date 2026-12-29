@@ -1,0 +1,22 @@
+{
+  "code": "hansun1",
+  "name": {
+    "en": "Handsome Sunbird",
+    "nl": "Mooie honingzuiger"
+  },
+  "latin": "Aethopyga bella",
+  "look_for": [
+    {
+      "en": "Male: plain yellow **throat** and **chest**",
+      "nl": "Man: egaal gele **keel** en **borst**"
+    },
+    {
+      "en": "Purple ear spot and moustache stripe, green **forecrown**",
+      "nl": "Paarse oorvlek en baardstreep, groene **voorkruin**"
+    },
+    {
+      "en": "White **belly**, yellow **back** patch, olive **wings**",
+      "nl": "Witte **buik**, gele **rugvlek**, olijfkleurige **vleugels**"
+    }
+  ]
+}

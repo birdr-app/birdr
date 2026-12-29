@@ -1,0 +1,70 @@
+{
+  "country": "PH-VISAYAS",
+  "intro": {
+    "en": "The Visayan islands and Mindoro have lost most of their forest, and the patches that remain hold some of the rarest birds in Asia. Negros, Panay, Cebu and Mindoro each have their own specialities. This pack adds 27 birds; go with a local guide.",
+    "nl": "De Visayas en Mindoro zijn het meeste bos kwijt, en in de resten die over zijn leven enkele van de zeldzaamste vogels van Azië. Negros, Panay, Cebu en Mindoro hebben elk hun eigen specialiteiten. Dit pakket voegt 27 vogels toe; ga met een plaatselijke gids."
+  },
+  "units": {
+    "owls": {
+      "title": {
+        "en": "Island owls and hornbills",
+        "nl": "Eilanduilen en neushoornvogels"
+      },
+      "intro": {
+        "en": "Small owls differ from island to island, so place and voice help most. The two hornbills are each tied to their own islands.",
+        "nl": "De kleine uilen verschillen per eiland, dus plek en geluid helpen het meest. De twee neushoornvogels horen elk bij hun eigen eilanden."
+      }
+    },
+    "whistlers-and-allies": {
+      "title": {
+        "en": "Bulbuls, fantail and more",
+        "nl": "Buulbuuls, waaierstaart en meer"
+      },
+      "intro": {
+        "en": "Three bulbuls, a whistler, a fantail and a tailorbird, found in forest and scrub.",
+        "nl": "Drie buulbuuls, een fluiter, een waaierstaart en een snijdervogel, in bos en struikgewas."
+      }
+    },
+    "leaf-warblers": {
+      "title": {
+        "en": "Babblers and a leaf warbler",
+        "nl": "Boomtimalia's en een boszanger"
+      },
+      "intro": {
+        "en": "Busy birds of mountain and hill forest, often together in mixed flocks.",
+        "nl": "Drukke vogels van berg- en heuvelbos, vaak samen in gemengde groepen."
+      }
+    },
+    "starlings-and-mynas": {
+      "title": {
+        "en": "Shamas, flycatcher and rhabdornis",
+        "nl": "Shama's, vliegenvanger en kruiper"
+      },
+      "intro": {
+        "en": "Three shy singers of the undergrowth and a rhabdornis that lives higher in the trees.",
+        "nl": "Drie schuwe zangers van de ondergroei en een kruiper die hoger in de bomen leeft."
+      }
+    },
+    "flowerpeckers": {
+      "title": {
+        "en": "Flowerpeckers and sunbirds",
+        "nl": "Honingvogels en honingzuigers"
+      },
+      "intro": {
+        "en": "Small, bright birds at flowers and fruit. The Cebu Flowerpecker is one of the rarest birds in the country.",
+        "nl": "Kleine, felle vogels bij bloemen en vruchten. De Cebuhoningvogel is een van de zeldzaamste vogels van het land."
+      }
+    },
+    "kingfishers": {
+      "title": {
+        "en": "Kingfisher, flameback and parrot",
+        "nl": "IJsvogel, specht en papegaai"
+      },
+      "intro": {
+        "en": "Four forest birds of different kinds. Look along streams, on trunks and in the treetops.",
+        "nl": "Vier heel verschillende bosvogels. Kijk langs beekjes, op stammen en in de boomtoppen."
+      }
+    }
+  },
+  "species": {}
+}

@@ -1,0 +1,59 @@
+{
+ "note": "Places a birding visitor goes, typed by hand, for GeoModel scores.",
+ "areas": [
+  {
+   "name": "Mount Kitanglad",
+   "lat": 8.1,
+   "lon": 124.9,
+   "weight": 1
+  },
+  {
+   "name": "PICOP, Bislig",
+   "lat": 8.21,
+   "lon": 126.32,
+   "weight": 1
+  },
+  {
+   "name": "Lake Sebu",
+   "lat": 6.22,
+   "lon": 124.7,
+   "weight": 0.8
+  },
+  {
+   "name": "Davao and Eden",
+   "lat": 7.03,
+   "lon": 125.4,
+   "weight": 0.8
+  },
+  {
+   "name": "Rajah Sikatuna, Bohol",
+   "lat": 9.7,
+   "lon": 124.12,
+   "weight": 0.9
+  },
+  {
+   "name": "Samar forests",
+   "lat": 11.8,
+   "lon": 125.2,
+   "weight": 0.5
+  },
+  {
+   "name": "Leyte mountains",
+   "lat": 10.7,
+   "lon": 124.95,
+   "weight": 0.5
+  },
+  {
+   "name": "Zamboanga, Pasonanca",
+   "lat": 7.0,
+   "lon": 122.07,
+   "weight": 0.4
+  },
+  {
+   "name": "Camiguin",
+   "lat": 9.18,
+   "lon": 124.72,
+   "weight": 0.3
+  }
+ ]
+}

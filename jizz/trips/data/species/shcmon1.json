@@ -1,0 +1,22 @@
+{
+  "code": "shcmon1",
+  "name": {
+    "en": "Short-crested Monarch",
+    "nl": "Helenamonarch"
+  },
+  "latin": "Hypothymis helenae",
+  "look_for": [
+    {
+      "en": "Male bright ultramarine with white **belly**",
+      "nl": "Man fel ultramarijn met witte **buik**"
+    },
+    {
+      "en": "Electric-blue **eye-ring**, black lores",
+      "nl": "Felblauwe **oogring**, zwarte teugel"
+    },
+    {
+      "en": "Female duller grey-blue, no eye-ring",
+      "nl": "Vrouw doffer grijsblauw, zonder oogring"
+    }
+  ]
+}

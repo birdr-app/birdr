@@ -553,6 +553,32 @@ TRIPS: dict[str, dict] = {
         'parent': 'ARABIA',
         'countries': ['YE'],
     },
+    # The Philippines: the widespread birds, with four packs by island group.
+    # Many photos are unreviewed picks: see each scope.json and approve them on /trip-photos.
+    'PH': {
+        'name': {'en': 'Philippines', 'nl': 'Filipijnen'},
+        'languages': ('en', 'nl'),
+    },
+    'PH-LUZON': {
+        'name': {'en': 'Luzon', 'nl': 'Luzon'},
+        'languages': ('en', 'nl'),
+        'parent': 'PH',
+    },
+    'PH-PALAWAN': {
+        'name': {'en': 'Palawan', 'nl': 'Palawan'},
+        'languages': ('en', 'nl'),
+        'parent': 'PH',
+    },
+    'PH-VISAYAS': {
+        'name': {'en': 'Visayas and Mindoro', 'nl': 'Visayas en Mindoro'},
+        'languages': ('en', 'nl'),
+        'parent': 'PH',
+    },
+    'PH-MINDANAO': {
+        'name': {'en': 'Mindanao, Bohol, Leyte and Samar', 'nl': 'Mindanao, Bohol, Leyte en Samar'},
+        'languages': ('en', 'nl'),
+        'parent': 'PH',
+    },
 }
 
 LANGUAGES = ('en', 'nl')

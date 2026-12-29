@@ -1,0 +1,727 @@
+{
+ "country": "PH",
+ "intro": {
+  "en": "The Philippines has thousands of islands and a great many birds found nowhere else, in forest, rice fields, mangroves and on mudflats. This trip covers 171 widespread species, 40 of them endemic, and December to May is the most comfortable time for most of the country. Four region packs add the birds of Luzon, Palawan, the Visayas with Mindoro, and Mindanao; check your government's travel advice before you plan.",
+  "nl": "De Filipijnen tellen duizenden eilanden en heel veel vogels die nergens anders voorkomen, in bossen, rijstvelden, mangroves en op slikken. Deze reis omvat 171 wijdverspreide soorten, waarvan 40 endemisch, en december tot mei is voor het grootste deel van het land de prettigste tijd. Vier streekpakketten voegen de vogels van Luzon, Palawan, de Visayas met Mindoro en Mindanao toe; bekijk het reisadvies van je overheid voordat je plannen maakt."
+ },
+ "groups": {
+  "waterfowl": {
+   "here": {
+    "en": "Two ducks on lakes, fishponds and marshes. The Philippine Duck is found only here, and the Wandering Whistling-Duck often gathers in noisy flocks.",
+    "nl": "Twee eenden van meren, visvijvers en moerassen. De Filipijnse eend komt alleen hier voor, en de zwervende fluiteend verzamelt zich vaak in luidruchtige groepen."
+   }
+  },
+  "grouse-quail-and-allies": {
+   "here": {
+    "en": "One species on this trip, the Red Junglefowl, the wild ancestor of the chicken. You hear it crowing in forest and scrub long before you see it.",
+    "nl": "Eén soort op deze reis, de bankivahoen, de wilde voorouder van de kip. Je hoort hem in bos en struikgewas kraaien lang voordat je hem ziet."
+   }
+  },
+  "pigeons-and-doves": {
+   "here": {
+    "en": "Fourteen species, from the small Zebra Dove in every town to fruit doves high in forest trees. Fruiting figs are the best place to wait.",
+    "nl": "Veertien soorten, van de kleine zebraduif in elke stad tot jufferduiven hoog in bosbomen. Bij vijgenbomen vol vruchten wacht je het best."
+   }
+  },
+  "cuckoos": {
+   "here": {
+    "en": "Five species, including two coucals that clamber through long grass and bushes. You often hear the Asian Koel and Plaintive Cuckoo without seeing them.",
+    "nl": "Vijf soorten, waaronder twee spoorkoekoeken die door hoog gras en struiken klauteren. De Indische koël en piet-van-vliet hoor je vaak zonder ze te zien."
+   }
+  },
+  "nightjars": {
+   "here": {
+    "en": "Two species that wake up at dusk. Listen for their calls at forest edges and watch the sky for a long-winged shape.",
+    "nl": "Twee soorten die in de schemering wakker worden. Luister aan bosranden naar hun roep en let in de lucht op een vorm met lange vleugels."
+   }
+  },
+  "swifts": {
+   "here": {
+    "en": "Six species, always in flight. The swiftlets are hard to tell apart; the Purple Needletail stands out by its size and speed.",
+    "nl": "Zes soorten, altijd in de lucht. De salanganen zijn lastig uit elkaar te houden; de zwarte stekelstaartgierzwaluw valt op door zijn formaat en snelheid."
+   }
+  },
+  "treeswifts": {
+   "here": {
+    "en": "One species, the Whiskered Treeswift. Unlike swifts it perches, often on a bare branch at the forest edge.",
+    "nl": "Eén soort, de kleine boomgierzwaluw. Anders dan gierzwaluwen gaat hij zitten, vaak op een kale tak aan de bosrand."
+   }
+  },
+  "rails-gallinules-and-allies": {
+   "here": {
+    "en": "Seven species in marshes, rice fields and wet grass. White-breasted Waterhen is the one you'll see walking in the open.",
+    "nl": "Zeven soorten in moerassen, rijstvelden en nat gras. Het witborstwaterhoen is degene die je gewoon in het open veld ziet lopen."
+   }
+  },
+  "shorebirds": {
+   "here": {
+    "en": "28 species, almost all best from September to April on coastal mudflats, fishponds and rice fields. Manila Bay is an easy place to start.",
+    "nl": "28 soorten, vrijwel allemaal het best van september tot april op slikken, visvijvers en rijstvelden. De Baai van Manilla is een makkelijke plek om te beginnen."
+   }
+  },
+  "gulls-terns-and-skimmers": {
+   "here": {
+    "en": "Seven species, mostly terns over bays and fishponds. Whiskered Tern is usually the one you meet first; gulls are scarce here.",
+    "nl": "Zeven soorten, vooral sterns boven baaien en visvijvers. De witwangstern kom je meestal als eerste tegen; meeuwen zijn hier schaars."
+   }
+  },
+  "herons-ibis-and-allies": {
+   "here": {
+    "en": "Fourteen herons, egrets and bitterns on rice fields, mangroves and shores. Cattle egrets follow the water buffaloes, and Chinese Egret is a scarce coastal prize.",
+    "nl": "Veertien reigers en roerdompen in rijstvelden, mangroves en langs de kust. Koereigers volgen de waterbuffels, en de Chinese zilverreiger is een schaarse kustvogel om naar uit te kijken."
+   }
+  },
+  "vultures-hawks-and-allies": {
+   "here": {
+    "en": "Nine birds of prey. Brahminy Kite patrols harbours and coasts; the Philippine Serpent-Eagle calls while soaring over forest in the morning.",
+    "nl": "Negen roofvogels. De brahmaanse wouw patrouilleert langs havens en kusten; de Filipijnse slangenarend roept terwijl hij 's ochtends boven het bos zweeft."
+   }
+  },
+  "owls": {
+   "here": {
+    "en": "One owl on this trip, the Luzon Boobook, found on Luzon and a few nearby islands. A night walk with a guide gives the best chance.",
+    "nl": "Eén uil op deze reis, de Luzonvalkuil, die alleen op Luzon en enkele eilanden in de buurt leeft. Een nachtwandeling met een gids geeft de beste kans."
+   }
+  },
+  "bee-eaters": {
+   "here": {
+    "en": "Two species. Blue-tailed Bee-eater hunts over open country; the Rufous-crowned Bee-eater is a forest bird found only in the Philippines.",
+    "nl": "Twee soorten. De blauwstaartbijeneter jaagt boven open land; de roestkruinbijeneter is een bosvogel die alleen in de Filipijnen leeft."
+   }
+  },
+  "kingfishers": {
+   "here": {
+    "en": "Four species. Collared Kingfisher is noisy and everywhere, from mangroves to gardens; the Spotted Kingfisher hides in forest.",
+    "nl": "Vier soorten. De witkraagijsvogel is luidruchtig en overal, van mangroves tot tuinen; de Luzonbosijsvogel houdt zich schuil in het bos."
+   }
+  },
+  "rollers-and-allies": {
+   "here": {
+    "en": "One species, the Dollarbird. Look for it on a dead branch high above a forest edge, especially late in the day.",
+    "nl": "Eén soort, de dollarvogel. Zoek hem op een dode tak hoog boven de bosrand, vooral later op de dag."
+   }
+  },
+  "barbets-and-toucans": {
+   "here": {
+    "en": "One species, the Coppersmith Barbet. Its steady knocking call carries through parks and gardens.",
+    "nl": "Eén soort, de koperslager. Zijn gelijkmatige, kloppende roep klinkt door parken en tuinen."
+   }
+  },
+  "woodpeckers": {
+   "here": {
+    "en": "Two very different species: the tiny Philippine Pygmy Woodpecker in gardens and woodland, and the big White-bellied Woodpecker in forest.",
+    "nl": "Twee heel verschillende soorten: de piepkleine Filipijnse specht in tuinen en bossen, en de grote witbuikspecht in het bos."
+   }
+  },
+  "falcons-and-caracaras": {
+   "here": {
+    "en": "Two falcons. The Philippine Falconet is sparrow-sized and sits on bare treetops; the Peregrine hunts from cliffs and tall buildings.",
+    "nl": "Twee valken. De Filipijnse dwergvalk is zo groot als een mus en zit op kale boomtoppen; de slechtvalk jaagt vanaf kliffen en hoge gebouwen."
+   }
+  },
+  "parrots-parakeets-and-allies": {
+   "here": {
+    "en": "Two small green parrots found only here. You usually notice them as they fly over calling, or feeding quietly among fruit and flowers.",
+    "nl": "Twee kleine groene papegaaien die alleen hier voorkomen. Meestal merk je ze op als ze roepend overvliegen, of stil tussen vruchten en bloemen eten."
+   }
+  },
+  "old-world-pittas": {
+   "here": {
+    "en": "Two colourful birds of the forest floor. They are shy, so listen for their whistles and wait quietly.",
+    "nl": "Twee kleurrijke vogels van de bosbodem. Ze zijn schuw, dus luister naar hun gefluit en wacht rustig af."
+   }
+  },
+  "thornbills-and-allies": {
+   "here": {
+    "en": "One species, the Golden-bellied Gerygone. This tiny bird gives itself away with a thin, wandering song in gardens and mangroves.",
+    "nl": "Eén soort, de goudbuikmangrovezanger. Dit piepkleine vogeltje verraadt zich met een iel, dwalend liedje in tuinen en mangroves."
+   }
+  },
+  "cuckooshrikes": {
+   "here": {
+    "en": "Four species in trees at forest edges. Pied Triller is the easiest, also in towns and farmland.",
+    "nl": "Vier soorten in bomen langs bosranden. De bonte triller is het makkelijkst, ook in steden en op het platteland."
+   }
+  },
+  "old-world-orioles": {
+   "here": {
+    "en": "One species, the Black-naped Oriole, bright yellow and common even in city parks.",
+    "nl": "Eén soort, de Chinese wielewaal, felgeel en gewoon, zelfs in stadsparken."
+   }
+  },
+  "woodswallows": {
+   "here": {
+    "en": "One species, the White-breasted Woodswallow. Look for small huddles on wires and bare branches.",
+    "nl": "Eén soort, de witborstspitsvogel. Let op groepjes die dicht tegen elkaar op draden en kale takken zitten."
+   }
+  },
+  "fantails": {
+   "here": {
+    "en": "One species, the Philippine Pied-Fantail. It wags and fans its tail on lawns, fences and low branches.",
+    "nl": "Eén soort, de Filipijnse bonte waaierstaart. Hij zwiept en spreidt zijn staart op grasvelden, hekken en lage takken."
+   }
+  },
+  "drongos": {
+   "here": {
+    "en": "One species, the Balicassiao, a glossy black forest bird found only here, with a rich and varied voice.",
+    "nl": "Eén soort, de Filipijnse drongo, een glanzend zwarte bosvogel die alleen hier voorkomt, met een volle en gevarieerde stem."
+   }
+  },
+  "monarch-flycatchers": {
+   "here": {
+    "en": "One species, the Black-naped Monarch, a lively blue bird that joins mixed flocks in the shade.",
+    "nl": "Eén soort, de zwartnekmonarch, een levendige blauwe vogel die in de schaduw met gemengde groepen meetrekt."
+   }
+  },
+  "shrikes": {
+   "here": {
+    "en": "Two shrikes in open country. The Brown Shrike is a very common winter visitor; Long-tailed Shrike stays all year.",
+    "nl": "Twee klauwieren van open land. De bruine klauwier is een zeer gewone wintergast; de langstaartklauwier blijft het hele jaar."
+   }
+  },
+  "jays-magpies-crows-and-ravens": {
+   "here": {
+    "en": "One crow on this trip, the Large-billed Crow, with a heavy bill and a steep forehead.",
+    "nl": "Eén kraai op deze reis, de dikbekkraai, met een zware snavel en een steil voorhoofd."
+   }
+  },
+  "fairy-flycatchers": {
+   "here": {
+    "en": "One species, the Citrine Canary-Flycatcher, a small yellowish bird of mountain forest.",
+    "nl": "Eén soort, de kanarievliegenvanger, een klein geelachtig vogeltje van het bergbos."
+   }
+  },
+  "tits-chickadees-and-titmice": {
+   "here": {
+    "en": "One species, the Elegant Tit, found only here. Look for its spotted back in small flocks in the forest canopy.",
+    "nl": "Eén soort, de ornaatmees, die alleen hier voorkomt. Let in groepjes hoog in het bos op zijn gevlekte rug."
+   }
+  },
+  "cisticolas-and-allies": {
+   "here": {
+    "en": "Two tiny streaked birds of grassland and rice fields. Their song flights are the easiest way to find them.",
+    "nl": "Twee piepkleine gestreepte vogels van grasland en rijstvelden. Met hun zangvlucht vind je ze het makkelijkst."
+   }
+  },
+  "reed-warblers-and-allies": {
+   "here": {
+    "en": "One species, the Clamorous Reed Warbler. Its loud, harsh song comes from reedbeds and tall wet grass.",
+    "nl": "Eén soort, de Indische karekiet. Zijn luide, raspende zang klinkt uit riet en hoog nat gras."
+   }
+  },
+  "grassbirds-and-allies": {
+   "here": {
+    "en": "Two long-tailed birds of grassland. Striated Grassbird sings from the top of a stem; Tawny Grassbird stays lower.",
+    "nl": "Twee graslandvogels met een lange staart. De gestreepte grasvogel zingt boven op een stengel; de rosse grasvogel blijft lager."
+   }
+  },
+  "martins-and-swallows": {
+   "here": {
+    "en": "Three swallows. Pacific Swallow is around all year, Barn Swallow joins it in winter.",
+    "nl": "Drie zwaluwen. De kustzwaluw is er het hele jaar, en in de winter komt de boerenzwaluw erbij."
+   }
+  },
+  "bulbuls": {
+   "here": {
+    "en": "Two species. Yellow-vented Bulbul is in almost every garden; the Philippine Bulbul is a forest bird found only here.",
+    "nl": "Twee soorten. De wenkbrauwbuulbuul zit in bijna elke tuin; de roodborstbuulbuul is een bosvogel die alleen hier voorkomt."
+   }
+  },
+  "leaf-warblers": {
+   "here": {
+    "en": "Two small warblers: one lives in mountain forest all year, and the Arctic Warbler visits in winter.",
+    "nl": "Twee kleine zangers: de ene leeft het hele jaar in bergbos, de noordse boszanger komt in de winter."
+   }
+  },
+  "white-eyes-yuhinas-and-allies": {
+   "here": {
+    "en": "Three white-eyes that look much alike, moving in busy flocks. Height and habitat help to tell them apart.",
+    "nl": "Drie brilvogels die sterk op elkaar lijken en in drukke groepjes rondtrekken. Hoogte en leefgebied helpen om ze te onderscheiden."
+   }
+  },
+  "nuthatches": {
+   "here": {
+    "en": "One species, the Sulphur-billed Nuthatch, found only here. It runs along trunks and branches, head up or head down.",
+    "nl": "Eén soort, de Filipijnse boomklever, die alleen hier voorkomt. Hij loopt over stammen en takken, met de kop omhoog of omlaag."
+   }
+  },
+  "starlings-and-mynas": {
+   "here": {
+    "en": "Four species. Asian Glossy Starling gathers in towns, while the Coleto and the Stripe-sided Rhabdornis are found only in the Philippines.",
+    "nl": "Vier soorten. De Maleise purperspreeuw verzamelt zich in steden, terwijl de kaalkopspreeuw en de streepkopkruiper alleen in de Filipijnen voorkomen."
+   }
+  },
+  "old-world-flycatchers": {
+   "here": {
+    "en": "Seven species, from the Pied Bushchat in open fields to shy forest birds. Some are only found in the mountains.",
+    "nl": "Zeven soorten, van de zwarte roodborsttapuit in open velden tot schuwe bosvogels. Sommige vind je alleen in de bergen."
+   }
+  },
+  "flowerpeckers": {
+   "here": {
+    "en": "Five tiny, restless birds, most of them found only here. Check flowering and fruiting trees and listen for sharp ticking calls.",
+    "nl": "Vijf piepkleine, rusteloze vogels, de meeste alleen hier. Kijk in bloeiende en vruchtdragende bomen en luister naar scherpe tikkende roepjes."
+   }
+  },
+  "sunbirds-and-spiderhunters": {
+   "here": {
+    "en": "Three sunbirds that visit flowers with their curved bills. Garden Sunbird is the one you'll meet first.",
+    "nl": "Drie honingzuigers die met hun gebogen snavel bloemen bezoeken. De staalborsthoningzuiger kom je als eerste tegen."
+   }
+  },
+  "estrildids": {
+   "here": {
+    "en": "Four small seed-eaters in grass and rice fields, often in flocks. The Java Sparrow was introduced.",
+    "nl": "Vier kleine zaadeters in gras en rijstvelden, vaak in groepen. De rijstvogel is ingevoerd."
+   }
+  },
+  "old-world-sparrows": {
+   "here": {
+    "en": "The Eurasian Tree Sparrow is the town sparrow here and one of the first birds you'll see.",
+    "nl": "De ringmus is hier de mus van de stad en een van de eerste vogels die je ziet."
+   }
+  },
+  "wagtails-and-pipits": {
+   "here": {
+    "en": "Three species. The two wagtails are winter visitors; Paddyfield Pipit runs on short grass all year.",
+    "nl": "Drie soorten. De twee kwikstaarten zijn wintergasten; de Oriëntaalse pieper rent het hele jaar over kort gras."
+   }
+  }
+ },
+ "units": {
+  "waterfowl": {
+   "title": {
+    "en": "Ducks and a junglefowl",
+    "nl": "Eenden en een wild hoen"
+   },
+   "intro": {
+    "en": "Two ducks of open water and a wild chicken of the forest edge.",
+    "nl": "Twee eenden van open water en een wild hoen van de bosrand."
+   }
+  },
+  "pigeons-and-doves-1": {
+   "title": {
+    "en": "Doves and brown doves",
+    "nl": "Duiven en bruine vruchtduiven"
+   },
+   "intro": {
+    "en": "Doves of towns, fields and forest, often seen feeding on the ground or flying past fast. Look at the neck and the tail.",
+    "nl": "Duiven van steden, velden en bossen, vaak etend op de grond of snel voorbijvliegend. Let op de hals en de staart."
+   }
+  },
+  "pigeons-and-doves-2": {
+   "title": {
+    "en": "Green pigeons and fruit doves",
+    "nl": "Papegaaiduiven en jufferduiven"
+   },
+   "intro": {
+    "en": "Fruit eaters that sit still in the canopy. Scan fruiting trees early in the morning.",
+    "nl": "Vruchteneters die stil in het bladerdak zitten. Speur 's ochtends vroeg bomen vol vruchten af."
+   }
+  },
+  "cuckoos": {
+   "title": {
+    "en": "Cuckoos, coucals and nightjars",
+    "nl": "Koekoeken en nachtzwaluwen"
+   },
+   "intro": {
+    "en": "Birds you often hear first. The nightjars come out at dusk.",
+    "nl": "Vogels die je vaak eerst hoort. De nachtzwaluwen komen in de schemering tevoorschijn."
+   }
+  },
+  "swifts": {
+   "title": {
+    "en": "Swifts and a treeswift",
+    "nl": "Gierzwaluwen en een boomgierzwaluw"
+   },
+   "intro": {
+    "en": "Look up. Size, rump colour and tail shape are what you have to go on.",
+    "nl": "Kijk omhoog. Formaat, stuitkleur en staartvorm zijn je houvast."
+   }
+  },
+  "rails-gallinules-and-allies": {
+   "title": {
+    "en": "Rails, crakes and waterhens",
+    "nl": "Rallen en waterhoentjes"
+   },
+   "intro": {
+    "en": "Marsh birds that slip through the vegetation. Early morning at the water's edge works best.",
+    "nl": "Moerasvogels die door de begroeiing glippen. 's Ochtends vroeg aan de waterkant heb je de meeste kans."
+   }
+  },
+  "shorebirds-1": {
+   "title": {
+    "en": "Stilt and plovers",
+    "nl": "Steltkluut en plevieren"
+   },
+   "intro": {
+    "en": "Plovers run, stop and pick. The sand plovers are tricky, so compare bill and leg length.",
+    "nl": "Plevieren rennen, stoppen en pikken. De woestijnplevieren zijn lastig, dus vergelijk snavel en pootlengte."
+   }
+  },
+  "shorebirds-2": {
+   "title": {
+    "en": "Godwits, curlew and sandpipers",
+    "nl": "Grutto's, wulp en ruiters"
+   },
+   "intro": {
+    "en": "Long-billed waders of the mudflats, together with the small Kentish Plover. Bill shape helps most.",
+    "nl": "Steltlopers met lange snavels op het wad, samen met de kleine strandplevier. De snavelvorm helpt het meest."
+   }
+  },
+  "shorebirds-3": {
+   "title": {
+    "en": "Shanks, knot and turnstone",
+    "nl": "Ruiters, kanoet en steenloper"
+   },
+   "intro": {
+    "en": "Waders of pools and shores. Check the leg colour and the pattern in flight.",
+    "nl": "Steltlopers van plassen en kusten. Let op de pootkleur en het patroon in vlucht."
+   }
+  },
+  "shorebirds-4": {
+   "title": {
+    "en": "Stints, whimbrel and pratincole",
+    "nl": "Kleine strandlopers, wulpen en meer"
+   },
+   "intro": {
+    "en": "Tiny stints beside two large curlews, and a pratincole that hunts insects in the air.",
+    "nl": "Piepkleine strandlopers naast twee grote wulpen, en een vorkstaartplevier die insecten in de lucht vangt."
+   }
+  },
+  "gulls-terns-and-skimmers": {
+   "title": {
+    "en": "Terns and a gull",
+    "nl": "Sterns en een meeuw"
+   },
+   "intro": {
+    "en": "Mostly terns over coasts and fishponds. Bill colour and size tell you most.",
+    "nl": "Vooral sterns boven kusten en visvijvers. Snavelkleur en formaat zeggen het meest."
+   }
+  },
+  "herons-ibis-and-allies-1": {
+   "title": {
+    "en": "Bitterns, night herons and more",
+    "nl": "Roerdompen en kwakken"
+   },
+   "intro": {
+    "en": "Bitterns and night herons skulk in reeds and mangroves and are busiest at dawn and dusk. The reef heron and Chinese Egret are coastal birds.",
+    "nl": "Woudapen en kwakken houden zich schuil in riet en mangroves en zijn het actiefst in de schemering. De rifreiger en Chinese zilverreiger zijn kustvogels."
+   }
+  },
+  "herons-ibis-and-allies-2": {
+   "title": {
+    "en": "Egrets and big herons",
+    "nl": "Zilverreigers en grote reigers"
+   },
+   "intro": {
+    "en": "Herons that stand in the open. For the white ones, compare bill colour, leg colour and size.",
+    "nl": "Reigers die in het open staan. Vergelijk bij de witte snavelkleur, pootkleur en formaat."
+   }
+  },
+  "vultures-hawks-and-allies-1": {
+   "title": {
+    "en": "Hawks, buzzards and Osprey",
+    "nl": "Sperwer, buizerd en visarend"
+   },
+   "intro": {
+    "en": "Mostly birds that soar or pass on migration. Look at wing shape and the underside.",
+    "nl": "Vooral vogels die zweven of op trek langskomen. Let op de vleugelvorm en de onderkant."
+   }
+  },
+  "vultures-hawks-and-allies-2": {
+   "title": {
+    "en": "Kite, serpent eagle and hawks",
+    "nl": "Wouw, slangenarend en haviken"
+   },
+   "intro": {
+    "en": "Four resident birds of prey. The kite likes water; the others stay close to forest.",
+    "nl": "Vier standvogels onder de roofvogels. De wouw houdt van water; de andere blijven bij het bos."
+   }
+  },
+  "owls": {
+   "title": {
+    "en": "Bee-eaters and an owl",
+    "nl": "Bijeneters en een uil"
+   },
+   "intro": {
+    "en": "Two bee-eaters that hunt from a perch by day, and a boobook for after dark.",
+    "nl": "Twee bijeneters die overdag vanaf een tak jagen, en een valkuil voor na zonsondergang."
+   }
+  },
+  "kingfishers": {
+   "title": {
+    "en": "Kingfishers",
+    "nl": "IJsvogels"
+   },
+   "intro": {
+    "en": "Four kingfishers, from open coasts to forest streams. Compare the underparts.",
+    "nl": "Vier ijsvogels, van open kust tot bosbeek. Vergelijk de onderkant."
+   }
+  },
+  "rollers-and-allies": {
+   "title": {
+    "en": "Barbet, woodpeckers and Dollarbird",
+    "nl": "Baardvogel, spechten en dollarvogel"
+   },
+   "intro": {
+    "en": "Birds of trunks and treetops. Listen for tapping and repeated calls.",
+    "nl": "Vogels van stammen en boomtoppen. Luister naar getik en herhaalde roepen."
+   }
+  },
+  "falcons-and-caracaras": {
+   "title": {
+    "en": "Small parrots and two falcons",
+    "nl": "Kleine papegaaien en twee valken"
+   },
+   "intro": {
+    "en": "Two green parrots that blend into the leaves, a tiny falcon and a large one.",
+    "nl": "Twee groene papegaaien die wegvallen tussen de bladeren, een heel kleine valk en een grote."
+   }
+  },
+  "old-world-pittas": {
+   "title": {
+    "en": "Pittas and a gerygone",
+    "nl": "Pitta's en een mangrovezanger"
+   },
+   "intro": {
+    "en": "Two bright pittas on the forest floor, and a tiny singer higher up.",
+    "nl": "Twee felgekleurde pitta's op de bosbodem, en een klein zangertje hogerop."
+   }
+  },
+  "cuckooshrikes": {
+   "title": {
+    "en": "Trillers, minivet and cuckooshrike",
+    "nl": "Trillers, menievogel en rupsvogel"
+   },
+   "intro": {
+    "en": "Birds that work through the outer branches, often in pairs or small groups.",
+    "nl": "Vogels die de buitenste takken afzoeken, vaak in paren of groepjes."
+   }
+  },
+  "old-world-orioles": {
+   "title": {
+    "en": "Oriole, fantail and more",
+    "nl": "Wielewaal, waaierstaart en meer"
+   },
+   "intro": {
+    "en": "Four conspicuous birds with four different styles: a bright oriole, a woodswallow, a fantail and a drongo.",
+    "nl": "Vier opvallende vogels, elk op hun eigen manier: een wielewaal, een spitsvogel, een waaierstaart en een drongo."
+   }
+  },
+  "monarch-flycatchers": {
+   "title": {
+    "en": "Shrikes, crow and monarch",
+    "nl": "Klauwieren, kraai en monarch"
+   },
+   "intro": {
+    "en": "Two shrikes watching from a perch, a big crow and a small blue monarch.",
+    "nl": "Twee klauwieren op de uitkijk, een grote kraai en een kleine blauwe monarch."
+   }
+  },
+  "fairy-flycatchers": {
+   "title": {
+    "en": "Cisticolas and small forest birds",
+    "nl": "Graszangers en kleine bosvogels"
+   },
+   "intro": {
+    "en": "The two cisticolas live in grass; the tit and canary-flycatcher live in trees.",
+    "nl": "De twee graszangers leven in gras; de mees en de kanarievliegenvanger in bomen."
+   }
+  },
+  "reed-warblers-and-allies": {
+   "title": {
+    "en": "Swallows and grass singers",
+    "nl": "Zwaluwen en graszangvogels"
+   },
+   "intro": {
+    "en": "Swallows overhead, and streaky or rufous singers in reeds and long grass.",
+    "nl": "Zwaluwen in de lucht, en gestreepte of rosse zangers in riet en hoog gras."
+   }
+  },
+  "bulbuls": {
+   "title": {
+    "en": "Bulbuls and leaf warblers",
+    "nl": "Buulbuuls en boszangers"
+   },
+   "intro": {
+    "en": "Noisy bulbuls with obvious markings, and two small greenish warblers that keep moving.",
+    "nl": "Luidruchtige buulbuuls met duidelijke kenmerken, en twee kleine groenige zangers die steeds in beweging zijn."
+   }
+  },
+  "white-eyes-yuhinas-and-allies": {
+   "title": {
+    "en": "White-eyes and a nuthatch",
+    "nl": "Brilvogels en een boomklever"
+   },
+   "intro": {
+    "en": "Small birds of mixed flocks. The white eye-ring gives the group its name; the nuthatch sticks to bark.",
+    "nl": "Kleine vogels van gemengde groepen. De witte oogring gaf de brilvogels hun naam; de boomklever blijft op de schors."
+   }
+  },
+  "starlings-and-mynas": {
+   "title": {
+    "en": "Starlings, myna and coleto",
+    "nl": "Spreeuwen, maina en coleto"
+   },
+   "intro": {
+    "en": "Four quite different members of one family, from a glossy starling to a slim bird that creeps over trunks.",
+    "nl": "Vier heel verschillende leden van één familie, van een glanzende spreeuw tot een slanke vogel die over stammen kruipt."
+   }
+  },
+  "old-world-flycatchers": {
+   "title": {
+    "en": "Flycatchers, chats and thrushes",
+    "nl": "Vliegenvangers en lijsterachtigen"
+   },
+   "intro": {
+    "en": "Birds that sit and watch, then dart. Some live in open places, others deep in the forest.",
+    "nl": "Vogels die stil uitkijken en dan uitvallen. Sommige leven in het open veld, andere diep in het bos."
+   }
+  },
+  "flowerpeckers": {
+   "title": {
+    "en": "Flowerpeckers",
+    "nl": "Honingvogels"
+   },
+   "intro": {
+    "en": "Very small, short-tailed and quick. The colour on the breast and back is your best clue.",
+    "nl": "Heel klein, kortstaartig en snel. De kleur van borst en rug is je beste aanwijzing."
+   }
+  },
+  "sunbirds-and-spiderhunters": {
+   "title": {
+    "en": "Sunbirds",
+    "nl": "Honingzuigers"
+   },
+   "intro": {
+    "en": "Look at flowering shrubs. Males are dark and glossy or bright on the throat; females are plainer.",
+    "nl": "Kijk bij bloeiende struiken. Mannetjes zijn donker glanzend of fel op de keel; vrouwtjes zijn saaier."
+   }
+  },
+  "estrildids": {
+   "title": {
+    "en": "Munias and Java Sparrow",
+    "nl": "Munia's en rijstvogel"
+   },
+   "intro": {
+    "en": "Small birds with thick bills that move in tight flocks. Compare the belly and the head.",
+    "nl": "Kleine vogels met dikke snavels die in dichte groepen rondtrekken. Vergelijk buik en kop."
+   }
+  },
+  "old-world-sparrows": {
+   "title": {
+    "en": "Sparrow, wagtails and pipit",
+    "nl": "Mus, kwikstaarten en pieper"
+   },
+   "intro": {
+    "en": "Ground feeders of streets, streams and short grass.",
+    "nl": "Grondvogels van straten, beken en kort gras."
+   }
+  }
+ },
+ "species": {},
+ "first_day": {
+  "title": {
+   "en": "Your first day",
+   "nl": "Je eerste dag"
+  },
+  "intro": {
+   "en": "Twenty birds you are likely to meet early on, around town parks, rice fields, mangroves and forest edges. Learn these and every walk starts with names you know.",
+   "nl": "Twintig vogels die je waarschijnlijk al snel tegenkomt, in stadsparken, rijstvelden, mangroves en langs bosranden. Ken je deze, dan begint elke wandeling met bekende namen."
+  }
+ },
+ "endemics": {
+  "why_here": {
+   "en": "Deep sea separates many Philippine islands from mainland Asia and from each other, even when sea levels were low. Birds that arrived went their own way, island group by island group, and more than 200 species live nowhere else. This trip holds 40 that are fairly widespread.",
+   "nl": "Diepe zee scheidt veel Filipijnse eilanden van het Aziatische vasteland en van elkaar, ook toen de zeespiegel laag stond. Vogels die hier aankwamen gingen hun eigen weg, per eilandengroep, en meer dan 200 soorten leven nergens anders. Deze reis bevat er 40 die vrij wijdverspreid zijn."
+  },
+  "where": [
+   {
+    "title": {
+     "en": "Luzon",
+     "nl": "Luzon"
+    },
+    "text": {
+     "en": "The largest island, with forest in the Sierra Madre and pine and mossy forest in the northern mountains. Mount Makiling and Subic Bay are easy to reach from Manila.",
+     "nl": "Het grootste eiland, met bos in de Sierra Madre en dennen- en mosbos in de noordelijke bergen. Mount Makiling en Subic Bay zijn vanuit Manilla goed te bereiken."
+    }
+   },
+   {
+    "title": {
+     "en": "Mindanao and the eastern Visayas",
+     "nl": "Mindanao en de oostelijke Visayas"
+    },
+    "text": {
+     "en": "Bohol, Leyte and Samar share many birds with Mindanao. Mount Kitanglad is the classic site for mountain birds and the Philippine Eagle; Rajah Sikatuna on Bohol is good for lowland forest.",
+     "nl": "Bohol, Leyte en Samar delen veel vogels met Mindanao. Mount Kitanglad is de klassieke plek voor bergvogels en de apenarend; Rajah Sikatuna op Bohol is goed voor laaglandbos."
+    }
+   },
+   {
+    "title": {
+     "en": "Negros, Panay, Cebu and Mindoro",
+     "nl": "Negros, Panay, Cebu en Mindoro"
+    },
+    "text": {
+     "en": "Little forest is left, and several birds here are very rare. The Northern Negros Natural Park and Mount Kanlaon are good places on Negros.",
+     "nl": "Er is weinig bos over, en enkele vogels zijn hier zeer zeldzaam. Het Northern Negros Natural Park en Mount Kanlaon zijn goede plekken op Negros."
+    }
+   },
+   {
+    "title": {
+     "en": "Palawan",
+     "nl": "Palawan"
+    },
+    "text": {
+     "en": "Its birds have close ties with Borneo, and many differ from the rest of the country. Start around the Puerto Princesa Underground River at Sabang.",
+     "nl": "De vogels hier zijn nauw verwant aan die van Borneo, en veel soorten verschillen van de rest van het land. Begin bij de ondergrondse rivier van Puerto Princesa bij Sabang."
+    }
+   }
+  ],
+  "families": [],
+  "units": {
+   "endemics-1": {
+    "title": {
+     "en": "Duck, falconet, doves and more",
+     "nl": "Eend, dwergvalk, duiven en meer"
+    }
+   },
+   "endemics-2": {
+    "title": {
+     "en": "Flowerpeckers, sunbird and friends",
+     "nl": "Honingvogels en andere"
+    }
+   },
+   "endemics-3": {
+    "title": {
+     "en": "Fruit doves, cuckoos and nightjar",
+     "nl": "Jufferduiven, koekoeken en meer"
+    }
+   },
+   "endemics-4": {
+    "title": {
+     "en": "Swiftlets, kingfishers and an owl",
+     "nl": "Salanganen, ijsvogels en een uil"
+    }
+   },
+   "endemics-5": {
+    "title": {
+     "en": "Parrots, bee-eater and more",
+     "nl": "Papegaaien, bijeneter en meer"
+    }
+   },
+   "endemics-6": {
+    "title": {
+     "en": "Drongo, tit, Coleto and friends",
+     "nl": "Drongo, mees, spreeuw en meer"
+    }
+   },
+   "endemics-7": {
+    "title": {
+     "en": "Shortwing, sunbird, eagle and dove",
+     "nl": "Kortvleugel, arend, duif en meer"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,22 @@
+{
+  "code": "eletit2",
+  "name": {
+    "en": "Elegant Tit",
+    "nl": "Ornaatmees"
+  },
+  "latin": "Periparus elegans",
+  "look_for": [
+    {
+      "en": "Black head with big white **cheek**",
+      "nl": "Zwarte kop met grote witte **wang**"
+    },
+    {
+      "en": "Black back with large white **spots**",
+      "nl": "Zwarte rug met grote witte **vlekken**"
+    },
+    {
+      "en": "Yellow **underparts** from breast down",
+      "nl": "Gele **onderzijde** vanaf de borst"
+    }
+  ]
+}

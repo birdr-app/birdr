@@ -1,0 +1,22 @@
+{
+  "code": "linsun1",
+  "name": {
+    "en": "Lina's Sunbird",
+    "nl": "Linahoningzuiger"
+  },
+  "latin": "Aethopyga linaraborae",
+  "look_for": [
+    {
+      "en": "Male: shining blue **crown**, **cheeks** and **wings**",
+      "nl": "Man: glanzend blauwe **kruin**, **wangen** en **vleugels**"
+    },
+    {
+      "en": "Orange spot in middle of yellow **chest**",
+      "nl": "Oranje vlek midden op gele **borst**"
+    },
+    {
+      "en": "Female: grey **head**, golden-olive **wings**",
+      "nl": "Vrouw: grijze **kop**, goudolijfkleurige **vleugels**"
+    }
+  ]
+}

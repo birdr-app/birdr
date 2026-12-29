@@ -1,0 +1,53 @@
+{
+ "note": "Places a birding visitor goes, typed by hand, for GeoModel scores.",
+ "areas": [
+  {
+   "name": "Subic Bay forest",
+   "lat": 14.82,
+   "lon": 120.33,
+   "weight": 1
+  },
+  {
+   "name": "Mount Makiling",
+   "lat": 14.14,
+   "lon": 121.2,
+   "weight": 1
+  },
+  {
+   "name": "Hamut, Nueva Vizcaya",
+   "lat": 16.3,
+   "lon": 121.2,
+   "weight": 0.8
+  },
+  {
+   "name": "Mount Polis, Ifugao",
+   "lat": 16.99,
+   "lon": 121.04,
+   "weight": 0.8
+  },
+  {
+   "name": "Angat watershed, Bulacan",
+   "lat": 14.93,
+   "lon": 121.17,
+   "weight": 0.8
+  },
+  {
+   "name": "Candaba wetlands",
+   "lat": 15.09,
+   "lon": 120.83,
+   "weight": 0.8
+  },
+  {
+   "name": "Infanta, Quezon",
+   "lat": 14.74,
+   "lon": 121.56,
+   "weight": 0.6
+  },
+  {
+   "name": "Mount Isarog, Bicol",
+   "lat": 13.66,
+   "lon": 123.37,
+   "weight": 0.5
+  }
+ ]
+}

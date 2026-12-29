@@ -1,0 +1,22 @@
+{
+  "code": "arcwar2",
+  "name": {
+    "en": "Kamchatka Leaf Warbler",
+    "nl": "Kamtsjatkaboszanger"
+  },
+  "latin": "Phylloscopus examinandus",
+  "look_for": [
+    {
+      "en": "Long pale **eyebrow** and thin **wing bar**",
+      "nl": "Lange lichte **wenkbrauwstreep** en dunne **vleugelstreep**"
+    },
+    {
+      "en": "Greenish above, whitish below, pale **legs**",
+      "nl": "Groenig boven, witachtig onder, lichte **poten**"
+    },
+    {
+      "en": "Only call separates it safely from relatives",
+      "nl": "Alleen de roep onderscheidt hem veilig van verwanten"
+    }
+  ]
+}

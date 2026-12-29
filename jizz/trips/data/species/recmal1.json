@@ -1,0 +1,22 @@
+{
+  "code": "recmal1",
+  "name": {
+    "en": "Red-crested Malkoha",
+    "nl": "Roodbrauwmalkoha"
+  },
+  "latin": "Dasylophus superciliosus",
+  "look_for": [
+    {
+      "en": "Shaggy red **eyebrows** forming a crest",
+      "nl": "Ruige rode **wenkbrauwen** die een kuif vormen"
+    },
+    {
+      "en": "Glossy blue-black body",
+      "nl": "Glanzend blauwzwart lijf"
+    },
+    {
+      "en": "Long **tail** with white tips",
+      "nl": "Lange **staart** met witte punten"
+    }
+  ]
+}

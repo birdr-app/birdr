@@ -1,0 +1,22 @@
+{
+  "code": "phihap1",
+  "name": {
+    "en": "Philippine Hanging-Parrot",
+    "nl": "Filipijnse vleermuisparkiet"
+  },
+  "latin": "Loriculus philippensis",
+  "look_for": [
+    {
+      "en": "Tiny green parrot with red **forehead**",
+      "nl": "Piepkleine groene papegaai met rood **voorhoofd**"
+    },
+    {
+      "en": "Red **bill**, orange legs",
+      "nl": "Rode **snavel**, oranje poten"
+    },
+    {
+      "en": "Short **tail**, hangs upside down to feed",
+      "nl": "Korte **staart**, hangt ondersteboven bij het eten"
+    }
+  ]
+}

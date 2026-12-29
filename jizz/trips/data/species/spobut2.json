@@ -1,0 +1,22 @@
+{
+  "code": "spobut2",
+  "name": {
+    "en": "Spotted Buttonquail",
+    "nl": "Gevlekte vechtkwartel"
+  },
+  "latin": "Turnix ocellatus",
+  "look_for": [
+    {
+      "en": "Strongly patterned black-and-white **head**",
+      "nl": "Sterk getekende zwart-witte **kop**"
+    },
+    {
+      "en": "Plain rufous **breast**",
+      "nl": "Effen roestrode **borst**"
+    },
+    {
+      "en": "Bold spots on the **wing coverts**",
+      "nl": "Opvallende vlekken op de **vleugeldekveren**"
+    }
+  ]
+}

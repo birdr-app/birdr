@@ -1,0 +1,22 @@
+{
+  "code": "phicoc1",
+  "name": {
+    "en": "Philippine Cockatoo",
+    "nl": "Filipijnse kaketoe"
+  },
+  "latin": "Cacatua haematuropygia",
+  "look_for": [
+    {
+      "en": "Small white cockatoo, often in noisy pairs",
+      "nl": "Kleine witte kaketoe, vaak in luidruchtige paren"
+    },
+    {
+      "en": "Red patch under the **tail**",
+      "nl": "Rode vlek onder de **staart**"
+    },
+    {
+      "en": "Yellowish underside of **wings** and tail in flight",
+      "nl": "Geelachtige onderkant van **vleugels** en staart"
+    }
+  ]
+}
