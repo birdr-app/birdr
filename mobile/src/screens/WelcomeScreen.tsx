@@ -26,6 +26,8 @@ import { CachedRemoteImage, remotePlayImageSource } from '../components/CachedRe
 import { PLAY_LEVEL_ORDER, settingsFromPlayLevel, type PlayLevel } from '../game/playLevel';
 import { mediaArrayLengthForQuestion, mediaSlotIndexFromQuestion } from '../utils/questionMediaIndex';
 import { playPreviewSrc } from '../utils/playImageUrl';
+import { TABLET_PAGE_PADDING } from '../lib/tabletLayout';
+import { AnswerGrid, MediaSlot, tabletAnswerStyle, useTabletStage } from '../components/PlayStage';
 import { colors } from '../theme';
 
 type Step = 'welcome' | 'setup' | 'quiz' | 'between' | 'verdict' | 'next';
@@ -56,8 +58,9 @@ function Quiet({ label, onPress, testID }: { label: string; onPress: () => void;
 }
 
 /** Four questions of one level; calls onDone with the number answered correctly. */
-function Block({ level, playerToken, onDone }: { level: PlayLevel; playerToken: string; onDone: (score: number) => void }) {
+function Block({ level, playerToken, onDone, stageHeight }: { level: PlayLevel; playerToken: string; onDone: (score: number) => void; stageHeight?: number }) {
   const { t } = useTranslation();
+  const { tablet, width } = useTabletStage();
   const { country, language } = useGame();
   const gameToken = useRef('');
   const [question, setQuestion] = useState<ChallengeQuestion | null>(null);
@@ -156,26 +159,41 @@ function Block({ level, playerToken, onDone }: { level: PlayLevel; playerToken: 
   };
   const url = question.images?.[slot]?.url;
 
-  return (
+  const result = feedback ? (
     <>
+      <Text style={styles.text}>
+        {feedback.correct ? t('correct') : `${t('incorrect')}: ${feedback.name}`}
+      </Text>
+      <Primary label={t('continue')} onPress={next} testID="welcome.next" />
+    </>
+  ) : null;
+
+  return (
+    <View style={[styles.block, tablet && { minHeight: stageHeight }]}>
       <Text style={styles.progress}>
         {t('onb_question', { n: Math.min(answered + 1, BLOCK_LENGTH), total: BLOCK_LENGTH })}
       </Text>
       {url ? (
-        <CachedRemoteImage
-          key={`${question.id}-${slot}`}
-          source={remotePlayImageSource(playPreviewSrc(url.startsWith('http') ? url : apiUrl(url)))}
-          style={styles.photo}
-          contentFit="contain"
-          onLoad={imageReady}
-          onError={imageFailed}
-        />
+        <MediaSlot fill={tablet}>
+          {(slotHeight) => (
+            <CachedRemoteImage
+              key={`${question.id}-${slot}`}
+              source={remotePlayImageSource(playPreviewSrc(url.startsWith('http') ? url : apiUrl(url)))}
+              style={[styles.photo, !!slotHeight && { height: slotHeight }]}
+              contentFit="contain"
+              onLoad={imageReady}
+              onError={imageFailed}
+            />
+          )}
+        </MediaSlot>
       ) : null}
+      <AnswerGrid tablet={tablet} width={width}>
       {(question.options ?? []).map((option) => (
         <TouchableOpacity
           key={option.id}
           style={[
             styles.option,
+            tablet && tabletAnswerStyle,
             !ready && styles.disabled,
             picked?.correct === option.id && styles.optionCorrect,
             !!picked?.correct && picked.answer === option.id && picked.correct !== option.id && styles.optionWrong,
@@ -188,15 +206,9 @@ function Block({ level, playerToken, onDone }: { level: PlayLevel; playerToken: 
           <Text style={styles.primaryText}>{option.name_translated || option.name}</Text>
         </TouchableOpacity>
       ))}
-      {feedback ? (
-        <>
-          <Text style={styles.text}>
-            {feedback.correct ? t('correct') : `${t('incorrect')}: ${feedback.name}`}
-          </Text>
-          <Primary label={t('continue')} onPress={next} testID="welcome.next" />
-        </>
-      ) : null}
-    </>
+      </AnswerGrid>
+      {tablet ? <View style={styles.resultSlot}>{result}</View> : result}
+    </View>
   );
 }
 
@@ -204,6 +216,7 @@ export function WelcomeScreen() {
   const navigation = useNavigation<NativeStackNavigationProp<Record<string, object | undefined>>>();
   const insets = useSafeAreaInsets();
   const { t, locale } = useTranslation();
+  const { tablet, onViewportLayout, stageHeight } = useTabletStage();
   const { visualStyle } = useVisualStyle();
   const {
     country,
@@ -327,7 +340,8 @@ export function WelcomeScreen() {
   return (
     <ScrollView
       style={styles.container}
-      contentContainerStyle={[styles.content, { paddingTop: insets.top + 24, paddingBottom: insets.bottom + 24 }]}
+      contentContainerStyle={[styles.content, tablet && styles.contentTablet, { paddingTop: insets.top + 24, paddingBottom: insets.bottom + 24 }]}
+      onLayout={onViewportLayout}
     >
       {step === 'welcome' && (
         <>
@@ -371,7 +385,14 @@ export function WelcomeScreen() {
       )}
       {step === 'quiz' && (
         <>
-          <Block key={block} level={blockLevel} playerToken={playerToken} onDone={blockDone} />
+          <Block
+            key={block}
+            level={blockLevel}
+            playerToken={playerToken}
+            onDone={blockDone}
+            // Leaves room for "Skip" under the quiz and the safe areas around it.
+            stageHeight={stageHeight((insets.top + insets.bottom + 48 + 52) / 2)}
+          />
           <Quiet label={t('onb_skip')} onPress={skip} testID="welcome.skip" />
         </>
       )}
@@ -443,6 +464,10 @@ export function WelcomeScreen() {
 const styles = StyleSheet.create({
   container: { flex: 1, backgroundColor: '#fff' },
   content: { paddingHorizontal: 24, gap: 16 },
+  contentTablet: { paddingHorizontal: TABLET_PAGE_PADDING },
+  block: { gap: 16 },
+  // Room for the right-or-wrong line and Continue, so the photo keeps its size.
+  resultSlot: { minHeight: 52, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 16 },
   mascot: { width: 140, height: 140, alignSelf: 'center' },
   title: { fontSize: 26, fontWeight: '700', color: colors.primary[800], textAlign: 'center' },
   text: { fontSize: 16, color: colors.primary[700], textAlign: 'center' },

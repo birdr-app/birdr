@@ -5,6 +5,7 @@ import type { NativeStackNavigationProp } from '@react-navigation/native-stack';
 import { COURSE_SLUG, loadSrs, syncSrs } from '../api/course';
 import { CourseQuizView } from '../components/CourseQuizView';
 import { GameArtImage } from '../components/GameArtImage';
+import { useTabletStage } from '../components/PlayStage';
 import { getMoodImage } from '../constants/birdrMoodImages';
 import { useVisualStyle } from '../context/VisualStyleContext';
 import { useCourseTexts } from '../hooks/useCourseTexts';
@@ -22,6 +23,7 @@ export function CoursePracticeScreen() {
   const navigation = useNavigation<NativeStackNavigationProp<any>>();
   const { visualStyle } = useVisualStyle();
   const { t: appT } = useTranslation();
+  const { onViewportLayout, stageHeight } = useTabletStage();
   const course = route.params?.course ?? COURSE_SLUG;
   const { data: courseTexts, error, reload, t } = useCourseTexts(course);
   const [due, setDue] = useState<number | null>(null);
@@ -73,7 +75,7 @@ export function CoursePracticeScreen() {
     practice[key] ? practice[key].replace(/\{(\w+)\}/g, (m, k) => String(values?.[k] ?? m)) : t(key, values);
 
   return (
-    <ScrollView style={styles.container} contentContainerStyle={styles.content} keyboardShouldPersistTaps="handled">
+    <ScrollView style={styles.container} contentContainerStyle={styles.content} keyboardShouldPersistTaps="handled" onLayout={onViewportLayout}>
       {(state === 'idle' || state === 'none') && (
         <View style={styles.section}>
           <Text style={styles.title}>{t('practice_title')}</Text>
@@ -98,6 +100,7 @@ export function CoursePracticeScreen() {
           questions={questions}
           texts={courseTexts.texts}
           srsCourse={course}
+          stageHeight={stageHeight(16)}
           onDone={(score, total) => {
             void syncSrs(course).then((store) => setDue(dueKeys(store, Date.now(), 1000).length));
             setResult({ score, total });

@@ -1,5 +1,5 @@
 import React from 'react';
-import { View, Text, TouchableOpacity, StyleSheet, ViewStyle, TextStyle } from 'react-native';
+import { View, Text, TouchableOpacity, StyleSheet, StyleProp, ViewStyle, TextStyle } from 'react-native';
 import { colors } from '../theme';
 import { useTranslation } from '../i18n/TranslationContext';
 
@@ -23,6 +23,7 @@ type Props = {
   /** Small chip after the label (e.g. Beta) */
   badge?: string;
   disabled?: boolean;
+  style?: StyleProp<ViewStyle>;
   testID?: string;
   accessibilityLabel?: string;
 };
@@ -68,6 +69,7 @@ export function SpeciesViewButton({
   viewLabel,
   badge,
   disabled = false,
+  style,
   testID,
   accessibilityLabel,
 }: Props) {
@@ -76,7 +78,7 @@ export function SpeciesViewButton({
   const resolvedViewLabel = viewLabel ?? t('view_species');
   return (
     <TouchableOpacity
-      style={[styles.button, vs.button, disabled && styles.disabled]}
+      style={[styles.button, vs.button, disabled && styles.disabled, style]}
       onPress={(e) => onPress(e)}
       disabled={disabled}
       activeOpacity={0.8}
