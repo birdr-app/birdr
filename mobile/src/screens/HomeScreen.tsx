@@ -13,7 +13,6 @@ import {
   getStoredBirdrJourneyCountryCode,
   type BirdrJourneyListItem,
 } from '../api/birdrJourney';
-import { COURSE_LOCALES, COURSE_ON_HOME } from '../api/course';
 import { BirdrLevelImage } from '../components/BirdrLevelImage';
 import { GameArtImage } from '../components/GameArtImage';
 import { colors } from '../theme';
@@ -47,6 +46,7 @@ type RootStackParamList = {
   BirdrJourneyIntro: undefined;
   BirdrJourneyProgress: { countryCode: string };
   Course: undefined;
+  Courses: undefined;
   Updates: undefined;
   UpdateDetail: { updateId: number };
   Help: undefined;
@@ -164,7 +164,6 @@ export function HomeScreen() {
   const flag = leagueFlag(countryCode);
   const currentLevelTitle = levelTitle(activeJourney?.current_level, locale);
   // The beginners course is written in Dutch, so only the Dutch app offers it for now.
-  const showCourse = COURSE_ON_HOME && COURSE_LOCALES.includes(locale);
 
   const leagueToday = leagueDetail?.today;
   const needsCountdown = !!leagueToday && !leagueToday.played;
@@ -328,29 +327,6 @@ export function HomeScreen() {
       </TouchableOpacity>
 
       <View style={styles.secondaryHeroColumn}>
-        {showCourse && (
-          <TouchableOpacity
-            style={styles.courseHeroButton}
-            onPress={() => navigation.navigate('Course')}
-            testID="home.course"
-            accessibilityLabel={`${t('course_title')} (${t('beta')}), ${t('course_home_hint')}`}
-          >
-            <GameArtImage source={getMoodImage('waiting', visualStyle)} style={styles.journeyNewHeroImage} resizeMode="contain" />
-            <View style={styles.journeyHeroText}>
-              <View style={styles.courseTitleRow}>
-                <Text style={styles.courseHeroTitle} numberOfLines={2}>
-                  {t('course_title')}
-                </Text>
-                <View style={styles.betaBadge}>
-                  <Text style={styles.betaBadgeText}>{t('beta')}</Text>
-                </View>
-              </View>
-              <Text style={styles.courseHeroHint} numberOfLines={2}>
-                {t('course_home_hint')}
-              </Text>
-            </View>
-          </TouchableOpacity>
-        )}
         {journeyLoading ? (
           <View style={styles.secondaryLoadingWrap}>
             <ActivityIndicator size="small" color={colors.primary[500]} />
@@ -443,6 +419,25 @@ export function HomeScreen() {
           </>
         )}
       </View>
+      <TouchableOpacity
+        style={styles.coursesLink}
+        onPress={() => navigation.navigate('Courses')}
+        testID="home.courses"
+        accessibilityRole="button"
+        accessibilityLabel={`${t('courses_title')} (${t('beta')}): ${t('courses_home_hint')}`}
+      >
+        <View style={styles.coursesLinkBody}>
+          <Text style={styles.coursesLinkText} numberOfLines={1}>
+            <Text style={styles.coursesLinkTitle}>{t('courses_title')}</Text>
+            {'  ·  '}
+            {t('courses_home_hint')}
+          </Text>
+          <View style={styles.coursesBeta}>
+            <Text style={styles.coursesBetaText}>{t('beta')}</Text>
+          </View>
+        </View>
+        <Text style={styles.coursesLinkChevron}>›</Text>
+      </TouchableOpacity>
       <FeedbackForm />
       {updates.length > 0 && (
         <UpdateListItemCard
@@ -648,50 +643,49 @@ const styles = StyleSheet.create({
     color: colors.primary[200],
     lineHeight: 20,
   },
-  courseHeroButton: {
-    width: '100%',
+  coursesLink: {
     flexDirection: 'row',
     alignItems: 'center',
-    gap: 12,
-    backgroundColor: colors.secondary[500],
-    paddingVertical: 12,
-    paddingHorizontal: 16,
-    borderRadius: 16,
-    borderWidth: 2,
-    borderColor: colors.secondary[300],
-  },
-  courseHeroTitle: {
-    fontSize: 18,
-    fontWeight: '700',
-    color: '#fff',
-    lineHeight: 22,
-    flexShrink: 1,
-  },
-  courseTitleRow: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    flexWrap: 'wrap',
+    justifyContent: 'space-between',
     gap: 8,
-    marginBottom: 2,
+    paddingVertical: 11,
+    paddingHorizontal: 14,
+    marginBottom: 12,
+    borderRadius: 12,
+    backgroundColor: colors.primary[200],
   },
-  betaBadge: {
+  coursesLinkBody: {
+    flex: 1,
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 8,
+    minWidth: 0,
+  },
+  coursesBeta: {
     paddingHorizontal: 6,
     paddingVertical: 2,
     borderRadius: 4,
-    backgroundColor: 'rgba(255,255,255,0.22)',
+    backgroundColor: colors.primary[500],
   },
-  betaBadgeText: {
+  coursesBetaText: {
     fontSize: 10,
     fontWeight: '800',
     letterSpacing: 0.5,
     textTransform: 'uppercase',
     color: '#fff',
   },
-  courseHeroHint: {
+  coursesLinkText: {
+    flexShrink: 1,
     fontSize: 14,
-    fontWeight: '600',
-    color: colors.secondary[100],
-    lineHeight: 20,
+    color: colors.primary[700],
+  },
+  coursesLinkTitle: {
+    fontWeight: '700',
+    color: colors.primary[800],
+  },
+  coursesLinkChevron: {
+    fontSize: 20,
+    color: colors.primary[400],
   },
   unlockBanner: {
     flexDirection: 'row',

@@ -8,7 +8,7 @@ from django.db.models.functions import TruncDay, TruncMonth, TruncWeek
 from django.utils import timezone
 
 
-from jizz.models import PlayerScore
+from jizz.models import Game, PlayerScore
 from jizz.playable_regions import hyphen_parent_code
 
 Granularity = Literal['day', 'week', 'month']
@@ -262,6 +262,85 @@ def games_played_map_style() -> dict:
     }
 
 
+def games_played_by_type(
+    start: date,
+    end: date,
+    *,
+    granularity: Granularity = 'month',
+) -> dict:
+    """
+    Distinct games per game type: range totals (most played first) and a
+    per-period series for each type, aligned with ``games_played_rows``.
+    """
+    start, end = normalize_range(start, end, granularity=granularity)
+    trunc = _TRUNC[granularity]('game__created')
+    start_dt = timezone.make_aware(datetime.combine(start, datetime.min.time()))
+    end_dt = timezone.make_aware(datetime.combine(end, datetime.max.time()))
+
+    rows = list(
+        PlayerScore.objects.filter(
+            game__isnull=False,
+            game__created__gte=start_dt,
+            game__created__lte=end_dt,
+        )
+        .annotate(period=trunc)
+        .values('period', 'game__game_type')
+        .annotate(
+            games=Count('game_id', distinct=True),
+            players=Count('player_id', distinct=True),
+        )
+    )
+
+    labels = dict(Game.GAME_TYPE_CHOICES)
+    periods = [p.isoformat() for p in iter_periods(start, end, granularity)]
+    counts: dict[str, dict[str, int]] = {}
+    for row in rows:
+        game_type = row['game__game_type'] or Game.GAME_TYPE_STANDARD
+        period = _period_start(row['period'], granularity).isoformat()
+        counts.setdefault(game_type, {})[period] = (
+            counts.get(game_type, {}).get(period, 0) + row['games']
+        )
+
+    # Distinct games/players over the whole range (a per-period sum would
+    # double count players who play in several periods).
+    totals = {
+        row['game__game_type'] or Game.GAME_TYPE_STANDARD: row
+        for row in (
+            PlayerScore.objects.filter(
+                game__isnull=False,
+                game__created__gte=start_dt,
+                game__created__lte=end_dt,
+            )
+            .values('game__game_type')
+            .annotate(
+                games=Count('game_id', distinct=True),
+                players=Count('player_id', distinct=True),
+            )
+        )
+    }
+
+    by_type = [
+        {
+            'game_type': game_type,
+            'label': labels.get(game_type, game_type),
+            'games': totals[game_type]['games'],
+            'players': totals[game_type]['players'],
+        }
+        for game_type in totals
+    ]
+    by_type.sort(key=lambda r: (-r['games'], r['label']))
+
+    type_series = [
+        {
+            'game_type': row['game_type'],
+            'label': row['label'],
+            'data': [counts.get(row['game_type'], {}).get(p, 0) for p in periods],
+        }
+        for row in by_type
+    ]
+    return {'by_type': by_type, 'type_series': type_series}
+
+
 def games_played_payload(
     start: date | None = None,
     end: date | None = None,
@@ -274,11 +353,14 @@ def games_played_payload(
     granularity = granularity or 'month'
     start, end = normalize_range(start, end, granularity=granularity)
     country_stats = games_played_by_country(start, end, granularity=granularity)
+    type_stats = games_played_by_type(start, end, granularity=granularity)
     return {
         'start': start.isoformat(),
         'end': end.isoformat(),
         'granularity': granularity,
         'series': games_played_rows(start, end, granularity=granularity),
+        'by_type': type_stats['by_type'],
+        'type_series': type_stats['type_series'],
         'by_country': country_stats['by_country'],
         'country_map': country_stats['country_map'],
         'map_style': games_played_map_style(),

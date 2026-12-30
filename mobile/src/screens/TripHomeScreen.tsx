@@ -76,12 +76,12 @@ export function TripHomeScreen() {
   const plusImage = (unit: TripUnit) => trip.plus?.species[unit.species[0]]?.images[0]?.url;
   const openUnit = (slug: string) => navigation.navigate('TripUnit', { country, slug });
 
-  // What to do next: the families, then the first day, then the next unit.
+  // What to do next: the first day, then the families, then the next unit.
   let next: { label: string; title: string; go: () => void } | null = null;
-  if (!isPack && !familiesDone) {
-    next = { label: t('trip_start_here'), title: t('trip_families_title'), go: () => navigation.navigate('TripFamilies', { country }) };
-  } else if (!isPack && !done.has(trip.first_day.slug)) {
-    next = { label: t('trip_next'), title: trip.first_day.title, go: () => openUnit(trip.first_day.slug) };
+  if (!isPack && !done.has(trip.first_day.slug)) {
+    next = { label: t('trip_start_here'), title: trip.first_day.title, go: () => openUnit(trip.first_day.slug) };
+  } else if (!isPack && !familiesDone) {
+    next = { label: t('trip_next'), title: t('trip_families_title'), go: () => navigation.navigate('TripFamilies', { country }) };
   } else {
     const unit = units.find((u) => !done.has(u.slug)) ?? plusOpen[0];
     // After the country's own units: the regions the player added, in order.
@@ -156,16 +156,6 @@ export function TripHomeScreen() {
 
       {!isPack ? <Text style={tripStyles.sectionTitle}>{t('trip_start_section')}</Text> : null}
       {!isPack ? <UnitRow
-        title={t('trip_families_title')}
-        subtitle={t('trip_groups_count', { count: trip.groups.length })}
-        image={trip.species[trip.groups[0]?.species[0]]?.images[0]?.url}
-        known={trip.groups.filter((g) => knownGroups.has(g.slug)).length}
-        total={trip.groups.length}
-        done={familiesDone}
-        onPress={() => navigation.navigate('TripFamilies', { country })}
-        testID="trip.families"
-      /> : null}
-      {!isPack ? <UnitRow
         title={trip.first_day.title}
         subtitle={`${knownIn(trip.first_day)}/${trip.first_day.species.length}`}
         image={unitImage(trip.first_day)}
@@ -174,6 +164,16 @@ export function TripHomeScreen() {
         done={done.has(trip.first_day.slug)}
         onPress={() => openUnit(trip.first_day.slug)}
         testID="trip.firstDay"
+      /> : null}
+      {!isPack ? <UnitRow
+        title={t('trip_families_title')}
+        subtitle={t('trip_groups_count', { count: trip.groups.length })}
+        image={trip.species[trip.groups[0]?.species[0]]?.images[0]?.url}
+        known={trip.groups.filter((g) => knownGroups.has(g.slug)).length}
+        total={trip.groups.length}
+        done={familiesDone}
+        onPress={() => navigation.navigate('TripFamilies', { country })}
+        testID="trip.families"
       /> : null}
       {endemicCodes.length && trip.endemics.units.length ? (
         <UnitRow

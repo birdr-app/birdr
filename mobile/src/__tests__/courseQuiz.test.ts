@@ -1,7 +1,7 @@
 jest.mock('../api/config', () => ({ apiUrl: (path: string) => path }));
 jest.mock('@react-native-async-storage/async-storage', () => ({ getItem: jest.fn(), setItem: jest.fn() }));
 
-import { boldParts, buildCourseQuiz } from '../lib/courseQuiz';
+import { boldParts, buildCourseQuiz, modeList, plumageLabel } from '../lib/courseQuiz';
 import { currentWeek, isLessonOpen } from '../api/course';
 import type { CourseLesson, CourseMedia } from '../api/course';
 
@@ -102,6 +102,43 @@ describe('buildCourseQuiz', () => {
     const quiz = buildCourseQuiz(lesson({ kind: 'review', birds: [], quiz: { questions: 6, kind: 'photo', review_questions: 0 } }), random);
     expect(quiz).toHaveLength(6);
     expect(quiz.every((q) => q.review)).toBe(true);
+  });
+});
+
+describe('buildCourseQuiz with spaced repetition and modes', () => {
+  it('asks the birds to repeat first, and keeps their spaced repetition key', () => {
+    const due = [{ species_id: 200, name: 'Zilvermeeuw', plumage: 'adult', from_week: 1, quiz_images: [media(2000)], sounds: [], key: '200|adult' }];
+    const quiz = buildCourseQuiz(lesson(), random, { dueBirds: due });
+    const repeated = quiz.filter((q) => q.answer === 'Zilvermeeuw');
+    expect(repeated.length).toBeGreaterThan(0);
+    expect(repeated.every((q) => q.review && q.key === '200|adult' && q.plumage === 'adult')).toBe(true);
+  });
+
+  it('asks each question by photo, by sound or by both, as the lesson says', () => {
+    const quiz = buildCourseQuiz(lesson({ quiz: { questions: 12, kind: 'photo', review_questions: 0, modes: { photo: 6, photo_sound: 4, sound: 2 } } }), random);
+    const count = (mode: string) => quiz.filter((q) => q.mode === mode).length;
+    expect([count('photo'), count('photo_sound'), count('sound')]).toEqual([6, 4, 2]);
+    for (const q of quiz) {
+      if (q.mode === 'sound') expect(q.image).toBeNull();
+      if (q.mode === 'photo') expect(q.sound).toBeNull();
+      if (q.mode === 'photo_sound') expect(q.image && q.sound).toBeTruthy();
+    }
+  });
+
+  it('falls back to a photo for a bird without a recording', () => {
+    const noSound = lesson({ birds: [{ ...bird('Merel', 1), sounds: [] }], quiz: { questions: 4, kind: 'photo', review_questions: 0, modes: { sound: 4 } } });
+    expect(buildCourseQuiz(noSound, random).every((q) => q.mode === 'photo' && q.image)).toBe(true);
+  });
+
+  it('spreads modes over the questions', () => {
+    expect(modeList({ photo: 2, sound: 1 }, 7)).toHaveLength(7);
+  });
+
+  it('describes the plumage of a photo, in the course words when it has them', () => {
+    const p = { sex: 'female', stage: 'adult', season: 'non_breeding', source: 'human' };
+    expect(plumageLabel(p)).toBe('female, adult, non-breeding');
+    expect(plumageLabel(p, { female: 'vrouwtje', 'non-breeding': 'winterkleed' })).toBe('vrouwtje, adult, winterkleed');
+    expect(plumageLabel(null)).toBe('');
   });
 });
 

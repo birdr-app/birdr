@@ -50,9 +50,6 @@ export function TripListScreen() {
           <Text style={styles.flag}>{tripFlag(code)}</Text>
           <View style={tripStyles.flex}>
             <Text style={styles.name}>{label}</Text>
-            <Text style={tripStyles.small}>
-              {t('trip_list_counts', { species: trip.species_count, endemics: trip.endemic_count })}
-            </Text>
           </View>
           <Text style={styles.chevron}>›</Text>
         </TouchableOpacity>
@@ -71,10 +68,10 @@ const styles = StyleSheet.create({
     borderRadius: 16,
     borderWidth: 1,
     borderColor: colors.primary[200],
-    paddingVertical: 12,
+    paddingVertical: 8,
     paddingHorizontal: 16,
   },
-  flag: { fontSize: 34 },
+  flag: { fontSize: 26 },
   name: { fontSize: 18, fontWeight: '700', color: colors.primary[800] },
   chevron: { fontSize: 24, color: colors.primary[400] },
 });

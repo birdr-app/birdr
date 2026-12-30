@@ -108,7 +108,13 @@ function UnitFlow({ trip, unit, data, travel }: { trip: Trip; unit: TripUnit; da
   const result = step.kind === 'done' ? step : null;
   const score = result && result.total ? result.correct / result.total : 1;
   const passed = score >= PASS_SCORE;
-  const following = result ? nextUnit(trip, unit, data.known, data.knownGroups, data.local) : null;
+  // The families come right after the first day, before the other units.
+  const familiesNext =
+    !trip.parent && unit.slug === trip.first_day.slug && !(data.local.families_done || trip.groups.every((g) => data.knownGroups.has(g.slug)));
+  const nextOpen = result && !familiesNext ? nextUnit(trip, unit, data.known, data.knownGroups, data.local) : null;
+  const following = familiesNext
+    ? { title: t('trip_families_title', 'Meet the families'), path: `/trips/${trip.country}/families` }
+    : nextOpen && { title: nextOpen.title, path: `/trips/${trip.country}/units/${nextOpen.slug}` };
   const buttonStyle = (primary: boolean) => (primary ? ({ colorPalette: 'primary' } as const) : ({ variant: 'outline', colorPalette: 'primary' } as const));
 
   return (
@@ -189,7 +195,7 @@ function UnitFlow({ trip, unit, data, travel }: { trip: Trip; unit: TripUnit; da
                   minH={10}
                   py={2}
                   onClick={() => {
-                    navigate(`/trips/${trip.country}/units/${following.slug}`);
+                    navigate(following.path);
                     window.scrollTo({ top: 0 });
                   }}
                 >

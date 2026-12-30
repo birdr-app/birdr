@@ -10,7 +10,7 @@ import html
 import json
 import re
 
-from django.http import Http404
+from django.http import Http404, JsonResponse
 from django.shortcuts import redirect, render
 from django.urls import reverse
 from django.utils.safestring import mark_safe
@@ -26,6 +26,54 @@ LOCALE = 'nl'
 UK_COURSE = 'uk-beginners'
 ADVANCED_COURSE = 'nw-europe-advanced'
 
+# The "Early beta" banner and its feedback form, shown on every course: the courses are all still
+# being finished (the photos have to be selected and checked). `topic` goes in front of the feedback.
+BETA_TEXTS = {
+    'en': {
+        'badge': 'Early Beta Preview',
+        'title': 'This course is still in development',
+        'body': (
+            'You are looking at an early preview. The lessons and quizzes work, but the course is not finished: '
+            'the photos still have to be selected and checked, so some pictures may be weak or not show the right plumage. '
+            'Texts and lessons will change.'
+        ),
+        'cta': 'What do you think?',
+        'intro': 'Nice that you are trying this out! Tell us what you like, what is missing or what goes wrong.',
+        'placeholder': 'Your feedback…',
+        'send': 'Send feedback',
+        'thanks': 'Thank you. We read every message.',
+        'missing': 'Please write a short message.',
+        'email_error': 'That email address does not look valid.',
+        'name': 'Name',
+        'email': 'Email',
+        'optional': 'optional',
+    },
+    'nl': {
+        'badge': 'Early Beta Preview',
+        'title': 'Deze cursus is nog in ontwikkeling',
+        'body': (
+            'Je bekijkt een vroege preview. De lessen en quizzen werken, maar de cursus is nog niet af: '
+            'de foto’s moeten nog worden uitgezocht en gecontroleerd, dus sommige plaatjes zijn misschien zwak '
+            'of laten niet het juiste kleed zien. Teksten en lessen veranderen nog.'
+        ),
+        'cta': 'Wat vind je ervan?',
+        'intro': 'Fijn dat je dit uitprobeert! Laat weten wat je goed vindt, wat er mist of wat er misgaat.',
+        'placeholder': 'Je feedback…',
+        'send': 'Stuur feedback',
+        'thanks': 'Dank je wel. We lezen elk bericht.',
+        'missing': 'Schrijf even een kort bericht.',
+        'email_error': 'Dat e-mailadres lijkt niet te kloppen.',
+        'name': 'Naam',
+        'email': 'E-mail',
+        'optional': 'optioneel',
+    },
+}
+
+
+def _beta_ui(locale: str, topic: str) -> dict:
+    return {'topic': topic, **BETA_TEXTS[locale]}
+
+
 # What the pages say around the lesson texts, per course. "{x}" parts are filled in by the page.
 SITES = {
     COURSE: {
@@ -33,6 +81,7 @@ SITES = {
         'index_name': 'marketing-course',
         'lesson_name': 'marketing-course-lesson',
         'ui': {
+            'beta': _beta_ui('nl', 'Beginners course, Dutch (early beta preview)'),
             'index_title': 'Vogelcursus voor beginners: vogels van Nederland herkennen | Motmot',
             'index_description': (
                 'Gratis online vogelcursus voor beginners: in twintig korte lessen leer je de vogels van '
@@ -111,6 +160,7 @@ SITES = {
         'index_name': 'marketing-course-uk',
         'lesson_name': 'marketing-course-uk-lesson',
         'ui': {
+            'beta': _beta_ui('en', 'Beginners course, UK (early beta preview)'),
             'index_title': 'Bird course for beginners: learn the birds of Britain | Motmot',
             'index_description': (
                 'Free online bird course for beginners: learn to recognise the birds of Britain in twenty short '
@@ -192,6 +242,7 @@ SITES = {
         'srs': True,
         'ui': {
             'level': 'Advanced',
+            'beta': _beta_ui('en', 'Advanced birding course (early beta preview)'),
             'index_title': 'Advanced birding course for North-West Europe: gulls, warblers, waders and strays | Motmot',
             'index_description': (
                 'Free advanced bird identification course for the UK, Ireland, the Netherlands, Germany, France and Scandinavia: '
@@ -554,3 +605,250 @@ def course_lesson_advanced(request, week: int, slug: str):
 @require_GET
 def course_practice_advanced(request):
     return _course_practice(request, ADVANCED_COURSE)
+
+
+# The courses on offer, for the overview page: (course, level, region, language).
+COURSE_OVERVIEW = [
+    (COURSE, 'Beginners', 'Netherlands', 'Dutch'),
+    (UK_COURSE, 'Beginners', 'United Kingdom', 'English'),
+    (ADVANCED_COURSE, 'Advanced', 'North-West Europe', 'English'),
+]
+COURSES_PATH = '/site/courses/'
+
+
+def course_overview() -> list[dict]:
+    """Every course on offer, for the overview page and the app."""
+    rows = []
+    for course, level, region, language in COURSE_OVERVIEW:
+        site = SITES[course]
+        rows.append({
+            'course': course,
+            'level': level,
+            'title': site['ui']['h1'],
+            'href': localize_path(reverse(site['index_name']), site['locale']),
+            'region': region,
+            'language': language,
+            'lessons': len(course_lessons(course)),
+            'beta': bool(site['ui'].get('beta')),
+        })
+    return rows
+
+
+@require_GET
+def courses_overview_api(request):
+    """The same list as JSON, for the mobile app."""
+    return JsonResponse({'courses': course_overview()})
+
+
+# What the overview page says, per website language (the overview exists in the two languages the courses are in).
+OVERVIEW_TEXTS = {
+    'en': {
+        'title': 'Bird courses by country and language | Motmot',
+        'description': (
+            'Free bird identification courses from Motmot: beginners and advanced courses for the Netherlands, '
+            'the United Kingdom and North-West Europe, in English and Dutch. Ask for a course in your country or language.'
+        ),
+        'crumb': 'Courses',
+        'home': 'Home',
+        'h1': 'Bird courses',
+        'lead': (
+            'Free courses that teach you to recognise birds, with photos, sounds and quizzes. Each course is written in one '
+            'language for the birds of one region. Pick yours below, or ask for a course in another country or language.'
+        ),
+        'levels': {'Beginners': 'Beginners courses', 'Advanced': 'Advanced courses'},
+        'lessons': '{n} lessons',
+        'open': 'Open the course →',
+        'tag': 'Early beta',
+        'request_h2': 'Not your country or language?',
+        'request_intro': (
+            'Tell us which country or region, and which language, you would like a course for. The ones asked for most '
+            'come first. Leave your email if you want to hear when it is ready.'
+        ),
+        'request_thanks': 'Thank you, we have noted it. The countries and languages asked for most come first.',
+        'request_missing': 'Please fill in a country or region.',
+        'country': 'Country or region',
+        'country_ph': 'For example Spain, or Scandinavia',
+        'language': 'Language',
+        'language_ph': 'For example Spanish',
+        'level': 'Level',
+        'level_options': (('beginners', 'Beginners'), ('advanced', 'Advanced'), ('any', 'Either')),
+        'comment': 'Anything else?',
+        'send_request': 'Send request',
+        'labels': {},
+        'beta_title': 'These courses are still in development',
+        'beta_body': (
+            'You are looking at early previews. The lessons and quizzes work, but the courses are not finished: '
+            'the photos still have to be selected and checked, so some pictures may be weak or not show the right plumage. '
+            'Texts and lessons will change.'
+        ),
+        'beta_topic': 'Bird courses overview (early beta preview)',
+    },
+    'nl': {
+        'title': 'Vogelcursussen per land en taal | Motmot',
+        'description': (
+            'Gratis cursussen vogels herkennen van Motmot: cursussen voor beginners en gevorderden voor Nederland, '
+            'het Verenigd Koninkrijk en Noordwest-Europa, in het Nederlands en Engels. Vraag een cursus voor jouw land of taal.'
+        ),
+        'crumb': 'Cursussen',
+        'home': 'Home',
+        'h1': 'Vogelcursussen',
+        'lead': (
+            'Gratis cursussen waarmee je vogels leert herkennen, met foto’s, geluiden en quizzen. Elke cursus is in één taal '
+            'geschreven voor de vogels van één regio. Kies hieronder jouw cursus, of vraag een cursus voor een ander land of een andere taal.'
+        ),
+        'levels': {'Beginners': 'Cursussen voor beginners', 'Advanced': 'Cursussen voor gevorderden'},
+        'lessons': '{n} lessen',
+        'open': 'Open de cursus →',
+        'tag': 'Early beta',
+        'request_h2': 'Niet jouw land of taal?',
+        'request_intro': (
+            'Laat weten voor welk land of welke regio, en in welke taal, je een cursus wilt. Wat het vaakst wordt gevraagd '
+            'komt eerst. Laat je e-mailadres achter als je wilt horen wanneer de cursus klaar is.'
+        ),
+        'request_thanks': 'Dank je wel, we hebben het genoteerd. Wat het vaakst wordt gevraagd komt eerst.',
+        'request_missing': 'Vul een land of regio in.',
+        'country': 'Land of regio',
+        'country_ph': 'Bijvoorbeeld Spanje, of Scandinavië',
+        'language': 'Taal',
+        'language_ph': 'Bijvoorbeeld Spaans',
+        'level': 'Niveau',
+        'level_options': (('beginners', 'Beginners'), ('advanced', 'Gevorderden'), ('any', 'Maakt niet uit')),
+        'comment': 'Nog iets?',
+        'send_request': 'Stuur verzoek',
+        'labels': {
+            'Netherlands': 'Nederland', 'United Kingdom': 'Verenigd Koninkrijk', 'North-West Europe': 'Noordwest-Europa',
+            'Dutch': 'Nederlands', 'English': 'Engels',
+        },
+        'beta_title': 'Deze cursussen zijn nog in ontwikkeling',
+        'beta_body': (
+            'Je bekijkt vroege previews. De lessen en quizzen werken, maar de cursussen zijn nog niet af: '
+            'de foto’s moeten nog worden uitgezocht en gecontroleerd, dus sommige plaatjes zijn misschien zwak '
+            'of laten niet het juiste kleed zien. Teksten en lessen veranderen nog.'
+        ),
+        'beta_topic': 'Vogelcursussen overzicht (early beta preview)',
+    },
+}
+
+
+@require_GET
+def courses_overview(request):
+    """Every course on offer, with the early-beta notice and a form to ask for another country or language."""
+    locale = locale_from_request(request)
+    if locale not in OVERVIEW_TEXTS:
+        return redirect(localize_path(COURSES_PATH, 'en'))
+    t = OVERVIEW_TEXTS[locale]
+    labels = t['labels']
+    groups: dict[str, list[dict]] = {}
+    for row in course_overview():
+        row = {**row, 'lessons_label': _fmt(t['lessons'], n=row['lessons']), 'region': labels.get(row['region'], row['region']), 'language': labels.get(row['language'], row['language'])}
+        groups.setdefault(t['levels'][row['level']], []).append(row)
+    beta = {
+        **_beta_ui(locale, t['beta_topic']),
+        'title': t['beta_title'],
+        'body': t['beta_body'],
+    }
+    context = _context(
+        request,
+        title=t['title'],
+        description=t['description'],
+        path=COURSES_PATH,
+        breadcrumbs=[(t['home'], SITE_HOME), (t['crumb'], COURSES_PATH)],
+        groups=groups,
+        t=t,
+        ui={'beta': beta},
+        sent=request.GET.get('sent', ''),
+    )
+    return render(request, 'marketing/courses_overview.html', context)
+
+
+# Texts the apps need that the website pages do not have, per course language. The apps fetch these
+# together with the website texts of a course (see ``course_texts``), so a course is written once.
+APP_COURSE_TEXTS = {
+    'nl': {
+        'bird_n_of': 'Vogel {n} van {total}',
+        'start_birds': 'Begin met vogel 1',
+        'back': 'Terug',
+        'next_bird': 'Volgende vogel',
+        'listen': 'Luister',
+        'listen_to': 'Luister naar de {name}',
+        'lesson_done': 'Les {week} klaar',
+        'back_to_course': 'Terug naar de cursus',
+        'finish_lesson': 'Les afronden',
+        'lesson_load_error': 'De les kon niet worden geladen.',
+        'course_load_error': 'De cursus kon niet worden geladen.',
+        'retry': 'Opnieuw proberen',
+        'lessons_done': '{done} van {total} lessen klaar',
+        'practice_button': 'Oefenen',
+        'loading': 'Laden…',
+        'none_due': 'Er is nu niets aan de beurt. Kom later terug, of bekijk een les nog eens.',
+        'due_count': '{n} vogels om te herhalen',
+        'which_both': 'Welke vogel is dit?',
+        'next_lesson_button': 'Volgende les',
+        'here_start': 'Begin hier',
+        'start_lesson': 'Start les',
+        'course_complete': 'Je hebt de hele cursus gedaan!',
+        'repeat_hint': 'Herhaal een les wanneer je wilt.',
+        'opens_after': 'Gaat open na les {n}',
+        'step_n_of': 'Stap {n} van {total}',
+        'unlock_hint': 'Een les gaat open als je de vorige hebt gedaan.',
+    },
+    'en': {
+        'bird_n_of': 'Bird {n} of {total}',
+        'start_birds': 'Start with bird 1',
+        'back': 'Back',
+        'next_bird': 'Next bird',
+        'listen': 'Listen',
+        'listen_to': 'Listen to the {name}',
+        'lesson_done': 'Lesson {week} done',
+        'back_to_course': 'Back to the course',
+        'finish_lesson': 'Finish lesson',
+        'lesson_load_error': 'The lesson could not be loaded.',
+        'course_load_error': 'The course could not be loaded.',
+        'retry': 'Try again',
+        'lessons_done': '{done} of {total} lessons done',
+        'practice_button': 'Practice',
+        'loading': 'Loading…',
+        'none_due': 'Nothing is due right now. Come back later, or have another look at a lesson.',
+        'due_count': '{n} birds to repeat',
+        'which_both': 'Which bird is this?',
+        'next_lesson_button': 'Next lesson',
+        'here_start': 'Start here',
+        'start_lesson': 'Start lesson',
+        'course_complete': 'You have done the whole course!',
+        'repeat_hint': 'Repeat a lesson whenever you like.',
+        'opens_after': 'Opens after lesson {n}',
+        'step_n_of': 'Step {n} of {total}',
+        'unlock_hint': 'A lesson opens when you have done the one before.',
+    },
+}
+# What the apps take from a course's website texts (``ui`` entries; the quiz texts in ``js`` come whole).
+APP_UI_KEYS = (
+    'h1', 'start', 'all_title', 'kicker', 'today', 'to_quiz', 'quiz_start', 'quiz', 'photo_by', 'unknown', 'look_for', 'where_when',
+    'recording', 'dont_confuse', 'outside', 'birds_count', 'minutes_short', 'sound_label', 'syllabus_name',
+    'practice', 'practice_title', 'practice_lead', 'practice_start', 'practice_back', 'quiz_questions',
+    'quiz_sound_only', 'quiz_with_review',
+)
+
+
+def course_texts(course: str) -> dict:
+    """Everything an app needs to write the pages of one course in the course's own language."""
+    site = SITES[course]
+    texts = dict(APP_COURSE_TEXTS[site['locale']])
+    texts.update({k: site['ui'][k] for k in APP_UI_KEYS if k in site['ui']})
+    texts.update({k: v for k, v in site['js'].items() if k not in ('storage_key', 'srs_key', 'api_base')})
+    return {
+        'course': course,
+        'locale': site['locale'],
+        'srs': bool(site.get('srs')),
+        'texts': texts,
+        # What the practice page says differently from a lesson quiz.
+        'practice_texts': dict(site.get('practice_js', {})),
+    }
+
+
+@require_GET
+def courses_texts_api(request, slug: str):
+    """The texts of one course, for the mobile app."""
+    if slug not in SITES:
+        raise Http404
+    return JsonResponse(course_texts(slug))

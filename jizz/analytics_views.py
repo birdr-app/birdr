@@ -9,12 +9,10 @@ from rest_framework.response import Response
 from rest_framework.views import APIView
 
 from jizz.usage_analytics import (
-    _filtered_queryset,
     default_date_range,
     parse_date_param,
     record_usage_event,
-    usage_stats_payload,
-    usage_top_ips,
+    usage_dashboard,
 )
 
 
@@ -66,23 +64,14 @@ def _usage_query_params(request):
     return start, end, platform, device_type, country_code, event_type, ip_address
 
 
-def _usage_filtered_qs(request):
-    start, end, platform, device_type, country_code, event_type, ip_address = _usage_query_params(request)
-    return start, end, platform, device_type, country_code, event_type, ip_address, _filtered_queryset(
-        start,
-        end,
-        platform=platform,
-        device_type=device_type,
-        country_code=country_code,
-        event_type=event_type,
-        ip_address=ip_address,
-    )
+def _refresh_requested(request) -> bool:
+    return request.GET.get('refresh') == '1'
 
 
 @staff_member_required
 def staff_usage_view(request):
-    start, end, platform, device_type, country_code, event_type, ip_address, qs = _usage_filtered_qs(request)
-    payload = usage_stats_payload(
+    start, end, platform, device_type, country_code, event_type, ip_address = _usage_query_params(request)
+    payload, top_ips = usage_dashboard(
         start,
         end,
         platform=platform,
@@ -90,8 +79,8 @@ def staff_usage_view(request):
         country_code=country_code,
         event_type=event_type,
         ip_address=ip_address,
+        refresh=_refresh_requested(request),
     )
-    top_ips = usage_top_ips(qs)
     return render(
         request,
         'jizz/staff_usage.html',
@@ -113,14 +102,14 @@ def staff_usage_view(request):
 @staff_member_required
 def staff_usage_api_view(request):
     start, end, platform, device_type, country_code, event_type, ip_address = _usage_query_params(request)
-    return JsonResponse(
-        usage_stats_payload(
-            start,
-            end,
-            platform=platform,
-            device_type=device_type,
-            country_code=country_code,
-            event_type=event_type,
-            ip_address=ip_address,
-        )
+    payload, _top_ips = usage_dashboard(
+        start,
+        end,
+        platform=platform,
+        device_type=device_type,
+        country_code=country_code,
+        event_type=event_type,
+        ip_address=ip_address,
+        refresh=_refresh_requested(request),
     )
+    return JsonResponse(payload)

@@ -3,6 +3,7 @@ Wikimedia Commons scraper for images and videos.
 API Documentation: https://www.mediawiki.org/wiki/API:Main_page
 """
 from typing import List, Dict, Optional
+from media.commons_import import USER_AGENT
 from .base import BaseMediaScraper
 import logging
 import re
@@ -31,6 +32,11 @@ class WikimediaScraper(BaseMediaScraper):
         'coin', 'coins', 'medal', 'medals',
     ]
     
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, **kwargs)
+        # Wikimedia refuses browser-like user agents from scripts (HTTP 429).
+        self.session.headers['User-Agent'] = USER_AGENT
+
     def search_species(self, scientific_name: str, common_name: str = None, media_type: str = 'images') -> List[Dict]:
         """
         Search Wikimedia Commons for media.

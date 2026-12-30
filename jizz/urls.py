@@ -30,6 +30,7 @@ from jizz.marketing.views import (
     survival_page,
 )
 from jizz.marketing import static_pages
+from jizz.marketing.partners import partners_page
 from jizz.marketing.api import SpeciesDescriptionView
 from jizz.marketing import sitemaps as marketing_sitemaps
 from jizz.marketing import course as marketing_course
@@ -85,7 +86,7 @@ from jizz.birdr_journey_views import (
 from jizz.checklist_views import ChecklistView
 from jizz.app_version_views import AppVersionView
 from jizz.courses.views import CourseDetailView, CourseLessonView, CoursePracticeBirdsView, CourseProgressView, CourseSrsView
-from jizz.courses.admin_views import CourseCommonsPhotoView, CoursePhotoPickView, CoursePhotoPlumageView, CoursePhotosView, CoursePlumageBackfillView, CourseSpeciesMediaView
+from jizz.courses.admin_views import CourseCollectPhotosView, CourseCommonsPhotoView, CoursePhotoPickView, CoursePhotoPlumageView, CoursePhotosView, CoursePlumageBackfillView, CourseSpeciesMediaView
 from jizz.trips.admin_views import TripCommonsPhotoView, TripPhotoPickView, TripPhotosView, TripSpeciesMediaView
 from jizz.trips.views import TripAnswersView, TripDetailView, TripListView, TripProgressView, TripSeasonalityView
 from jizz.geo_views import GeoCountryView
@@ -377,6 +378,8 @@ urlpatterns = [
     path('site/my-tricky-birds/', intent_page, {'slug': 'my-tricky-birds'}, name='marketing-my-tricky-birds'),
     path('site/national-league/', national_league_page, name='marketing-national-league'),
     path('site/survival/', survival_page, name='marketing-survival'),
+    path('site/partners/', partners_page, name='marketing-partners'),
+    path('site/courses/', marketing_course.courses_overview, name='marketing-courses'),
     path('site/vogelcursus/', marketing_course.course_index, name='marketing-course'),
     path('site/vogelcursus/les-<int:week>-<slug:slug>/', marketing_course.course_lesson, name='marketing-course-lesson'),
     path('site/bird-course/', marketing_course.course_index_uk, name='marketing-course-uk'),
@@ -584,7 +587,9 @@ urlpatterns = [
 
     re_path(r"^api/feedback/$", FeedbackListView.as_view(), name="feedback"),
     path('api/app-version/', AppVersionView.as_view(), name='app-version'),
+    path('api/courses/', marketing_course.courses_overview_api, name='courses-overview'),
     path('api/courses/<slug:slug>/', CourseDetailView.as_view(), name='course-detail'),
+    path('api/courses/<slug:slug>/texts/', marketing_course.courses_texts_api, name='course-texts'),
     path('api/courses/<slug:slug>/progress/', CourseProgressView.as_view(), name='course-progress'),
     path('api/courses/<slug:slug>/srs/', CourseSrsView.as_view(), name='course-srs'),
     path('api/courses/<slug:slug>/practice-birds/', CoursePracticeBirdsView.as_view(), name='course-practice-birds'),
@@ -592,6 +597,7 @@ urlpatterns = [
     path('api/courses/<slug:slug>/photos/', CoursePhotosView.as_view(), name='course-photos'),
     path('api/courses/<slug:slug>/photos/species/<int:species_id>/', CourseSpeciesMediaView.as_view(), name='course-photos-species'),
     path('api/courses/<slug:slug>/photos/species/<int:species_id>/commons/', CourseCommonsPhotoView.as_view(), name='course-photos-commons'),
+    path('api/courses/<slug:slug>/photos/species/<int:species_id>/collect/', CourseCollectPhotosView.as_view(), name='course-photos-collect'),
     path('api/courses/<slug:slug>/photos/<int:week>/<int:species_id>/', CoursePhotoPickView.as_view(), name='course-photo-pick'),
     path('api/courses/<slug:slug>/photos/media/<int:media_id>/plumage/', CoursePhotoPlumageView.as_view(), name='course-photo-plumage'),
     path('api/courses/<slug:slug>/photos/plumage-backfill/', CoursePlumageBackfillView.as_view(), name='course-plumage-backfill'),

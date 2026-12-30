@@ -66,6 +66,8 @@ from jizz.marketing.slugs import (
     region_short_name,
     region_slug,
 )
+from jizz.marketing.community import community_context, home_organisations
+from jizz.marketing.country_profile import country_profile
 from jizz.marketing.country_stats import confusion_pairs, country_page_stats, missed_birds
 from jizz.marketing.mode_countries import national_league_countries, survival_countries
 from jizz.marketing.html import markdown_to_safe_html, sanitize_html
@@ -294,6 +296,17 @@ def _photo_urls(request, species, limit=2):
     return photos
 
 
+def _landing_courses(locale: str) -> list[dict]:
+    """The courses for the landing card, with region and language named in the page's language."""
+    from jizz.marketing.course import OVERVIEW_TEXTS, course_overview
+
+    labels = OVERVIEW_TEXTS.get(locale, OVERVIEW_TEXTS['en'])['labels']
+    return [
+        {**row, 'region_label': labels.get(row['region'], row['region']), 'language_label': labels.get(row['language'], row['language'])}
+        for row in course_overview()
+    ]
+
+
 @require_GET
 def landing(request):
     context = base_context(
@@ -308,6 +321,8 @@ def landing(request):
             'for birders worldwide.'
         ),
         countries=_countries_for_request(request, 12),
+        courses=_landing_courses(locale_from_request(request)),
+        home_organisations=home_organisations(locale_from_request(request)),
     )
     return render(request, 'marketing/landing.html', context)
 
@@ -388,6 +403,7 @@ def intent_page(request, slug: str):
     if slug == 'community':
         extra['countries'] = _countries_for_request(request, 12)
         extra.update(store_review_context())
+        extra.update(community_context(locale_from_request(request)))
     elif page.get('show_countries'):
         extra['countries'] = _countries_for_request(request)
         extra['region_groups'] = _region_groups_for_request(request)
@@ -408,7 +424,9 @@ def intent_page(request, slug: str):
             pairs_href='/data/quiz-mistakes/pairs/',
         )
     crumbs = [('Home', SITE_HOME), (page['heading'], path)]
-    if slug == 'newsletter':
+    if slug == 'community':
+        crumbs = [('Home', SITE_HOME), ('Community', path)]
+    elif slug == 'newsletter':
         crumbs = [
             ('Home', SITE_HOME),
             ('Community', site_path('community')),
@@ -542,6 +560,13 @@ def _country_response(request, country, species_count, *, country_name, path, br
     if is_region:
         # The National League is played per country, not per state or region.
         stats['show_league'] = False
+    # An empty league card is the same sentence on every country page; the button in the
+    # page header already leads to the league.
+    stats['show_league'] = stats['show_league'] and bool(stats['league_rows'])
+    link_countries = None if is_region else {
+        row['code']: {'name': country_display_name(row, locale), 'url': row['url']}
+        for row in _indexable_countries()
+    }
     context = base_context(
         request,
         title=title,
@@ -555,6 +580,7 @@ def _country_response(request, country, species_count, *, country_name, path, br
         challenge_href='/journey/intro',
         is_region=is_region,
         **_trip_prep_context(country.code, locale),
+        **country_profile(country, locale, link_countries=link_countries),
         **country_species_by_family(country, locale),
         **extra,
         **stats,
@@ -974,13 +1000,27 @@ def site_feedback(request):
     if not anchor.replace('-', '').isalnum():
         anchor = 'help'
 
+    # The course request form has its own outcome flags, so a page can show it next to a feedback form.
+    flag_prefix = 'request-' if request.POST.get('kind') == 'course-request' else ''
+
     def done(flag='1'):
-        return redirect(f'{next_path}?sent={flag}#{anchor}')
+        return redirect(f'{next_path}?sent={flag_prefix}{flag}#{anchor}')
 
     comment = (request.POST.get('comment') or '').strip()
     name = (request.POST.get('name') or '').strip()[:120]
     website = request.POST.get('website') or ''
     token = request.POST.get('started') or ''
+
+    # The course overview asks for a country (and language) to build a course for.
+    course_country = (request.POST.get('request_country') or '').strip()[:100]
+    if course_country:
+        level = (request.POST.get('request_level') or '').strip().lower()
+        level = level if level in ('beginners', 'advanced') else 'any'
+        course_language = (request.POST.get('request_language') or '').strip()[:100]
+        subject = f'Course request: {level} course for {course_country}'
+        if course_language:
+            subject += f' in {course_language}'
+        comment = f'{subject}\n\n{comment}' if comment else subject
 
     if looks_like_spam(website=website, token=token, request=request):
         return done()
@@ -991,6 +1031,10 @@ def site_feedback(request):
     except ValidationError:
         return done('email')
 
+    # A form can say which feature the feedback is about (e.g. an early preview).
+    topic = (request.POST.get('topic') or '').strip()[:80]
+    if topic:
+        comment = f'Feedback on {topic}\n\n{comment}'
     feedback = Feedback.objects.create(
         comment=comment[:5000],
         contact_name=name,

@@ -210,6 +210,7 @@ def pages_paths() -> list[str]:
         '/site/birds/',
         '/site/national-league/',
         '/site/survival/',
+        '/site/partners/',
         '/site/updates/',
     ]
     for slug in INTENT_PAGES:
@@ -466,7 +467,14 @@ def course_path_locales() -> dict[str, tuple[str, ...]]:
     return locales()
 
 
+def pages_path_locales() -> dict[str, tuple[str, ...]]:
+    """Every page is in all indexed languages, except the English-only ones."""
+    english_only = {'/site/partners/'}
+    return {path: ('en',) if path in english_only else INDEXED_LOCALES for path in pages_paths()}
+
+
 SECTION_PATH_LOCALES = {
+    'pages': pages_path_locales,
     'compare': compare_path_locales,
     'course': course_path_locales,
 }

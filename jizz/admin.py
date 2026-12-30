@@ -42,6 +42,7 @@ from jizz.utils import (get_country_images, get_images, get_media_citation,
 from media.management.commands import standardize_copyright
 from media.first_assertion.run_inference import infer_media_queryset
 from media.models import Media, MediaPrediction
+from media.collect import storage_target, store_media
 from media.utils import get_species_media, parse_copyright
 from media.wikimedia_urls import wikimedia_video_playback_url
 
@@ -925,51 +926,9 @@ class SpeciesAdmin(admin.ModelAdmin):
     def get_media(self, request, pk=None, media_type=None):
         species = Species.objects.get(pk=pk)
         # A species lumped into another: its media belongs to the survivor, tagged with the form.
-        store_species, form = species, None
-        if species.retired_at and species.merged_into_id:
-            form = Subspecies.objects.filter(code=species.code).first()
-            store_species = species.merged_into
-        if media_type:
-            results = get_species_media(species, [media_type])
-        else:
-            results = get_species_media(species)
-        for media in results:
-            for result in results[media]:
-                cc_text = result['copyright_text'] or ''
-                cc = parse_copyright(cc_text)
-                # get_or_create can raise MultipleObjectsReturned if we already have duplicates.
-                # In admin scrape flows, it's better to be resilient and reuse an existing row.
-                qs = Media.objects.filter(
-                    species=store_species,
-                    url=result['url'],
-                    type=result['type'],
-                ).order_by('id')
-                obj = qs.first()
-                if obj is None:
-                    Media.objects.create(
-                        species=store_species,
-                        subspecies=form,
-                        url=result['url'],
-                        type=result['type'],
-                        link=result['link'],
-                        contributor=result['contributor'],
-                        source=result['source'],
-                        copyright_text=cc_text,
-                        copyright_standardized=cc[0],
-                        non_commercial_only=cc[1],
-                    )
-                else:
-                    if form:  # a file already on the survivor that this form-specific search found again
-                        Media.objects.filter(pk=obj.pk, subspecies__isnull=True).update(subspecies=form)
-                    # Keep the first row; update metadata in case scrapers changed.
-                    Media.objects.filter(pk=obj.pk).update(
-                        link=result['link'],
-                        contributor=result['contributor'],
-                        source=result['source'],
-                        copyright_text=cc_text,
-                        copyright_standardized=cc[0],
-                        non_commercial_only=cc[1],
-                    )
+        store_species, form = storage_target(species)
+        results = get_species_media(species, [media_type]) if media_type else get_species_media(species)
+        store_media(species, [item for items in results.values() for item in items])
         if store_species != species:
             # Retired: the media was saved on the survivor, so say so instead of reporting 0 on this page.
             survivor_url = reverse('admin:jizz_species_change', args=(store_species.pk,))

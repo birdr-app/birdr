@@ -38,17 +38,19 @@
     <p>{% mt "Going birding abroad? Pick a destination, get to know its birds with photo cards and identification tips, then see what you remember in short quizzes." %}</p>
     <p><a class="btn" href="/trips">{% mt "Explore trip destinations" %}</a></p>
   </article>
-  {% if locale == 'nl' %}
-  <article class="card">
-    <h2>Beginnerscursus</h2>
-    <p>Leer in twintig korte lessen de vogels van Nederland herkennen. Oefen met foto’s, vogelgeluiden en quizzen. Gratis en zonder account.</p>
-    <p><a class="btn" href="{{ '/site/vogelcursus/'|mpath }}">Bekijk de beginnerscursus</a></p>
-  </article>
-  {% elif locale == 'en' %}
-  <article class="card">
-    <h2>Beginners course</h2>
-    <p>Learn the birds of Britain in twenty short lessons. Practise with photos, bird sounds and quizzes. Free, and no account needed.</p>
-    <p><a class="btn" href="{{ '/site/bird-course/'|mpath }}">See the beginners course</a></p>
+  {% if locale == 'nl' or locale == 'en' %}
+  <article class="card" id="courses">
+    {% if locale == 'nl' %}
+    <h2>Vogelcursussen</h2>
+    <p>Leer vogels herkennen in korte lessen, met foto’s, vogelgeluiden en quizzen. Gratis en zonder account. De cursussen zijn nog in <strong>early beta</strong>: de foto’s worden nog gecontroleerd.</p>
+    {% else %}
+    <h2>Bird courses</h2>
+    <p>Learn to recognise birds in short lessons, with photos, bird sounds and quizzes. Free, and no account needed. The courses are in <strong>early beta</strong>: the photos are still being checked.</p>
+    {% endif %}
+    <ul>
+      {% for course in courses %}<li><a href="{{ course.href }}">{{ course.title }}</a> <span class="latin">· {{ course.region_label }}, {{ course.language_label }}</span></li>{% endfor %}
+    </ul>
+    <p><a class="btn" href="{{ '/site/courses/'|mpath }}">{% if locale == 'nl' %}Alle cursussen en feedback{% else %}All courses and feedback{% endif %}</a></p>
   </article>
   {% endif %}
 </section>
@@ -229,6 +231,19 @@
 </section>
 {% endif %}
 
+<section id="community">
+  <h2>{% mt "Built with the birding community" %}</h2>
+  <p>{% mt "From Lithuania to Samoa, birders around the world are helping shape Motmot." %}</p>
+  <ul class="org-grid compact">
+    {% for org in home_organisations %}
+    {% include "marketing/_org_tile.html" %}
+    {% endfor %}
+  </ul>
+  <p><a href="{{ '/site/community/'|mpath }}">{% mt "Meet our community" %} →</a></p>
+</section>
+
+{% include "marketing/_work_together.html" %}
+
 <section>
   <h2>{% mt "What birders say" %}</h2>
   <div class="quotes">
@@ -260,7 +275,7 @@
 <section id="support-birdr">
   <article class="card support-home">
     <h2>{% mt "Support Motmot" %}</h2>
-    <p>{% mt "Motmot is free, open source, and built in spare time. There is no funding behind it right now. A donation via Buy Me a Coffee helps cover hosting and AI credits so the quiz can stay free." %}</p>
+    <p>{% mt "Motmot is free, open source, and built in spare time. There is no funding behind it right now. A donation via Stripe helps cover hosting and AI credits so the quiz can stay free." %}</p>
     <p>{% mt "Donating is one way. If you have another idea for how to fund Motmot—a partnership, a grant, a club, a company—write to <a href=\"mailto:info@motmot.club\">info@motmot.club</a>. I would like to talk." %}</p>
     {% include "marketing/_support_form.html" %}
     <p><a href="mailto:info@motmot.club">{% mt "Write about funding or a partnership" %}</a></p>

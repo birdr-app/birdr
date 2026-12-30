@@ -1,8 +1,8 @@
 {
   "about": "Groups of birds in this course that beginners mix up. The quiz offers them as wrong answers for each other first, once both have been taught. Names are only for reading; the ids count.",
   "groups": [
-    {"name": "gulls", "ids": [2241, 2261, 2268, 2273]},
-    {"name": "big gulls", "ids": [2268, 2273, 2527]},
+    {"name": "gulls", "ids": [2241, 2261, 11038, 2273]},
+    {"name": "big gulls", "ids": [11038, 2273, 2527]},
     {"name": "small brown garden birds", "ids": [9815, 9925, 9810, 8529]},
     {"name": "sparrows, larks and buntings", "ids": [9815, 10200, 7249, 10180]},
     {"name": "coot and moorhen", "ids": [1851, 1843]},

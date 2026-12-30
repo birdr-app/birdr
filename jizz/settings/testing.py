@@ -62,3 +62,6 @@ CORNELL_USERNAME = 'username'
 CORNELL_PASSWORD = 'password'
 
 XENO_CANTO_API_KEY = 'key'
+
+# Keep dashboard queries live in tests.
+USAGE_STATS_CACHE_SECONDS = 0

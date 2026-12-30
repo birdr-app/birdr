@@ -54,6 +54,8 @@ import { FlockChallengeResultScreen } from '../screens/FlockChallengeResultScree
 import { UpdateDetailScreen } from '../screens/UpdateDetailScreen';
 import { SurvivalStartScreen } from '../screens/SurvivalStartScreen';
 import { CourseScreen } from '../screens/CourseScreen';
+import { CoursesScreen } from '../screens/CoursesScreen';
+import { CoursePracticeScreen } from '../screens/CoursePracticeScreen';
 import { CourseLessonScreen } from '../screens/CourseLessonScreen';
 import { TripListScreen } from '../screens/TripListScreen';
 import { TripHomeScreen } from '../screens/TripHomeScreen';
@@ -78,8 +80,10 @@ function GlobalTroubleSpotsScreen() {
 const SCREENS: { name: string; titleKey: string; component: React.ComponentType<any> }[] = [
   { name: 'Home', titleKey: 'app_name', component: HomeScreen },
   { name: 'Start', titleKey: 'new_game', component: StartScreen },
+  { name: 'Courses', titleKey: 'courses_title', component: CoursesScreen },
   { name: 'Course', titleKey: 'course_title', component: CourseScreen },
   { name: 'CourseLesson', titleKey: 'course_title', component: CourseLessonScreen },
+  { name: 'CoursePractice', titleKey: 'courses_title', component: CoursePracticeScreen },
   { name: 'TripList', titleKey: 'trip_title', component: TripListScreen },
   { name: 'TripHome', titleKey: 'trip_title', component: TripHomeScreen },
   { name: 'TripFamilies', titleKey: 'trip_families_title', component: TripFamiliesScreen },

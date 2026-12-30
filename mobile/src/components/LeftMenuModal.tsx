@@ -15,7 +15,6 @@ import { useMenu } from '../context/MenuContext';
 import { useGameModes } from '../context/GameModesContext';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useTranslation } from '../i18n/TranslationContext';
-import { COURSE_LOCALES } from '../api/course';
 import { colors } from '../theme';
 import { getAppVersionDisplay } from '../utils/appVersion';
 
@@ -24,12 +23,12 @@ const PANEL_WIDTH = Math.min(SCREEN_WIDTH * 0.85, 340);
 
 /**
  * `advanced` items only show once the player has unlocked all game modes; `locales` items only in
- * those app languages (the beginners course is written in Dutch).
+ * those app languages.
  */
 const MENU_ITEMS: { route: string; labelKey: string; advanced?: boolean; locales?: string[]; beta?: boolean; divider?: boolean; small?: boolean }[] = [
   { route: 'Home', labelKey: 'home' },
   { route: 'Scores', labelKey: 'game_hiscores' },
-  { route: 'Course', labelKey: 'course_title', locales: COURSE_LOCALES, beta: true },
+  { route: 'Courses', labelKey: 'courses_title' },
   { route: 'TripList', labelKey: 'trip_title', beta: true },
   { route: 'CountryChallengeLeaderboard', labelKey: 'country_leaderboard', advanced: true },
   { route: 'LeagueList', labelKey: 'league_national', advanced: true },
@@ -109,7 +108,7 @@ export function LeftMenuModal() {
                   (item.route === 'Help' && currentRoute === 'HelpDetail') ||
                   (item.route === 'LeagueList' && currentRoute?.startsWith('League')) ||
                   (item.route === 'TripList' && currentRoute?.startsWith('Trip')) ||
-                  (item.route === 'Course' && currentRoute?.startsWith('Course'));
+                  (item.route === 'Courses' && currentRoute?.startsWith('Course'));
                 const label = t(item.labelKey);
                 return (
                   <React.Fragment key={item.route}>

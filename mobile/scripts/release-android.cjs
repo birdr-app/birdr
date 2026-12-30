@@ -12,9 +12,17 @@
  *   $PLAY_SERVICE_ACCOUNT_JSON_PATH, or ~/.config/birdr/play-service-account.json
  *
  *   node scripts/release-android.cjs                  # build + upload to internal
- *   node scripts/release-android.cjs --track beta
+ *   node scripts/release-android.cjs --track beta     # upload AND roll out at once (status completed)
  *   node scripts/release-android.cjs --skip-build     # upload the existing AAB
  *   node scripts/release-android.cjs --dry-run        # build, then stop
+ *
+ * Draft a release for open testing or production without building or rolling out anything:
+ *   node scripts/release-android.cjs --promote beta           # draft on open testing
+ *   node scripts/release-android.cjs --promote production     # draft on production
+ *   node scripts/release-android.cjs --promote beta --dry-run # check only, change nothing
+ * The build already on Play (versionCode = app.json buildNumber, usually uploaded to internal
+ * by an earlier run) is put on that track as a DRAFT with the release notes from release-notes/.
+ * Review it in Play Console and roll it out (or send it for review) yourself.
  */
 const fs = require('fs');
 const os = require('os');
@@ -79,7 +87,7 @@ async function accessToken(creds) {
   return body.access_token;
 }
 
-async function api(token, method, url, { body, contentType, raw } = {}) {
+async function api(token, method, url, { body, contentType, raw, allow404 } = {}) {
   const res = await fetch(url.startsWith('http') ? url : `${API}${url}`, {
     method,
     headers: {
@@ -89,6 +97,7 @@ async function api(token, method, url, { body, contentType, raw } = {}) {
     body: raw || (body ? JSON.stringify(body) : undefined),
   });
   const text = await res.text();
+  if (allow404 && res.status === 404) return null;
   if (!res.ok) fail(`${method} ${url}\n  HTTP ${res.status} ${text.slice(0, 600)}`);
   return text ? JSON.parse(text) : {};
 }
@@ -118,14 +127,96 @@ function build() {
   });
 }
 
+/**
+ * Put the build already on Play on `track` as a draft release with the repo's release notes.
+ * Nothing is built or uploaded and nothing rolls out: a person reviews the draft in Play Console.
+ */
+async function promote(track, { dryRun }) {
+  if (track === 'internal') fail('--promote is for beta (open testing), production or a closed track, not internal');
+
+  const expo = JSON.parse(fs.readFileSync(path.join(root, 'app.json'), 'utf8')).expo;
+  const versionCode = Number.parseInt(String(expo.buildNumber), 10);
+  // Play's own naming for a release is "versionCode (versionName)"; the versionName is the codename.
+  const name = `${versionCode} (${expo.releaseCodename})`;
+  console.log(`release-android: draft ${name} (versionCode ${versionCode}) on ${track}${dryRun ? ' [dry run]' : ''}`);
+
+  const notes = readNotes();
+  const token = await accessToken(credentials());
+  const edit = await api(token, 'POST', `/applications/${PACKAGE}/edits`);
+  const editUrl = `/applications/${PACKAGE}/edits/${edit.id}`;
+  const abandon = async () => {
+    await api(token, 'DELETE', editUrl).catch(() => {});
+  };
+
+  try {
+    const bundles = await api(token, 'GET', `${editUrl}/bundles`);
+    const known = (bundles.bundles || []).map((b) => Number(b.versionCode));
+    if (!known.includes(versionCode)) {
+      fail(
+        `versionCode ${versionCode} is not on Play yet (Play has: ${known.sort((a, b) => b - a).slice(0, 5).join(', ') || 'none'}).\n` +
+          '  Upload it first: npm run release:android'
+      );
+    }
+
+    const existing = await api(token, 'GET', `${editUrl}/tracks/${track}`, { allow404: true });
+    const releases = existing?.releases || [];
+    for (const r of releases) {
+      const codes = (r.versionCodes || []).join(', ') || 'none';
+      console.log(`  ${track} has: ${r.name || '(unnamed)'} [${r.status}] versionCodes ${codes}`);
+    }
+    if (releases.some((r) => r.status === 'draft')) {
+      fail(`${track} already has a draft release; finish or discard it in Play Console first (not overwriting it)`);
+    }
+    if (releases.some((r) => (r.versionCodes || []).map(Number).includes(versionCode))) {
+      fail(`versionCode ${versionCode} is already on ${track}; nothing to draft`);
+    }
+
+    if (dryRun) {
+      console.log(`  would draft ${name} on ${track} with notes for: ${notes.map((n) => n.language).join(', ')}`);
+      await abandon();
+      console.log('release-android: --dry-run, nothing changed on Play');
+      return;
+    }
+
+    // Keep what is live: Play replaces the track's release list with the one we send.
+    const live = releases.filter((r) => r.status !== 'draft');
+    await api(token, 'PUT', `${editUrl}/tracks/${track}`, {
+      body: {
+        track,
+        releases: [
+          ...live,
+          { name, versionCodes: [String(versionCode)], status: 'draft', releaseNotes: notes },
+        ],
+      },
+    });
+    await api(token, 'POST', `${editUrl}:commit`);
+    console.log(`release-android: drafted ${name} on ${track} with notes for ${notes.length} locales.`);
+    console.log('  Review and roll it out in Play Console (Release > ' + track + ').');
+  } catch (e) {
+    await abandon();
+    throw e;
+  }
+}
+
 async function main() {
   const args = process.argv.slice(2);
   const dryRun = args.includes('--dry-run');
   const skipBuild = args.includes('--skip-build');
   const noMapping = args.includes('--no-mapping');
+  const promoteIdx = args.indexOf('--promote');
+  if (promoteIdx >= 0) {
+    const target = args[promoteIdx + 1];
+    if (!target || target.startsWith('--')) fail('--promote needs a track: beta, production or a closed track name');
+    if (args.includes('--track') || skipBuild) fail('--promote does not build or upload; drop --track/--skip-build');
+    await promote(target, { dryRun });
+    return;
+  }
   const trackIdx = args.indexOf('--track');
   const track = trackIdx >= 0 ? args[trackIdx + 1] : 'internal';
   if (!track) fail('--track needs a value');
+  if (track !== 'internal') {
+    console.warn(`  ! --track ${track} rolls out immediately; use --promote ${track} to draft it for review instead`);
+  }
 
   const expo = JSON.parse(fs.readFileSync(path.join(root, 'app.json'), 'utf8')).expo;
   const expected = Number.parseInt(String(expo.buildNumber), 10);

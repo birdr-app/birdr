@@ -62,9 +62,9 @@ export function CourseSoundButton({
 }
 
 /** Thin progress bar made of one segment per lesson step. */
-export function StepBar({ total, current }: { total: number; current: number }) {
+export function StepBar({ total, current, label }: { total: number; current: number; label?: string }) {
   return (
-    <View style={styles.steps} accessibilityLabel={`Stap ${current + 1} van ${total}`}>
+    <View style={styles.steps} accessibilityLabel={label ?? `${current + 1} / ${total}`}>
       {Array.from({ length: total }, (_, i) => (
         <View key={i} style={[styles.step, i <= current && styles.stepOn]} />
       ))}

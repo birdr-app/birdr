@@ -8,11 +8,25 @@ from functools import lru_cache
 from typing import Any
 
 from django.conf import settings
+from django.core.cache import cache
 
 logger = logging.getLogger(__name__)
 
 _geo_reader = None
 _geo_reader_failed = False
+
+# A failed lookup (timeout, ip-api rate limit, no result) is remembered only briefly, so a
+# bad moment never turns into a permanent "unknown" row in IpGeoCache.
+LOOKUP_MISS_TTL = 60 * 60
+_DB_CACHE_CHUNK = 1000
+
+
+def _miss_key(ip: str) -> str:
+    return f'ipgeo:miss:{ip}'
+
+
+def _lookup_succeeded(location: dict[str, str]) -> bool:
+    return bool(location.get('country_code') or location.get('country_name'))
 
 
 def _is_public_ip(ip: str) -> bool:
@@ -127,7 +141,9 @@ def refresh_ip_geo_cache(ip: str) -> dict[str, str]:
     if not ip:
         return {}
     location = _resolve_ip_location_live(ip)
-    _save_ip_geo_cache(ip, location)
+    if _lookup_succeeded(location):
+        _save_ip_geo_cache(ip, location)
+        cache.delete(_miss_key(ip))
     return location
 
 
@@ -143,20 +159,31 @@ def lookup_ip_locations(
     if not unique_ips:
         return {}
 
-    cached_rows = IpGeoCache.objects.filter(ip_address__in=unique_ips)
-    locations = {str(row.ip_address): row.to_location_dict() for row in cached_rows}
+    locations: dict[str, dict[str, str]] = {}
+    for i in range(0, len(unique_ips), _DB_CACHE_CHUNK):
+        chunk = unique_ips[i : i + _DB_CACHE_CHUNK]
+        for row in IpGeoCache.objects.filter(ip_address__in=chunk):
+            # Rows saved empty by an earlier failed lookup are retried, not trusted.
+            if row.is_private or row.country_code or row.country_name:
+                locations[str(row.ip_address)] = row.to_location_dict()
 
     live_lookups = 0
     for ip in unique_ips:
         if ip in locations:
             continue
+        if cache.get(_miss_key(ip)):
+            locations[ip] = {}
+            continue
         if max_live_lookups is not None and live_lookups >= max_live_lookups:
             locations[ip] = {}
             continue
         location = _resolve_ip_location_live(ip)
-        _save_ip_geo_cache(ip, location)
-        locations[ip] = location
         live_lookups += 1
+        if _lookup_succeeded(location):
+            _save_ip_geo_cache(ip, location)
+        else:
+            cache.set(_miss_key(ip), 1, LOOKUP_MISS_TTL)
+        locations[ip] = location
 
     return locations
 

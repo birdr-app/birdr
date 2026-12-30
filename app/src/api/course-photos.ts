@@ -85,14 +85,10 @@ export function startingPick(bird: CoursePhotoBird): PhotoPick {
   return bird.pick ?? { card: [...bird.file.card], quiz: [...bird.file.quiz], reject: [], done: false };
 }
 
-/** Add a Wikimedia Commons photo (page or file link) to the species; returns it as a candidate. */
-export async function addCommonsPhoto(speciesId: number, link: string): Promise<CandidatePhoto> {
-  try {
-    const res = await axios.post<{ photo: CandidatePhoto }>(`${base()}/species/${speciesId}/commons/`, { link });
-    return res.data.photo;
-  } catch (error: any) {
-    throw new Error(error?.response?.data?.error || 'De foto kon niet worden toegevoegd.');
-  }
+/** Search the photo sources for more photos of a species (like "Get pics" in the admin). */
+export async function collectSpeciesPhotos(speciesId: number): Promise<CandidatePhoto[]> {
+  const res = await axios.post<{ added: CandidatePhoto[] }>(`${base()}/species/${speciesId}/collect/`);
+  return res.data.added;
 }
 
 export async function fetchPlumageBackfill(): Promise<BackfillStatus> {

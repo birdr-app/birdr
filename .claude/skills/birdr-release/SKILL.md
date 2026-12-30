@@ -83,6 +83,21 @@ has to be synced. `mobile/scripts/set-release.cjs` does both.
    CI route instead if the user is not on their own Mac. Either way this only reaches
    internal testing — promoting to open testing and production is theirs to do.
 
+   To save them the empty "release notes" form in Play Console, offer to draft the next
+   track for them (no build, nothing rolls out):
+
+   ```
+   cd mobile && npm run release:android -- --promote beta --dry-run   # check only
+   cd mobile && npm run release:android -- --promote beta             # or production
+   ```
+
+   This puts the build already on Play (versionCode = `expo.buildNumber`) on that track as a
+   **draft** with the notes from `release-notes/`. The user reviews it in Play Console and
+   rolls it out or sends it for review. It refuses if that track already has a draft or
+   already holds this versionCode, and it never overwrites a live release. Run it only when
+   the user asks to prepare open testing or production. Never use `--track beta|production`
+   for this: that rolls out immediately.
+
 8. **Tag and push.** An annotated tag marks the release; the builds themselves fire from
    the push to `main`, not the tag.
 

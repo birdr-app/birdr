@@ -2,7 +2,7 @@ import { Box, Button, chakra, Flex, Heading, Image, Input, Link, SimpleGrid, Spi
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { FormattedMessage, useIntl } from 'react-intl';
 import {
-  addCommonsPhoto,
+  collectSpeciesPhotos,
   fetchCoursePhotos,
   fetchPlumageBackfill,
   fetchSpeciesPhotos,
@@ -49,7 +49,14 @@ const Select = chakra('select');
 
 const FIELD_TITLE: Record<PlumageField, string> = { sex: 'Sex', stage: 'Age', season: 'Season' };
 
-/** Staff page: choose the main, card and quiz photos of every bird in the beginners course. */
+/** Shown after the page title so staff can see which course they are editing. */
+const COURSE_NAMES: Record<string, string> = {
+  'nl-beginners': 'NL beginners',
+  'uk-beginners': 'UK beginners',
+  'nw-europe-advanced': 'NW Europe advanced',
+};
+
+/** Staff page: choose the main, card and quiz photos of every bird in a course (`?course=<slug>`). */
 export function CoursePhotosPage() {
   const courseSlug = photoCourseSlug();
   const weekKey = courseSlug === 'nl-beginners' ? 'course-photos-week' : `course-photos-week:${courseSlug}`;
@@ -122,6 +129,7 @@ export function CoursePhotosPage() {
       <Page.Header>
         <Heading color="gray.800" size="2xl">
           <FormattedMessage id="course_photos_title" defaultMessage="Select course photos" />
+          {COURSE_NAMES[courseSlug] ? ` · ${COURSE_NAMES[courseSlug]}` : ''}
         </Heading>
       </Page.Header>
       <Page.Body>
@@ -177,7 +185,7 @@ export function CoursePhotosPage() {
               key={`${lesson.week}-${bird.species_id}-${reload}`}
               api={{
                 fetchPhotos: fetchSpeciesPhotos,
-                addCommons: addCommonsPhoto,
+                collect: collectSpeciesPhotos,
                 save: (speciesId, pick) => savePhotoPick(lesson.week, speciesId, pick),
                 setPlumage: savePhotoPlumage,
               }}
@@ -303,7 +311,10 @@ export function Centered({ children }: { children: React.ReactNode }) {
 /** What the bird photo picker needs from its page: where photos come from and where picks go. */
 export type PhotoPickApi = {
   fetchPhotos: (speciesId: number) => Promise<CandidatePhoto[]>;
-  addCommons: (speciesId: number, link: string) => Promise<CandidatePhoto>;
+  /** Add a photo by its Commons link; without it there is no input for one. */
+  addCommons?: (speciesId: number, link: string) => Promise<CandidatePhoto>;
+  /** Search the sources for more photos; returns the new ones. Without it there is no button. */
+  collect?: (speciesId: number) => Promise<CandidatePhoto[]>;
   save: (speciesId: number, pick: PhotoPick) => Promise<PhotoPick>;
   /** Confirm or correct a photo's plumage (a human label). Without it the plumage is shown, not editable. */
   setPlumage?: (mediaId: number, fields: Partial<Record<PlumageField, string>>) => Promise<PlumageFields>;
@@ -339,8 +350,30 @@ export function BirdPhotos({
   // A bird that is done folds away; the owner can unfold it again.
   const [folded, setFolded] = useState(() => !!startingPick(bird).done);
 
+  const [collecting, setCollecting] = useState(false);
+  // null: not asked yet; -1: the search failed
+  const [collected, setCollected] = useState<number | null>(null);
+
+  const collectMore = async () => {
+    if (!api.collect) return;
+    setCollecting(true);
+    setCollected(null);
+    try {
+      const fresh = await api.collect(bird.species_id);
+      setPhotos((all) => [...(all ?? []), ...fresh.filter((p) => !all?.some((a) => a.id === p.id))]);
+      setAdded((list) => [...fresh, ...list.filter((p) => !fresh.some((f) => f.id === p.id))]);
+      // New photos have no review yet, so "Approved only" would hide them.
+      if (fresh.length) setApprovedOnly(false);
+      setCollected(fresh.length);
+    } catch {
+      setCollected(-1);
+    } finally {
+      setCollecting(false);
+    }
+  };
+
   const addFromCommons = async () => {
-    if (!commonsLink.trim()) return;
+    if (!api.addCommons || !commonsLink.trim()) return;
     setAdding(true);
     setAddError('');
     try {
@@ -500,21 +533,45 @@ export function BirdPhotos({
               <input type="checkbox" checked={approvedOnly} onChange={(e) => setApprovedOnly(e.target.checked)} />
               <FormattedMessage id="course_photos_approved_only" defaultMessage="Approved only" />
             </label>
-            <Input
-              size="sm"
-              maxW="420px"
-              value={commonsLink}
-              onChange={(e) => setCommonsLink(e.target.value)}
-              onKeyDown={(e) => {
-                if (e.key === 'Enter') void addFromCommons();
-              }}
-              placeholder={intl.formatMessage({ id: 'course_photos_commons_placeholder', defaultMessage: 'Link to a photo on Wikimedia Commons' })}
-              aria-label={intl.formatMessage({ id: 'course_photos_commons_placeholder', defaultMessage: 'Link to a photo on Wikimedia Commons' })}
-            />
-            <Button size="sm" colorPalette="primary" onClick={() => void addFromCommons()} loading={adding} disabled={!commonsLink.trim()}>
-              <FormattedMessage id="course_photos_commons_add" defaultMessage="Add photo" />
-            </Button>
+            {api.addCommons ? (
+              <>
+                <Input
+                  size="sm"
+                  maxW="420px"
+                  value={commonsLink}
+                  onChange={(e) => setCommonsLink(e.target.value)}
+                  onKeyDown={(e) => {
+                    if (e.key === 'Enter') void addFromCommons();
+                  }}
+                  placeholder={intl.formatMessage({ id: 'course_photos_commons_placeholder', defaultMessage: 'Link to a photo on Wikimedia Commons' })}
+                  aria-label={intl.formatMessage({ id: 'course_photos_commons_placeholder', defaultMessage: 'Link to a photo on Wikimedia Commons' })}
+                />
+                <Button size="sm" colorPalette="primary" onClick={() => void addFromCommons()} loading={adding} disabled={!commonsLink.trim()}>
+                  <FormattedMessage id="course_photos_commons_add" defaultMessage="Add photo" />
+                </Button>
+              </>
+            ) : null}
+            {api.collect ? (
+              <Button size="sm" variant="outline" colorPalette="primary" onClick={() => void collectMore()} loading={collecting}>
+                <FormattedMessage id="course_photos_collect" defaultMessage="Collect more photos" />
+              </Button>
+            ) : null}
           </Flex>
+          {collecting || collected !== null ? (
+            <Text fontSize="sm" color={collected === -1 ? 'error.500' : 'primary.700'} mb={2}>
+              {collecting ? (
+                <FormattedMessage id="course_photos_collecting" defaultMessage="Searching the photo sources. This can take half a minute." />
+              ) : collected === -1 ? (
+                <FormattedMessage id="course_photos_collect_error" defaultMessage="Collecting photos failed. Try again." />
+              ) : (
+                <FormattedMessage
+                  id="course_photos_collected"
+                  defaultMessage="{count, plural, =0 {No new photos found.} one {# new photo added.} other {# new photos added.}}"
+                  values={{ count: collected }}
+                />
+              )}
+            </Text>
+          ) : null}
           {addError ? (
             <Text fontSize="sm" color="error.500" mb={2}>
               {addError}

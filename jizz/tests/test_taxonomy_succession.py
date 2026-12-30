@@ -7,7 +7,7 @@ from jizz.models import (
 )
 from jizz.services.taxonomy_succession import (
     apply_succession, classify_held_media, collect_media, match_taxon, reconcile_countries,
-    rescore_commonness,
+    repair_species_countries, rescore_commonness,
 )
 from jizz.services.taxonomy_sync import apply_proposed, detect_changes
 from media.models import Media
@@ -388,3 +388,54 @@ class DemoteRetiredSpeciesCommandTests(TestCase):
         call_command('demote_retired_species', stdout=StringIO())  # idempotent
         old.refresh_from_db()
         self.assertEqual(old.name_latin, 'Calonectris diomedea diomedea')
+
+
+class RepairSpeciesCountriesTests(TestCase):
+    """A split that was never recorded: the continuing species kept the old lumped country list."""
+
+    def setUp(self):
+        self.us = Country.objects.create(code='US', name='United States')
+        self.gb = Country.objects.create(code='GB', name='United Kingdom')
+        self.nl = Country.objects.create(code='NL', name='Netherlands')
+        Country.objects.create(code='world', name='World', kind=Country.KIND_AGGREGATE)
+        Country.objects.create(code='US-EAST', name='Eastern US', kind=Country.KIND_AGGREGATE)
+        self.american = Species.objects.create(name='American Barn Owl', name_latin='Tyto furcata', code='brnowl')
+        self.western = Species.objects.create(name='Western Barn Owl', name_latin='Tyto alba', code='webowl1')
+        for country in (self.us, self.gb, self.nl):
+            CountrySpecies.objects.create(
+                country=country, species=self.american, status='native', frequency='common', frequency_pct=12.0,
+            )
+        CountrySpecies.objects.create(country=self.nl, species=self.western, status='native')
+        self.world = Country.objects.get(code='world')
+        CountrySpecies.objects.create(country=self.world, species=self.american)
+        self.lists = {'US': ['brnowl'], 'GB': ['webowl1'], 'NL': ['webowl1']}
+
+    def species(self):
+        return [self.american, self.western]
+
+    def rows(self, species):
+        return set(CountrySpecies.objects.filter(species=species).values_list('country_id', flat=True))
+
+    def test_dry_run_reports_and_writes_nothing(self):
+        stats = repair_species_countries(self.species(), fetch=lambda c: self.lists.get(c))
+        self.assertEqual((stats['added'], stats['removed']), (1, 2))
+        self.assertEqual(self.rows(self.american), {'US', 'GB', 'NL', 'world'})
+        self.assertEqual(self.rows(self.western), {'NL'})
+
+    def test_apply_gives_each_species_the_regions_ebird_lists(self):
+        stats = repair_species_countries(self.species(), fetch=lambda c: self.lists.get(c), apply=True)
+        self.assertEqual(self.rows(self.american), {'US', 'world'})   # world is not an eBird region: untouched
+        self.assertEqual(self.rows(self.western), {'GB', 'NL'})
+        self.assertEqual({(r['country_id'], r['species_code']) for r in stats['removed_snapshot']},
+                         {('GB', 'brnowl'), ('NL', 'brnowl')})
+        # the new row borrows status and commonness from the lumped species' row there
+        gb = CountrySpecies.objects.get(country=self.gb, species=self.western)
+        self.assertEqual((gb.status, gb.frequency, gb.frequency_pct), ('native', 'common', 12.0))
+
+    def test_regions_that_could_not_be_fetched_or_came_back_empty_are_left_alone(self):
+        lists = {'US': None, 'GB': [], 'NL': ['webowl1']}
+        stats = repair_species_countries(self.species(), fetch=lambda c: lists.get(c), apply=True)
+        self.assertEqual(self.rows(self.american), {'US', 'GB', 'world'})
+        self.assertEqual(self.rows(self.western), {'NL'})
+        self.assertEqual(stats['unverified'], 2)
+        self.assertEqual((stats['added'], stats['removed']), (0, 1))
