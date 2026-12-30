@@ -8,7 +8,6 @@ import {
   ActivityIndicator,
   KeyboardAvoidingView,
   Platform,
-  useWindowDimensions,
 } from 'react-native';
 import { useRoute, useNavigation, RouteProp } from '@react-navigation/native';
 import { ExpertSpeciesInput } from '../components/ExpertSpeciesInput';
@@ -49,8 +48,10 @@ import { useDelayedFlag } from '../hooks/useDelayedFlag';
 import {
   questionMediaBlockHeight,
   questionMediaStageHeight,
-  widePlayMediaHeight,
 } from '../constants/questionMediaLayout';
+import { AnswerGrid, MediaSlot, tabletAnswerStyle, useKeepStageOnKeyboard, useTabletStage, StageFooter } from '../components/PlayStage';
+import { TABLET_TYPING_MEDIA_MIN_HEIGHT } from '../lib/tabletLayout';
+import { TABLET_PAGE_PADDING } from '../lib/tabletLayout';
 import { useTranslation } from '../i18n/TranslationContext';
 import { getChallengeCountryName } from '../i18n/countryNames';
 import { useGame } from '../context/GameContext';
@@ -408,17 +409,10 @@ export function ChallengePlayScreen() {
   const options = question?.options ?? [];
   const hasOptions = options.length > 0;
   const answersEnabled = answersEnabledForMedia(mediaType, mediaReady);
-  const { width: screenWidth, height: screenHeight } = useWindowDimensions();
-  const mediaHeight = widePlayMediaHeight(screenWidth, screenHeight);
-  const videoHeight = mediaHeight;
-  const mediaStageHeight = questionMediaStageHeight(
-    mediaType as 'images' | 'video' | 'audio',
-    { imageHeight: mediaHeight, videoHeight },
-  );
-  const mediaBlockHeight = questionMediaBlockHeight(
-    mediaType as 'images' | 'video' | 'audio',
-    { imageHeight: mediaHeight, videoHeight },
-  );
+  const { tablet, width: screenWidth, onViewportLayout, stageHeight } = useTabletStage();
+  const stageScrollRef = useKeepStageOnKeyboard(tablet && isExpert);
+  const mediaStageHeight = questionMediaStageHeight(mediaType as 'images' | 'video' | 'audio');
+  const mediaBlockHeight = questionMediaBlockHeight(mediaType as 'images' | 'video' | 'audio');
 
   const mediaLength = question ? mediaArrayLengthForQuestion(question, mediaType) : 0;
   const currentMediaIdx =
@@ -732,6 +726,15 @@ export function ChallengePlayScreen() {
   const optionsLocked = submitting || feedback !== null || timerExpired || !answersEnabled;
   const displayName = (s: QuestionOption | Species) =>
     speciesDisplayName(s, lang, expertSpecies);
+  const comparison =
+    answerResult && !answerResult.correct && answerResult.correctSpecies.id !== answerResult.userAnswer.id ? (
+      <ComparisonButton
+        species1Id={answerResult.correctSpecies.id}
+        species2Id={answerResult.userAnswer.id}
+        species1Name={displayName(answerResult.correctSpecies)}
+        species2Name={displayName(answerResult.userAnswer)}
+      />
+    ) : null;
 
   return (
     <ChallengePlayAudio
@@ -755,12 +758,15 @@ export function ChallengePlayScreen() {
       behavior={Platform.OS === 'ios' ? 'padding' : undefined}
     >
     <ScrollView
+      ref={stageScrollRef}
       style={styles.container}
-      contentContainerStyle={styles.content}
+      contentContainerStyle={[styles.content, tablet && styles.contentTablet]}
+      onLayout={onViewportLayout}
       keyboardShouldPersistTaps="always"
       keyboardDismissMode="none"
       testID="challengePlay.screen"
     >
+      <View style={tablet && { minHeight: stageHeight() }}>
       <View style={styles.row}>
         {levelLength > 0 && question ? (
           <Text style={styles.questionProgress}>
@@ -783,11 +789,15 @@ export function ChallengePlayScreen() {
           <Text style={styles.noJokers}>{t('no_jokers')}</Text>
         )}
       </View>
-      <View style={[styles.mediaWrap, { minHeight: mediaBlockHeight }]}>
-        {loadingNextQuestion ? (
+      <MediaSlot
+        fill={tablet}
+        minHeight={isExpert ? TABLET_TYPING_MEDIA_MIN_HEIGHT : undefined}
+        style={[styles.mediaWrap, !tablet && { minHeight: mediaBlockHeight }]}
+      >
+        {(slotHeight) => loadingNextQuestion ? (
           <>
             <QuestionLoadingFeather
-              height={mediaStageHeight}
+              height={slotHeight ?? mediaStageHeight}
               testID="challengePlay.advancingLoader"
             />
           </>
@@ -832,8 +842,8 @@ export function ChallengePlayScreen() {
           expandImageHint={t('expand_image_fullscreen_hint')}
           closeFullScreenLabel={t('close')}
           containerStyle={styles.challengeMediaWrap}
-          imageHeight={mediaHeight}
-          videoHeight={videoHeight}
+          imageHeight={slotHeight}
+          videoHeight={slotHeight}
           actionOverlay={
             answerResult !== null ? (
               showStepContinue ? (
@@ -873,8 +883,9 @@ export function ChallengePlayScreen() {
           }}
         />
         )}
-      </View>
+      </MediaSlot>
 
+      <View style={tablet && isSpeedChallenge ? styles.timerSlot : undefined}>
       {isSpeedChallenge && answerResult === null ? (
         <SpeedChallengeTimer
           speedSeconds={speedSeconds}
@@ -883,9 +894,11 @@ export function ChallengePlayScreen() {
           onExpire={handleSpeedTimeout}
         />
       ) : null}
+      </View>
 
       {hasOptions ? (
         <View style={styles.optionsSection}>
+          <AnswerGrid tablet={tablet} width={screenWidth}>
           {answerResult !== null ? (
             options.map((opt, idx) => {
               const isCorrect = opt.id === answerResult.correctSpecies.id;
@@ -895,6 +908,7 @@ export function ChallengePlayScreen() {
               return (
                 <SpeciesViewButton
                   key={opt.id}
+                  style={tablet && tabletAnswerStyle}
                   label={displayName(opt)}
                   onPress={() => setMediaSpecies(opt as SpeciesMediaData)}
                   variant={variant}
@@ -908,7 +922,7 @@ export function ChallengePlayScreen() {
             options.map((opt, idx) => (
               <TouchableOpacity
                 key={opt.id}
-                style={[styles.optionButton, optionsLocked && styles.optionButtonDisabled]}
+                style={[styles.optionButton, tablet && tabletAnswerStyle, optionsLocked && styles.optionButtonDisabled]}
                 onPress={() => giveAnswer(opt)}
                 disabled={optionsLocked}
                 testID={idx === 0 ? 'challengePlay.firstOption' : `challengePlay.option.${opt.id}`}
@@ -918,20 +932,16 @@ export function ChallengePlayScreen() {
               </TouchableOpacity>
             ))
           )}
-          {answerResult && !answerResult.correct && answerResult.correctSpecies && answerResult.userAnswer ? (
-            <ComparisonButton
-              species1Id={answerResult.correctSpecies.id}
-              species2Id={answerResult.userAnswer.id}
-              species1Name={displayName(answerResult.correctSpecies)}
-              species2Name={displayName(answerResult.userAnswer)}
-            />
-          ) : null}
+          </AnswerGrid>
+          {!tablet && comparison}
         </View>
       ) : isExpert ? (
         <View style={styles.expertSection}>
           {answerResult !== null ? (
             <View style={styles.expertAnswerButtons}>
+              <AnswerGrid tablet={tablet} width={screenWidth}>
               <SpeciesViewButton
+                style={tablet && tabletAnswerStyle}
                 label={displayName(answerResult.correctSpecies)}
                 onPress={() => setMediaSpecies(answerResult.correctSpecies as SpeciesMediaData)}
                 variant="correct"
@@ -941,6 +951,7 @@ export function ChallengePlayScreen() {
               />
               {!answerResult.correct && answerResult.userAnswer.id !== answerResult.correctSpecies.id && (
                 <SpeciesViewButton
+                  style={tablet && tabletAnswerStyle}
                   label={displayName(answerResult.userAnswer)}
                   onPress={() => setMediaSpecies(answerResult.userAnswer as SpeciesMediaData)}
                   variant="wrong"
@@ -949,14 +960,8 @@ export function ChallengePlayScreen() {
                   accessibilityLabel={displayName(answerResult.userAnswer)}
                 />
               )}
-              {!answerResult.correct && answerResult.correctSpecies.id !== answerResult.userAnswer.id ? (
-                <ComparisonButton
-                  species1Id={answerResult.correctSpecies.id}
-                  species2Id={answerResult.userAnswer.id}
-                  species1Name={displayName(answerResult.correctSpecies)}
-                  species2Name={displayName(answerResult.userAnswer)}
-                />
-              ) : null}
+              </AnswerGrid>
+              {!tablet && comparison}
             </View>
           ) : (
             <View style={styles.expertInputWrap}>
@@ -986,7 +991,12 @@ export function ChallengePlayScreen() {
         </View>
       ) : null}
 
-      <FlagMediaLink onPress={openFlagModal} label={t('this_seems_wrong')} />
+      {tablet ? (
+        <StageFooter left={<FlagMediaLink onPress={openFlagModal} label={t('this_seems_wrong')} />} right={comparison} />
+      ) : (
+        <FlagMediaLink onPress={openFlagModal} label={t('this_seems_wrong')} />
+      )}
+      </View>
 
       <SpeciesMediaModal
         visible={!!mediaSpecies}
@@ -1068,6 +1078,8 @@ const styles = StyleSheet.create({
   audioBtnText: { fontSize: 16, fontWeight: '600', color: colors.primary[800] },
   audioBtnTextPlaying: { color: colors.primary[50] },
   optionsSection: { marginTop: 8, gap: 10 },
+  contentTablet: { padding: TABLET_PAGE_PADDING },
+  timerSlot: { minHeight: 42 },
   optionButton: {
     backgroundColor: colors.primary[500],
     paddingVertical: 12,

@@ -17,6 +17,8 @@ import { boldParts, type CourseQuizQuestion } from '../lib/courseQuiz';
 import { prepareCourseQuiz } from '../lib/courseQuizRun';
 import { BoldText, CourseSoundButton, StepBar } from '../components/CourseParts';
 import { CourseQuizView } from '../components/CourseQuizView';
+import { useTabletStage } from '../components/PlayStage';
+import { cardPhotoHeight } from '../lib/tabletLayout';
 import { GameArtImage } from '../components/GameArtImage';
 import { getMoodImage } from '../constants/birdrMoodImages';
 import { useVisualStyle } from '../context/VisualStyleContext';
@@ -61,6 +63,7 @@ export function CourseLessonScreen() {
   const [quizRun, setQuizRun] = useState(0);
   const [result, setResult] = useState<{ score: number; total: number } | null>(null);
   const scrollRef = useRef<ScrollView>(null);
+  const { onViewportLayout, stageHeight } = useTabletStage();
 
   // A finished lesson with a good quiz score is a good moment to ask for a rating.
   useReviewPrompt(result != null && isGoodAccuracy(result.score, result.total));
@@ -114,7 +117,7 @@ export function CourseLessonScreen() {
   return (
     <View style={styles.container}>
       {step < doneStep && <StepBar total={birds.length + 2} current={step} label={t('step_n_of', { n: step + 1, total: birds.length + 2 })} />}
-      <ScrollView ref={scrollRef} contentContainerStyle={styles.content}>
+      <ScrollView ref={scrollRef} contentContainerStyle={styles.content} onLayout={onViewportLayout}>
         {step === 0 && <Intro lesson={lesson} t={t} onStart={() => go(birds.length ? 1 : quizStep)} />}
         {step > 0 && step < quizStep && (
           <BirdCard
@@ -131,6 +134,7 @@ export function CourseLessonScreen() {
         {step === quizStep && (
           <QuizStep
             key={quizRun}
+            stageHeight={stageHeight(16)}
             lesson={lesson}
             courseTexts={courseTexts}
             t={t}
@@ -168,7 +172,9 @@ function QuizStep({
   courseTexts,
   t,
   onDone,
+  stageHeight,
 }: {
+  stageHeight?: number;
   lesson: CourseLesson;
   courseTexts: CourseTexts;
   t: T;
@@ -190,7 +196,7 @@ function QuizStep({
       </View>
     );
   }
-  return <CourseQuizView questions={questions} texts={courseTexts.texts} srsCourse={courseTexts.srs ? lesson.course : null} onDone={onDone} />;
+  return <CourseQuizView questions={questions} texts={courseTexts.texts} srsCourse={courseTexts.srs ? lesson.course : null} onDone={onDone} stageHeight={stageHeight} />;
 }
 
 function Intro({ lesson, t, onStart }: { lesson: CourseLesson; t: T; onStart: () => void }) {
@@ -246,12 +252,13 @@ function BirdCard({
     ? compare.species_ids.map((id) => lesson.birds.find((b) => b.species_id === id)).filter((b): b is CourseBird => !!b)
     : [];
   const last = index === lesson.birds.length - 1;
+  const { tablet, width, height } = useTabletStage();
   return (
     <View style={styles.section}>
       <Text style={styles.kicker}>{t('bird_n_of', { n: index + 1, total: lesson.birds.length })}</Text>
       {photo && (
-        <View style={styles.photoFrame}>
-          <Image source={{ uri: photo.url }} style={styles.photo} resizeMode="cover" accessibilityLabel={bird.name} />
+        <View style={[styles.photoFrame, tablet && { aspectRatio: undefined, height: cardPhotoHeight(width, height, 4 / 3, 16) }]}>
+          <Image source={{ uri: photo.url }} style={styles.photo} resizeMode={tablet ? 'contain' : 'cover'} accessibilityLabel={bird.name} />
           {!!bird.plumage && (
             <View style={styles.plumage}>
               <Text style={styles.plumageText}>{bird.plumage}</Text>

@@ -9,9 +9,11 @@ import {
   ActivityIndicator,
   Keyboard,
   Platform,
+  useWindowDimensions,
 } from 'react-native';
 import { ensureSoftwareKeyboardShown } from '../../modules/software-keyboard';
 import { colors } from '../theme';
+import { isTabletWindow, TABLET_SUGGESTIONS_WIDTH } from '../lib/tabletLayout';
 
 export type ExpertSpeciesOption = { id: string; title: string };
 
@@ -51,6 +53,8 @@ export function ExpertSpeciesInput({
 }: Props) {
   const [query, setQuery] = useState('');
   const [focused, setFocused] = useState(false);
+  const { width, height } = useWindowDimensions();
+  const tablet = isTabletWindow(width, height);
   const inputRef = useRef<TextInput>(null);
   const keyboardVisibleRef = useRef(false);
   const showKeyboardTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
@@ -127,7 +131,7 @@ export function ExpertSpeciesInput({
       {showList ? (
         // Opens above the input so the on-screen keyboard doesn't cover it, unless inline.
         <ScrollView
-          style={listPlacement === 'inline' ? styles.listInline : styles.list}
+          style={listPlacement === 'inline' ? styles.listInline : [styles.list, tablet && styles.listTablet]}
           keyboardShouldPersistTaps="always"
           nestedScrollEnabled
         >
@@ -186,6 +190,7 @@ const styles = StyleSheet.create({
     shadowRadius: 6,
     shadowOffset: { width: 0, height: -2 },
   },
+  listTablet: { left: undefined, width: TABLET_SUGGESTIONS_WIDTH },
   listInline: {
     maxHeight: 240,
     marginTop: 4,

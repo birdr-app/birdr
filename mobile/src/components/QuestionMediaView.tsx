@@ -512,6 +512,7 @@ export function QuestionMediaView({
       {mediaType === 'audio' && soundUri && (
         <>
           <MediaStage feedbackOverlay={feedbackOverlay} chromeOverlay={chromeOverlay} actionOverlay={actionOverlay}>
+            <View style={imageHeight != null && [styles.audioFrame, { height: imageHeight }]}>
             {pulsatingStyle ? (
               <Animated.View style={soundPlaying ? pulsatingStyle : undefined}>
                 <TouchableOpacity
@@ -537,6 +538,7 @@ export function QuestionMediaView({
                 </Text>
               </TouchableOpacity>
             )}
+            </View>
           </MediaStage>
         </>
       )}
@@ -747,6 +749,7 @@ const styles = StyleSheet.create({
     borderColor: colors.primary[500],
   },
   nextImageButtonText: { color: colors.primary[700], fontSize: 16, fontWeight: '600' },
+  audioFrame: { justifyContent: 'center', borderRadius: 8, backgroundColor: colors.primary[50], paddingHorizontal: 24 },
   mediaLink: {
     paddingVertical: 16,
     paddingHorizontal: 20,

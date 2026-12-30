@@ -8,7 +8,6 @@ import {
   ActivityIndicator,
   KeyboardAvoidingView,
   Platform,
-  useWindowDimensions,
   Animated,
 } from 'react-native';
 import { useNavigation, useRoute, useFocusEffect, useIsFocused } from '@react-navigation/native';
@@ -24,9 +23,10 @@ import { useDelayedFlag } from '../hooks/useDelayedFlag';
 import {
   questionMediaBlockHeight,
   questionMediaStageHeight,
-  WIDE_PLAY_MIN_WIDTH,
-  widePlayMediaHeight,
 } from '../constants/questionMediaLayout';
+import { TABLET_PAGE_PADDING } from '../lib/tabletLayout';
+import { AnswerGrid, MediaSlot, StageFooter, tabletAnswerStyle, useKeepStageOnKeyboard, useTabletStage } from '../components/PlayStage';
+import { TABLET_TYPING_MEDIA_MIN_HEIGHT } from '../lib/tabletLayout';
 import { SpeciesMediaModal, type SpeciesMediaData } from '../components/SpeciesMediaModal';
 import { PracticeSpeciesLinks } from '../components/PracticeSpeciesLinks';
 import { SpeciesViewButton } from '../components/SpeciesViewButton';
@@ -216,20 +216,10 @@ export function GamePlayScreen() {
   const currentIndex = mediaSlotIndexFromQuestion({ number: mediaIndex }, mediaLength);
   const lang = game?.language || (player as any)?.language;
 
-  const { width: screenWidth, height: screenHeight } = useWindowDimensions();
-  const isWide = screenWidth >= WIDE_PLAY_MIN_WIDTH;
-  const maxMediaHeight = widePlayMediaHeight(screenWidth, screenHeight);
-  const mediaHeight = maxMediaHeight;
-  const videoHeight = maxMediaHeight;
-  const optionWidth = isWide ? (screenWidth - 24 * 2 - 12) / 2 : undefined;
-  const mediaStageHeight = questionMediaStageHeight(
-    mediaType as 'images' | 'video' | 'audio',
-    { imageHeight: mediaHeight, videoHeight }
-  );
-  const mediaBlockHeight = questionMediaBlockHeight(
-    mediaType as 'images' | 'video' | 'audio',
-    { imageHeight: mediaHeight, videoHeight }
-  );
+  const { tablet, width: screenWidth, onViewportLayout, stageHeight } = useTabletStage();
+  const stageScrollRef = useKeepStageOnKeyboard(tablet && game?.level === 'expert');
+  const mediaStageHeight = questionMediaStageHeight(mediaType as 'images' | 'video' | 'audio');
+  const mediaBlockHeight = questionMediaBlockHeight(mediaType as 'images' | 'video' | 'audio');
 
   // When coming from daily challenge with gameToken/playerToken in params, ensure we have game and player (context may not have updated yet)
   const dailyLoadCancelled = useRef(false);
@@ -636,6 +626,16 @@ export function GamePlayScreen() {
   const answersEnabled = answersEnabledForMedia(mediaType, mediaReady);
   const leagueSpeedSeconds = isLeagueGame ? game.speed_seconds || LEAGUE_SPEED_SECONDS : null;
   const timedOut = !!question && timedOutQuestionId === question.id;
+  const showScores = !isPracticeGame && !flockSlug && !isLeagueGame && players.length > 0;
+  const comparison =
+    answer && !answer.correct && !timedOut && answer.species && answer.answer ? (
+      <ComparisonButton
+        species1Id={answer.species.id}
+        species2Id={answer.answer.id}
+        species1Name={speciesDisplayName(answer.species, lang, expertSpecies)}
+        species2Name={speciesDisplayName(answer.answer, lang, expertSpecies)}
+      />
+    ) : null;
 
   const currentMedia = image || video || sound;
   const showPlaceholder = (mediaType === 'images' && (!imageUri || imageError)) ||
@@ -700,8 +700,10 @@ export function GamePlayScreen() {
       behavior={Platform.OS === 'ios' ? 'padding' : undefined}
     >
     <ScrollView
+      ref={stageScrollRef}
       style={styles.container}
-      contentContainerStyle={styles.content}
+      contentContainerStyle={[styles.content, tablet && styles.contentTablet]}
+      onLayout={onViewportLayout}
       keyboardShouldPersistTaps="always"
       keyboardDismissMode="none"
       testID="gamePlay.screen"
@@ -714,6 +716,7 @@ export function GamePlayScreen() {
         onSuccess={onFlagSuccess}
       />
 
+      <View style={tablet && { minHeight: stageHeight() }}>
       {isPracticeGame ? (
         <>
           <View style={styles.pairPracticeHeader}>
@@ -741,11 +744,15 @@ export function GamePlayScreen() {
         </>
       ) : null}
 
-      <View style={[styles.mediaWrap, { minHeight: mediaBlockHeight }]}>
-      {advancingQuestion ? (
+      <MediaSlot
+        fill={tablet}
+        minHeight={isExpert ? TABLET_TYPING_MEDIA_MIN_HEIGHT : undefined}
+        style={[styles.mediaWrap, !tablet && { minHeight: mediaBlockHeight }]}
+      >
+      {(slotHeight) => advancingQuestion ? (
         <>
           <QuestionLoadingFeather
-            height={mediaStageHeight}
+            height={slotHeight ?? mediaStageHeight}
             testID="gamePlay.advancingLoader"
           />
         </>
@@ -792,8 +799,8 @@ export function GamePlayScreen() {
         expandImageHint={t('expand_image_fullscreen_hint')}
         closeFullScreenLabel={t('close')}
         containerStyle={styles.mediaInner}
-        imageHeight={mediaHeight}
-        videoHeight={videoHeight}
+        imageHeight={slotHeight}
+        videoHeight={slotHeight}
         actionOverlay={
           done && resultsReadyForCurrentQuestion ? (
             <TouchableOpacity
@@ -847,13 +854,14 @@ export function GamePlayScreen() {
         }}
       />
       )}
+      </MediaSlot>
       {showSlowMediaLoad ? (
         <Text style={styles.mediaSlowHint} testID="gamePlay.slowMediaHint">
           {t('loading_taking_long')}
         </Text>
       ) : null}
-      </View>
 
+      <View style={tablet && leagueSpeedSeconds ? styles.timerSlot : undefined}>
       {question && leagueSpeedSeconds && !answer && !timedOut ? (
         <SpeedChallengeTimer
           speedSeconds={leagueSpeedSeconds}
@@ -863,9 +871,11 @@ export function GamePlayScreen() {
         />
       ) : null}
       {timedOut ? <Text style={styles.timeUpText}>{t('speed_challenge_time_up')}</Text> : null}
+      </View>
 
       {hasOptions ? (
-        <View style={[styles.options, isWide && styles.optionsWide]}>
+        <View style={styles.options}>
+          <AnswerGrid tablet={tablet} width={screenWidth}>
           {question.options!.map((opt, i) => {
             // On a timeout the server stores a stand-in wrong option; don't mark it as the player's pick.
             const isChosen = !timedOut && answer?.answer?.id === opt.id;
@@ -873,6 +883,8 @@ export function GamePlayScreen() {
             const isWrong = !timedOut && answer && !answer.correct && answer.answer?.id === opt.id;
             const optionContent = answer ? (
               <SpeciesViewButton
+                key={opt.id}
+                style={tablet && tabletAnswerStyle}
                 label={speciesDisplayName(opt, lang, expertSpecies)}
                 onPress={() => setMediaSpecies(opt as SpeciesMediaData)}
                 variant={isCorrect ? 'correct' : isWrong || isChosen ? 'wrong' : 'revealed'}
@@ -880,8 +892,10 @@ export function GamePlayScreen() {
               />
             ) : (
               <TouchableOpacity
+                key={opt.id}
                 style={[
                   styles.optionButton,
+                  tablet && tabletAnswerStyle,
                   ((submittingId !== null && !(submittingId === opt.id)) || !answersEnabled || timedOut) && styles.optionDisabled,
                 ]}
                 onPress={() => handleAnswer(opt)}
@@ -897,28 +911,17 @@ export function GamePlayScreen() {
                 </View>
               </TouchableOpacity>
             );
-            if (isWide && optionWidth != null) {
-              return (
-                <View key={i} style={[styles.optionButtonWrapper, { width: optionWidth }]}>
-                  {optionContent}
-                </View>
-              );
-            }
-            return <React.Fragment key={i}>{optionContent}</React.Fragment>;
+            return optionContent;
           })}
-          {answer && !answer.correct && !timedOut && answer.species && answer.answer ? (
-            <ComparisonButton
-              species1Id={answer.species.id}
-              species2Id={answer.answer.id}
-              species1Name={speciesDisplayName(answer.species, lang, expertSpecies)}
-              species2Name={speciesDisplayName(answer.answer, lang, expertSpecies)}
-            />
-          ) : null}
+          </AnswerGrid>
+          {!tablet && comparison}
         </View>
       ) : showExpertInput ? (
         answer ? (
           <View style={styles.options}>
+            <AnswerGrid tablet={tablet} width={screenWidth}>
             <SpeciesViewButton
+              style={tablet && tabletAnswerStyle}
               label={answer.species ? speciesDisplayName(answer.species, lang, expertSpecies) : '—'}
               onPress={() => answer.species && setMediaSpecies(answer.species as SpeciesMediaData)}
               variant="correct"
@@ -926,20 +929,15 @@ export function GamePlayScreen() {
             />
             {!answer.correct && answer.answer && (
               <SpeciesViewButton
+                style={tablet && tabletAnswerStyle}
                 label={speciesDisplayName(answer.answer, lang, expertSpecies)}
                 onPress={() => setMediaSpecies(answer.answer as SpeciesMediaData)}
                 variant="wrong"
                 icon="wrong"
               />
             )}
-            {!answer.correct && answer.species && answer.answer ? (
-              <ComparisonButton
-                species1Id={answer.species.id}
-                species2Id={answer.answer.id}
-                species1Name={speciesDisplayName(answer.species, lang, expertSpecies)}
-                species2Name={speciesDisplayName(answer.answer, lang, expertSpecies)}
-              />
-            ) : null}
+            </AnswerGrid>
+            {!tablet && comparison}
           </View>
         ) : (
           <View style={styles.expertInputWrap}>
@@ -970,7 +968,23 @@ export function GamePlayScreen() {
         <Text style={styles.muted}>Free answer not implemented.</Text>
       )}
 
-      <FlagMediaLink onPress={openFlagModal} label={t('this_seems_wrong')} />
+      {tablet ? (
+        <StageFooter left={<FlagMediaLink onPress={openFlagModal} label={t('this_seems_wrong')} />} right={comparison}>
+          {showScores
+            ? players.map((p, i) => (
+                <View key={i} style={styles.scoreChip}>
+                  <Text style={styles.scoreChipName} numberOfLines={1}>{p.name}</Text>
+                  {p.status === 'correct' ? <Text style={styles.scoreChipCorrect}>✓</Text> : null}
+                  {p.status === 'incorrect' ? <Text style={styles.scoreChipWrong}>✗</Text> : null}
+                  <Text style={styles.scoreChipScore}>{p.score ?? 0}</Text>
+                </View>
+              ))
+            : null}
+        </StageFooter>
+      ) : (
+        <FlagMediaLink onPress={openFlagModal} label={t('this_seems_wrong')} />
+      )}
+      </View>
 
 
       {isPracticeGame &&
@@ -1016,7 +1030,7 @@ export function GamePlayScreen() {
         </View>
       ) : null}
 
-      {!isPracticeGame && !flockSlug && !isLeagueGame && players.length > 0 ? (
+      {showScores ? (
         <View style={styles.playersSection}>
           <Text style={styles.sectionTitle}>{t('scores')}</Text>
           {players.map((p, i) => (
@@ -1270,8 +1284,23 @@ const styles = StyleSheet.create({
   expertSubmitting: { flexDirection: 'row', alignItems: 'center', gap: 8, paddingVertical: 8, marginBottom: 8 },
   expertSubmittingText: { fontSize: 14, color: colors.primary[600] },
   options: { gap: 10 },
-  optionsWide: { flexDirection: 'row', flexWrap: 'wrap', gap: 10 },
-  optionButtonWrapper: { marginBottom: 0 },
+  contentTablet: { padding: TABLET_PAGE_PADDING },
+  timerSlot: { minHeight: 42 },
+  scoreChip: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 6,
+    paddingVertical: 6,
+    paddingHorizontal: 12,
+    borderRadius: 999,
+    backgroundColor: colors.primary[50],
+    borderWidth: 1,
+    borderColor: colors.primary[200],
+  },
+  scoreChipName: { maxWidth: 120, fontSize: 14, color: colors.primary[800] },
+  scoreChipCorrect: { fontSize: 14, fontWeight: '700', color: colors.success[500] },
+  scoreChipWrong: { fontSize: 14, fontWeight: '700', color: colors.error[500] },
+  scoreChipScore: { fontSize: 15, fontWeight: '700', color: colors.primary[700] },
   optionButton: {
     backgroundColor: colors.primary[500],
     paddingVertical: 12,

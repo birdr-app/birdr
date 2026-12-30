@@ -6,7 +6,6 @@ import {
   ScrollView,
   StyleSheet,
   ActivityIndicator,
-  useWindowDimensions,
 } from 'react-native';
 import { useRoute, useNavigation, RouteProp } from '@react-navigation/native';
 import { NativeStackNavigationProp } from '@react-navigation/native-stack';
@@ -41,7 +40,9 @@ import { SurvivalMilestone, type SurvivalMilestoneKind } from '../components/Sur
 import { isStalePlayQuestion } from '../game/applyIncomingQuestion';
 import { useResumeResync } from '../hooks/useResumeResync';
 import { PlayReloadButton } from '../components/PlayReloadButton';
-import { questionMediaBlockHeight, questionMediaStageHeight, widePlayMediaHeight } from '../constants/questionMediaLayout';
+import { questionMediaBlockHeight, questionMediaStageHeight } from '../constants/questionMediaLayout';
+import { AnswerGrid, MediaSlot, StageFooter, tabletAnswerStyle, useTabletStage } from '../components/PlayStage';
+import { TABLET_PAGE_PADDING } from '../lib/tabletLayout';
 import { useTranslation } from '../i18n/TranslationContext';
 import type { SurvivalPlayParams } from '../hooks/useStartSurvival';
 
@@ -313,10 +314,9 @@ export function SurvivalPlayScreen() {
     }
   }, [flagMediaInfo?.id, playerToken]);
 
-  const { width: screenWidth, height: screenHeight } = useWindowDimensions();
-  const mediaHeight = widePlayMediaHeight(screenWidth, screenHeight);
-  const mediaStageHeight = questionMediaStageHeight('images', { imageHeight: mediaHeight, videoHeight: mediaHeight });
-  const mediaBlockHeight = questionMediaBlockHeight('images', { imageHeight: mediaHeight, videoHeight: mediaHeight });
+  const { tablet, width: screenWidth, onViewportLayout, stageHeight } = useTabletStage();
+  const mediaStageHeight = questionMediaStageHeight('images');
+  const mediaBlockHeight = questionMediaBlockHeight('images');
 
   if (!gameToken || !playerToken) {
     return (
@@ -364,10 +364,26 @@ export function SurvivalPlayScreen() {
   const optionsLocked = submitting || feedback !== null || timerExpired || !answersEnabled || runOver;
   const options = question.options ?? [];
   const recordToBeat = countryRecord ?? 0;
+  const comparison =
+    answerResult && !answerResult.correct && answerResult.correctSpecies && answerResult.userAnswer ? (
+      <ComparisonButton
+        species1Id={answerResult.correctSpecies.id}
+        species2Id={answerResult.userAnswer.id}
+        species1Name={displayName(answerResult.correctSpecies, lang)}
+        species2Name={displayName(answerResult.userAnswer, lang)}
+      />
+    ) : null;
+  const flagLink = !runOver && !advancing ? <FlagMediaLink onPress={openFlagModal} label={t('this_seems_wrong')} /> : null;
 
   return (
     <View style={styles.container}>
-      <ScrollView style={styles.container} contentContainerStyle={styles.content} testID="survivalPlay.screen">
+      <ScrollView
+        style={styles.container}
+        contentContainerStyle={[styles.content, tablet && styles.contentTablet]}
+        onLayout={onViewportLayout}
+        testID="survivalPlay.screen"
+      >
+        <View style={tablet && { minHeight: stageHeight() }}>
         <View style={styles.statsRow}>
           <View style={styles.streakPill} accessibilityLabel={t('survival_streak_a11y', { count: streak })}>
             <FontAwesome5 name="fire" solid size={18} color={colors.primary[50]} />
@@ -381,9 +397,9 @@ export function SurvivalPlayScreen() {
           </View>
         </View>
 
-        <View style={[styles.mediaWrap, { minHeight: mediaBlockHeight }]}>
-          {advancing ? (
-            <QuestionLoadingFeather height={mediaStageHeight} testID="survivalPlay.advancingLoader" />
+        <MediaSlot fill={tablet} style={[styles.mediaWrap, !tablet && { minHeight: mediaBlockHeight }]}>
+          {(slotHeight) => advancing ? (
+            <QuestionLoadingFeather height={slotHeight ?? mediaStageHeight} testID="survivalPlay.advancingLoader" />
           ) : (
             <QuestionMediaView
               mediaType="images"
@@ -410,8 +426,8 @@ export function SurvivalPlayScreen() {
               closeFullScreenLabel={t('close')}
               onFlagPress={runOver ? undefined : openFlagModal}
               flagLabel={t('this_seems_wrong')}
-              imageHeight={mediaHeight}
-              videoHeight={mediaHeight}
+              imageHeight={slotHeight}
+              videoHeight={slotHeight}
               onMediaReady={onMediaReady}
               feedbackOverlay={
                 showFeedback && feedback !== null ? (
@@ -433,8 +449,9 @@ export function SurvivalPlayScreen() {
               }
             />
           )}
-        </View>
+        </MediaSlot>
 
+        <View style={tablet && styles.timerSlot}>
         {answerResult === null && !advancing ? (
           <SpeedChallengeTimer
             speedSeconds={question.game?.speed_seconds || SURVIVAL_SECONDS}
@@ -444,8 +461,10 @@ export function SurvivalPlayScreen() {
             onExpire={() => void giveAnswer(undefined, true)}
           />
         ) : null}
+        </View>
 
         <View style={styles.optionsSection}>
+          <AnswerGrid tablet={tablet} width={screenWidth}>
           {answerResult !== null
             ? options.map((opt) => {
                 const isCorrect = opt.id === answerResult.correctSpecies?.id;
@@ -453,6 +472,7 @@ export function SurvivalPlayScreen() {
                 return (
                   <SpeciesViewButton
                     key={opt.id}
+                    style={tablet && tabletAnswerStyle}
                     label={displayName(opt, lang)}
                     onPress={() => {
                       // Only after a miss: a correct answer moves on to the next bird within a second.
@@ -469,7 +489,7 @@ export function SurvivalPlayScreen() {
             : options.map((opt, idx) => (
                 <TouchableOpacity
                   key={opt.id}
-                  style={[styles.optionButton, optionsLocked && styles.optionButtonDisabled]}
+                  style={[styles.optionButton, tablet && tabletAnswerStyle, optionsLocked && styles.optionButtonDisabled]}
                   onPress={() => void giveAnswer(opt)}
                   disabled={optionsLocked}
                   testID={idx === 0 ? 'survivalPlay.firstOption' : `survivalPlay.option.${opt.id}`}
@@ -478,16 +498,15 @@ export function SurvivalPlayScreen() {
                   <Text style={styles.optionButtonText}>{displayName(opt, lang)}</Text>
                 </TouchableOpacity>
               ))}
-          {answerResult && !answerResult.correct && answerResult.correctSpecies && answerResult.userAnswer ? (
-            <ComparisonButton
-              species1Id={answerResult.correctSpecies.id}
-              species2Id={answerResult.userAnswer.id}
-              species1Name={displayName(answerResult.correctSpecies, lang)}
-              species2Name={displayName(answerResult.userAnswer, lang)}
-            />
-          ) : null}
+          </AnswerGrid>
+          {!tablet && comparison}
         </View>
-        {!runOver && !advancing ? <FlagMediaLink onPress={openFlagModal} label={t('this_seems_wrong')} /> : null}
+        {tablet ? (
+          <StageFooter left={flagLink} right={comparison} />
+        ) : (
+          flagLink
+        )}
+        </View>
       </ScrollView>
       <SpeciesMediaModal
         visible={!!mediaSpecies}
@@ -556,6 +575,8 @@ const styles = StyleSheet.create({
   },
   primaryButtonText: { fontSize: 16, fontWeight: '600', color: colors.primary[50] },
   optionsSection: { marginTop: 8, gap: 10 },
+  contentTablet: { padding: TABLET_PAGE_PADDING },
+  timerSlot: { minHeight: 42 },
   optionButton: {
     backgroundColor: colors.primary[500],
     paddingVertical: 12,
