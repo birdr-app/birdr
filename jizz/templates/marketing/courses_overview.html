@@ -1,0 +1,89 @@
+{% extends "marketing/base.html" %}
+{% block extra_head %}
+{% include "marketing/_course_beta_css.html" %}
+<style>
+  .courses-list { list-style: none; padding: 0; margin: 14px 0 0; display: grid; gap: 10px; }
+  .course-card { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-md); padding: 14px 16px; text-decoration: none; color: var(--ink); }
+  .course-card:hover { border-color: var(--canopy); }
+  .course-card strong { display: block; font-size: 1.08rem; }
+  .course-card .course-meta { color: var(--ink-muted); font-size: .92rem; }
+  .course-tag { display: inline-block; margin-left: 8px; padding: 1px 8px; border-radius: 999px; background: #FEF9C3; border: 1px solid #CA8A04; color: #422006; font-size: .72rem; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; vertical-align: middle; }
+  .course-go { font-weight: 700; color: var(--canopy); white-space: nowrap; }
+  .request-card { margin-top: 12px; padding: 18px 20px; background: var(--canopy-soft); border-radius: var(--radius-lg); }
+  .request-card .feedback-form { max-width: 34rem; }
+  .request-card select { width: 100%; font: inherit; padding: 10px 12px; border: 1px solid var(--birdr-200); border-radius: 10px; background: #fff; color: var(--ink); }
+</style>
+{% endblock %}
+{% block content %}
+{% include "marketing/_course_beta.html" %}
+<section class="hero">
+  <h1>{{ t.h1 }}</h1>
+  <p class="lead">{{ t.lead }}</p>
+</section>
+
+{% for level, courses in groups.items %}
+<section>
+  <h2>{{ level }}</h2>
+  <ul class="courses-list">
+    {% for course in courses %}
+    <li>
+      <a class="course-card" href="{{ course.href }}">
+        <span>
+          <strong>{{ course.title }}{% if course.beta %}<span class="course-tag">{{ t.tag }}</span>{% endif %}</strong>
+          <span class="course-meta">{{ course.region }} · {{ course.language }} · {{ course.lessons_label }}</span>
+        </span>
+        <span class="course-go">{{ t.open }}</span>
+      </a>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endfor %}
+
+<section id="request-course">
+  <h2>{{ t.request_h2 }}</h2>
+  <div class="request-card">
+    {% if sent == 'request-1' %}
+    <p class="form-note">{{ t.request_thanks }}</p>
+    {% else %}
+    <p>{{ t.request_intro }}</p>
+    {% if sent == 'request-missing' %}<p class="form-error">{{ t.request_missing }}</p>
+    {% elif sent == 'request-email' %}<p class="form-error">{{ ui.beta.email_error }}</p>{% endif %}
+    <form class="feedback-form" method="post" action="{{ '/site/feedback/'|mpath }}">
+      {% csrf_token %}
+      <input type="hidden" name="next" value="{{ request.path }}">
+      <input type="hidden" name="anchor" value="request-course">
+      <input type="hidden" name="kind" value="course-request">
+      <input type="hidden" name="started" value="{{ feedback_started }}">
+      <p class="hp-field">
+        <label for="course-website">Website</label>
+        <input id="course-website" type="text" name="website" tabindex="-1" autocomplete="off">
+      </p>
+      <p>
+        <label for="request-country">{{ t.country }}</label>
+        <input id="request-country" type="text" name="request_country" required maxlength="100" placeholder="{{ t.country_ph }}">
+      </p>
+      <p>
+        <label for="request-language">{{ t.language }} <span>({{ ui.beta.optional }})</span></label>
+        <input id="request-language" type="text" name="request_language" maxlength="100" placeholder="{{ t.language_ph }}">
+      </p>
+      <p>
+        <label for="request-level">{{ t.level }}</label>
+        <select id="request-level" name="request_level">
+          {% for value, label in t.level_options %}<option value="{{ value }}">{{ label }}</option>{% endfor %}
+        </select>
+      </p>
+      <p>
+        <label for="request-comment">{{ t.comment }} <span>({{ ui.beta.optional }})</span></label>
+        <textarea id="request-comment" name="comment" rows="3" maxlength="2000"></textarea>
+      </p>
+      <p>
+        <label for="request-email">{{ ui.beta.email }} <span>({{ ui.beta.optional }})</span></label>
+        <input id="request-email" type="email" name="email" maxlength="254" autocomplete="email">
+      </p>
+      <p><button class="btn" type="submit">{{ t.send_request }}</button></p>
+    </form>
+    {% endif %}
+  </div>
+</section>
+{% endblock %}

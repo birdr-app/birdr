@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tody 3D</title>
+<style>
+  :root { --sage:#DCECE2; --ink:#10201B; --leaf:#2f8a3a; --chest:#b5541a; }
+  * { box-sizing: border-box; }
+  html, body { margin:0; height:100%; background:var(--sage); color:var(--ink);
+    font:15px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif; overflow:hidden; }
+  #stage { position:fixed; inset:0; }
+  canvas { display:block; }
+  header { position:fixed; top:0; left:0; right:0; padding:14px 16px; display:flex; gap:12px;
+    align-items:baseline; pointer-events:none; }
+  header h1 { margin:0; font-size:20px; }
+  header span { opacity:.65; font-size:13px; }
+  #bar { position:fixed; left:0; right:0; bottom:0; padding:12px 16px 16px; display:flex; flex-wrap:wrap;
+    gap:8px; justify-content:center; align-items:center; background:linear-gradient(transparent, rgba(220,236,226,.95) 40%); }
+  button { font:inherit; padding:8px 14px; border-radius:999px; border:1px solid rgba(16,32,27,.25);
+    background:#fff; color:var(--ink); cursor:pointer; }
+  button:hover { border-color:var(--ink); }
+  button.on { background:var(--ink); color:#fff; border-color:var(--ink); }
+  label { display:flex; gap:6px; align-items:center; font-size:13px; margin-left:8px; }
+  #msg { position:fixed; top:48px; left:16px; font-size:13px; opacity:.7; }
+</style>
+</head>
+<body>
+<div id="stage"></div>
+<header><h1>Tody 3D</h1><span>procedural Motmot mascot · named parts · animation clips · GLB export</span></header>
+<div id="msg"></div>
+<div id="bar"></div>
+
+<script type="importmap">
+{ "imports": {
+  "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+  "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+} }
+</script>
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { GLTFExporter } from 'three/addons/exporters/GLTFExporter.js';
+
+/* ------------------------------------------------------------------ colours */
+const C = h => new THREE.Color(h);
+const OLIVE = C('#a9b45c'), CREAM = C('#ece4bd'), WHITE = C('#f7f1e1'),
+      CHEST = C('#b04e16'), CHEST_L = C('#cf6a22'), BLACK = C('#14100e'), TURQ = C('#17b4ea'),
+      OLIVE_B = C('#b3ba5e'), GREEN = C('#3a9a38'), BUFF = C('#e7dfa6'),
+      WING = C('#379c39'), WING_D = C('#2a8a3a'), TEAL = C('#1d8f8c'), BLUE = C('#1c6a96'),
+      TAIL = C('#3c9c3d'), TAIL_T = C('#1f7048'), LEG = C('#3a3430'), CLAW = C('#1b1714');
+
+const clamp01 = x => Math.min(1, Math.max(0, x));
+// smoothstep that also works with reversed edges (a > b)
+const sm = (a, b, x) => { const t = clamp01((x - a) / (b - a)); return t * t * (3 - 2 * t); };
+const hash = (x, y, z) => { const s = Math.sin(x * 127.1 + y * 311.7 + z * 74.7) * 43758.5453; return s - Math.floor(s); };
+
+/** Unit sphere with vertex colours from fn(direction, colourToFill). */
+function paintedSphere(fn, ws = 96, hs = 64) {
+  const geo = new THREE.SphereGeometry(1, ws, hs);
+  const pos = geo.attributes.position, col = new Float32Array(pos.count * 3), c = new THREE.Color();
+  for (let i = 0; i < pos.count; i++) {
+    const x = pos.getX(i), y = pos.getY(i), z = pos.getZ(i), len = Math.hypot(x, y, z) || 1;
+    const d = { x: x / len, y: y / len, z: z / len };
+    fn(d, c);
+    // subtle feather noise so flat colour does not look plastic
+    const k = 1 + (hash(x, y, z) - 0.5) * 0.09 + 0.035 * Math.sin(d.y * 38 + Math.abs(d.x) * 9);
+    col[i * 3] = c.r * k; col[i * 3 + 1] = c.g * k; col[i * 3 + 2] = c.b * k;
+  }
+  geo.setAttribute('color', new THREE.BufferAttribute(col, 3));
+  return geo;
+}
+const mat = (extra = {}) => new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.9, metalness: 0, ...extra });
+const flat = (hex, extra = {}) => new THREE.MeshStandardMaterial({ color: hex, roughness: 0.6, metalness: 0, ...extra });
+
+function mesh(geo, material, { pos = [0, 0, 0], scale = [1, 1, 1], rot = [0, 0, 0], name } = {}) {
+  const m = new THREE.Mesh(geo, material);
+  m.position.set(...pos); m.scale.set(...scale); m.rotation.set(...rot);
+  m.castShadow = true; m.receiveShadow = true;
+  if (name) m.name = name;
+  return m;
+}
+function group(name, pos = [0, 0, 0], rot = [0, 0, 0]) {
+  const g = new THREE.Group(); g.name = name; g.position.set(...pos); g.rotation.set(...rot); return g;
+}
+
+/* --------------------------------------------------------------- geometries */
+const headGeo = paintedSphere((d, c) => {
+  const phi = Math.atan2(Math.abs(d.x), d.z), y = d.y;
+  c.copy(OLIVE);
+  c.lerp(CREAM, sm(-0.12, -0.4, y) * sm(1.7, 1.0, phi));                   // throat
+  c.lerp(WHITE, sm(-0.25, -0.23, y) * sm(-0.15, -0.18, y) * sm(1.6, 1.4, phi) * sm(0.05, 0.3, phi)); // white line under the mask
+  const cap = Math.max(sm(0.15, 0.23, y), sm(1.85, 2.05, phi) * sm(-0.55, -0.3, y));                  // crown and nape
+  c.lerp(CHEST.clone().lerp(CHEST_L, sm(0.45, 1, y)), cap);
+  c.lerp(BLACK, sm(-0.18, -0.15, y) * sm(0.22, 0.19, y) * sm(1.9, 1.7, phi)); // mask through the eyes
+  // turquoise stripe above and behind each eye, tapering at both ends
+  if (phi > 0.5 && phi < 1.5) {
+    const t = (phi - 0.55) / 0.9, yc = 0.285 + t * 0.10, half = 0.055 * Math.pow(Math.max(Math.sin(Math.PI * t), 0), 0.5);
+    if (half > 0) c.lerp(TURQ, sm(half, half * 0.55, Math.abs(y - yc)));
+  }
+}, 192, 128);
+const bodyGeo = paintedSphere((d, c) => {
+  c.copy(OLIVE_B);
+  c.lerp(GREEN, sm(0.2, -0.4, d.z) * sm(-0.5, 0.2, d.y));                    // back
+  c.lerp(BUFF, sm(-0.1, -0.7, d.y) * sm(-0.2, 0.4, d.z));                    // pale belly
+}, 80, 56);
+const wingGeo = paintedSphere((d, c) => {
+  c.copy(WING).lerp(WING_D, sm(0.2, -0.4, d.y));
+  c.lerp(TEAL, sm(-0.35, -0.7, d.y));
+  c.lerp(BLUE, sm(-0.75, -0.95, d.y) * 0.8);
+}, 48, 32);
+const covertGeo = paintedSphere((d, c) => { c.copy(WING).lerp(GREEN, 0.5).lerp(WING_D, sm(0, -0.8, d.y) * 0.4); }, 40, 28);
+const tailGeo = paintedSphere((d, c) => { c.copy(TAIL).lerp(TAIL_T, sm(-0.1, -0.9, d.z)); }, 40, 28);
+
+/* ---------------------------------------------------------------- the model */
+function buildTody() {
+  const root = group('Root');
+  const body = group('Body'); root.add(body);
+
+  body.add(mesh(bodyGeo, mat(), { pos: [0, 1.15, 0], scale: [1.05, 0.95, 1.1], name: 'BodyMesh' }));
+
+  // wings hang from the shoulder pivots; +x is the character's left (glTF convention, front is +z)
+  for (const [side, s] of [['L', 1], ['R', -1]]) {
+    const w = group(`Wing_${side}`, [s * 0.97, 1.55, 0], [0, 0, s * 0.25]);
+    w.add(mesh(wingGeo, mat(), { pos: [s * 0.06, -0.58, -0.2], scale: [0.13, 0.82, 0.44], rot: [0.3, 0, 0], name: `WingMesh_${side}` }));
+    w.add(mesh(covertGeo, mat(), { pos: [s * 0.1, -0.33, -0.06], scale: [0.16, 0.5, 0.4], rot: [0.3, 0, 0], name: `Coverts_${side}` }));
+    body.add(w);
+  }
+
+  const tail = group('Tail', [0, 1.0, -1.0], [-0.2, 0, 0]);
+  tail.add(mesh(tailGeo, mat(), { pos: [0, 0, -0.7], scale: [0.3, 0.07, 0.9], name: 'TailMesh' }));
+  body.add(tail);
+
+  // head pivots at the neck so it can tilt, nod and turn
+  const head = group('Head', [0, 1.8, 0.1]); body.add(head);
+  const HC = [0, 0.3, 0.05], R = 1.1;
+  head.add(mesh(headGeo, mat(), { pos: HC, scale: [1.1, 1.05, 1.1], name: 'HeadMesh' }));
+
+  const Z = new THREE.Vector3(0, 0, 1);
+  for (const [side, s] of [['L', 1], ['R', -1]]) {
+    const y = 0.0, phi = 0.6, h = Math.sqrt(1 - y * y);
+    const dir = new THREE.Vector3(s * Math.sin(phi) * h, y, Math.cos(phi) * h).normalize();
+    const eye = group(`Eye_${side}`);
+    eye.position.set(HC[0] + dir.x * R * 0.93, HC[1] + dir.y * R * 0.9, HC[2] + dir.z * R * 0.93);
+    eye.quaternion.setFromUnitVectors(Z, dir);
+    const sph = new THREE.SphereGeometry(1, 28, 20);
+    eye.add(mesh(sph, flat('#eadfbf', { roughness: 0.5 }), { scale: [0.34, 0.34, 0.14], pos: [0, 0, 0] }));
+    eye.add(mesh(sph, flat('#5b2c10', { roughness: 0.35 }), { scale: [0.28, 0.28, 0.14], pos: [0, 0, 0.04] }));
+    eye.add(mesh(sph, flat('#0b0706', { roughness: 0.2 }), { scale: [0.19, 0.19, 0.14], pos: [0, 0, 0.08] }));
+    const hl = new THREE.MeshBasicMaterial({ color: '#ffffff' });
+    eye.add(mesh(sph, hl, { scale: [0.07, 0.07, 0.03], pos: [0.08, 0.09, 0.2] }));
+    eye.add(mesh(sph, hl, { scale: [0.035, 0.035, 0.02], pos: [-0.08, -0.07, 0.2] }));
+    head.add(eye);
+  }
+
+  // bill: upper cone fixed to the head, lower jaw on its own pivot so it can open
+  const billBase = [HC[0], HC[1] - 0.1, HC[2] + R * 0.93];
+  const cone = (r, len) => { const g = new THREE.ConeGeometry(r, len, 24); g.translate(0, len / 2, 0); g.rotateX(Math.PI / 2); return g; };
+  head.add(mesh(cone(0.26, 0.62), flat('#2b2826', { roughness: 0.45 }), { pos: [billBase[0], billBase[1] + 0.02, billBase[2] - 0.06], scale: [1.3, 0.72, 1], name: 'BillUpper' }));
+  const jaw = group('Jaw', [billBase[0], billBase[1] - 0.03, billBase[2] - 0.02]);
+  jaw.add(mesh(cone(0.22, 0.5), flat('#1d1b1a', { roughness: 0.5 }), { pos: [0, -0.06, -0.06], scale: [1.2, 0.5, 1], name: 'BillLower' }));
+  head.add(jaw);
+
+  // legs: shin from the hip, three toes forward and one back
+  for (const [side, s] of [['L', 1], ['R', -1]]) {
+    const leg = group(`Leg_${side}`, [s * 0.38, 0.5, 0.15]);
+    leg.add(mesh(new THREE.CylinderGeometry(0.06, 0.05, 0.5, 14), flat(LEG), { pos: [0, -0.25, 0], name: `Shin_${side}` }));
+    const foot = group(`Foot_${side}`, [0, -0.47, 0]);
+    for (const [ang, len] of [[-0.5, 0.22], [0, 0.26], [0.5, 0.22], [Math.PI, 0.17]]) {
+      const toe = group('Toe', [0, 0, 0], [0, ang * s, 0]);
+      const g = new THREE.CylinderGeometry(0.035, 0.03, len, 10); g.translate(0, len / 2, 0); g.rotateX(Math.PI / 2);
+      toe.add(mesh(g, flat(LEG)));
+      const claw = new THREE.ConeGeometry(0.035, 0.1, 10); claw.translate(0, 0.05, 0); claw.rotateX(Math.PI / 2 + 0.5);
+      toe.add(mesh(claw, flat(CLAW), { pos: [0, 0, len] }));
+      foot.add(toe);
+    }
+    leg.add(foot); root.add(leg);
+  }
+  return root;
+}
+
+/* --------------------------------------------------------------- animations */
+const Q = (x, y, z) => new THREE.Quaternion().setFromEuler(new THREE.Euler(x, y, z));
+const quatTrack = (node, times, eulers) =>
+  new THREE.QuaternionKeyframeTrack(`${node}.quaternion`, times, eulers.flatMap(e => Q(...e).toArray()));
+const vecTrack = (node, prop, times, vals) =>
+  new THREE.VectorKeyframeTrack(`${node}.${prop}`, times, vals.flat());
+
+// rest pose of every animated node; every clip fully specifies the pose so switching clips never leaves residue
+const REST = {
+  'Head.quaternion': [0, 0, 0], 'Jaw.quaternion': [0, 0, 0], 'Tail.quaternion': [-0.2, 0, 0],
+  'Wing_L.quaternion': [0, 0, 0.25], 'Wing_R.quaternion': [0, 0, -0.25],
+  'Leg_L.quaternion': [0, 0, 0], 'Leg_R.quaternion': [0, 0, 0],
+  'Root.position': [0, 0, 0], 'Body.scale': [1, 1, 1], 'Eye_L.scale': [1, 1, 1], 'Eye_R.scale': [1, 1, 1],
+};
+function clip(name, duration, over = {}) {
+  const tracks = [];
+  for (const key of Object.keys(REST)) {
+    const [node, prop] = key.split('.');
+    const o = over[key];
+    const times = o ? o.times : [0, duration];
+    const vals = o ? o.vals : [REST[key], REST[key]];
+    tracks.push(prop === 'quaternion' ? quatTrack(node, times, vals) : vecTrack(node, prop, times, vals));
+  }
+  return new THREE.AnimationClip(name, duration, tracks);
+}
+const same = (v, n) => Array(n).fill(v);
+const blink = (t0) => ({ times: [0, t0, t0 + 0.06, t0 + 0.14, 4], vals: [[1, 1, 1], [1, 1, 1], [1, 0.08, 1], [1, 1, 1], [1, 1, 1]] });
+
+function buildClips() {
+  const T = [0, 1, 2, 3, 4];
+  return [
+    clip('idle', 4, {
+      'Body.scale': { times: [0, 2, 4], vals: [[1, 1, 1], [1, 1.025, 1], [1, 1, 1]] },
+      'Head.quaternion': { times: [0, 1, 2, 3, 4], vals: [[0, 0, 0], [0.04, 0.12, 0.05], [0, 0, 0], [0.02, -0.1, -0.05], [0, 0, 0]] },
+      'Tail.quaternion': { times: [0, 2, 4], vals: [[-0.2, 0, 0], [-0.1, 0.05, 0], [-0.2, 0, 0]] },
+      'Eye_L.scale': blink(2.5), 'Eye_R.scale': blink(2.5),
+    }),
+    clip('hello', 2.4, {
+      'Wing_R.quaternion': { times: [0, 0.4, 0.8, 1.2, 1.6, 2.0, 2.4], vals: [[0, 0, -0.25], [0, 0, -2.3], [0, 0, -1.9], [0, 0, -2.4], [0, 0, -1.9], [0, 0, -2.3], [0, 0, -0.25]] },
+      'Head.quaternion': { times: [0, 0.4, 2.0, 2.4], vals: [[0, 0, 0], [0, 0.1, 0.22], [0, 0.1, 0.22], [0, 0, 0]] },
+      'Jaw.quaternion': { times: [0, 0.5, 0.7, 0.95, 1.15, 1.4, 2.4], vals: [[0, 0, 0], [0.4, 0, 0], [0, 0, 0], [0.4, 0, 0], [0, 0, 0], [0.3, 0, 0], [0, 0, 0]] },
+      'Body.scale': { times: [0, 1.2, 2.4], vals: [[1, 1, 1], [1, 1.03, 1], [1, 1, 1]] },
+      'Tail.quaternion': { times: [0, 0.6, 1.2, 1.8, 2.4], vals: [[-0.2, 0, 0], [-0.2, 0.3, 0], [-0.2, -0.3, 0], [-0.2, 0.3, 0], [-0.2, 0, 0]] },
+      'Eye_L.scale': { times: [0, 1.5, 1.56, 1.64, 2.4], vals: [[1, 1, 1], [1, 1, 1], [1, 0.08, 1], [1, 1, 1], [1, 1, 1]] },
+      'Eye_R.scale': { times: [0, 1.5, 1.56, 1.64, 2.4], vals: [[1, 1, 1], [1, 1, 1], [1, 0.08, 1], [1, 1, 1], [1, 1, 1]] },
+    }),
+    clip('look around', 4, {
+      'Head.quaternion': { times: [0, 0.6, 1.4, 2.2, 3.0, 4], vals: [[0, 0, 0], [0, 0.7, 0.1], [0, 0.7, 0.1], [0.05, -0.7, -0.12], [0.05, -0.7, -0.12], [0, 0, 0]] },
+      'Body.scale': { times: [0, 2, 4], vals: [[1, 1, 1], [1, 1.02, 1], [1, 1, 1]] },
+      'Eye_L.scale': blink(1.9), 'Eye_R.scale': blink(1.9),
+    }),
+    clip('hop', 1, {
+      'Root.position': { times: [0, 0.2, 0.5, 0.8, 1], vals: [[0, 0, 0], [0, 0, 0], [0, 0.9, 0], [0, 0, 0], [0, 0, 0]] },
+      'Body.scale': { times: [0, 0.2, 0.5, 0.8, 0.9, 1], vals: [[1, 1, 1], [1.05, 0.88, 1.05], [0.96, 1.06, 0.96], [1.05, 0.9, 1.05], [1, 1, 1], [1, 1, 1]] },
+      'Wing_L.quaternion': { times: [0, 0.2, 0.5, 0.8, 1], vals: [[0, 0, 0.25], [0, 0, 0.25], [0, 0, 1.0], [0, 0, 0.3], [0, 0, 0.25]] },
+      'Wing_R.quaternion': { times: [0, 0.2, 0.5, 0.8, 1], vals: [[0, 0, -0.25], [0, 0, -0.25], [0, 0, -1.0], [0, 0, -0.3], [0, 0, -0.25]] },
+      'Leg_L.quaternion': { times: [0, 0.2, 0.5, 0.8, 1], vals: [[0, 0, 0], [0.3, 0, 0], [0.7, 0, 0], [0.3, 0, 0], [0, 0, 0]] },
+      'Leg_R.quaternion': { times: [0, 0.2, 0.5, 0.8, 1], vals: [[0, 0, 0], [0.3, 0, 0], [0.7, 0, 0], [0.3, 0, 0], [0, 0, 0]] },
+      'Tail.quaternion': { times: [0, 0.2, 0.5, 0.8, 1], vals: [[-0.2, 0, 0], [-0.1, 0, 0], [-0.45, 0, 0], [-0.1, 0, 0], [-0.2, 0, 0]] },
+    }),
+    clip('cheer', 1.2, {
+      'Root.position': { times: [0, 0.15, 0.4, 0.65, 0.9, 1.2], vals: [[0, 0, 0], [0, 0, 0], [0, 0.7, 0], [0, 0, 0], [0, 0.5, 0], [0, 0, 0]] },
+      'Body.scale': { times: [0, 0.15, 0.4, 0.65, 0.9, 1.2], vals: [[1, 1, 1], [1.05, 0.9, 1.05], [0.97, 1.05, 0.97], [1.05, 0.9, 1.05], [0.98, 1.04, 0.98], [1, 1, 1]] },
+      'Wing_L.quaternion': { times: [0, 0.15, 0.4, 0.65, 0.9, 1.2], vals: [[0, 0, 0.25], [0, 0, 0.5], [0, 0, 2.6], [0, 0, 0.8], [0, 0, 2.5], [0, 0, 0.25]] },
+      'Wing_R.quaternion': { times: [0, 0.15, 0.4, 0.65, 0.9, 1.2], vals: [[0, 0, -0.25], [0, 0, -0.5], [0, 0, -2.6], [0, 0, -0.8], [0, 0, -2.5], [0, 0, -0.25]] },
+      'Head.quaternion': { times: [0, 0.4, 0.9, 1.2], vals: [[0, 0, 0], [-0.25, 0, 0.1], [-0.25, 0, -0.1], [0, 0, 0]] },
+      'Jaw.quaternion': { times: [0, 0.3, 0.9, 1.2], vals: [[0, 0, 0], [0.4, 0, 0], [0.4, 0, 0], [0, 0, 0]] },
+      'Leg_L.quaternion': { times: [0, 0.4, 0.65, 0.9, 1.2], vals: [[0, 0, 0], [0.6, 0, 0], [0, 0, 0], [0.5, 0, 0], [0, 0, 0]] },
+      'Leg_R.quaternion': { times: [0, 0.4, 0.65, 0.9, 1.2], vals: [[0, 0, 0], [0.6, 0, 0], [0, 0, 0], [0.5, 0, 0], [0, 0, 0]] },
+    }),
+    clip('flap', 0.5, {
+      'Wing_L.quaternion': { times: [0, 0.25, 0.5], vals: [[0, 0, 0.3], [0, 0, 1.9], [0, 0, 0.3]] },
+      'Wing_R.quaternion': { times: [0, 0.25, 0.5], vals: [[0, 0, -0.3], [0, 0, -1.9], [0, 0, -0.3]] },
+      'Root.position': { times: [0, 0.25, 0.5], vals: [[0, 0.6, 0], [0, 0.85, 0], [0, 0.6, 0]] },
+      'Body.scale': { times: [0, 0.25, 0.5], vals: [[1, 1, 1], [1, 1.03, 1], [1, 1, 1]] },
+      'Leg_L.quaternion': { times: [0, 0.5], vals: same([0.9, 0, 0], 2) }, 'Leg_R.quaternion': { times: [0, 0.5], vals: same([0.9, 0, 0], 2) },
+      'Tail.quaternion': { times: [0, 0.25, 0.5], vals: [[-0.35, 0, 0], [-0.1, 0, 0], [-0.35, 0, 0]] },
+      'Head.quaternion': { times: [0, 0.5], vals: same([-0.12, 0, 0], 2) },
+    }),
+  ];
+}
+
+/* ------------------------------------------------------------------- viewer */
+const stage = document.getElementById('stage');
+const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+stage.appendChild(renderer.domElement);
+
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(32, 1, 0.1, 100);
+camera.position.set(2.6, 2.9, 9.5);
+const controls = new OrbitControls(camera, renderer.domElement);
+controls.target.set(0, 1.6, 0); controls.enableDamping = true; controls.minDistance = 4; controls.maxDistance = 16;
+controls.maxPolarAngle = Math.PI * 0.52;
+
+scene.add(new THREE.HemisphereLight('#fff6e0', '#8fb59c', 1.1));
+const sun = new THREE.DirectionalLight('#fff3dc', 2.4);
+sun.position.set(4, 8, 6); sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048);
+Object.assign(sun.shadow.camera, { left: -4, right: 4, top: 6, bottom: -2, near: 1, far: 25 });
+sun.shadow.bias = -0.0005;
+scene.add(sun);
+const rim = new THREE.DirectionalLight('#cfe8ff', 0.8); rim.position.set(-5, 3, -6); scene.add(rim);
+
+const ground = new THREE.Mesh(new THREE.CircleGeometry(6, 64), new THREE.ShadowMaterial({ opacity: 0.22 }));
+ground.rotation.x = -Math.PI / 2; ground.position.y = 0.001; ground.receiveShadow = true; scene.add(ground);
+
+const tody = buildTody();
+scene.add(tody);
+const clips = buildClips();
+const mixer = new THREE.AnimationMixer(tody);
+let current = null;
+const bar = document.getElementById('bar');
+const buttons = {};
+
+function play(name) {
+  const next = mixer.clipAction(clips.find(c => c.name === name));
+  next.reset().setEffectiveWeight(1).fadeIn(0.25).play();
+  if (current && current !== next) current.fadeOut(0.25);
+  current = next;
+  for (const [n, b] of Object.entries(buttons)) b.classList.toggle('on', n === name);
+}
+for (const c of clips) {
+  const b = document.createElement('button'); b.textContent = c.name; b.onclick = () => play(c.name);
+  bar.appendChild(b); buttons[c.name] = b;
+}
+const lab = document.createElement('label');
+lab.innerHTML = '<input type="checkbox" id="spin"> turntable';
+bar.appendChild(lab);
+const exp = document.createElement('button'); exp.textContent = 'Export GLB'; bar.appendChild(exp);
+const spin = lab.querySelector('input');
+
+exp.onclick = () => {
+  mixer.stopAllAction(); current = null;
+  new GLTFExporter().parse(tody, buf => {
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([buf], { type: 'model/gltf-binary' }));
+    a.download = 'tody.glb'; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+    document.getElementById('msg').textContent = `Exported tody.glb with ${clips.length} animations`;
+    play('idle');
+  }, err => { document.getElementById('msg').textContent = 'Export failed: ' + err; }, { binary: true, animations: clips });
+};
+
+function resize() {
+  const w = innerWidth, h = innerHeight;
+  renderer.setSize(w, h); camera.aspect = w / h;
+  camera.fov = w < 700 ? 44 : 32; camera.updateProjectionMatrix();
+}
+addEventListener('resize', resize); resize();
+
+const clock = new THREE.Clock();
+renderer.setAnimationLoop(() => {
+  mixer.update(clock.getDelta());
+  if (spin.checked) tody.rotation.y += 0.01;
+  controls.update();
+  renderer.render(scene, camera);
+});
+play('idle');
+window.tody = { THREE, scene, tody, clips, mixer, play, camera, controls };
+</script>
+</body>
+</html>
