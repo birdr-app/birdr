@@ -1,0 +1,22 @@
+{
+  "code": "sponot1",
+  "name": {
+    "en": "Spotted Nothura",
+    "nl": "Gevlekte nothura"
+  },
+  "latin": "Nothura maculosa",
+  "look_for": [
+    {
+      "en": "Small, round, almost tailless ground bird",
+      "nl": "Klein, rond, bijna staartloos, loopt op de grond"
+    },
+    {
+      "en": "Buff, heavily **streaked** with black and brown",
+      "nl": "Okerbruin, zwaar zwart en bruin **gestreept**"
+    },
+    {
+      "en": "Walks in short grass, farmland and pasture",
+      "nl": "Loopt in kort gras, akkers en weiland"
+    }
+  ]
+}

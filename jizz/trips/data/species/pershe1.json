@@ -1,0 +1,22 @@
+{
+  "code": "pershe1",
+  "name": {
+    "en": "Persian Shearwater",
+    "nl": "Perzische kleine pijlstormvogel"
+  },
+  "latin": "Puffinus persicus",
+  "look_for": [
+    {
+      "en": "Small shearwater, dark brown above, white below",
+      "nl": "Kleine pijlstormvogel, donkerbruin boven, wit onder"
+    },
+    {
+      "en": "Brown smudging on **flanks** and **underwing**",
+      "nl": "Bruine vegen op **flanken** en **ondervleugel**"
+    },
+    {
+      "en": "Quick flaps and short glides low over waves",
+      "nl": "Snelle slagen en korte glijvluchten vlak boven golven"
+    }
+  ]
+}

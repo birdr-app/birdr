@@ -1,0 +1,22 @@
+{
+  "code": "piapia1",
+  "name": {
+    "en": "Piapiac",
+    "nl": "Piapiac"
+  },
+  "latin": "Ptilostomus afer",
+  "look_for": [
+    {
+      "en": "Slim, all-black crow with a long **tail**",
+      "nl": "Slanke, geheel zwarte kraai met een lange **staart**"
+    },
+    {
+      "en": "Short black **bill**, dark red **eye**",
+      "nl": "Korte zwarte **snavel**, donkerrode **iris**"
+    },
+    {
+      "en": "Flocks follow cattle and grass fires",
+      "nl": "Groepen volgen vee en grasbranden"
+    }
+  ]
+}

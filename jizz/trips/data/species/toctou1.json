@@ -1,0 +1,22 @@
+{
+  "code": "toctou1",
+  "name": {
+    "en": "Toco Toucan",
+    "nl": "Reuzentoekan"
+  },
+  "latin": "Ramphastos toco",
+  "look_for": [
+    {
+      "en": "Huge orange **bill** with a black tip",
+      "nl": "Enorme oranje **snavel** met zwarte punt"
+    },
+    {
+      "en": "Black body with a white **throat**",
+      "nl": "Zwart lijf met witte **keel**"
+    },
+    {
+      "en": "Red under the **tail**; often in open country",
+      "nl": "Rood onder de **staart**; vaak in open land"
+    }
+  ]
+}

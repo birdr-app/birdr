@@ -1,0 +1,22 @@
+{
+  "code": "mouqua",
+  "name": {
+    "en": "Mountain Quail",
+    "nl": "Bergkwartel"
+  },
+  "latin": "Oreortyx pictus",
+  "look_for": [
+    {
+      "en": "Long, straight **plume**, chestnut throat",
+      "nl": "Lange rechte **kuif**, kastanjebruine keel"
+    },
+    {
+      "en": "Grey **breast**, chestnut **flanks** barred white",
+      "nl": "Grijze **borst**, kastanjebruine **flanken** met witte banden"
+    },
+    {
+      "en": "Shy, walks quietly up forest slopes",
+      "nl": "Schuw, loopt stil over boshellingen omhoog"
+    }
+  ]
+}

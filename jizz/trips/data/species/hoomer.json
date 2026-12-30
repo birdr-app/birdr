@@ -1,0 +1,22 @@
+{
+  "code": "hoomer",
+  "name": {
+    "en": "Hooded Merganser",
+    "nl": "Kokardezaagbek"
+  },
+  "latin": "Lophodytes cucullatus",
+  "look_for": [
+    {
+      "en": "Male: black head with a big white **crest** patch",
+      "nl": "Man: zwarte kop met een grote witte **kuifvlek**"
+    },
+    {
+      "en": "Rusty **flanks**, black bars on the white breast",
+      "nl": "Roestbruine **flanken**, zwarte strepen op de witte borst"
+    },
+    {
+      "en": "Female brown with a shaggy rusty **crest**",
+      "nl": "Vrouw bruin met een warrige roestbruine **kuif**"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "code": "sagspa1",
+  "name": {
+    "en": "Sagebrush Sparrow",
+    "nl": "Nevadagors"
+  },
+  "latin": "Artemisiospiza nevadensis",
+  "look_for": [
+    {
+      "en": "Pale **grey** head, white eye-ring",
+      "nl": "Bleekgrijze **kop**, witte oogring"
+    },
+    {
+      "en": "Dark **moustache**, small breast spot",
+      "nl": "Donkere **baardstreep**, kleine borstvlek"
+    },
+    {
+      "en": "Long **tail**, flicked in sagebrush",
+      "nl": "Lange **staart**, beweegt in sagebrush"
+    }
+  ]
+}

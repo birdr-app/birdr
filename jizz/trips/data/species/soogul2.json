@@ -1,0 +1,22 @@
+{
+  "code": "soogul2",
+  "name": {
+    "en": "Sooty Gull",
+    "nl": "Hemprichs meeuw"
+  },
+  "latin": "Ichthyaetus hemprichii",
+  "look_for": [
+    {
+      "en": "Dark brown-grey gull with a blackish-brown **hood**",
+      "nl": "Donker bruingrijze meeuw met een zwartbruine **kap**"
+    },
+    {
+      "en": "White half **collar** below the hood in adults",
+      "nl": "Adult met een witte halve **halsband** onder de kap"
+    },
+    {
+      "en": "Thick yellow **bill** with black and red tip",
+      "nl": "Dikke gele **snavel** met zwart-rode punt"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "code": "moctap1",
+  "name": {
+    "en": "Mouse-coloured Tapaculo",
+    "nl": "Muistapaculo"
+  },
+  "latin": "Scytalopus speluncae",
+  "look_for": [
+    {
+      "en": "Tiny dark grey bird, creeps like a mouse",
+      "nl": "Piepklein donkergrijs vogeltje, kruipt als een muis"
+    },
+    {
+      "en": "Short **tail** often cocked",
+      "nl": "Korte **staart** vaak omhoog"
+    },
+    {
+      "en": "Little or no barring on the **flanks**",
+      "nl": "Weinig of geen bandering op de **flanken**"
+    }
+  ]
+}

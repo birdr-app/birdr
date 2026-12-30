@@ -1,0 +1,22 @@
+{
+  "code": "spbpuf1",
+  "name": {
+    "en": "Spot-backed Puffbird",
+    "nl": "Vlekrugbaardkoekoek"
+  },
+  "latin": "Nystalus maculatus",
+  "look_for": [
+    {
+      "en": "Big head, orange-red **bill**",
+      "nl": "Grote kop, oranjerode **snavel**"
+    },
+    {
+      "en": "Orange patch on the breast",
+      "nl": "Oranje vlek op de borst"
+    },
+    {
+      "en": "Spotted back, streaked flanks; sits still",
+      "nl": "Gevlekte rug, gestreepte flanken; zit stil"
+    }
+  ]
+}

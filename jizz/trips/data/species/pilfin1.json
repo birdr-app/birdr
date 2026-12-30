@@ -1,0 +1,22 @@
+{
+  "code": "pilfin1",
+  "name": {
+    "en": "Pileated Finch",
+    "nl": "Grijze kroongors"
+  },
+  "latin": "Coryphospingus pileatus",
+  "look_for": [
+    {
+      "en": "Grey with a white **eye-ring**",
+      "nl": "Grijs met witte **oogring**"
+    },
+    {
+      "en": "Male: black crown with red centre",
+      "nl": "Man: zwarte kruin met rood midden"
+    },
+    {
+      "en": "Flicks crest; ground in dry scrub",
+      "nl": "Wipt met kuif; op de grond in struweel"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "country": "US-NORTHEAST",
+  "intro": {
+    "en": "The Northeast runs from the rocky coast of Maine down to Pennsylvania and Maryland. Most of its birds are widespread eastern species that are already in the country trip. This pack adds the 17 that belong to the cold Atlantic coast, the open sea off it, the salt marshes and the mountain tops. Go in summer for puffins, terns, shearwaters and Bicknell's Thrush, and in winter for eiders, Razorbills, Purple Sandpipers and Gannets. Some species need a boat or a very early start.",
+    "nl": "Het Noordoosten loopt van de rotskust van Maine tot Pennsylvania en Maryland. De meeste vogels hier zijn wijdverbreide oostelijke soorten die al in de reis voor het hele land zitten. Dit pakket voegt de 17 soorten toe van de koude Atlantische kust, de open zee ervoor, de kwelders en de bergtoppen. Ga in de zomer voor papegaaiduikers, sterns, pijlstormvogels en de Bicknelldwerglijster, en in de winter voor eiders, alken, paarse strandlopers en jan-van-genten. Voor sommige soorten heb je een boot of een heel vroege start nodig."
+  },
+  "units": {
+    "island-colonies": {
+      "title": {
+        "en": "Puffin islands and tern colonies",
+        "nl": "Papegaaiduikereilanden en sternkolonies"
+      },
+      "intro": {
+        "en": "Atlantic Puffin, Razorbill and Black Guillemot nest on a few rocky islands off Maine, and boat trips from the coast run to them from late spring to August. Puffin has the big striped bill; the guillemot is black with a large white wing patch. Roseate Tern nests in colonies on islands off Cape Cod and Long Island, among other terns, and looks paler than the others with a mostly black bill and very long tail streamers. In winter Razorbill and Black Guillemot can be seen from rocky points on the Massachusetts and Maine coast.",
+        "nl": "Papegaaiduiker, alk en zwarte zeekoet broeden op een paar rotseilanden voor de kust van Maine, en vanaf de kust varen van eind voorjaar tot augustus boten ernaartoe. De papegaaiduiker heeft de grote gestreepte snavel; de zwarte zeekoet is zwart met een grote witte vleugelvlek. De Dougalls stern broedt in kolonies op eilanden bij Cape Cod en Long Island, tussen andere sterns, en is bleker dan de rest met een grotendeels zwarte snavel en heel lange staartpennen. In de winter zijn alk en zwarte zeekoet te zien vanaf rotsige landpunten aan de kust van Massachusetts en Maine."
+      }
+    },
+    "open-sea": {
+      "title": {
+        "en": "Seabirds of the open sea",
+        "nl": "Zeevogels van open zee"
+      },
+      "intro": {
+        "en": "Great Shearwater, Manx Shearwater and Wilson's Storm-Petrel are seen on boat trips from Maine, Massachusetts and New York, and on whale-watching boats, from late spring to autumn. Great Shearwater and Wilson's Storm-Petrel come up from the South Atlantic for the northern summer. Great Shearwater has a dark cap and a white collar; Wilson's Storm-Petrel flutters low over the waves with a white rump. Manx Shearwater is scarce, a few at most on a trip. Northern Gannet is easier: watch from headlands such as Cape Cod and Montauk in winter and on migration.",
+        "nl": "Grote pijlstormvogel, Noordse pijlstormvogel en Wilsons stormvogeltje zie je van late lente tot herfst op boottochten vanuit Maine, Massachusetts en New York, en op walvissafari's. Grote pijlstormvogel en Wilsons stormvogeltje komen voor de noordelijke zomer uit de Zuid-Atlantische Oceaan. De grote pijlstormvogel heeft een donkere kap en een witte kraag; Wilsons stormvogeltje fladdert laag over de golven met een witte stuit. De Noordse pijlstormvogel is schaars, hooguit een paar per tocht. De jan-van-gent is makkelijker: kijk in de winter en tijdens de trek vanaf landpunten zoals Cape Cod en Montauk."
+      }
+    },
+    "rocky-coast": {
+      "title": {
+        "en": "Rocky shore, eiders and big gulls",
+        "nl": "Rotskust, eiders en grote meeuwen"
+      },
+      "intro": {
+        "en": "Common Eider rafts off the rocky shores of Maine and Massachusetts; the male is black and white with a pale green nape. Great Cormorant and the huge Great Black-backed Gull, the largest gull in the world, sit on rocks, piers and jetties. Purple Sandpiper is a winter bird that feeds on wave-splashed rocks and jetties and is easy to miss against the dark stone. Look at the water's edge.",
+        "nl": "De eider ligt in groepen voor de rotsige kusten van Maine en Massachusetts; het mannetje is zwart en wit met een lichtgroene nek. Aalscholver en de enorme grote mantelmeeuw, 's werelds grootste meeuw, zitten op rotsen, pieren en strekdammen. De paarse strandloper is een wintervogel die foerageert op door de golven natgespatte rotsen en strekdammen en is tegen de donkere steen makkelijk te missen. Kijk goed aan de waterrand."
+      }
+    },
+    "salt-marsh": {
+      "title": {
+        "en": "Salt marsh and sandbars",
+        "nl": "Kwelders en zandbanken"
+      },
+      "intro": {
+        "en": "American Black Duck is the dark duck of marsh pools and tidal creeks; the male has a yellow bill and a paler head. American Oystercatcher nests on beaches and sandbars from Massachusetts south and is loud, with a long orange bill. Saltmarsh Sparrow lives hidden in the cordgrass of the coastal marshes from Maine to Maryland and is shy. Go early on a calm morning and watch the grass tops.",
+        "nl": "De Amerikaanse zwarte eend is de donkere eend van poeltjes en kreken in de kwelder; het mannetje heeft een gele snavel en een lichtere kop. De Amerikaanse bonte scholekster broedt op stranden en zandbanken van Massachusetts naar het zuiden en is luidruchtig, met een lange oranje snavel. De spitsstaartgors leeft verborgen in het slijkgras van de kustkwelders van Maine tot Maryland en is schuw. Ga vroeg op een rustige ochtend en kijk naar de toppen van het gras."
+      }
+    },
+    "northern-forest": {
+      "title": {
+        "en": "Mountain forest birds",
+        "nl": "Vogels van het bergbos"
+      },
+      "intro": {
+        "en": "Bicknell's Thrush nests only in stunted fir forest near the top of mountains in northern New England and in the Adirondacks and Catskills, from late May to September. It is shy: listen for its song at dawn and dusk, for example along the road up Whiteface Mountain in New York. Black-throated Blue Warbler is easier. It sings from the shrubby understory of hardwood forest across the mountains, and the male is dark blue above with a black throat.",
+        "nl": "De Bicknelldwerglijster broedt alleen in laag sparrenbos vlak onder de top van bergen in het noorden van New England en in de Adirondacks en Catskills, van eind mei tot september. Hij is schuw: luister bij zonsopgang en in de schemering naar zijn zang, bijvoorbeeld langs de weg naar de top van Whiteface Mountain in New York. De blauwe zwartkeelzanger is makkelijker. Hij zingt uit het struikachtige onderhout van loofbos in de bergen, en het mannetje is donkerblauw met een zwarte keel."
+      }
+    }
+  }
+}

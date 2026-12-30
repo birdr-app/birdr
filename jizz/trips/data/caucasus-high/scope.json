@@ -1,0 +1,45 @@
+{
+  "country": "CAUCASUS-HIGH",
+  "notes": "Greater and Lesser Caucasus above and around the tree line. Hand-picked. Photos picked from unreviewed candidates, approve on /trip-photos: Caucasian Grouse, Caucasian Snowcock, Caspian Snowcock, Red-billed Chough, Mountain Chiffchaff, White-winged Redstart, Radde's Accentor, Great Rosefinch, Crimson-winged Finch, Red-fronted Serin. Doubts: Caucasian Grouse: Few close shots; only 157844/845/895/891/847 are good, rest are smallish birds. 157845 duplicates the dropped 157846/157848; Caucasian Snowcock: 165754 has young beside the adults; Mountain Chiffchaff: Identity: Caucasus birds are lorenzii; many candidates are probably Himalayan/Central Asian sindianus and locations were not checked. Hard to tell from other chiffchaffs; White-winged Redstart: Males only; female-type birds left out as hard to tell apart. Mostly Asian birds; Great Rosefinch: Mostly Asian birds; 1060315/1060325 are females; Crimson-winged Finch: African Crimson-winged (R. alienus) pollution in the set: red-rock Morocco-looking shots left out.",
+  "manual": true,
+  "add": [
+    "causno1",
+    "cassno1",
+    "caugro1",
+    "lammer1",
+    "eurgri1",
+    "cinvul1",
+    "goleag",
+    "yebcho1",
+    "rebcho1",
+    "wallcr1",
+    "whwsno1",
+    "alpacc1",
+    "radacc2",
+    "whwred2",
+    "greros1",
+    "comros",
+    "fifser1",
+    "twite1",
+    "mouchi2",
+    "rinouz1",
+    "rtrthr1",
+    "horlar",
+    "watpip1",
+    "whtdip1",
+    "eurcrm1",
+    "crwfin2",
+    "corcra"
+  ],
+  "drop": [],
+  "lookalikes": [
+    {
+      "here": "caugro1",
+      "home": "blagro1"
+    },
+    {
+      "here": "mouchi2",
+      "home": "comchi1"
+    }
+  ]
+}

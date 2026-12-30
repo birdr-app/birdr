@@ -1,0 +1,22 @@
+{
+  "code": "arasco1",
+  "name": {
+    "en": "Arabian Scops Owl",
+    "nl": "Arabische dwergooruil"
+  },
+  "latin": "Otus pamelae",
+  "look_for": [
+    {
+      "en": "Tiny grey-brown owl with small **ear tufts**",
+      "nl": "Piepklein grijsbruin uiltje met kleine **oorpluimen**"
+    },
+    {
+      "en": "Yellow **eyes**, finely streaked and barred **underparts**",
+      "nl": "Gele **ogen**, **onderdelen** fijn gestreept en gebandeerd"
+    },
+    {
+      "en": "Frog-like note repeated every few seconds at night",
+      "nl": "Kikkerachtige roep, ’s nachts om de paar seconden"
+    }
+  ]
+}

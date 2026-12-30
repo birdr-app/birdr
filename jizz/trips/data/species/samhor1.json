@@ -1,0 +1,22 @@
+{
+  "code": "samhor1",
+  "name": {
+    "en": "Samar Hornbill",
+    "nl": "Samarneushoornvogel"
+  },
+  "latin": "Penelopides samarensis",
+  "look_for": [
+    {
+      "en": "Male pale-headed and pale below, black **cheek**",
+      "nl": "Man lichte kop en onderzijde, zwarte **wang**"
+    },
+    {
+      "en": "Female black with a buffy **tail** band",
+      "nl": "Vrouw zwart met beige **staartband**"
+    },
+    {
+      "en": "Male: pale **tail** with a black tip",
+      "nl": "Man: lichte **staart** met zwarte punt"
+    }
+  ]
+}

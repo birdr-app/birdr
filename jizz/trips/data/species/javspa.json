@@ -1,0 +1,22 @@
+{
+  "code": "javspa",
+  "name": {
+    "en": "Java Sparrow",
+    "nl": "Rijstvogel"
+  },
+  "latin": "Padda oryzivora",
+  "look_for": [
+    {
+      "en": "Black **head**, white cheek patch",
+      "nl": "Zwarte **kop**, witte wangvlek"
+    },
+    {
+      "en": "Thick pink **bill**",
+      "nl": "Dikke roze **snavel**"
+    },
+    {
+      "en": "Grey body, black tail",
+      "nl": "Grijs lijf, zwarte staart"
+    }
+  ]
+}

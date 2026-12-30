@@ -1,0 +1,30 @@
+{
+  "model": "BirdNET GeoModel v3.0.4 (Apache-2.0, birdnet-team/geomodel)",
+  "model_version": "v3.0.4",
+  "likely_threshold": 0.5,
+  "ebird_filter": true,
+  "month_score": "mean of the 4 BirdNET weeks of the month",
+  "generated": "2026-12-29",
+  "regions": {
+    "PH": {
+      "areas": 39,
+      "species": 439
+    },
+    "PH-LUZON": {
+      "areas": 8,
+      "species": 314
+    },
+    "PH-PALAWAN": {
+      "areas": 5,
+      "species": 226
+    },
+    "PH-VISAYAS": {
+      "areas": 6,
+      "species": 229
+    },
+    "PH-MINDANAO": {
+      "areas": 9,
+      "species": 307
+    }
+  }
+}

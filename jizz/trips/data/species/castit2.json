@@ -1,0 +1,22 @@
+{
+  "code": "castit2",
+  "name": {
+    "en": "Caspian Tit",
+    "nl": "Iraanse rouwmees"
+  },
+  "latin": "Poecile hyrcanus",
+  "look_for": [
+    {
+      "en": "Brown **cap** and small dark bib",
+      "nl": "Bruine **kruin** en klein donker befje"
+    },
+    {
+      "en": "Warm brown back and buff **flanks**",
+      "nl": "Warmbruine rug en beige **flanken**"
+    },
+    {
+      "en": "Only in the Hyrcanian forest near the Caspian",
+      "nl": "Alleen in het Hyrcaanse woud bij de Kaspische Zee"
+    }
+  ]
+}

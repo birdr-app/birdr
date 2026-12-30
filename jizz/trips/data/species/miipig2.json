@@ -1,0 +1,22 @@
+{
+  "code": "miipig2",
+  "name": {
+    "en": "Mindoro Imperial-Pigeon",
+    "nl": "Mindoromuskaatduif"
+  },
+  "latin": "Ducula mindorensis",
+  "look_for": [
+    {
+      "en": "Very large pigeon with black **eye** patch",
+      "nl": "Zeer grote duif met zwarte **oogvlek**"
+    },
+    {
+      "en": "Emerald-green upperparts, blue-grey **head**",
+      "nl": "Smaragdgroene bovendelen, blauwgrijze **kop**"
+    },
+    {
+      "en": "Grey band across the dark **tail**",
+      "nl": "Grijze band over de donkere **staart**"
+    }
+  ]
+}

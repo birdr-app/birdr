@@ -1,0 +1,34 @@
+{
+  "country": "US-MIDWEST",
+  "notes": "The Great Lakes and the Plains: Ohio, Michigan, Indiana, Illinois, Wisconsin, Minnesota, Iowa, Missouri, Kansas, Nebraska, North and South Dakota and Oklahoma. The list was cut from eBird records and holds what is typical of the north woods and the prairies and not found as a regular across the country: Kirtland's Warbler, Golden-winged and Connecticut Warbler, Greater Prairie-Chicken, Henslow's Sparrow and the winter sparrows. European Goldfinch was dropped (escapes only, hardly any records); Eurasian Tree Sparrow stays as an established introduced bird of the St. Louis area.",
+  "manual": true,
+  "add": [
+    "amtspa",
+    "clcspa",
+    "harspa",
+    "sedwre1",
+    "eutspa",
+    "gowwar",
+    "mouwar",
+    "henspa",
+    "bkbcuc",
+    "yebfly",
+    "conwar",
+    "grpchi",
+    "kirwar"
+  ],
+  "drop": [],
+  "group_overrides": {},
+  "regional_specialities": [
+    "kirwar",
+    "gowwar",
+    "conwar",
+    "grpchi",
+    "henspa",
+    "harspa",
+    "mouwar",
+    "sedwre1"
+  ],
+  "first_day": [],
+  "lookalikes": []
+}

@@ -1,0 +1,183 @@
+{
+  "country": "ARABIA-SOCOTRA",
+  "groups": [
+    {
+      "slug": "vultures-hawks-and-allies",
+      "name": {
+        "en": "Vultures, Hawks, and Allies",
+        "nl": "Gieren, Arenden, Buizerds, Haviken en aanverwanten"
+      },
+      "species": [
+        "socbuz1"
+      ],
+      "endemics": [
+        "socbuz1"
+      ]
+    },
+    {
+      "slug": "owls",
+      "name": {
+        "en": "Owls",
+        "nl": "Uilen"
+      },
+      "species": [
+        "afrsco2"
+      ],
+      "endemics": [
+        "afrsco2"
+      ]
+    },
+    {
+      "slug": "cisticolas-and-allies",
+      "name": {
+        "en": "Cisticolas and Allies",
+        "nl": "Graszangers, Prinia's en aanverwanten"
+      },
+      "species": [
+        "socwar2",
+        "soccis1"
+      ],
+      "endemics": [
+        "socwar2",
+        "soccis1"
+      ]
+    },
+    {
+      "slug": "white-eyes-yuhinas-and-allies",
+      "name": {
+        "en": "White-eyes, Yuhinas, and Allies",
+        "nl": "White-eyes, Yuhinas, and Allies"
+      },
+      "species": [
+        "abywhe1"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "starlings-and-mynas",
+      "name": {
+        "en": "Starlings and Mynas",
+        "nl": "Spreeuwen en Glansspreeuwen"
+      },
+      "species": [
+        "somsta1",
+        "socsta1"
+      ],
+      "endemics": [
+        "socsta1"
+      ]
+    },
+    {
+      "slug": "sunbirds-and-spiderhunters",
+      "name": {
+        "en": "Sunbirds and Spiderhunters",
+        "nl": "Honingzuigers"
+      },
+      "species": [
+        "socsun2"
+      ],
+      "endemics": [
+        "socsun2"
+      ]
+    },
+    {
+      "slug": "old-world-sparrows",
+      "name": {
+        "en": "Old World Sparrows",
+        "nl": "Mussen van de Oude Wereld"
+      },
+      "species": [
+        "aakspa1",
+        "socspa1"
+      ],
+      "endemics": [
+        "aakspa1",
+        "socspa1"
+      ]
+    },
+    {
+      "slug": "finches-euphonias-and-allies",
+      "name": {
+        "en": "Finches, Euphonias, and Allies",
+        "nl": "Vinken, Euphonia's en aanverwanten"
+      },
+      "species": [
+        "gowgro3"
+      ],
+      "endemics": [
+        "gowgro3"
+      ]
+    },
+    {
+      "slug": "old-world-buntings",
+      "name": {
+        "en": "Old World Buntings",
+        "nl": "Gorzen van de Oude Wereld"
+      },
+      "species": [
+        "socbun1"
+      ],
+      "endemics": [
+        "socbun1"
+      ]
+    }
+  ],
+  "first_day": [],
+  "units": [
+    {
+      "slug": "vultures-hawks-and-allies",
+      "title": {
+        "en": "Vultures, Hawks, and Allies, Owls and Cisticolas and Allies",
+        "nl": "Gieren, Arenden, Buizerds, Haviken en aanverwanten, Uilen en Graszangers, Prinia's en aanverwanten"
+      },
+      "groups": [
+        "vultures-hawks-and-allies",
+        "owls",
+        "cisticolas-and-allies"
+      ],
+      "species": [
+        "socbuz1",
+        "afrsco2",
+        "socwar2",
+        "soccis1"
+      ]
+    },
+    {
+      "slug": "white-eyes-yuhinas-and-allies",
+      "title": {
+        "en": "White-eyes, Yuhinas, and Allies, Starlings and Mynas and Sunbirds and Spiderhunters",
+        "nl": "White-eyes, Yuhinas, and Allies, Spreeuwen en Glansspreeuwen en Honingzuigers"
+      },
+      "groups": [
+        "white-eyes-yuhinas-and-allies",
+        "starlings-and-mynas",
+        "sunbirds-and-spiderhunters"
+      ],
+      "species": [
+        "socsta1",
+        "socsun2",
+        "abywhe1",
+        "somsta1"
+      ]
+    },
+    {
+      "slug": "old-world-sparrows",
+      "title": {
+        "en": "Old World Sparrows, Finches, Euphonias, and Allies and Old World Buntings",
+        "nl": "Mussen van de Oude Wereld, Vinken, Euphonia's en aanverwanten en Gorzen van de Oude Wereld"
+      },
+      "groups": [
+        "old-world-sparrows",
+        "finches-euphonias-and-allies",
+        "old-world-buntings"
+      ],
+      "species": [
+        "aakspa1",
+        "socspa1",
+        "gowgro3",
+        "socbun1"
+      ]
+    }
+  ],
+  "endemic_units": []
+}

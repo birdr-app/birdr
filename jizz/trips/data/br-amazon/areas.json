@@ -1,0 +1,152 @@
+{
+  "note": "Sample areas for GeoModel scores: the busiest eBird hotspots of the regions below. Edit by hand to add or drop places; weight 1 unless a place matters more.",
+  "source": "eBird hotspots (eBird API, Cornell Lab of Ornithology)",
+  "ebird_regions": [
+    "BR-AM",
+    "BR-PA",
+    "BR-AC",
+    "BR-RR"
+  ],
+  "areas": [
+    {
+      "name": "Presidente Figueiredo--Aldeia Marí Marí",
+      "lat": -2.0174,
+      "lon": -59.9115,
+      "weight": 1,
+      "loc_id": "L2405890",
+      "region": "BR-AM",
+      "checklists": 1343,
+      "species": 435
+    },
+    {
+      "name": "Refúgio dos Naturalistas",
+      "lat": -1.1961,
+      "lon": -48.3005,
+      "weight": 1,
+      "loc_id": "L20081976",
+      "region": "BR-PA",
+      "checklists": 1120,
+      "species": 314
+    },
+    {
+      "name": "Rio Azul Jungle Lodge",
+      "lat": -9.2467,
+      "lon": -55.988,
+      "weight": 1,
+      "loc_id": "L2097972",
+      "region": "BR-PA",
+      "checklists": 1063,
+      "species": 583
+    },
+    {
+      "name": "Rio Branco--Ramal do Noca",
+      "lat": -9.9984,
+      "lon": -68.2051,
+      "weight": 1,
+      "loc_id": "L4031071",
+      "region": "BR-AC",
+      "checklists": 973,
+      "species": 564
+    },
+    {
+      "name": "Manaus--MUSA/Jardim Botânico A. Ducke",
+      "lat": -3.0074,
+      "lon": -59.9398,
+      "weight": 1,
+      "loc_id": "L2597862",
+      "region": "BR-AM",
+      "checklists": 915,
+      "species": 378
+    },
+    {
+      "name": "Reserva Natural Palmarí",
+      "lat": -4.29,
+      "lon": -70.2937,
+      "weight": 1,
+      "loc_id": "L3018622",
+      "region": "BR-AM",
+      "checklists": 719,
+      "species": 572
+    },
+    {
+      "name": "Novo Aripuanã--Amazon Roosevelt (margem esquerda do Aripuanã)",
+      "lat": -7.5719,
+      "lon": -60.684,
+      "weight": 1,
+      "loc_id": "L23203926",
+      "region": "BR-AM",
+      "checklists": 673,
+      "species": 473
+    },
+    {
+      "name": "Manaus--Torre ZF-2 (acesso apenas com autorização)",
+      "lat": -2.5856,
+      "lon": -60.1138,
+      "weight": 1,
+      "loc_id": "L1282183",
+      "region": "BR-AM",
+      "checklists": 614,
+      "species": 381
+    },
+    {
+      "name": "PARNA da Serra do Divisor",
+      "lat": -7.4633,
+      "lon": -73.6603,
+      "weight": 1,
+      "loc_id": "L13120303",
+      "region": "BR-AC",
+      "checklists": 613,
+      "species": 524
+    },
+    {
+      "name": "Hotel Iracema Falls",
+      "lat": -1.9791,
+      "lon": -60.0507,
+      "weight": 1,
+      "loc_id": "L1623908",
+      "region": "BR-AM",
+      "checklists": 541,
+      "species": 412
+    },
+    {
+      "name": "Parque Estadual do Utinga",
+      "lat": -1.4257,
+      "lon": -48.421,
+      "weight": 1,
+      "loc_id": "L5183939",
+      "region": "BR-PA",
+      "checklists": 413,
+      "species": 354
+    },
+    {
+      "name": "São Félix do Xingu--listas históricas (considere usar uma localidade precisa)",
+      "lat": -6.6478,
+      "lon": -51.9958,
+      "weight": 1,
+      "loc_id": "L9468382",
+      "region": "BR-PA",
+      "checklists": 399,
+      "species": 534
+    },
+    {
+      "name": "Parauapebas--Núcleo Urbano de Carajás",
+      "lat": -6.0696,
+      "lon": -50.0626,
+      "weight": 1,
+      "loc_id": "L7718269",
+      "region": "BR-PA",
+      "checklists": 370,
+      "species": 303
+    },
+    {
+      "name": "PN da Amazônia--Trilha da Piçarreira",
+      "lat": -4.5279,
+      "lon": -56.302,
+      "weight": 1,
+      "loc_id": "L6183080",
+      "region": "BR-PA",
+      "checklists": 365,
+      "species": 442
+    }
+  ]
+}

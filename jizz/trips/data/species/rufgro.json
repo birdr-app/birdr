@@ -1,0 +1,22 @@
+{
+  "code": "rufgro",
+  "name": {
+    "en": "Ruffed Grouse",
+    "nl": "Kraaghoen"
+  },
+  "latin": "Bonasa umbellus",
+  "look_for": [
+    {
+      "en": "Barred **tail** with a broad dark band near the tip",
+      "nl": "Gebandeerde **staart** met een brede donkere band bij de punt"
+    },
+    {
+      "en": "Small **crest** and dark neck ruff",
+      "nl": "Kleine **kuif** en donkere nekkraag"
+    },
+    {
+      "en": "Walks quietly in woods, **drums** with its wings",
+      "nl": "Loopt stil door bos, **trommelt** met de vleugels"
+    }
+  ]
+}

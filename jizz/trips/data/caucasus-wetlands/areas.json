@@ -1,0 +1,58 @@
+{
+  "areas": [
+    {
+      "name": "Batumi raptor watchpoints and Chorokhi delta (GE)",
+      "lat": 41.6,
+      "lon": 41.6,
+      "weight": 1
+    },
+    {
+      "name": "Poti and Lake Paliastomi (GE)",
+      "lat": 42.12,
+      "lon": 41.72,
+      "weight": 1
+    },
+    {
+      "name": "Javakheti lakes (GE)",
+      "lat": 41.3,
+      "lon": 43.75,
+      "weight": 1
+    },
+    {
+      "name": "Armash fishponds (AM)",
+      "lat": 39.77,
+      "lon": 44.77,
+      "weight": 1
+    },
+    {
+      "name": "Lake Sevan shore (AM)",
+      "lat": 40.35,
+      "lon": 45.3,
+      "weight": 1
+    },
+    {
+      "name": "Kizil-Agach, Caspian (AZ)",
+      "lat": 39.1,
+      "lon": 49.0,
+      "weight": 1
+    },
+    {
+      "name": "Lake Aggol (AZ)",
+      "lat": 40.0,
+      "lon": 47.65,
+      "weight": 1
+    },
+    {
+      "name": "Mingachevir reservoir (AZ)",
+      "lat": 40.8,
+      "lon": 47.05,
+      "weight": 1
+    },
+    {
+      "name": "Besh Barmag coast (AZ)",
+      "lat": 40.95,
+      "lon": 49.25,
+      "weight": 1
+    }
+  ]
+}

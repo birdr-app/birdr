@@ -64,10 +64,6 @@ Tracks requests for generating comparisons.
   - Body: `{ "comparison_type": "species", "species_1_id": 1, "species_2_id": 2 }`
 - `GET /api/compare/request/` - List your comparison requests
 
-### Scraping
-- `POST /api/compare/scrape/` - Scrape species data from Birds of the World
-  - Body: `{ "species_id": 1 }` or `{ "species_code": "bkpwar" }` or `{ "url": "..." }`
-
 ## Management Commands
 
 ### Scrape Species Data

@@ -1,0 +1,22 @@
+{
+  "code": "parauk",
+  "name": {
+    "en": "Parakeet Auklet",
+    "nl": "Papegaaialk"
+  },
+  "latin": "Aethia psittacula",
+  "look_for": [
+    {
+      "en": "Black **back**, clean white underparts",
+      "nl": "Zwarte **rug**, helderwitte onderkant"
+    },
+    {
+      "en": "Short, upturned red **bill**",
+      "nl": "Korte, opwaartse rode **snavel**"
+    },
+    {
+      "en": "Pale **eye** gives a startled look",
+      "nl": "Lichte **oog** geeft een verbaasde blik"
+    }
+  ]
+}

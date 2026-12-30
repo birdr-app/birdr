@@ -1,0 +1,22 @@
+{
+  "code": "phitro1",
+  "name": {
+    "en": "Philippine Trogon",
+    "nl": "Filipijnse trogon"
+  },
+  "latin": "Harpactes ardens",
+  "look_for": [
+    {
+      "en": "Male black head, pink chest, red **belly**",
+      "nl": "Man met zwarte kop, roze borst, rode **buik**"
+    },
+    {
+      "en": "Female brown-headed with buff-yellow **underparts**",
+      "nl": "Vrouw met bruine kop, geelbruine **onderzijde**"
+    },
+    {
+      "en": "Sits still and upright, long **tail**",
+      "nl": "Zit stil en rechtop, lange **staart**"
+    }
+  ]
+}

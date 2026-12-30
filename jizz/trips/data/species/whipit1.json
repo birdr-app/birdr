@@ -1,0 +1,22 @@
+{
+  "code": "whipit1",
+  "name": {
+    "en": "Whiskered Pitta",
+    "nl": "Kochpitta"
+  },
+  "latin": "Erythropitta kochi",
+  "look_for": [
+    {
+      "en": "Pale **moustache** stripe on a dark face",
+      "nl": "Lichte **baardstreep** in een donker gezicht"
+    },
+    {
+      "en": "Bright red **belly** under a dull blue **chest**",
+      "nl": "Felrode **buik** onder een doffe blauwe **borst**"
+    },
+    {
+      "en": "Large pitta, hops on mountain forest floors",
+      "nl": "Grote pitta die over de bergbosbodem hupt"
+    }
+  ]
+}

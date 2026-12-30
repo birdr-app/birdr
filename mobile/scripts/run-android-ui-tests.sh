@@ -5,7 +5,12 @@ export CI=true
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 cd "$ROOT/android"
 
-if ./gradlew connectedDebugAndroidTest --no-daemon --stacktrace; then
+# Only the app's own tests: the bare task also builds test APKs for every library, and
+# react-native-gesture-handler's fails on a duplicate libfbjni.so.
+# Release, because a debug build opens expo-dev-client's launcher instead of the app.
+# Unshrunk: R8 strips Kotlin classes the test runner needs. Store builds stay shrunk.
+if ./gradlew :app:connectedReleaseAndroidTest --no-daemon --stacktrace \
+  -Pandroid.enableMinifyInReleaseBuilds=false -Pandroid.enableShrinkResourcesInReleaseBuilds=false; then
   exit 0
 fi
 

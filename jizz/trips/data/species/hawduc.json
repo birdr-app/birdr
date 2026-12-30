@@ -1,0 +1,22 @@
+{
+  "code": "hawduc",
+  "name": {
+    "en": "Hawaiian Duck",
+    "nl": "Hawaï-eend"
+  },
+  "latin": "Anas wyvilliana",
+  "look_for": [
+    {
+      "en": "Dark mottled brown, like a female Mallard",
+      "nl": "Donkerbruin gevlekt, als een wijfje wilde eend"
+    },
+    {
+      "en": "**Bill** olive in male, orange-brown in female",
+      "nl": "Olijfkleurige **snavel** bij man, oranjebruin bij vrouw"
+    },
+    {
+      "en": "Wetlands and taro fields; hybrids with Mallard",
+      "nl": "Vijvers en taroveldjes; kruist met wilde eend"
+    }
+  ]
+}

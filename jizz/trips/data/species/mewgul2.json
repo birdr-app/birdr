@@ -1,0 +1,22 @@
+{
+  "code": "mewgul2",
+  "name": {
+    "en": "Short-billed Gull",
+    "nl": "Amerikaanse stormmeeuw"
+  },
+  "latin": "Larus brachyrhynchus",
+  "look_for": [
+    {
+      "en": "Small gull, plain yellow-green **bill**",
+      "nl": "Kleine meeuw, effen geelgroene **snavel**"
+    },
+    {
+      "en": "Dark **eye**, round head, gentle look",
+      "nl": "Donker **oog**, ronde kop, vriendelijke blik"
+    },
+    {
+      "en": "Grey **back**, black wingtips with white spots",
+      "nl": "Grijze **rug**, zwarte vleugelpunten met witte vlekjes"
+    }
+  ]
+}

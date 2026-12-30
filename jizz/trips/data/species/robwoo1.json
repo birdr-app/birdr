@@ -1,0 +1,22 @@
+{
+  "code": "robwoo1",
+  "name": {
+    "en": "Robust Woodpecker",
+    "nl": "Grote roodkopspecht"
+  },
+  "latin": "Campephilus robustus",
+  "look_for": [
+    {
+      "en": "Very large, with a fully red **head**",
+      "nl": "Zeer groot, met een geheel rode **kop**"
+    },
+    {
+      "en": "Creamy **back** between black wings",
+      "nl": "Roomkleurige **rug** tussen zwarte vleugels"
+    },
+    {
+      "en": "Barred belly; loud double knock on trunks",
+      "nl": "Gebandeerde buik"
+    }
+  ]
+}

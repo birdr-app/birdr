@@ -1,0 +1,77 @@
+{
+ "note": "Places a birding visitor goes, typed by hand, for GeoModel scores.",
+ "packs": {
+  "PH-LUZON": 2,
+  "PH-PALAWAN": 1.5,
+  "PH-VISAYAS": 1,
+  "PH-MINDANAO": 2
+ },
+ "areas": [
+  {
+   "name": "Manila Bay wetlands (LPPCHEA)",
+   "lat": 14.47,
+   "lon": 120.98,
+   "weight": 1
+  },
+  {
+   "name": "Subic Bay forest",
+   "lat": 14.82,
+   "lon": 120.33,
+   "weight": 1
+  },
+  {
+   "name": "Mount Makiling, Los Baños",
+   "lat": 14.16,
+   "lon": 121.23,
+   "weight": 1
+  },
+  {
+   "name": "Candaba wetlands",
+   "lat": 15.09,
+   "lon": 120.83,
+   "weight": 0.7
+  },
+  {
+   "name": "Puerto Princesa, Palawan",
+   "lat": 9.75,
+   "lon": 118.74,
+   "weight": 0.8
+  },
+  {
+   "name": "Rajah Sikatuna, Bohol",
+   "lat": 9.7,
+   "lon": 124.12,
+   "weight": 0.7
+  },
+  {
+   "name": "Mambukal, Negros",
+   "lat": 10.51,
+   "lon": 123.1,
+   "weight": 0.7
+  },
+  {
+   "name": "Cebu City hills",
+   "lat": 10.37,
+   "lon": 123.85,
+   "weight": 0.5
+  },
+  {
+   "name": "Davao lowlands",
+   "lat": 7.19,
+   "lon": 125.45,
+   "weight": 0.7
+  },
+  {
+   "name": "PICOP, Bislig",
+   "lat": 8.21,
+   "lon": 126.32,
+   "weight": 0.6
+  },
+  {
+   "name": "Sablayan, Mindoro",
+   "lat": 12.84,
+   "lon": 120.77,
+   "weight": 0.4
+  }
+ ]
+}

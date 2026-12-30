@@ -1,0 +1,22 @@
+{
+  "code": "sagthr",
+  "name": {
+    "en": "Sage Thrasher",
+    "nl": "Bergspotlijster"
+  },
+  "latin": "Oreoscoptes montanus",
+  "look_for": [
+    {
+      "en": "Small, short-billed **thrasher**, grey-brown",
+      "nl": "Kleine spotlijster, grijsbruin, korte **snavel**"
+    },
+    {
+      "en": "Streaked **breast**, white tail corners",
+      "nl": "Gestreepte **borst**, witte staarthoeken"
+    },
+    {
+      "en": "Pale yellow **eye**, sits on sagebrush",
+      "nl": "Lichtgele **oog**, zit op sagebrush"
+    }
+  ]
+}

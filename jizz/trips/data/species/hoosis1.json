@@ -1,0 +1,22 @@
+{
+  "code": "hoosis1",
+  "name": {
+    "en": "Hooded Siskin",
+    "nl": "Kapsijs"
+  },
+  "latin": "Spinus magellanicus",
+  "look_for": [
+    {
+      "en": "Male black **hood**",
+      "nl": "Man met zwarte **kap**"
+    },
+    {
+      "en": "Yellow body and yellow **wing** patch",
+      "nl": "Geel lijf en gele **vleugelvlek**"
+    },
+    {
+      "en": "Female olive with yellow in the wing",
+      "nl": "Vrouw olijfgroen met geel in de vleugel"
+    }
+  ]
+}

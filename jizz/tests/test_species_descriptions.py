@@ -150,6 +150,17 @@ class SpeciesDescriptionOnDemandTests(TestCase):
         self.assertNotIn('id="ai-describe"', page)
         self.assertIn('Small diving duck.', page)
 
+    def test_generator_and_credits_notice_are_inert_for_crawlers(self):
+        # The "log in to generate" prompt and the out-of-credits notice are only unpacked by
+        # the script for logged-in visitors; outside the <template> the page has neither.
+        page = self.client.get(f'/site/birds/{self.species.slug}/').content.decode()
+        start = page.index('<template id="ai-describe-tpl">')
+        end = page.index('</template>', start)
+        outside = page[:start] + page[end:]
+        for text in ('id="ai-describe"', 'id="ai-credits-empty"', 'ran out of AI credits', 'Log in to generate'):
+            self.assertIn(text, page[start:end])
+            self.assertNotIn(text, outside)
+
     def test_anonymous_visitors_cannot_start_it(self):
         with patch('compare.descriptions.generate_species_description') as generate:
             response = self.client.post(self.url, {'language': 'nl'}, content_type='application/json')
@@ -163,10 +174,10 @@ class SpeciesDescriptionOnDemandTests(TestCase):
                 patch('compare.descriptions.translate_description') as translate:
             response = self.client.post(self.url, {'language': 'nl'}, content_type='application/json')
         self.assertEqual(response.status_code, 202)
-        # The visitor's language is translated first, then the other six.
+        # The visitor's language is translated first, then the other seven.
         languages = [c.args[1] for c in translate.call_args_list]
         self.assertEqual(languages[0], 'nl')
-        self.assertEqual(len(languages), 7)
+        self.assertEqual(len(languages), 8)
         status = self.client.get(self.url)
         self.assertEqual(status.json(), {'ready': True})
         self.assertEqual(status['Cache-Control'], 'no-store')

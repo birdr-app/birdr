@@ -1,0 +1,139 @@
+{
+  "country": "US-TEXAS",
+  "intro": {
+    "en": "Texas and Louisiana are where the tropics, the Gulf coast and the western deserts meet. This pack adds 59 birds to the country trip. The Rio Grande Valley is best from November to April and holds Mexican birds found nowhere else in the US. Whooping Cranes winter at Aransas from November to March, and Golden-cheeked Warbler and Black-capped Vireo nest in the Hill Country from spring. April is the best month for the coast.",
+    "nl": "In Texas en Louisiana komen de tropen, de Golfkust en de westelijke woestijnen samen. Dit pakket voegt 59 soorten toe aan de landenreis. De Rio Grande Valley is het best van november tot april en heeft Mexicaanse vogels die nergens anders in de Verenigde Staten zitten. Trompetkraanvogels overwinteren van november tot maart bij Aransas, en geelwangzanger en zwartkopvireo broeden vanaf het voorjaar in de Hill Country. April is de beste maand voor de kust."
+  },
+  "units": {
+    "valley-thornscrub": {
+      "title": {
+        "en": "Valley thornscrub birds",
+        "nl": "Doornbosvogels van de Vallei"
+      },
+      "intro": {
+        "en": "The thorny woods along the lower Rio Grande hold birds that reach the US only here. Plain Chachalaca and Green Jay come to the feeders at Santa Ana, Bentsen and Estero Llano Grande. Clay-coloured Thrush and Long-billed Thrasher skulk in the brush. Brown Jay is very rare now and hard to find upriver near Salineño and Falcon Dam.",
+        "nl": "In de doornbossen langs de onderloop van de Rio Grande leven vogels die alleen hier de Verenigde Staten bereiken. Bruine chachalaca en groene gaai komen naar de voerplekken van Santa Ana, Bentsen en Estero Llano Grande. Graylijster en langsnavelspotlijster scharrelen in het struikgewas. De bruine gaai is nu erg zeldzaam en moeilijk te vinden stroomopwaarts, bij Salineño en Falcon Dam."
+      }
+    },
+    "valley-woods-and-brush": {
+      "title": {
+        "en": "Woods and brush of the Valley",
+        "nl": "Bos en struweel van de Vallei"
+      },
+      "intro": {
+        "en": "Quieter birds of the same woods. Olive Sparrow scratches in the leaf litter under dense cover. Golden-fronted and Ladder-backed Woodpeckers are common in mesquite and oak. Buff-bellied Hummingbird visits flowers and feeders. Tropical Parula is a rare find in tall shady woods: check recent eBird reports before you go.",
+        "nl": "Rustiger vogels uit dezelfde bossen. De olijfgors scharrelt tussen de bladeren onder dichte begroeiing. Goudvoorhoofdspecht en ladderspecht zijn algemeen in mesquite en eik. De yucatanamazilia bezoekt bloemen en voerplekken. De maskerparulazanger is een zeldzame vondst in hoog, schaduwrijk bos: kijk vooraf naar recente eBird-meldingen."
+      }
+    },
+    "doves-ani-and-nightjars": {
+      "title": {
+        "en": "Doves, ani and nightjars",
+        "nl": "Duiven, ani en nachtzwaluwen"
+      },
+      "intro": {
+        "en": "Inca Dove is the small scaly dove of yards and towns across Texas. White-tipped Dove walks the shady woodland floor, and the big dark Red-billed Pigeon sits high in river trees, for example near Salineño. Groove-billed Ani flocks in scrub: black, long-tailed, with a heavy bill. Common Pauraque and Chuck-will's-widow come out at dusk. Look for the pauraque's eyeshine on trails, and listen for the widow in spring woods.",
+        "nl": "De aztekenduif is de kleine, geschubde duif van tuinen en dorpen in heel Texas. De verreauxduif loopt over de bosgrond in de schaduw, en de grote, donkere roodsnavelduif zit hoog in bomen langs de rivier, bijvoorbeeld bij Salineño. De groefsnavelani vliegt in groepjes door het struikgewas: zwart, met lange staart en zware snavel. Pauraque en Carolinanachtzwaluw komen in de schemering tevoorschijn. Zoek naar de oogschijn van de pauraque op paden en luister in het voorjaar naar de nachtzwaluw in het bos."
+      }
+    },
+    "valley-water-birds": {
+      "title": {
+        "en": "Ponds and rivers of the Valley",
+        "nl": "Poelen en rivieren van de Vallei"
+      },
+      "intro": {
+        "en": "Black-bellied Whistling-Duck perches on posts and even in trees. Fulvous Whistling-Duck is more local and likes rice fields and shallow pools. Mottled Duck is the dark resident dabbling duck of the Gulf marshes. Least Grebe is tiny and hides under overhanging brush on small ponds. Green Kingfisher is small and Ringed Kingfisher is very large. Both hunt along the Rio Grande and its resacas, the old river bends.",
+        "nl": "De zwartbuikfluiteend zit op palen en zelfs in bomen. De rosse fluiteend is plaatselijker en houdt van rijstvelden en ondiepe poelen. De gevlekte eend is de donkere standeend van de moerassen aan de Golf. De Amerikaanse dodaars is piepklein en verstopt zich onder overhangende struiken aan kleine poelen. De groene ijsvogel is klein en de Amerikaanse reuzenijsvogel is erg groot. Beide jagen langs de Rio Grande en de resaca's, de oude rivierbochten."
+      }
+    },
+    "coast-waders": {
+      "title": {
+        "en": "Coast and marsh waders",
+        "nl": "Kust- en moerasvogels"
+      },
+      "intro": {
+        "en": "Whooping Crane winters from November to March around Aransas near Rockport, and boat trips get you closest. Reddish Egret dances in shallow coastal water, running and spreading its wings to chase fish. Roseate Spoonbill is pink and sweeps its flat bill through the mud. Neotropic Cormorant is smaller and slimmer than Great Cormorant and common on Texas ponds and bays.",
+        "nl": "De trompetkraanvogel overwintert van november tot maart rond Aransas bij Rockport, en met een boottocht kom je het dichtst bij. De roodhalsreiger danst in ondiep water langs de kust, rennend en met gespreide vleugels om vis op te jagen. De rode lepelaar is roze en zwaait zijn platte snavel door de modder. De bigua-aalscholver is kleiner en slanker dan de aalscholver en algemeen op Texaanse poelen en baaien."
+      }
+    },
+    "marsh-sparrows-and-rail": {
+      "title": {
+        "en": "Marsh sparrows and King Rail",
+        "nl": "Moerasgorzen en koningsral"
+      },
+      "intro": {
+        "en": "These birds hide in coastal marsh and wet grass, so go at dawn and walk a boardwalk or dyke. Seaside Sparrow lives in salt marsh all year. Nelson's and LeConte's Sparrows are winter visitors that flush from the grass and drop back in. King Rail is a big marsh bird heard more often than seen.",
+        "nl": "Deze vogels verstoppen zich in kustmoeras en nat gras, dus ga bij zonsopgang en loop over een vlonderpad of dijk. De kweldergors leeft het hele jaar in kwelders. Nelsongors en Lecontegors overwinteren hier, vliegen op uit het gras en laten zich weer vallen. De koningsral is een grote moerasvogel die je vaker hoort dan ziet."
+      }
+    },
+    "gulls-tern-and-swallow": {
+      "title": {
+        "en": "Gull, tern and Cave Swallow",
+        "nl": "Meeuw, stern en holenzwaluw"
+      },
+      "intro": {
+        "en": "Laughing Gull is the common gull of Gulf beaches, harbours and car parks: black hood in summer, a dusky smudge in winter. Gull-billed Tern hawks insects over fields and marsh as well as the beach, and has a short, thick black bill. Cave Swallow nests under bridges and in culverts; the throat and forehead are pale buff.",
+        "nl": "De lachmeeuw is de algemene meeuw van stranden, havens en parkeerplaatsen aan de Golf: zwarte kap in de zomer, een vage donkere vlek in de winter. De lachstern jaagt op insecten boven velden en moeras en ook op het strand, en heeft een korte, dikke zwarte snavel. De holenzwaluw nestelt onder bruggen en in duikers; keel en voorhoofd zijn bleek roomgeel."
+      }
+    },
+    "prairie-birds": {
+      "title": {
+        "en": "Prairie and grassland birds",
+        "nl": "Prairie- en graslandvogels"
+      },
+      "intro": {
+        "en": "Short grass, sod farms and ploughed fields hold these birds. Upland and Buff-breasted Sandpipers pass through in April and from August to September, and are easy to miss. Sprague's Pipit winters in short grass and flies up high when flushed. Cassin's Sparrow breeds in desert grass and prairie, and the male sings in a short flight display.",
+        "nl": "Op kortgrazige weiden, graszodenkwekerijen en geploegde akkers zitten deze vogels. Bartrams ruiter en blonde ruiter trekken door in april en van augustus tot september, en zijn makkelijk te missen. De prairiepieper overwintert in kort gras en vliegt hoog op als hij wordt opgejaagd. Cassingors broedt in woestijngras en prairie, en het mannetje zingt tijdens een korte vlucht."
+      }
+    },
+    "raptors-of-brush-and-prairie": {
+      "title": {
+        "en": "Raptors of brush and prairie",
+        "nl": "Roofvogels van struweel en prairie"
+      },
+      "intro": {
+        "en": "Crested Caracara walks the ground and sits on roadside posts, often near vultures. Harris's Hawk perches on poles in family groups, and White-tailed Hawk sits on posts over the coastal prairie. Aplomado Falcon is a reintroduced bird of the coastal grassland near Laguna Atascosa. Hook-billed Kite is a rare snail eater of the Valley woods and needs patience.",
+        "nl": "De kuifcaracara loopt over de grond en zit op palen langs de weg, vaak bij gieren. De woestijnbuizerd zit in familiegroepen op palen, en de witstaartbuizerd zit op palen boven de kustprairie. De aplomadovalk is een uitgezette vogel van het kustgrasland bij Laguna Atascosa. De langsnavelwouw is een zeldzame slakkeneter van de bossen in de Vallei en vraagt geduld."
+      }
+    },
+    "feral-parrots": {
+      "title": {
+        "en": "Parrots of the Valley towns",
+        "nl": "Papegaaien van de Vallei"
+      },
+      "intro": {
+        "en": "In Brownsville, McAllen and other towns parrots roost in groups and fly over noisily at dusk. Red-lored Amazon is green with a red forehead and lores, and Green Parakeet is all green and slender. Monk Parakeet has a grey face and chest, and builds big stick nests on poles. All three live wild here as established introduced birds.",
+        "nl": "In Brownsville, McAllen en andere plaatsen slapen papegaaien in groepen en vliegen ze in de schemering luid overheen. De geelwangamazone is groen met een rood voorhoofd en rode teugel, en de groene aratinga is helemaal groen en slank. De monniksparkiet heeft een grijs gezicht en een grijze borst, en bouwt grote takkennesten op palen. Alle drie leven hier vrij als gevestigde ingevoerde soorten."
+      }
+    },
+    "kingbirds-and-scissor-tail": {
+      "title": {
+        "en": "Kiskadee, kingbirds and Scissor-tail",
+        "nl": "Kiskadie, koningstirans en zwaluwstaart"
+      },
+      "intro": {
+        "en": "Great Kiskadee is loud and easy: black-and-white head, yellow belly, rufous in the wings, and a call that says its name. Couch's and Tropical Kingbirds look almost the same, with grey heads and yellow bellies, so listen: Couch's calls a burry bree-ur, Tropical a rapid twitter. Scissor-tailed Flycatcher is pale grey with a very long forked tail and sits on wires across Texas in summer.",
+        "nl": "De grote kiskadie is luid en makkelijk: zwart-witte kop, gele buik, roest in de vleugels en een roep die zijn eigen naam zegt. Texaanse en tropische koningstiran lijken bijna op elkaar, met grijze kop en gele buik, dus luister: de Texaanse roept een brommend bree-ur, de tropische een snel getwitter. De zwaluwstaartkoningstiran is lichtgrijs met een heel lange gevorkte staart en zit in de zomer op draden in heel Texas."
+      }
+    },
+    "orioles-and-buntings": {
+      "title": {
+        "en": "Orioles, Painted Bunting and seedeater",
+        "nl": "Troepialen, purpergors en dikbekje"
+      },
+      "intro": {
+        "en": "Altamira Oriole is big and orange with a black face, and hangs a long sack nest. Audubon's Oriole is yellow with a black head and is shyer. Both come to feeders at Salineño and Santa Ana. Bronzed Cowbird has a red eye and a ruff on the neck. Painted Bunting males are red, blue and green in brush across Texas and Louisiana from April. Morelet's Seedeater is tiny and local, and hard to find upriver.",
+        "nl": "De altamiratroepiaal is groot en oranje met een zwart gezicht en hangt een lang zaknest op. De zwartkoptroepiaal is geel met een zwarte kop en schuwer. Beide komen naar voerplekken bij Salineño en Santa Ana. De roodoogkoevogel heeft een rood oog en een kraag in de nek. Mannetjes van de purpergors zijn rood, blauw en groen en zitten vanaf april in struweel in heel Texas en Louisiana. Het withalsdikbekje is klein en zeldzaam en moeilijk te vinden stroomopwaarts."
+      }
+    },
+    "hill-country-and-big-bend": {
+      "title": {
+        "en": "Hill Country and Big Bend",
+        "nl": "Hill Country en Big Bend"
+      },
+      "intro": {
+        "en": "Golden-cheeked Warbler nests only in the juniper and oak woods of central Texas, from March to early July. Black-capped Vireo sings from low scrub on rocky Hill Country slopes in spring and summer. Colima Warbler's only US home is the Chisos Mountains in Big Bend, a long hike in May to July. Rufous-crowned Sparrow likes rocky grassy slopes, and Black-crested Titmouse is common in the Hill Country.",
+        "nl": "De geelwangzanger broedt alleen in de jeneverbes- en eikenbossen van centraal Texas, van maart tot begin juli. De zwartkopvireo zingt in laag struweel op rotsige hellingen in de Hill Country, in het voorjaar en de zomer. De Colimazanger heeft zijn enige Amerikaanse thuis in de Chisos Mountains in Big Bend, een lange wandeling in mei tot juli. De roestkruingors houdt van rotsige, grazige hellingen, en de zwartkruinmees is algemeen in de Hill Country."
+      }
+    }
+  }
+}

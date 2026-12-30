@@ -1,0 +1,22 @@
+{
+  "code": "flasun1",
+  "name": {
+    "en": "Flaming Sunbird",
+    "nl": "Vuurborsthoningzuiger"
+  },
+  "latin": "Aethopyga flagrans",
+  "look_for": [
+    {
+      "en": "Male: black **throat** and **chest**",
+      "nl": "Man: zwarte **keel** en **borst**"
+    },
+    {
+      "en": "Red chest spot, orange wash on **belly**",
+      "nl": "Rode borstvlek, oranje waas op **buik**"
+    },
+    {
+      "en": "Curved **bill**, no white in the tail",
+      "nl": "Gebogen **snavel**, geen wit in de staart"
+    }
+  ]
+}

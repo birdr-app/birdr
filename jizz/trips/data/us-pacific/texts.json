@@ -1,0 +1,189 @@
+{
+  "country": "US-PACIFIC",
+  "intro": {
+    "en": "California, Oregon and Washington run from the Pacific surf to desert and snowy mountains. Oak woodland, chaparral and the Central Valley hold birds found nowhere else, and the ocean brings seabirds close to shore and out on boat trips. Spring is best for songbirds, autumn for seabirds and winter for gulls and sparrows. This pack covers 78 species, on top of the United States trip.",
+    "nl": "Californië, Oregon en Washington lopen van de Pacifische branding tot woestijn en besneeuwde bergen. Eikenbos, chaparral en de Central Valley herbergen vogels die je nergens anders ziet, en de oceaan brengt zeevogels dicht bij de kust en op boottochten. De lente is het beste voor zangvogels, de herfst voor zeevogels en de winter voor meeuwen en gorzen. Dit pakket omvat 78 soorten, bovenop de reis naar de Verenigde Staten."
+  },
+  "units": {
+    "hummingbirds-and-swifts": {
+      "title": {
+        "en": "Hummingbirds, swifts and a swallow",
+        "nl": "Kolibries, gierzwaluwen en een zwaluw"
+      },
+      "intro": {
+        "en": "Anna's Hummingbird is the garden bird of the coast, and Allen's Hummingbird nests in a narrow strip near the sea. Look for the glowing throat and listen for the buzzing display dive. Vaux's Swift and Black Swift hunt high over towns and cliffs, and the Violet-green Swallow shows white flanks that reach up onto the rump.",
+        "nl": "De Annakolibrie is de tuinvogel van de kust, en de Allenkolibrie broedt in een smalle strook dicht bij zee. Let op de gloeiende keel en luister naar het zoemende baltsduiken. De Vauxgierzwaluw en de Zwarte gierzwaluw jagen hoog boven steden en kliffen, en de Groene zwaluw heeft witte flanken die tot op de stuit komen."
+      }
+    },
+    "jays": {
+      "title": {
+        "en": "Steller's Jay and the scrub-jays",
+        "nl": "Stellergaai en de struikgaaien"
+      },
+      "intro": {
+        "en": "Steller's Jay lives in conifer forest and shows a black crest and a dark blue body. The California Scrub-Jay is blue with a white throat and no crest, and you meet it in gardens and oak scrub. The Island Scrub-Jay lives only on Santa Cruz Island, which you reach by boat.",
+        "nl": "De Stellergaai leeft in naaldbos en heeft een zwarte kuif en een donkerblauw lijf. De Westelijke struikgaai is blauw met een witte keel en geen kuif, en zit in tuinen en eikenstruweel. De Eilandstruikgaai leeft alleen op Santa Cruz Island, dat je per boot bereikt."
+      }
+    },
+    "oak-and-scrub-small-birds": {
+      "title": {
+        "en": "Chickadee, titmouse, Bushtit, Wrentit",
+        "nl": "Mezen, Struikmees en Winterkoningmees"
+      },
+      "intro": {
+        "en": "Chestnut-backed Chickadee lives in coastal conifers, and the plain grey Oak Titmouse in oak woodland. Bushtits move in chattering flocks of a dozen or more. The Wrentit is a shy bird of dense chaparral that you hear far more often than you see.",
+        "nl": "De Kastanjerugmees leeft in kustnaaldbos en de eenvoudig grijze Grijze mees in eikenbos. Struikmezen trekken rond in snaterende groepen van een dozijn of meer. De Winterkoningmees is een schuwe vogel van dichte chaparral die je veel vaker hoort dan ziet."
+      }
+    },
+    "scrub-and-desert": {
+      "title": {
+        "en": "Chaparral and desert scrub",
+        "nl": "Chaparral en woestijnstruweel"
+      },
+      "intro": {
+        "en": "California Thrasher and California Towhee live in the dense, low scrub called chaparral. California Gnatcatcher keeps to coastal sage scrub in the south, and LeConte's Thrasher and Bell's Sparrow to the dry flats and desert scrub. Most skulk: go early and listen for song from the top of a bush.",
+        "nl": "De Californische spotlijster en de Californische towie leven in het dichte, lage struikgewas dat chaparral heet. De Californische muggenvanger zit in kust-salieststruweel in het zuiden, en de Woestijnspotlijster en de Bellgors op droge vlakten en in woestijnstruweel. De meeste kruipen weg: ga vroeg en luister naar zang vanaf de top van een struik."
+      }
+    },
+    "flycatchers-and-vireos": {
+      "title": {
+        "en": "Flycatchers and vireos",
+        "nl": "Tirannen en vireo's"
+      },
+      "intro": {
+        "en": "The Black Phoebe sits low near water and pumps its tail. Western Flycatcher (formerly Pacific-slope) calls from shady woods, and Cassin's Kingbird perches on wires in open country. Hutton's Vireo looks like a kinglet but moves slowly, and Cassin's Vireo has bold white spectacles.",
+        "nl": "De Zwarte phoebe zit laag bij water en wipt met de staart. De Westelijke feetiran (vroeger Pacific-slope) roept in schaduwrijk bos, en de Cassinkoningstiran zit op draden in open land. De Huttonvireo lijkt op een goudhaantje maar beweegt traag, en de Cassinvireo heeft een opvallende witte bril."
+      }
+    },
+    "sparrows-goldfinch-bluebird-oriole": {
+      "title": {
+        "en": "Sparrow, goldfinch, bluebird, oriole",
+        "nl": "Gors, putter, sialia en troepiaal"
+      },
+      "intro": {
+        "en": "Golden-crowned Sparrow arrives in autumn and spends the winter under hedges and bushes. Lawrence's Goldfinch wanders in small groups and likes oaks near water. Western Bluebird sits on fence posts and wires, and Hooded Oriole comes to palms and flowers in spring and summer.",
+        "nl": "De Goudkruingors komt in de herfst aan en overwintert onder heggen en struiken. De Maskergeelvink zwerft in kleine groepjes en houdt van eiken bij water. De Blauwkeelsialia zit op hekpalen en draden, en de Maskertroepiaal komt in lente en zomer naar palmen en bloemen."
+      }
+    },
+    "woodpeckers": {
+      "title": {
+        "en": "Woodpeckers of oak and pine",
+        "nl": "Spechten van eik en den"
+      },
+      "intro": {
+        "en": "Acorn Woodpecker has a clown face and stores acorns in holes in dead trees. Nuttall's Woodpecker is a small, barred bird of oak woodland. Red-breasted Sapsucker lives in coastal forest, and White-headed Woodpecker needs mountain pines, where it feeds on cones.",
+        "nl": "De Eikelspecht heeft een clownsgezicht en bewaart eikels in gaten in dode bomen. De Nuttallspecht is een kleine, gebande specht van eikenbos. De Roodborstsapspecht leeft in kustbos, en de Witkopspecht heeft bergdennen nodig, waar hij van de kegels eet."
+      }
+    },
+    "quail-and-pigeon": {
+      "title": {
+        "en": "Quail and Band-tailed Pigeon",
+        "nl": "Kwartels en Bandstaartduif"
+      },
+      "intro": {
+        "en": "California Quail runs in groups through scrub and gardens and shows a comma-shaped plume. Mountain Quail has a long, straight plume and keeps to steep forest slopes, which makes it much harder to see. Band-tailed Pigeon is a large forest pigeon with a white neck crescent that comes in to feeders and fruit trees.",
+        "nl": "De Californische kuifkwartel rent in groepen door struweel en tuinen en heeft een komvormig kuifje. De Bergkwartel heeft een lange, rechte kuif en blijft op steile boshellingen, waardoor hij veel moeilijker te zien is. De Bandstaartduif is een grote bosduif met een witte nekband die naar voederplaatsen en fruitbomen komt."
+      }
+    },
+    "western-warblers": {
+      "title": {
+        "en": "Warblers of the western woods",
+        "nl": "Zangers van de westelijke bossen"
+      },
+      "intro": {
+        "en": "Townsend's Warbler and Hermit Warbler have yellow faces and black throats and feed high in conifers. Townsend's is mostly a winter bird on the coast, and Hermit Warbler is seen in spring and summer. Black-throated Grey Warbler (Gray in American spelling) is black and white with a yellow dot before the eye.",
+        "nl": "De Townsendzanger en de Heremietzanger hebben een geel gezicht en een zwarte keel en foerageren hoog in naaldbomen. De Townsendzanger is vooral een wintervogel aan de kust, en de Heremietzanger zie je in lente en zomer. De Grijze zwartkeelzanger is zwart en wit met een gele stip voor het oog."
+      }
+    },
+    "central-valley": {
+      "title": {
+        "en": "Central Valley and open fields",
+        "nl": "Central Valley en open land"
+      },
+      "intro": {
+        "en": "Farmland, oak savanna and wet fields in the Central Valley hold the Yellow-billed Magpie, which lives only in California. White-tailed Kite hovers over fields, and the American Barn Owl hunts them at dusk. Long-billed Curlew is a winter bird with an enormous curved bill, and Tricoloured Blackbird nests in large marsh colonies.",
+        "nl": "Akkers, eikensavanne en natte velden in de Central Valley herbergen de Geelsnavelekster, die alleen in Californië leeft. De Amerikaanse grijze wouw bidt boven de velden, en de Amerikaanse kerkuil jaagt er in de schemering. De Amerikaanse wulp is een wintervogel met een enorme gebogen snavel, en de Driekleurentroepiaal broedt in grote koloniën in het moeras."
+      }
+    },
+    "marsh-and-lake": {
+      "title": {
+        "en": "Marsh rail, grebes and phalarope",
+        "nl": "Moerasral, futen en franjepoot"
+      },
+      "intro": {
+        "en": "Ridgway's Rail lives in salt marsh around San Francisco Bay and farther south, and shows itself best at high tide. Western and Clark's Grebes look alike. Clark's has white around the eye and a brighter orange-yellow bill, and Western has black around the eye. Red-necked Phalarope is a tiny wader that swims and spins on the water, on lakes and off the coast on migration.",
+        "nl": "De Californische ral leeft in kwelders rond San Francisco Bay en verder zuidelijk, en laat zich het best zien bij hoogwater. De Zwanenhalsfuut en de Clarkfuut lijken sterk op elkaar. Bij de Clarkfuut is het gezicht rond het oog wit en de snavel feller oranjegeel, bij de Zwanenhalsfuut is het zwart rond het oog. De Grauwe franjepoot is een kleine steltloper die op het water zwemt en ronddraait, op meren en tijdens de trek voor de kust."
+      }
+    },
+    "coast-gulls-and-cormorant": {
+      "title": {
+        "en": "Gulls, tern and cormorants of the coast",
+        "nl": "Meeuwen, stern en aalscholvers van de kust"
+      },
+      "intro": {
+        "en": "Western Gull is the resident gull of the Pacific shore, with a dark grey back and pink legs. Glaucous-winged Gull takes over in the north, pale grey with grey wingtips. California Gull has yellow-green legs and visits in numbers in autumn and winter. Heermann's Gull is dark grey with a red bill, and Elegant Tern has a shaggy crest. Brandt's and Pelagic Cormorants sit on sea cliffs and rocks, and Pelagic is the slimmer one with a thin bill.",
+        "nl": "De Californische meeuw is de standmeeuw van de Pacifische kust, met een donkergrijze rug en roze poten. De Beringmeeuw neemt het in het noorden over, lichtgrijs met grijze vleugelpunten. De Prairiemeeuw heeft geelgroene poten en komt in aantal in herfst en winter. De Heermannmeeuw is donkergrijs met een rode snavel, en de Sierlijke stern heeft een slordige kuif. De Brandtaalscholver en de Pelagische aalscholver zitten op zeekliffen en rotsen, en de Pelagische is de slankere met een dunne snavel."
+      }
+    },
+    "rocky-shore": {
+      "title": {
+        "en": "Rocky shore and sea cliffs",
+        "nl": "Rotskust en zeekliffen"
+      },
+      "intro": {
+        "en": "Black Oystercatcher, Black Turnstone and Surfbird work the wave-washed rocks at the tide line. Black Turnstone and Surfbird often feed together and are mostly winter birds. Pigeon Guillemot is black with white wing patches and red feet, and nests in cracks in sea cliffs in summer. Common Guillemot (the American Common Murre) stands packed together on ledges and rock islands.",
+        "nl": "De Noord-Amerikaanse zwarte scholekster, de Zwarte steenloper en de Brandingloper werken op de rotsen langs de vloedlijn. De Zwarte steenloper en de Brandingloper foerageren vaak samen en zijn vooral wintervogels. De Duifzeekoet is zwart met witte vleugelvlekken en rode poten en broedt 's zomers in spleten in zeekliffen. De Zeekoet (in Amerika Common Murre) staat dicht opeen op richels en rotseilandjes."
+      }
+    },
+    "forest-floor": {
+      "title": {
+        "en": "Sooty Grouse, Varied Thrush, Pacific Wren",
+        "nl": "Grauw sneeuwhoen, Bonte lijster, Pacifische winterkoning"
+      },
+      "intro": {
+        "en": "These three live in damp conifer forest of the Pacific Northwest and the mountains. Varied Thrush has an orange breast band and a long, eerie whistle. Pacific Wren is tiny and dark with a short tail, and sings loud and long from the undergrowth. Sooty Grouse is big and quiet and sits in trees, and is best found in spring when the male hoots.",
+        "nl": "Deze drie leven in vochtig naaldbos van het noordwesten en in de bergen. De Bonte lijster heeft een oranje borstband en een lang, spookachtig gefluit. De Pacifische winterkoning is klein en donker met een korte staart en zingt luid en lang vanuit het kreupelhout. Het Grauw sneeuwhoen is groot en rustig en zit in bomen, en is het best te vinden in het voorjaar als het mannetje hoeit."
+      }
+    },
+    "owls-and-black-backed": {
+      "title": {
+        "en": "Forest owls and Black-backed Woodpecker",
+        "nl": "Bosuilen en Zwartrugspecht"
+      },
+      "intro": {
+        "en": "Northern Saw-whet Owl and Spotted Owl are found by their calls at night, or by a guide who knows a roost. The Saw-whet calls a long series of even toots. Spotted Owl needs old forest and is hard to find. Black-backed Woodpecker lives in conifer forest that has recently burned, where it flakes bark off dead trees.",
+        "nl": "De Zaaguil en de Gevlekte bosuil vind je op hun roep 's nachts, of met een gids die een slaapplaats kent. De Zaaguil roept een lange reeks gelijke toeten. De Gevlekte bosuil heeft oud bos nodig en is moeilijk te vinden. De Zwartrugspecht leeft in naaldbos dat net is verbrand, waar hij schors van dode bomen afschilfert."
+      }
+    },
+    "auklets-and-murrelet": {
+      "title": {
+        "en": "Auklets and a murrelet",
+        "nl": "Kleine alken"
+      },
+      "intro": {
+        "en": "Small seabirds that sit on the water and dive. Rhinoceros Auklet has a horn at the base of its bill when breeding and is the one you are most likely to see, often from headlands. Cassin's Auklet and Scripps's Murrelet are best found on boat trips, the murrelet around the Channel Islands.",
+        "nl": "Kleine zeevogels die op het water zitten en duiken. De Neushoornalk heeft in het broedseizoen een hoorntje op de snavel en is de vogel die je het meest waarschijnlijk ziet, vaak vanaf landtongen. De Cassinalk en de Scrippsalk vind je het best op boottochten, de Scrippsalk rond de Channel Islands."
+      }
+    },
+    "storm-petrels-and-shearwaters": {
+      "title": {
+        "en": "Storm-petrels and shearwaters",
+        "nl": "Stormvogeltjes en pijlstormvogels"
+      },
+      "intro": {
+        "en": "Offshore birds that need a pelagic boat trip, from Monterey, Half Moon Bay or San Diego. Early autumn is the best time. Ashy and Black Storm-Petrels flutter low over the waves. Pink-footed and Buller's Shearwaters glide on stiff wings, and Black-vented Shearwater gathers in large flocks off southern California.",
+        "nl": "Vogels van open zee, waarvoor je een boottocht op volle zee nodig hebt, vanuit Monterey, Half Moon Bay of San Diego. Het begin van de herfst is het beste moment. Het Californisch stormvogeltje en het Zwart stormvogeltje fladderen laag over de golven. De Chileense grote pijlstormvogel en de Bullerpijlstormvogel glijden op stijve vleugels, en de Zwartbuikpijlstormvogel verzamelt in grote groepen voor zuidelijk Californië."
+      }
+    },
+    "introduced-los-angeles": {
+      "title": {
+        "en": "Introduced birds of Los Angeles",
+        "nl": "Uitheemse vogels van Los Angeles"
+      },
+      "intro": {
+        "en": "Escaped cage birds now breed in the parks and suburbs of Los Angeles and nearby cities. Look and listen for noisy parrots and parakeets at dusk. Swinhoe's White-eye, Northern Red Bishop and Pin-tailed Whydah are easier to spot in summer, when the males are in colour.",
+        "nl": "Ontsnapte kooivogels broeden nu in de parken en buitenwijken van Los Angeles en omliggende steden. Let in de schemering op luidruchtige papegaaien en parkieten. De Swinhoebrilvogel, de Oranje wever en de Dominicanerwida zie je het makkelijkst in de zomer, als de mannetjes in kleur zijn."
+      }
+    }
+  }
+}

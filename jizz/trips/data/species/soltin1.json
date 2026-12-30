@@ -1,0 +1,22 @@
+{
+  "code": "soltin1",
+  "name": {
+    "en": "Solitary Tinamou",
+    "nl": "Kluizenaarstinamoe"
+  },
+  "latin": "Tinamus solitarius",
+  "look_for": [
+    {
+      "en": "Very large tinamou walking on the forest floor",
+      "nl": "Zeer grote tinamoe die over de bosbodem loopt"
+    },
+    {
+      "en": "Pale stripe down the side of the **neck**",
+      "nl": "Lichte streep langs de zijkant van de **hals**"
+    },
+    {
+      "en": "Olive-brown **back** with fine dark bars",
+      "nl": "Olijfbruine **rug** met fijne donkere strepen"
+    }
+  ]
+}

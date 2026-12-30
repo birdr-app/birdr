@@ -1,0 +1,22 @@
+{
+  "code": "audshe",
+  "name": {
+    "en": "Sargasso Shearwater",
+    "nl": "Audubonpijlstormvogel"
+  },
+  "latin": "Puffinus lherminieri",
+  "look_for": [
+    {
+      "en": "Black **upperparts**, clean white underparts",
+      "nl": "Zwarte **bovenzijde**, schone witte onderzijde"
+    },
+    {
+      "en": "**Dark** undertail coverts",
+      "nl": "**Donkere** onderstaartdekveren"
+    },
+    {
+      "en": "Fast fluttering **wingbeats** low over waves",
+      "nl": "Snelle fladderende **vleugelslagen** vlak boven de golven"
+    }
+  ]
+}

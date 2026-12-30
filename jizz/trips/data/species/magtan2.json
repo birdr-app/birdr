@@ -1,0 +1,22 @@
+{
+  "code": "magtan2",
+  "name": {
+    "en": "Magpie Tanager",
+    "nl": "Ekstertangare"
+  },
+  "latin": "Cissopis leverianus",
+  "look_for": [
+    {
+      "en": "Large black-and-white bird with long **tail**",
+      "nl": "Grote zwart-witte vogel met lange **staart**"
+    },
+    {
+      "en": "Black hood and breast, white **back**",
+      "nl": "Zwarte kop en borst, witte **rug**"
+    },
+    {
+      "en": "Spiky throat feathers, noisy groups",
+      "nl": "Piekerige keelveren, luidruchtige groepen"
+    }
+  ]
+}

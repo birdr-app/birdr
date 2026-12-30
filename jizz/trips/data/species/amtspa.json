@@ -1,0 +1,22 @@
+{
+  "code": "amtspa",
+  "name": {
+    "en": "American Tree Sparrow",
+    "nl": "Toendragors"
+  },
+  "latin": "Spizelloides arborea",
+  "look_for": [
+    {
+      "en": "**Rusty** cap and rusty line behind the eye",
+      "nl": "**Roestbruine** kap en roestbruine streep achter het oog"
+    },
+    {
+      "en": "Dark spot on a plain grey-white **breast**",
+      "nl": "Donkere vlek op een effene grijswitte **borst**"
+    },
+    {
+      "en": "Two white **wingbars**; bill dark above, yellow below",
+      "nl": "Twee witte **vleugelstrepen**; **snavel** boven donker, onder geel"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "code": "olcflo1",
+  "name": {
+    "en": "Olive-capped Flowerpecker",
+    "nl": "Mindanaohoningvogel"
+  },
+  "latin": "Dicaeum nigrilore",
+  "look_for": [
+    {
+      "en": "Golden-olive **head**, pale grey **throat**",
+      "nl": "Goudolijfkleurige **kop**, lichtgrijze **keel**"
+    },
+    {
+      "en": "Black line between head and **throat**",
+      "nl": "Zwarte lijn tussen kop en **keel**"
+    },
+    {
+      "en": "Red **eye**, black **legs**, rather long **bill**",
+      "nl": "Rood **oog**, zwarte **poten**, vrij lange **snavel**"
+    }
+  ]
+}

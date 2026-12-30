@@ -13,6 +13,11 @@ export const BirdrMenu = () => {
               <FormattedMessage id={'home'} defaultMessage={'Home'}/>
             </Link>
             <Link asChild textDecoration="none">
+              <RouterLink to={'/welcome'}>
+                <FormattedMessage id="onb_check_level" defaultMessage="Check my level" />
+              </RouterLink>
+            </Link>
+            <Link asChild textDecoration="none">
               <RouterLink to={'/scores'}>
                 <FormattedMessage id="game_hiscores" defaultMessage="Game high scores" />
               </RouterLink>
@@ -39,7 +44,7 @@ export const BirdrMenu = () => {
                 <FormattedMessage id="trouble_spots_everyone" defaultMessage="Everyone's tricky birds" />
               </RouterLink>
             </Link>
-            {/* One link for every course: the website page lists which countries and languages have one. */}
+            {/* The courses overview is a website page: which countries and languages have a course, and a request form. */}
             <Link href={'/site/courses/'} textDecoration="none">
               <FormattedMessage id="courses_title" defaultMessage="Courses" />
             </Link>

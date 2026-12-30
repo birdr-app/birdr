@@ -1,0 +1,22 @@
+{
+  "code": "wefgle1",
+  "name": {
+    "en": "White-eyed Foliage-gleaner",
+    "nl": "Witoogbladspeurder"
+  },
+  "latin": "Automolus leucophthalmus",
+  "look_for": [
+    {
+      "en": "Conspicuous white **eye**",
+      "nl": "Opvallend wit **oog**"
+    },
+    {
+      "en": "Pale **throat**, warm brown body",
+      "nl": "Lichte **keel**, warmbruin lijf"
+    },
+    {
+      "en": "Bright rufous **tail**",
+      "nl": "Felrosse **staart**"
+    }
+  ]
+}

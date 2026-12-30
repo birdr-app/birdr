@@ -296,15 +296,10 @@ def _photo_urls(request, species, limit=2):
     return photos
 
 
-def _landing_courses(locale: str) -> list[dict]:
-    """The courses for the landing card, with region and language named in the page's language."""
-    from jizz.marketing.course import OVERVIEW_TEXTS, course_overview
+def _funding_goal():
+    from jizz.models import FundingGoal
 
-    labels = OVERVIEW_TEXTS.get(locale, OVERVIEW_TEXTS['en'])['labels']
-    return [
-        {**row, 'region_label': labels.get(row['region'], row['region']), 'language_label': labels.get(row['language'], row['language'])}
-        for row in course_overview()
-    ]
+    return FundingGoal.objects.filter(year=2027).first()
 
 
 @require_GET
@@ -321,8 +316,8 @@ def landing(request):
             'for birders worldwide.'
         ),
         countries=_countries_for_request(request, 12),
-        courses=_landing_courses(locale_from_request(request)),
         home_organisations=home_organisations(locale_from_request(request)),
+        funding=_funding_goal(),
     )
     return render(request, 'marketing/landing.html', context)
 
@@ -1000,11 +995,8 @@ def site_feedback(request):
     if not anchor.replace('-', '').isalnum():
         anchor = 'help'
 
-    # The course request form has its own outcome flags, so a page can show it next to a feedback form.
-    flag_prefix = 'request-' if request.POST.get('kind') == 'course-request' else ''
-
     def done(flag='1'):
-        return redirect(f'{next_path}?sent={flag_prefix}{flag}#{anchor}')
+        return redirect(f'{next_path}?sent={flag}#{anchor}')
 
     comment = (request.POST.get('comment') or '').strip()
     name = (request.POST.get('name') or '').strip()[:120]

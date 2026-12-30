@@ -1,0 +1,22 @@
+{
+  "code": "yebspa1",
+  "name": {
+    "en": "Yellow-browed Sparrow",
+    "nl": "Geelwanggors"
+  },
+  "latin": "Ammodramus aurifrons",
+  "look_for": [
+    {
+      "en": "Yellow **eyebrow** in front of the eye",
+      "nl": "Gele **wenkbrauw** vóór het oog"
+    },
+    {
+      "en": "Streaked back, plain greyish **breast**",
+      "nl": "Gestreepte rug, effen grijzige **borst**"
+    },
+    {
+      "en": "Buzzy song from grass on river **banks**",
+      "nl": "Zoemende zang uit gras op rivier**oevers**"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "code": "bnchor1",
+  "name": {
+    "en": "Brown-cheeked Hornbill",
+    "nl": "Bruinoorneushoornvogel"
+  },
+  "latin": "Bycanistes cylindricus",
+  "look_for": [
+    {
+      "en": "Black hornbill with white **tail** and **belly**",
+      "nl": "Zwarte neushoornvogel met witte **staart** en **buik**"
+    },
+    {
+      "en": "Reddish-brown **cheeks**; **bill** yellow in male, black in female",
+      "nl": "Roodbruine **wangen**; **snavel** geel bij mannetje, zwart bij vrouwtje"
+    },
+    {
+      "en": "Call: a descending series of coarse croaks",
+      "nl": "Roep: een dalende reeks grove kreten"
+    }
+  ]
+}

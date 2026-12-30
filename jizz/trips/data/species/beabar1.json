@@ -1,0 +1,22 @@
+{
+  "code": "beabar1",
+  "name": {
+    "en": "Bearded Barbet",
+    "nl": "Zwartbandbaardvogel"
+  },
+  "latin": "Pogonornis dubius",
+  "look_for": [
+    {
+      "en": "Black **crown**, **back** and breast band",
+      "nl": "Zwarte **kruin**, **rug** en borstband"
+    },
+    {
+      "en": "Red **throat** and belly, white **rump**",
+      "nl": "Rode **keel** en buik, witte **stuit**"
+    },
+    {
+      "en": "Huge yellow **bill** with bristles at the base",
+      "nl": "Enorme gele **snavel** met borstels aan de basis"
+    }
+  ]
+}

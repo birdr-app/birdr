@@ -1,0 +1,22 @@
+{
+  "code": "buswoo1",
+  "name": {
+    "en": "Buff-spotted Woodpecker",
+    "nl": "Termietenspecht"
+  },
+  "latin": "Pardipicus nivosus",
+  "look_for": [
+    {
+      "en": "Small olive woodpecker with a spotted **breast**",
+      "nl": "Kleine olijfgroene specht met gevlekte **borst**"
+    },
+    {
+      "en": "Male: red patch at the back of the **head**",
+      "nl": "Mannetje: rode vlek op de achterkant van de **kop**"
+    },
+    {
+      "en": "Quiet; call a descending, mournful whistle",
+      "nl": "Stil; roep is een dalende, klagende fluittoon"
+    }
+  ]
+}

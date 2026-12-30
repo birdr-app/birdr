@@ -1,0 +1,22 @@
+{
+  "code": "bumbee1",
+  "name": {
+    "en": "Blue-moustached Bee-eater",
+    "nl": "Blauwsnorbijeneter"
+  },
+  "latin": "Merops mentalis",
+  "look_for": [
+    {
+      "en": "Chestnut **back** and wings, purplish-blue below",
+      "nl": "Kastanjebruine **rug** en vleugels, paarsblauw eronder"
+    },
+    {
+      "en": "Blue **moustache** stripe rather than black",
+      "nl": "Blauwe **snorstreep** in plaats van zwart"
+    },
+    {
+      "en": "Dark blue **crown** with no white forehead",
+      "nl": "Donkerblauwe **kruin** zonder wit voorhoofd"
+    }
+  ]
+}

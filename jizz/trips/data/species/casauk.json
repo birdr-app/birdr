@@ -1,0 +1,22 @@
+{
+  "code": "casauk",
+  "name": {
+    "en": "Cassin's Auklet",
+    "nl": "Cassinalk"
+  },
+  "latin": "Ptychoramphus aleuticus",
+  "look_for": [
+    {
+      "en": "Small, round, dark grey seabird",
+      "nl": "Kleine, ronde, donkergrijze zeevogel"
+    },
+    {
+      "en": "Pale crescent above the **eye**",
+      "nl": "Lichte halve maan boven het **oog**"
+    },
+    {
+      "en": "Pale spot at base of **bill**",
+      "nl": "Lichte vlek aan de basis van de **snavel**"
+    }
+  ]
+}

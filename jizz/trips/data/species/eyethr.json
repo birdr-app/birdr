@@ -1,0 +1,22 @@
+{
+  "code": "eyethr",
+  "name": {
+    "en": "Eyebrowed Thrush",
+    "nl": "Vale lijster"
+  },
+  "latin": "Turdus obscurus",
+  "look_for": [
+    {
+      "en": "Long white **eyebrow** on a grey **head**",
+      "nl": "Lange witte **wenkbrauwstreep** op grijze **kop**"
+    },
+    {
+      "en": "Orange **breast** and **flanks**, white **belly**",
+      "nl": "Oranje **borst** en **flanken**, witte **buik**"
+    },
+    {
+      "en": "Brown **back**; female duller with browner head",
+      "nl": "Bruine **rug**; vrouw doffer met bruinere kop"
+    }
+  ]
+}

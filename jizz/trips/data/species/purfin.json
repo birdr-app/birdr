@@ -1,0 +1,22 @@
+{
+  "code": "purfin",
+  "name": {
+    "en": "Purple Finch",
+    "nl": "Amerikaanse roodmus"
+  },
+  "latin": "Haemorhous purpureus",
+  "look_for": [
+    {
+      "en": "Male washed **raspberry** red on head and breast",
+      "nl": "Man met een **frambozenrode** waas op kop en borst"
+    },
+    {
+      "en": "Female brown, bold white **eyebrow**",
+      "nl": "Vrouw bruin met een opvallende witte **wenkbrauwstreep**"
+    },
+    {
+      "en": "Stocky finch with a heavy cone **bill**",
+      "nl": "Gedrongen vink met een zware kegelvormige **snavel**"
+    }
+  ]
+}

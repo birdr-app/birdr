@@ -1,0 +1,22 @@
+{
+  "code": "rutfly7",
+  "name": {
+    "en": "Cryptic Flycatcher",
+    "nl": "Vaurievliegenvanger"
+  },
+  "latin": "Ficedula crypta",
+  "look_for": [
+    {
+      "en": "Dark brown above with a rufous **tail**",
+      "nl": "Donkerbruin van boven met rosse **staart**"
+    },
+    {
+      "en": "Buffy **face** and **throat**, pale grey **chest**",
+      "nl": "Beige **gezicht** en **keel**, lichtgrijze **borst**"
+    },
+    {
+      "en": "Black **legs**; sits motionless low down",
+      "nl": "Zwarte **poten**; zit laag en doodstil"
+    }
+  ]
+}

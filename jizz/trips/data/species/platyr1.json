@@ -1,0 +1,22 @@
+{
+  "code": "platyr1",
+  "name": {
+    "en": "Plain Tyrannulet",
+    "nl": "Grijskopinezia"
+  },
+  "latin": "Inezia inornata",
+  "look_for": [
+    {
+      "en": "Grey **crown** with a short white eyebrow",
+      "nl": "Grijze **kruin** met korte witte wenkbrauw"
+    },
+    {
+      "en": "Two crisp white **wing bars**",
+      "nl": "Twee scherpe witte **vleugelstrepen**"
+    },
+    {
+      "en": "Tiny, pale below, small dark **bill**",
+      "nl": "Piepklein, licht van onderen, kleine donkere **snavel**"
+    }
+  ]
+}

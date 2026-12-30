@@ -1,0 +1,174 @@
+{% extends "jizz/data_base.html" %}
+
+{% block title %}Courses · Motmot data{% endblock %}
+
+{% block extra_head %}
+    <style>
+        .chart-wrap { position: relative; height: 380px; margin: 1rem 0 1.5rem; }
+        .course-block { margin: 2.2rem 0 0; padding-top: 0.4rem; border-top: 1px solid var(--birdr-200); }
+        .course-block h2 { margin-bottom: 0.2rem; }
+        .stat-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr)); gap: 0.7rem; margin: 1rem 0; }
+        .stat { background: #fff; border: 1px solid var(--birdr-200); border-radius: 10px; padding: 0.7rem 0.9rem; }
+        .stat b { display: block; font-size: 1.5rem; font-variant-numeric: tabular-nums; }
+        .stat span { font-size: 0.82rem; color: #6d5c48; }
+        .funnel { margin: 0.6rem 0 0; }
+        .funnel-row { display: grid; grid-template-columns: 5rem 1fr 11rem; align-items: center; gap: 0.6rem; font-size: 0.88rem; margin: 3px 0; }
+        .funnel-bar { height: 14px; background: var(--birdr-100, #f4ece0); border-radius: 7px; overflow: hidden; }
+        .funnel-bar i { display: block; height: 100%; background: #1c7a4c; border-radius: 7px; }
+        .funnel-row .num { color: #6d5c48; }
+        .granularity-group { display: inline-flex; border: 1px solid var(--birdr-200); border-radius: 8px; overflow: hidden; }
+        .granularity-group label { margin: 0; }
+        .granularity-group input { position: absolute; opacity: 0; }
+        .granularity-group span { display: block; padding: 0.35rem 0.8rem; cursor: pointer; }
+        .granularity-group input:checked + span { background: #1c7a4c; color: #fff; }
+    </style>
+{% endblock %}
+
+{% block content %}
+    <h1>Courses</h1>
+    <p class="muted">
+        Who plays the courses and how far they get. Only <strong>signed-in players</strong> are counted
+        ({{ stats.total_players }} so far): a guest's progress stays on their own device until they sign in.
+        A lesson counts once, on the date of the player's best attempt, and nothing here names a player.
+    </p>
+
+    <form class="toolbar" method="get" action="{% url 'data-courses' %}">
+        <label>Start <input type="date" name="start" value="{{ start }}"></label>
+        <label>End <input type="date" name="end" value="{{ end }}"></label>
+        <div class="granularity-group">
+            <label><input type="radio" name="granularity" value="month" {% if granularity == "month" %}checked{% endif %}><span>Month</span></label>
+            <label><input type="radio" name="granularity" value="week" {% if granularity == "week" %}checked{% endif %}><span>Week</span></label>
+            <label><input type="radio" name="granularity" value="day" {% if granularity == "day" %}checked{% endif %}><span>Day</span></label>
+        </div>
+        <button type="submit" class="btn">Update</button>
+    </form>
+
+    <h2>Lessons completed</h2>
+    <p class="muted">Lessons completed per period in the selected range, one line per course.</p>
+    <div class="chart-wrap"><canvas id="courses-chart"></canvas></div>
+
+    <table class="data-table">
+        <thead>
+            <tr>
+                <th>Course</th>
+                <th class="num">Players</th>
+                <th class="num">Active 7 days</th>
+                <th class="num">Active 30 days</th>
+                <th class="num">Lessons done</th>
+                <th class="num">Finished</th>
+                <th class="num">Avg score</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for course in stats.courses %}
+            <tr>
+                <td><a href="#course-{{ course.course }}">{{ course.title }}</a><br><span class="muted">{{ course.language }} · {{ course.level }}</span></td>
+                <td class="num">{{ course.players }}</td>
+                <td class="num">{{ course.active_7d }}</td>
+                <td class="num">{{ course.active_30d }}</td>
+                <td class="num">{{ course.lessons_completed }}</td>
+                <td class="num">{{ course.finished }}</td>
+                <td class="num">{% if course.average_score != None %}{{ course.average_score }}%{% else %}–{% endif %}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+
+    {% for course in stats.courses %}
+    <section class="course-block" id="course-{{ course.course }}">
+        <h2>{{ course.title }}</h2>
+        <p class="muted">{{ course.region }} · {{ course.language }} · {{ course.level }} · {{ course.lessons }} lessons</p>
+        <div class="stat-row">
+            <div class="stat"><b>{{ course.players }}</b><span>players (signed in)</span></div>
+            <div class="stat"><b>{{ course.players_in_range }}</b><span>players in the selected range</span></div>
+            <div class="stat"><b>{{ course.active_7d }} / {{ course.active_30d }}</b><span>active, last 7 / 30 days</span></div>
+            <div class="stat"><b>{{ course.average_lessons }}</b><span>lessons done per player</span></div>
+            <div class="stat"><b>{{ course.finished }}</b><span>finished all {{ course.lessons }} lessons</span></div>
+        </div>
+
+        <h3>Where players get to</h3>
+        {% if course.funnel %}
+        <div class="funnel">
+            {% for step in course.funnel %}
+            <div class="funnel-row">
+                <span>Lesson {{ step.week }}</span>
+                <span class="funnel-bar"><i style="width: {{ step.share|default:0 }}%"></i></span>
+                <span class="num">{{ step.players }} players{% if step.average_score != None %} · {{ step.average_score }}%{% endif %}</span>
+            </div>
+            {% endfor %}
+        </div>
+        <p class="muted">Bars show players who completed each lesson, relative to the first one; the percentage is the average quiz score.</p>
+        {% else %}
+        <p class="muted">No signed-in player has completed a lesson yet.</p>
+        {% endif %}
+
+        {% if course.srs.answers %}
+        <h3>Practice (spaced repetition)</h3>
+        <div class="stat-row">
+            <div class="stat"><b>{{ course.srs.players }}</b><span>players practising</span></div>
+            <div class="stat"><b>{{ course.srs.answers }}</b><span>quiz answers</span></div>
+            <div class="stat"><b>{{ course.srs.right_percent }}%</b><span>answered right</span></div>
+            <div class="stat"><b>{{ course.srs.birds_tracked }}</b><span>birds being tracked</span></div>
+        </div>
+        {% if course.srs.hardest %}
+        <table class="data-table">
+            <thead><tr><th>Hardest birds</th><th class="num">Answers</th><th class="num">Wrong</th><th class="num">Players</th></tr></thead>
+            <tbody>
+                {% for bird in course.srs.hardest %}
+                <tr>
+                    <td>{{ bird.name }}</td>
+                    <td class="num">{{ bird.answers }}</td>
+                    <td class="num">{{ bird.wrong_percent }}%</td>
+                    <td class="num">{{ bird.players }}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+        <p class="muted">Birds with at least 10 answers, most often answered wrong first.</p>
+        {% endif %}
+        {% endif %}
+    </section>
+    {% endfor %}
+
+    {{ chart_json|json_script:"courses-data" }}
+{% endblock %}
+
+{% block extra_body %}
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+    <script>
+        (function () {
+            const data = JSON.parse(document.getElementById("courses-data").textContent);
+            const colors = ["#1c7a4c", "#c8742a", "#3b6ea5", "#8a4f9e", "#b3322a", "#5a5a5a"];
+            const format = (iso) => {
+                const d = new Date(iso + "T00:00:00");
+                if (data.granularity === "month") return d.toLocaleDateString(undefined, { month: "short", year: "numeric" });
+                return d.toLocaleDateString(undefined, { day: "numeric", month: "short", year: "2-digit" });
+            };
+            new Chart(document.getElementById("courses-chart"), {
+                type: "line",
+                data: {
+                    labels: data.labels.map(format),
+                    datasets: data.series.map((s, i) => ({
+                        label: s.label,
+                        data: s.data,
+                        borderColor: colors[i % colors.length],
+                        backgroundColor: colors[i % colors.length],
+                        borderWidth: 2,
+                        tension: 0.25,
+                        pointRadius: data.granularity === "day" ? 0 : 3,
+                    })),
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    interaction: { mode: "index", intersect: false },
+                    plugins: { legend: { position: "top" } },
+                    scales: {
+                        x: { ticks: { autoSkip: true, maxTicksLimit: data.granularity === "day" ? 20 : 14, maxRotation: 45 } },
+                        y: { beginAtZero: true, ticks: { precision: 0 }, title: { display: true, text: "Lessons completed" } },
+                    },
+                },
+            });
+        })();
+    </script>
+{% endblock %}

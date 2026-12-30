@@ -1,0 +1,109 @@
+{
+  "country": "US-SOUTHEAST",
+  "intro": {
+    "en": "The Southeast runs from Virginia to Florida and west to Arkansas and Mississippi: old pine woods, cypress swamps, salt marsh and, in the far south, the Everglades and the Florida Keys. Go in winter for wading birds and the Everglades, in spring for the Keys and singing pine birds, and in late spring to summer for pelagic trips off Hatteras. This pack adds 36 species, from woodland specialists to Caribbean birds and the parrots of Miami.",
+    "nl": "Het zuidoosten loopt van Virginia tot Florida en westwaarts tot Arkansas en Mississippi: oud dennenbos, cipressenmoeras, kwelders en in het uiterste zuiden de Everglades en de Florida Keys. Ga in de winter voor de waadvogels en de Everglades, in het voorjaar voor de Keys en de zingende dennenvogels, en van laat voorjaar tot zomer voor de pelagische tochten bij Hatteras. Dit pakket voegt 36 soorten toe, van bosspecialisten tot Caribische vogels en de papegaaien van Miami."
+  },
+  "units": {
+    "pine-woods-and-scrub": {
+      "title": {
+        "en": "Pine woods and scrub",
+        "nl": "Dennenbos en struikvegetatie"
+      },
+      "intro": {
+        "en": "Red-cockaded Woodpecker, Brown-headed Nuthatch and Bachman's Sparrow live in open, old pine woods, with Florida Scrub-Jay in the oak scrub of Florida alone. Look for old pines with white-painted nest trees, listen for the nuthatch's squeaks, and go early in spring for the sparrow, which sings from a low perch. The jay is tame and easy once you find its scrub.",
+        "nl": "Kokardespecht, bruinkopboomklever en dennengors leven in open, oud dennenbos, de Floridastruikgaai alleen in de eikenstruiken van Florida. Zoek oude dennen met wit geverfde nestbomen, luister naar het gepiep van de boomklever en ga in het voorjaar vroeg op pad voor de gors, die zingt vanaf een lage zangpost. De gaai is mak en makkelijk zodra je zijn struikgebied hebt gevonden."
+      }
+    },
+    "thicket-and-night-birds": {
+      "title": {
+        "en": "Thicket and night birds",
+        "nl": "Dichte struiken en nachtvogels"
+      },
+      "intro": {
+        "en": "Swainson's Warbler hides in dense cane and rhododendron thickets and walks on the ground; you find it by its loud song. Eastern Whip-poor-will is a nightjar of dry woods that calls its own name at dusk and at night. Both are mostly heard, so learn the songs first.",
+        "nl": "De swainsonzanger verstopt zich in dicht riet en rododendrongeriet en loopt over de grond; je vindt hem aan zijn luide zang. De Whippoorwill is een nachtzwaluw van droog bos die in de schemering en 's nachts zijn eigen naam roept. Beide hoor je vooral, dus leer eerst de zang."
+      }
+    },
+    "ibises-storks-and-waders": {
+      "title": {
+        "en": "Ibises, storks and swamp waders",
+        "nl": "Ibissen, ooievaars en moerasvogels"
+      },
+      "intro": {
+        "en": "White Ibis and Wood Stork feed in shallow pools and flooded fields; Glossy Ibis and Tricoloured Heron prefer marsh edges. Anhinga sits with its wings spread to dry, a long-necked swimmer that looks like a cormorant with a snake's neck. American Flamingo is scarce in Florida and needs luck: try the Everglades and the Gulf coast.",
+        "nl": "Witte ibis en kaalkopooievaar foerageren in ondiepe poelen en overstroomde velden; zwarte ibis en witbuikreiger houden meer van moerasranden. De Amerikaanse slangenhalsvogel zit met gespreide vleugels te drogen, een zwemmer met een lange hals die op een aalscholver met slangenhals lijkt. De Caribische flamingo is schaars in Florida en vraagt geluk: probeer de Everglades en de Golfkust."
+      }
+    },
+    "marsh-birds": {
+      "title": {
+        "en": "Marsh and swamp birds",
+        "nl": "Moerasvogels"
+      },
+      "intro": {
+        "en": "Limpkin, Purple Gallinule and the introduced Grey-headed Swamphen live in freshwater marsh, ponds and canals; the Everglades and the Orlando area are good places. Limpkin stalks apple snails and wails at dawn. Clapper Rail is a bird of tidal salt marsh, more often heard than seen, and best at high tide.",
+        "nl": "Koerlan, Amerikaans purperhoen en het ingevoerde grijskoppurperkoet leven in zoetwatermoeras, vijvers en kanalen; de Everglades en de omgeving van Orlando zijn goede plekken. De koerlan loopt op appelslakken te jagen en krijst bij zonsopgang. De klapperral is een vogel van getijdenzoutmoeras, vaker gehoord dan gezien en het best bij hoogwater."
+      }
+    },
+    "kites-and-hawks": {
+      "title": {
+        "en": "Kites and a Florida hawk",
+        "nl": "Wouwen en een buizerd"
+      },
+      "intro": {
+        "en": "Swallow-tailed Kite glides over swamp forest from spring to late summer, black and white with a deeply forked tail. Snail Kite hunts apple snails over open marsh and lakes in central and southern Florida. Short-tailed Hawk is rare and hangs high over Florida woods, in a dark or a pale form.",
+        "nl": "De zwaluwstaartwouw zweeft van het voorjaar tot de late zomer boven moerasbos, zwart-wit met een diep gevorkte staart. De slakkenwouw jaagt op appelslakken boven open moeras en meren in midden- en zuid-Florida. De kortstaartbuizerd is zeldzaam en hangt hoog boven Floridase bossen, in een donkere of een lichte vorm."
+      }
+    },
+    "blackbirds": {
+      "title": {
+        "en": "Grackle, oriole and cowbird",
+        "nl": "Troepialen en een koevogel"
+      },
+      "intro": {
+        "en": "Boat-tailed Grackle is the noisy black bird of coastal marshes, beaches and car parks. Spot-breasted Oriole is an orange introduced oriole of gardens in southeast Florida. Shiny Cowbird is a scarce spring bird in the south and the Keys: look for a glossy male with a slimmer bill than a Brown-headed Cowbird.",
+        "nl": "De bootstaarttroepiaal is de luidruchtige zwarte vogel van kustmoeras, stranden en parkeerplaatsen. De vlekborsttroepiaal is een oranje, ingevoerde troepiaal van tuinen in zuidoost-Florida. De glanskoevogel is een schaarse voorjaarsvogel in het zuiden en op de Keys: zoek een glanzend mannetje met een slankere snavel dan de bruinkopkoevogel."
+      }
+    },
+    "florida-keys-birds": {
+      "title": {
+        "en": "Florida Keys and the mangroves",
+        "nl": "Florida Keys en de mangroven"
+      },
+      "intro": {
+        "en": "These five come from the Caribbean and reach the US in the mangroves and towns of the Florida Keys and the south coast. White-crowned Pigeon and Grey Kingbird are easy to see in spring and summer; Mangrove Cuckoo and Black-whiskered Vireo are secretive, so listen for their songs. Antillean Nighthawk hunts at dusk and is best told from Common Nighthawk by voice.",
+        "nl": "Deze vijf komen uit het Caribisch gebied en bereiken de VS in de mangroven en plaatsen van de Florida Keys en de zuidkust. Witkruinduif en grijze koningstiran zijn in voorjaar en zomer makkelijk te zien; mangrovekoekoek en baardvireo zijn heimelijk, dus luister naar hun zang. De Antilliaanse nachtzwaluw jaagt in de schemering en is het best te onderscheiden van de gewone nachtzwaluw op de roep."
+      }
+    },
+    "frigatebird-and-terns": {
+      "title": {
+        "en": "Frigatebird and Sandwich Tern",
+        "nl": "Fregatvogel en grote stern"
+      },
+      "intro": {
+        "en": "Magnificent Frigatebird soars over the Keys and the Dry Tortugas on long, angled wings and a forked tail. Sandwich Tern is a pale tern with a black, yellow-tipped bill and a shaggy crest, on beaches and sandbars along the coast.",
+        "nl": "De Amerikaanse fregatvogel zweeft boven de Keys en de Dry Tortugas op lange, gehoekte vleugels met een gevorkte staart. De grote stern is een bleke stern met een zwarte, geel getipte snavel en een warrige kuif, op stranden en zandbanken langs de kust."
+      }
+    },
+    "gulf-stream-seabirds": {
+      "title": {
+        "en": "Gulf Stream seabirds",
+        "nl": "Zeevogels van de Golfstroom"
+      },
+      "intro": {
+        "en": "These three are seen from boats far off the coast, mainly on pelagic trips from Hatteras in North Carolina from late spring to summer. Black-capped Petrel arcs high over the waves, Sargasso Shearwater flutters low, and Bridled Tern perches on floating weed. Book a trip, bring seasick pills and expect to see few birds close up.",
+        "nl": "Deze drie zie je vanaf boten ver uit de kust, vooral op pelagische tochten vanuit Hatteras in North Carolina van laat voorjaar tot zomer. De zwartkapstormvogel zweeft in hoge bogen boven de golven, de Audubonpijlstormvogel fladdert laag en de brilstern zit op drijvend wier. Boek een tocht, neem tabletten tegen zeeziekte mee en reken erop dat je weinig vogels van dichtbij ziet."
+      }
+    },
+    "miami-parrots": {
+      "title": {
+        "en": "Miami's parrots",
+        "nl": "De papegaaien van Miami"
+      },
+      "intro": {
+        "en": "Escaped pet parrots now breed around Miami, Fort Lauderdale and parts of the Gulf coast, and you meet them as screeching flocks in palms, parks and car parks. Nanday Parakeet has a black head; Blue-crowned and White-eyed Parakeets are green with blue or red touches; Orange-winged Amazon is scarcer and bulkier. Early morning and dusk at roosts are best.",
+        "nl": "Ontsnapte huisdierpapegaaien broeden nu rond Miami, Fort Lauderdale en delen van de Golfkust, en je ontmoet ze als krijsende groepen in palmen, parken en op parkeerplaatsen. De nandayparkiet heeft een zwarte kop; blauwkoparatinga en witoogaratinga zijn groen met blauw of rood; de oranjevleugelamazone is schaarser en zwaarder. Vroeg in de ochtend en in de schemering bij de slaapplaatsen is het best."
+      }
+    }
+  }
+}

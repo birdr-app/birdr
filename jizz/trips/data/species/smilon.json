@@ -1,0 +1,22 @@
+{
+  "code": "smilon",
+  "name": {
+    "en": "Smith's Longspur",
+    "nl": "Bonte ijsgors"
+  },
+  "latin": "Calcarius pictus",
+  "look_for": [
+    {
+      "en": "Black head with white **cheek** patch",
+      "nl": "Zwarte kop met wit **wangvlak**"
+    },
+    {
+      "en": "Rich **buff** underparts",
+      "nl": "Warm **geelbruine** onderkant"
+    },
+    {
+      "en": "White **shoulder** and outer tail",
+      "nl": "Wit **schouderveld** en witte buitenste staartveren"
+    }
+  ]
+}

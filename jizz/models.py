@@ -216,6 +216,7 @@ class SpeciesGroup(models.Model):
     name_it = models.CharField(max_length=200, blank=True, default='')
     name_pt_br = models.CharField(max_length=200, blank=True, default='')
     name_ja = models.CharField(max_length=200, blank=True, default='')
+    name_lt = models.CharField(max_length=200, blank=True, default='')
     sort_order = models.PositiveIntegerField(db_index=True, default=0)
     description_en = models.TextField(blank=True, default='')
     description_nl = models.TextField(blank=True, default='')
@@ -731,6 +732,9 @@ class Game(models.Model):
     GAME_TYPE_SURVIVAL = 'survival'
     GAME_TYPE_LEAGUE = 'league'
     GAME_TYPE_TRIP_PREP = 'trip_prep'
+    # One block of the first-run level check. Not a game in statistics or high scores.
+    GAME_TYPE_PLACEMENT = 'placement'
+    PLACEMENT_LENGTH = 4
     GAME_TYPE_CHOICES = [
         (GAME_TYPE_STANDARD, 'Standard'),
         (GAME_TYPE_EXTREME, 'Extreme'),
@@ -741,6 +745,7 @@ class Game(models.Model):
         (GAME_TYPE_SURVIVAL, 'Survival'),
         (GAME_TYPE_LEAGUE, 'National league'),
         (GAME_TYPE_TRIP_PREP, 'Trip prep'),
+        (GAME_TYPE_PLACEMENT, 'Level check'),
     ]
     game_type = models.CharField(
         max_length=20,
@@ -944,6 +949,9 @@ class Game(models.Model):
                 return nxt
 
             game.questions.filter(done=False).update(done=True)
+            # Only survival runs have no last round; never deal questions past the length.
+            if game.game_type != Game.GAME_TYPE_SURVIVAL and game.length and game.questions.count() >= game.length:
+                return None
             return Game._add_question_body(game)
 
     @staticmethod
@@ -1085,6 +1093,20 @@ class UserProfile(models.Model):
         default=False,
         help_text='Show every game mode full size, even before 3 finished games.',
     )
+    PLAY_LEVEL_CHOICES = [
+        ('beginner', 'Beginner'),
+        ('novice', 'Novice'),
+        ('advanced', 'Advanced'),
+        ('pro', 'Pro'),
+        ('expert', 'Expert'),
+    ]
+    play_level = models.CharField(
+        max_length=10,
+        choices=PLAY_LEVEL_CHOICES,
+        blank=True,
+        default='',
+        help_text='Level preselected for a new game; empty until the player chose one.',
+    )
     created = models.DateTimeField(auto_now_add=True)
     updated = models.DateTimeField(auto_now=True)
 
@@ -1143,7 +1165,9 @@ class PlayerScore(models.Model):
             game__media=media,
             game__length=length,
         ).exclude(
-            game__game_type__in=[Game.GAME_TYPE_SURVIVAL, Game.GAME_TYPE_LEAGUE]
+            game__game_type__in=[
+                Game.GAME_TYPE_SURVIVAL, Game.GAME_TYPE_LEAGUE, Game.GAME_TYPE_PLACEMENT,
+            ]
         ).filter(game__shared_attempt__isnull=True)
         if rarity is not None:
             qs = qs.filter(game__rarity=rarity)
@@ -1160,6 +1184,7 @@ class PlayerScore(models.Model):
         Game.GAME_TYPE_SURVIVAL,
         Game.GAME_TYPE_LEAGUE,
         Game.GAME_TYPE_TRIP_PREP,
+        Game.GAME_TYPE_PLACEMENT,
     )
 
     @classmethod
@@ -2212,6 +2237,7 @@ class UsageEvent(models.Model):
             models.Index(fields=['app_build', 'created_at'], name='jizz_usagee_app_bui_idx'),
             models.Index(fields=['referer_host', 'created_at'], name='jizz_usagee_ref_host_idx'),
             models.Index(fields=['utm_source', 'created_at'], name='jizz_usagee_utm_src_idx'),
+            models.Index(fields=['ip_address', 'created_at'], name='jizz_usagee_ip_idx'),
         ]
 
     def __str__(self):
@@ -2221,6 +2247,29 @@ class UsageEvent(models.Model):
     def proxy_headers(self) -> dict:
         meta = self.metadata or {}
         return meta.get('proxy') or meta.get('_request') or {}
+
+
+class UsageDailyRollup(models.Model):
+    """One finished day of ``UsageEvent`` totals (see ``jizz.usage_rollups``)."""
+
+    day = models.DateField()
+    platform = models.CharField(max_length=20)
+    device_type = models.CharField(max_length=20)
+    event_type = models.CharField(max_length=20)
+    country_code = models.CharField(max_length=2, blank=True, default='')
+    kind = models.CharField(max_length=8)
+    key = models.CharField(max_length=700, blank=True, default='')
+    events = models.PositiveIntegerField()
+
+    class Meta:
+        indexes = [models.Index(fields=['kind', 'day'], name='jizz_usageroll_kind_day_idx')]
+
+
+class UsageRollupDay(models.Model):
+    """Marks a day whose totals are stored in ``UsageDailyRollup``."""
+
+    day = models.DateField(unique=True)
+    built_at = models.DateTimeField(auto_now_add=True)
 
 
 class Flock(models.Model):
@@ -2818,7 +2867,7 @@ def complete_shared_game_attempt(sender, instance, created, **kwargs):
         .filter(game_id=instance.question.game_id, completed_at__isnull=True)
         .first()
     )
-    if attempt is None:
+    if attempt is None or instance.player_score.player_id != attempt.player_id:
         return
     answers = Answer.objects.filter(player_score=instance.player_score)
     if answers.count() < attempt.game.length:
@@ -2922,3 +2971,35 @@ class CourseLessonResult(models.Model):
 
     def __str__(self):
         return f'{self.user_id} {self.course} week {self.week}: {self.score}/{self.total}'
+
+
+class FundingGoal(models.Model):
+    """Running costs for one year and how much has been donated; drives the bar on the landing page."""
+
+    year = models.PositiveSmallIntegerField(unique=True)
+    monthly_cost_eur = models.PositiveIntegerField(default=95)
+    stripe_eur = models.PositiveIntegerField(
+        default=0, help_text='Donated through the Stripe payment link. Filled by manage.py sync_funding.'
+    )
+    other_eur = models.PositiveIntegerField(default=0, help_text='Donations received outside Stripe, added by hand.')
+    synced_at = models.DateTimeField(null=True, blank=True)
+
+    class Meta:
+        ordering = ['-year']
+
+    def __str__(self):
+        return f'{self.year}: €{self.raised_eur} of €{self.goal_eur}'
+
+    @property
+    def raised_eur(self):
+        return self.stripe_eur + self.other_eur
+
+    @property
+    def goal_eur(self):
+        return self.monthly_cost_eur * 12
+
+    @property
+    def percent(self):
+        if not self.goal_eur:
+            return 0
+        return min(100, round(100 * self.raised_eur / self.goal_eur))

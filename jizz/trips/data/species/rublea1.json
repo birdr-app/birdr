@@ -1,0 +1,22 @@
+{
+  "code": "rublea1",
+  "name": {
+    "en": "Rufous-breasted Leaftosser",
+    "nl": "Roodborstbladkrabber"
+  },
+  "latin": "Sclerurus scansor",
+  "look_for": [
+    {
+      "en": "Rufous **breast** and rump, dark body",
+      "nl": "Rosse **borst** en stuit, donker lijf"
+    },
+    {
+      "en": "Pale speckled **throat**",
+      "nl": "Lichte gespikkelde **keel**"
+    },
+    {
+      "en": "Tosses leaves aside on the forest floor",
+      "nl": "Gooit bladeren opzij op de bosbodem"
+    }
+  ]
+}

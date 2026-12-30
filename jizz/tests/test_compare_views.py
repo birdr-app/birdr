@@ -1,5 +1,5 @@
 """
-Tests for compare app views: traits, comparisons, comparison request, scrape.
+Tests for compare app views: traits, comparisons, comparison request.
 """
 from unittest.mock import patch, MagicMock
 from django.test import TestCase
@@ -449,36 +449,13 @@ class ComparisonRequestViewTestCase(TestCase):
         self.assertEqual(len(response.data), 0)
 
 
-class ScrapeSpeciesViewTestCase(TestCase):
-    """POST /api/compare/scrape/ - validation and 400/404 behaviour."""
+class ScrapeEndpointRemovedTestCase(TestCase):
+    """Scraping is for staff (admin action, management command), not the public API."""
 
-    def setUp(self):
-        self.client = APIClient()
-        self.species = Species.objects.create(
-            name='Robin', name_latin='Erithacus', code='ROB01'
-        )
-
-    def test_scrape_400_without_species_id_or_code(self):
-        response = self.client.post(
+    def test_scrape_is_not_routed(self):
+        response = APIClient().post(
             '/api/compare/scrape/',
-            {},
-            format='json',
-        )
-        self.assertEqual(response.status_code, status.HTTP_400_BAD_REQUEST)
-        self.assertIn('error', response.data)
-
-    def test_scrape_404_invalid_species_id(self):
-        response = self.client.post(
-            '/api/compare/scrape/',
-            {'species_id': 999999},
-            format='json',
-        )
-        self.assertEqual(response.status_code, status.HTTP_404_NOT_FOUND)
-
-    def test_scrape_404_invalid_species_code(self):
-        response = self.client.post(
-            '/api/compare/scrape/',
-            {'species_code': 'NONEXISTENT'},
+            {'species_id': 1, 'url': 'http://127.0.0.1/'},
             format='json',
         )
         self.assertEqual(response.status_code, status.HTTP_404_NOT_FOUND)

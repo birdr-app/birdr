@@ -2,7 +2,7 @@ from django.urls import path, include
 from rest_framework.routers import DefaultRouter
 from .views import (
     SpeciesTraitViewSet, SpeciesComparisonViewSet,
-    ComparisonRequestView, ScrapeSpeciesView, CommunityComparisonSubmitView
+    ComparisonRequestView, CommunityComparisonSubmitView
 )
 
 router = DefaultRouter()
@@ -12,7 +12,6 @@ router.register(r'comparisons', SpeciesComparisonViewSet, basename='comparison')
 urlpatterns = [
     path('', include(router.urls)),
     path('request/', ComparisonRequestView.as_view(), name='comparison-request'),
-    path('scrape/', ScrapeSpeciesView.as_view(), name='scrape-species'),
     path('community/', CommunityComparisonSubmitView.as_view(), name='comparison-community'),
 ]
 

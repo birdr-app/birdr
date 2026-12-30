@@ -1,0 +1,22 @@
+{
+  "code": "golpar3",
+  "name": {
+    "en": "Golden Parakeet",
+    "nl": "Goudparkiet"
+  },
+  "latin": "Guaruba guarouba",
+  "look_for": [
+    {
+      "en": "Golden yellow from head to **tail**",
+      "nl": "Goudgeel van kop tot **staart**"
+    },
+    {
+      "en": "Deep green **flight feathers** in the wing",
+      "nl": "Diepgroene **vleugelpennen** in de vleugel"
+    },
+    {
+      "en": "Large pale **bill**; travels in noisy groups",
+      "nl": "Grote lichte **snavel**; trekt in luidruchtige groepen rond"
+    }
+  ]
+}

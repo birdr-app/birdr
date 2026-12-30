@@ -1,0 +1,22 @@
+{
+  "code": "fatrav1",
+  "name": {
+    "en": "Fan-tailed Raven",
+    "nl": "Waaierstaartraaf"
+  },
+  "latin": "Corvus rhipidurus",
+  "look_for": [
+    {
+      "en": "All black with a very short **tail**",
+      "nl": "Helemaal zwart met een heel korte **staart**"
+    },
+    {
+      "en": "Very broad **wings** give a bat-like flight shape",
+      "nl": "Heel brede **vleugels** geven een vleermuisachtig vliegbeeld"
+    },
+    {
+      "en": "Thick heavy **bill**",
+      "nl": "Dikke, zware **snavel**"
+    }
+  ]
+}

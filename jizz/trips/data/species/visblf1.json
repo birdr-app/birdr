@@ -1,0 +1,22 @@
+{
+  "code": "visblf1",
+  "name": {
+    "en": "Visayan Blue-Fantail",
+    "nl": "Oost-Visayawaaierstaart"
+  },
+  "latin": "Rhipidura samarensis",
+  "look_for": [
+    {
+      "en": "Dull dark blue, paler on the **belly**",
+      "nl": "Dof donkerblauw, lichter op de **buik**"
+    },
+    {
+      "en": "Pale blue **brow**, wing patch and **tail**",
+      "nl": "Lichtblauwe **wenkbrauw**, vleugelvlek en **staart**"
+    },
+    {
+      "en": "Eastern Visayan islands only; often pumps **tail**",
+      "nl": "Alleen oostelijke Visayas; wipt vaak met **staart**"
+    }
+  ]
+}

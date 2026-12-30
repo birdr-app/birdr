@@ -1,0 +1,22 @@
+{
+  "code": "visbro1",
+  "name": {
+    "en": "Visayan Broadbill",
+    "nl": "Samarhapvogel"
+  },
+  "latin": "Sarcophanops samarensis",
+  "look_for": [
+    {
+      "en": "Blue **bill** and eye wattle, black face",
+      "nl": "Blauwe **snavel** en ooglel, zwart gezicht"
+    },
+    {
+      "en": "Reddish back and tail, pale **wingbar**",
+      "nl": "Roodbruine rug en staart, lichte **vleugelstreep**"
+    },
+    {
+      "en": "Male pinkish **belly**, female white",
+      "nl": "Man met roze **buik**, vrouw wit"
+    }
+  ]
+}

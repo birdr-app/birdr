@@ -1,0 +1,22 @@
+{
+  "code": "babcus1",
+  "name": {
+    "en": "Bar-bellied Cuckooshrike",
+    "nl": "Gebandeerde rupsvogel"
+  },
+  "latin": "Coracina striata",
+  "look_for": [
+    {
+      "en": "Large grey bird with stout **bill**",
+      "nl": "Grote grijze vogel met stevige **snavel**"
+    },
+    {
+      "en": "Black-and-white barred **belly** or rump, varies by island",
+      "nl": "Zwart-wit gebandeerde **buik** of stuit, verschilt per eiland"
+    },
+    {
+      "en": "Noisy small groups high in the canopy",
+      "nl": "Luidruchtige groepjes hoog in het bladerdak"
+    }
+  ]
+}

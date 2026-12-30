@@ -3,6 +3,7 @@ import {useContext, useEffect, useState} from "react"
 import {BrowserRouter, Route, Routes} from "react-router-dom";
 import { Layout } from "./shared/components/layout";
 import HomePage from "./pages/home";
+import WelcomePage from "./pages/welcome";
 import { MarketingHomePage } from "./pages/marketing-home";
 import Lobby from "./pages/mpg/lobby"
 import {AboutPage} from "./pages/about";
@@ -93,6 +94,7 @@ const catalogLoaders: Record<string, () => Promise<{ default: Catalog }>> = {
   it: () => import('./locales/it.json'),
   'pt-BR': () => import('./locales/pt-BR.json'),
   ja: () => import('./locales/ja.json'),
+  lt: () => import('./locales/lt.json'),
 };
 export const MainContent = () => {
   useEffect(() => {
@@ -142,6 +144,7 @@ export const MainContent = () => {
         <AnalyticsTracker />
         <Routes>
           <Route path="/" element={<MarketingHomePage />} />
+          <Route path="/welcome" element={<WelcomePage />} />
           <Route element={<Layout/>}>
             <Route path="/play" element={<HomePage/>}/>
             <Route path="/login" element={<Login />} />

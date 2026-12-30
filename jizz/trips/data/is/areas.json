@@ -1,0 +1,77 @@
+{
+  "note": "Places on a ring road trip with Snæfellsnes, the Westfjords cliffs and the Westman Islands, for GeoModel scores (trip_prep_geoscore). Coordinates typed by hand.",
+  "areas": [
+    {
+      "name": "Reykjavík",
+      "lat": 64.14,
+      "lon": -21.94,
+      "weight": 1
+    },
+    {
+      "name": "Reykjanes",
+      "lat": 63.88,
+      "lon": -22.7,
+      "weight": 1
+    },
+    {
+      "name": "Snæfellsnes",
+      "lat": 64.93,
+      "lon": -23.25,
+      "weight": 1
+    },
+    {
+      "name": "Látrabjarg",
+      "lat": 65.5,
+      "lon": -24.45,
+      "weight": 1
+    },
+    {
+      "name": "Akureyri",
+      "lat": 65.68,
+      "lon": -18.09,
+      "weight": 1
+    },
+    {
+      "name": "Mývatn",
+      "lat": 65.6,
+      "lon": -17.0,
+      "weight": 1
+    },
+    {
+      "name": "Húsavík",
+      "lat": 66.04,
+      "lon": -17.34,
+      "weight": 1
+    },
+    {
+      "name": "Egilsstaðir",
+      "lat": 65.27,
+      "lon": -14.4,
+      "weight": 1
+    },
+    {
+      "name": "Höfn",
+      "lat": 64.25,
+      "lon": -15.2,
+      "weight": 1
+    },
+    {
+      "name": "Vík",
+      "lat": 63.42,
+      "lon": -19.01,
+      "weight": 1
+    },
+    {
+      "name": "Westman Islands",
+      "lat": 63.44,
+      "lon": -20.27,
+      "weight": 1
+    },
+    {
+      "name": "Southern lowlands",
+      "lat": 63.93,
+      "lon": -21.0,
+      "weight": 1
+    }
+  ]
+}

@@ -3,7 +3,9 @@ from urllib.parse import urlparse
 from django.contrib.auth.models import User
 from django.core.exceptions import ObjectDoesNotExist
 from rest_framework import serializers
+from rest_framework.exceptions import PermissionDenied
 
+from jizz.game_access import GameAccessError, check_can_answer, is_member
 from jizz.models import Country, CountrySpecies, Species, Game, Question, Answer, Player, QuestionOption, PlayerScore, QuestionMediaReady, FlagQuestion, \
     Feedback, Update, Reaction, Language, Page, SpeciesName, UserProfile, BirdrJourney, BirdrJourneyGame, \
     JourneyLevel, JourneyStep, TaxonomicOrder, TaxonomicFamily, SpeciesGroup, \
@@ -247,6 +249,7 @@ class SpeciesGroupListSerializer(serializers.ModelSerializer):
             'name_it',
             'name_pt_br',
             'name_ja',
+            'name_lt',
             'count',
         )
 
@@ -447,30 +450,6 @@ class QuestionPlaySerializer(serializers.ModelSerializer):
         )
 
 
-class QuestionSerializer(serializers.ModelSerializer):
-    images = QuestionMediaSerializer(source='species.images', many=True)
-    videos = QuestionMediaSerializer(source='species.videos', many=True)
-    sounds = QuestionMediaSerializer(source='species.sounds', many=True)
-    options = serializers.SerializerMethodField()
-    game = serializers.SerializerMethodField()
-
-    def get_options(self, obj):
-        option_orders = QuestionOption.objects.filter(question=obj).order_by('order')
-        return SpeciesDetailSerializer(
-            [op.species for op in option_orders],
-            many=True,
-            context={'game': obj.game, **self.context},
-        ).data
-
-    def get_game(self, obj):
-        # Include game token so frontend can verify question belongs to current game
-        return {'token': obj.game.token}
-
-    class Meta:
-        model = Question
-        fields = ('id', 'done', 'options', 'images', 'videos', 'sounds', 'number', 'sequence', 'game')
-
-
 def current_question_media(question):
     """Media item currently shown for this question in play."""
     locked = getattr(question, 'media', None)
@@ -567,6 +546,8 @@ class AnswerSerializer(serializers.ModelSerializer):
         else:
             answer = Species.objects.get(id=validated_data.pop('answer_id'))
             correct = answer == question.species
+        if not is_member(player, question.game):
+            raise PermissionDenied("You are not in this game.")
         player_score, _created = PlayerScore.objects.get_or_create(player=player, game=question.game)
         request = self.context.get('request')
         if request is not None:
@@ -578,6 +559,10 @@ class AnswerSerializer(serializers.ModelSerializer):
             existing.checklist_added = False
             existing.checklist_missed = False
             return existing
+        try:
+            check_can_answer(player, question, answer.id)
+        except GameAccessError as exc:
+            raise PermissionDenied(str(exc))
         from jizz.services.checklist import compute_checklist_added, compute_checklist_missed
 
         checklist_added = compute_checklist_added(
@@ -833,7 +818,7 @@ class UserProfileSerializer(serializers.ModelSerializer):
 
     class Meta:
         model = UserProfile
-        fields = ('home_region', 'home_region_effective', 'username', 'email', 'first_name', 'last_name', 'avatar', 'avatar_url', 'receive_updates', 'language', 'app_language', 'timezone', 'visual_style', 'show_all_modes', 'games_played', 'country_code', 'country_name', 'is_staff', 'is_superuser')
+        fields = ('home_region', 'home_region_effective', 'username', 'email', 'first_name', 'last_name', 'avatar', 'avatar_url', 'receive_updates', 'language', 'app_language', 'timezone', 'visual_style', 'show_all_modes', 'play_level', 'games_played', 'country_code', 'country_name', 'is_staff', 'is_superuser')
         read_only_fields = ('home_region_effective', 'avatar_url', 'games_played', 'country_code', 'country_name', 'is_staff', 'is_superuser')
 
     def get_home_region_effective(self, obj):
@@ -881,6 +866,9 @@ class UserProfileUpdateSerializer(serializers.Serializer):
         choices=('tody', 'classic', 'stylish', 'none'),
     )
     show_all_modes = serializers.BooleanField(required=False)
+    play_level = serializers.ChoiceField(
+        required=False, choices=('', 'beginner', 'novice', 'advanced', 'pro', 'expert'), allow_blank=True,
+    )
     home_region = serializers.ChoiceField(required=False, choices=('', 'na', 'eu', 'other'), allow_blank=True)
     country_code = serializers.CharField(required=False, max_length=10, allow_blank=True, allow_null=True)
 
@@ -986,6 +974,9 @@ class UserProfileUpdateSerializer(serializers.Serializer):
 
         if 'show_all_modes' in validated_data:
             instance.show_all_modes = validated_data['show_all_modes']
+
+        if 'play_level' in validated_data:
+            instance.play_level = validated_data['play_level']
 
         if 'home_region' in validated_data:
             instance.home_region = validated_data['home_region']
@@ -1204,6 +1195,15 @@ class PlayerScoreSerializer(serializers.ModelSerializer):
         )
 
 
+class CurrentHighscoreSerializer(PlayerScoreSerializer):
+    """The score to beat, without its answers: a long run has thousands of them."""
+
+    class Meta(PlayerScoreSerializer.Meta):
+        fields = tuple(
+            f for f in PlayerScoreSerializer.Meta.fields if f not in ('answers', 'last_answer')
+        )
+
+
 class PlayerScoreListSerializer(serializers.ModelSerializer):
     """Minimal serializer for hiscores list: player name, country code, media, length, score (+ ranking, level for table)."""
     name = serializers.CharField(source='player.name', read_only=True)
@@ -1273,7 +1273,7 @@ class GameSerializer(serializers.ModelSerializer):
     country = serializers.CharField(write_only=True, required=False)
     country_data = CountrySerializer(source='country', read_only=True)
     host = MultiPlayerSerializer(read_only=True)
-    current_highscore = PlayerScoreSerializer(read_only=True)
+    current_highscore = CurrentHighscoreSerializer(read_only=True)
     tax_order, tax_family, species_group = _taxonomy_fields().values()
     scores = PlayerScoreSerializer(
         many=True, 
@@ -1305,6 +1305,9 @@ class GameSerializer(serializers.ModelSerializer):
         country_code = validated_data.pop('country', None)
         if country_code:
             validated_data['country'] = Country.objects.get(code=country_code)
+        if validated_data.get('game_type') == Game.GAME_TYPE_PLACEMENT:
+            validated_data['length'] = Game.PLACEMENT_LENGTH
+            validated_data['multiplayer'] = False
         return super().create(validated_data)
     
     def to_representation(self, instance):

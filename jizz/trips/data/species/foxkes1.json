@@ -1,0 +1,22 @@
+{
+  "code": "foxkes1",
+  "name": {
+    "en": "Fox Kestrel",
+    "nl": "Vosvalk"
+  },
+  "latin": "Falco alopex",
+  "look_for": [
+    {
+      "en": "Deep rufous falcon streaked with black",
+      "nl": "Diep roodbruine valk met zwarte strepen"
+    },
+    {
+      "en": "Pale **underwings** against a dark body",
+      "nl": "Lichte **onderzijde** van de vleugels, donker lijf"
+    },
+    {
+      "en": "Perches on rocky hills and cliffs",
+      "nl": "Zit op rotsheuvels en kliffen"
+    }
+  ]
+}

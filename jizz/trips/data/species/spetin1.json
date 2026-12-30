@@ -1,0 +1,22 @@
+{
+  "code": "spetin1",
+  "name": {
+    "en": "Speckled Tinkerbird",
+    "nl": "Gespikkelde ketellapper"
+  },
+  "latin": "Pogoniulus scolopaceus",
+  "look_for": [
+    {
+      "en": "Plain **face**, unlike other tinkerbirds",
+      "nl": "Effen **gezicht**, anders dan andere ketellappers"
+    },
+    {
+      "en": "Scalloped olive **back**, streaked yellow-green underparts",
+      "nl": "Geschubde olijfgroene **rug**, gestreepte geelgroene onderkant"
+    },
+    {
+      "en": "Fast, froglike 'po-po-po-po' call",
+      "nl": "Snelle, kikkerachtige 'po-po-po-po'-roep"
+    }
+  ]
+}

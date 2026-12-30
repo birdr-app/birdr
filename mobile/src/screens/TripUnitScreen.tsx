@@ -7,6 +7,8 @@ import { postTripAnswers, updateTripState, withTravelMonth, type Trip, type Trip
 import { BoldText, StepBar } from '../components/CourseParts';
 import { FlagMediaModal, type FlagMediaInfo } from '../components/FlagMediaModal';
 import { QuestionMediaView } from '../components/QuestionMediaView';
+import { AnswerGrid, MediaSlot, StageFooter, tabletAnswerStyle, useTabletStage } from '../components/PlayStage';
+import { cardPhotoHeight } from '../lib/tabletLayout';
 import { playFullSrc } from '../utils/playImageUrl';
 import { ComparisonButton } from '../components/ComparisonButton';
 import { SpeciesMediaModal, type SpeciesMediaData } from '../components/SpeciesMediaModal';
@@ -74,6 +76,7 @@ function UnitFlow({ trip, unit, data, travel }: { trip: Trip; unit: TripUnit; da
   const navBottom = Math.max(insets.bottom, 12) + 16;
   const [step, setStep] = useState<Step>({ kind: 'intro' });
   const scrollRef = useRef<ScrollView>(null);
+  const { tablet, onViewportLayout, stageHeight } = useTabletStage();
   const birds = unit.species.map((c) => trip.species[c]).filter((s): s is TripSpecies => !!s);
 
   // A finished unit with mostly right answers (or the whole trip) is a good moment to ask for a rating.
@@ -127,7 +130,12 @@ function UnitFlow({ trip, unit, data, travel }: { trip: Trip; unit: TripUnit; da
 
   return (
     <View style={tripStyles.flex}>
-    <ScrollView ref={scrollRef} style={tripStyles.container} contentContainerStyle={[tripStyles.content, cardNav && { paddingBottom: navBottom + 80 }]}>
+    <ScrollView
+      ref={scrollRef}
+      style={tripStyles.container}
+      contentContainerStyle={[tripStyles.content, cardNav && { paddingBottom: navBottom + 80 }]}
+      onLayout={onViewportLayout}
+    >
       {step.kind !== 'done' && birds.length + 2 <= 12 ? <StepBar total={birds.length + 2} current={stepIndex} /> : null}
       {step.kind === 'intro' ? (
         <Intro
@@ -158,7 +166,10 @@ function UnitFlow({ trip, unit, data, travel }: { trip: Trip; unit: TripUnit; da
           learned={learnedCodes(trip, data.local.units_done)}
           difficulty={difficulty}
           onDone={finish}
-          onAnswered={() => scrollRef.current?.scrollToEnd({ animated: true })}
+          // The step bar and the page padding sit above and around the quiz.
+          stageHeight={stageHeight(16 + (birds.length + 2 <= 12 ? 8 : 0))}
+          // Tablets fit the whole quiz on screen, so there is nothing to scroll to.
+          onAnswered={() => !tablet && scrollRef.current?.scrollToEnd({ animated: true })}
           onNextQuestion={() => scrollRef.current?.scrollTo({ y: 0, animated: false })}
         />
       ) : null}
@@ -287,13 +298,14 @@ function Card({
 }) {
   const { t } = useTranslation();
   const photo = bird.images[0];
+  const { tablet, width, height } = useTabletStage();
   const group = trip.groups.find((g) => g.slug === bird.group);
   return (
     <View style={tripStyles.section}>
       <Kicker>{t('trip_bird_of', { n: index + 1, total })}</Kicker>
       {photo ? (
         <>
-          <TripPhoto media={photo} />
+          <TripPhoto media={photo} height={tablet ? cardPhotoHeight(width, height, 16 / 10, 16) : undefined} />
           <Text style={tripStyles.credit}>{credit(photo, t('trip_photo'))}</Text>
         </>
       ) : null}
@@ -367,7 +379,9 @@ function Quiz({
   onDone,
   onAnswered,
   onNextQuestion,
+  stageHeight,
 }: {
+  stageHeight?: number;
   trip: Trip;
   unit: TripUnit;
   learned: string[];
@@ -378,6 +392,7 @@ function Quiz({
   onNextQuestion: () => void;
 }) {
   const { t, locale } = useTranslation();
+  const { tablet, width } = useTabletStage();
   const [mediaSpecies, setMediaSpecies] = useState<SpeciesMediaData | null>(null);
   const [imageError, setImageError] = useState<string | null>(null);
   const [flagMedia, setFlagMedia] = useState<FlagMediaInfo | null>(null);
@@ -450,12 +465,30 @@ function Quiz({
     );
   };
 
+  const comparison =
+    answered && !right && picked && trip.species[picked] ? (
+      <ComparisonButton
+        species1Id={sp.species_id}
+        species2Id={trip.species[picked].species_id}
+        species1Name={sp.name}
+        species2Name={trip.species[picked].name}
+      />
+    ) : null;
+  const nextButton = answered ? (
+    <TouchableOpacity style={tripStyles.primaryButton} onPress={next} accessibilityRole="button" testID="trip.quiz.next">
+      <Text style={tripStyles.primaryButtonText}>{t('trip_next_question')}</Text>
+    </TouchableOpacity>
+  ) : null;
+  const lookFor = answered && !right && sp.look_for[0] ? <BoldText text={sp.look_for.join(' · ')} style={tripStyles.small} /> : null;
+
   return (
-    <View style={tripStyles.section}>
+    <View style={[tripStyles.section, tablet && { minHeight: stageHeight }]}>
       <Kicker>
         {t('trip_quiz_progress', { n: index + 1, total: queue.length })}
         {q.review ? ` · ${t('trip_review')}` : ''}
       </Kicker>
+      <MediaSlot fill={tablet}>
+      {(slotHeight) => (
       <QuestionMediaView
         key={`${index}-${q.image.id}`}
         mediaType="images"
@@ -472,9 +505,12 @@ function Quiz({
         expandImageLabel={t('expand_image_fullscreen_label')}
         expandImageHint={t('expand_image_fullscreen_hint')}
         closeFullScreenLabel={t('close')}
-        imageHeight={220}
+        imageHeight={slotHeight ?? 220}
       />
+      )}
+      </MediaSlot>
       <Text style={tripStyles.question}>{t('trip_which_bird')}</Text>
+      <AnswerGrid tablet={tablet} width={width}>
       {q.options.map((option, i) => {
         const isAnswer = option === q.code;
         const isPicked = option === picked;
@@ -483,6 +519,7 @@ function Quiz({
           return (
             <SpeciesViewButton
               key={option}
+              style={tablet && tabletAnswerStyle}
               label={spOpt?.name ?? option}
               onPress={() => spOpt && setMediaSpecies({ id: spOpt.species_id, code: spOpt.code, name: spOpt.name, name_latin: spOpt.latin })}
               variant={isAnswer ? 'correct' : isPicked ? 'wrong' : 'revealed'}
@@ -494,7 +531,7 @@ function Quiz({
           <TouchableOpacity
             key={option}
             onPress={() => choose(option)}
-            style={styles.quizOption}
+            style={[styles.quizOption, tablet && tabletAnswerStyle]}
             accessibilityRole="button"
             testID={`trip.quiz.option.${i}`}
           >
@@ -502,22 +539,20 @@ function Quiz({
           </TouchableOpacity>
         );
       })}
-      {answered && !right && picked && trip.species[picked] ? (
-        <ComparisonButton
-          species1Id={sp.species_id}
-          species2Id={trip.species[picked].species_id}
-          species1Name={sp.name}
-          species2Name={trip.species[picked].name}
-        />
-      ) : null}
-      {answered ? (
+      </AnswerGrid>
+      {tablet ? (
         <>
-          {!right && sp.look_for[0] ? <BoldText text={sp.look_for.join(' · ')} style={tripStyles.small} /> : null}
-          <TouchableOpacity style={tripStyles.primaryButton} onPress={next} accessibilityRole="button" testID="trip.quiz.next">
-            <Text style={tripStyles.primaryButtonText}>{t('trip_next_question')}</Text>
-          </TouchableOpacity>
+          {/* Kept free before answering, so the photo doesn't change size afterwards. */}
+          <View style={styles.lookSlot}>{lookFor}</View>
+          <StageFooter left={nextButton ? <View style={styles.nextTablet}>{nextButton}</View> : null} right={comparison} />
         </>
-      ) : null}
+      ) : (
+        <>
+          {comparison}
+          {lookFor}
+          {nextButton}
+        </>
+      )}
       <FlagMediaModal visible={!!flagMedia} onClose={() => setFlagMedia(null)} media={flagMedia}
         playerToken={undefined}
         onSuccess={() => {
@@ -535,6 +570,8 @@ function Quiz({
 }
 
 const styles = StyleSheet.create({
+  lookSlot: { minHeight: 36 },
+  nextTablet: { minWidth: 260 },
   offSeason: { fontSize: 12, color: colors.primary[700], backgroundColor: colors.primary[100], borderRadius: 999, paddingHorizontal: 8, paddingVertical: 2, overflow: 'hidden' },
   thumbs: { flexDirection: 'row', flexWrap: 'wrap', gap: 6 },
   nameRow: { flexDirection: 'row', alignItems: 'center', flexWrap: 'wrap', gap: 8 },

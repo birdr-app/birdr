@@ -1,0 +1,22 @@
+{
+  "code": "crebec1",
+  "name": {
+    "en": "Crested Becard",
+    "nl": "Kuifbekarde"
+  },
+  "latin": "Pachyramphus validus",
+  "look_for": [
+    {
+      "en": "Male black **crown**, dark back",
+      "nl": "Man zwarte **kruin**, donkere rug"
+    },
+    {
+      "en": "Male dusky buff-grey underparts, no wingbars",
+      "nl": "Man vuil geelgrijze onderdelen, geen vleugelstrepen"
+    },
+    {
+      "en": "Female rufous with a grey **crown**",
+      "nl": "Vrouw ros met een grijze **kruin**"
+    }
+  ]
+}

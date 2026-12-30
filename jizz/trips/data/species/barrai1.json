@@ -1,0 +1,22 @@
+{
+  "code": "barrai1",
+  "name": {
+    "en": "Barred Rail",
+    "nl": "Zebraral"
+  },
+  "latin": "Gallirallus torquatus",
+  "look_for": [
+    {
+      "en": "Black face with white **stripe** below eye",
+      "nl": "Zwart gezicht met witte **streep** onder oog"
+    },
+    {
+      "en": "Black-and-white barred **underparts**, brown back",
+      "nl": "Zwart-wit gebandeerde **onderzijde**, bruine rug"
+    },
+    {
+      "en": "Walks in wet grass and rice field edges",
+      "nl": "Loopt door nat gras en langs rijstvelden"
+    }
+  ]
+}

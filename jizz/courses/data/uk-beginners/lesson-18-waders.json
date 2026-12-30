@@ -66,34 +66,12 @@
         "en": "Estuaries and mudflats in winter, and moorland and rough fields in spring. Probes the mud with its long bill."
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A rising, bubbling \"cur-lee\", and a long, bubbling trill in spring: one of the great sounds of the countryside."
         },
-        "chosen": [
-          {
-            "media_id": 1218618,
-            "xeno_canto": "XC996167",
-            "type": "call",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 44.4,
-            "background_species": 0,
-            "recordist": "Lars Edenius"
-          },
-          {
-            "media_id": 1218633,
-            "xeno_canto": "XC731275",
-            "type": "call",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 32.7,
-            "background_species": 0,
-            "recordist": "Lars Edenius"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "It is Britain's largest wader, and is in serious decline."
@@ -144,34 +122,12 @@
         "en": "Saltmarshes, estuaries and wet meadows. Often the first bird to see you and give the alarm, flying off with a ringing call."
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A ringing, yodelling \"tyu-hu-hu\", the alarm call of the shore."
         },
-        "chosen": [
-          {
-            "media_id": 1219453,
-            "xeno_canto": "XC922571",
-            "type": "call",
-            "country": "Germany",
-            "quality": "A",
-            "seconds": 32.2,
-            "background_species": 0,
-            "recordist": "Markus Jacobs"
-          },
-          {
-            "media_id": 1219458,
-            "xeno_canto": "XC859544",
-            "type": "alarm call",
-            "country": "Netherlands",
-            "quality": "A",
-            "seconds": 73.7,
-            "background_species": 0,
-            "recordist": "Maarten Sluijter"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "media": {
         "card": [
@@ -218,34 +174,12 @@
         "en": "Estuaries and mudflats, in big flocks that twist and turn in the air. In summer on upland moors."
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A rough, buzzing \"treeep\", from a flock."
         },
-        "chosen": [
-          {
-            "media_id": 1219878,
-            "xeno_canto": "XC282218",
-            "type": "call (social calls)",
-            "country": "Poland",
-            "quality": "A",
-            "seconds": 34.6,
-            "background_species": 0,
-            "recordist": "Jarek Matusiak"
-          },
-          {
-            "media_id": 1219883,
-            "xeno_canto": "XC172379",
-            "type": "call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 58.9,
-            "background_species": 0,
-            "recordist": "Michele Peron"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "One of the commonest waders on British estuaries in winter."
@@ -296,34 +230,12 @@
         "en": "Sandy beaches, in winter. Chases the waves in and out, picking up small creatures from the sand."
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A short, sharp \"twick\", from a small flock."
         },
-        "chosen": [
-          {
-            "media_id": 1219867,
-            "xeno_canto": "XC938622",
-            "type": "call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 14.4,
-            "background_species": 0,
-            "recordist": "Sonothèque ADVL"
-          },
-          {
-            "media_id": 1219855,
-            "xeno_canto": "XC589109",
-            "type": "flight call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 31.2,
-            "background_species": 0,
-            "recordist": "Stanislas Wroza"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "media": {
         "card": [
@@ -371,34 +283,12 @@
         "en": "Rocky shores, harbours and piers. Flips over seaweed and pebbles with its bill, to find food."
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A quick, rattling \"tuk-a-tuk-tuk\"."
         },
-        "chosen": [
-          {
-            "media_id": 1219588,
-            "xeno_canto": "XC1031757",
-            "type": "nocturnal flight call",
-            "country": "Belgium",
-            "quality": "A",
-            "seconds": 35.3,
-            "background_species": 0,
-            "recordist": "Christophe Gruwier"
-          },
-          {
-            "media_id": 1219590,
-            "xeno_canto": "XC673874",
-            "type": "nocturnal flight call",
-            "country": "Germany",
-            "quality": "A",
-            "seconds": 55.6,
-            "background_species": 0,
-            "recordist": "Mathis Pfreundt"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "Turnstones are very confiding: you can often get very close in a harbour."

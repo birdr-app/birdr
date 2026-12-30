@@ -1,0 +1,381 @@
+{
+  "course": "lt-beginners",
+  "week": 18,
+  "slug": "waders",
+  "part": 2,
+  "kind": "species",
+  "season": "spring",
+  "minutes": 12,
+  "title": {
+    "lt": "Tilvikai",
+    "en": "Waders"
+  },
+  "subtitle": {
+    "lt": "Penki paukščiai ilgomis kojomis",
+    "en": "Five long-legged birds"
+  },
+  "intro": {
+    "lt": "Tilvikai bado dumblą ir seklumas. Daugelį jų geriausia pamatyti per pavasario migraciją balandį ir gegužę, kai Nemuno deltoje ir užliejamose pievose apsistoja būriai.\n\nŽiūrėk į snapo ilgį ir formą: jis padeda atskirti labiausiai.",
+    "en": "Waders probe mud and shallows. Many are easiest to see on spring passage in April and May, when flocks stop in the Nemunas delta and on flooded meadows.\n\nLook at bill length and shape: they help most."
+  },
+  "words": [
+    {
+      "term": {
+        "lt": "antakis",
+        "en": "eyebrow"
+      },
+      "explain": {
+        "lt": "Šviesi juostelė virš akies.",
+        "en": "A pale stripe above the eye."
+      }
+    },
+    {
+      "term": {
+        "lt": "antuodegis",
+        "en": "rump"
+      },
+      "explain": {
+        "lt": "Nugaros apačia virš uodegos.",
+        "en": "The lower back above the tail."
+      }
+    }
+  ],
+  "words_shown": "inline: bold on the bird cards, with the explanation under the look-for lines",
+  "birds": [
+    {
+      "species_id": 1978,
+      "ebird_code": "eugplo",
+      "latin": "Pluvialis apricaria",
+      "name": {
+        "lt": "Dirvinis sėjikas",
+        "en": "Golden Plover"
+      },
+      "plumage": {
+        "lt": "suaugęs paukštis, vasaros ir žiemos apdaras",
+        "en": "adult, summer and winter plumage"
+      },
+      "look_for": [
+        {
+          "lt": "Aukso spalva taškuota nugara",
+          "en": "Gold-spangled back"
+        },
+        {
+          "lt": "Trumpas snapas, apvali galva",
+          "en": "Short bill, round head"
+        },
+        {
+          "lt": "Vasarą juodas veidas ir pilvas",
+          "en": "Black face and belly in summer"
+        }
+      ],
+      "where_when": {
+        "lt": "Per migraciją ariamuose laukuose ir pievose; negausiai peri aukštapelkėse, pavyzdžiui, Čepkeliuose.",
+        "en": "On passage on ploughed fields and meadows; a rare breeder on raised bogs such as Čepkeliai."
+      },
+      "media": {
+        "card": [
+          307036,
+          307040,
+          307072
+        ],
+        "quiz": [
+          307041,
+          307062,
+          307076,
+          307071,
+          307105,
+          307100,
+          307033
+        ]
+      },
+      "sound": {
+        "type": "",
+        "chosen": [],
+        "describe": {
+          "lt": "Liūdnas švilpimas „tyū“.",
+          "en": "A mournful \"too-ee\"."
+        },
+        "status": "no recordings: not a bird you tell apart by voice"
+      }
+    },
+    {
+      "species_id": 2138,
+      "ebird_code": "ruff",
+      "latin": "Calidris pugnax",
+      "name": {
+        "lt": "Gaidukas",
+        "en": "Ruff"
+      },
+      "plumage": {
+        "lt": "patelė arba patinas be apykaklės",
+        "en": "female, or male without the ruff"
+      },
+      "look_for": [
+        {
+          "lt": "Maža galva, ilgas kaklas, trumpas snapas",
+          "en": "Small head, long neck, short bill"
+        },
+        {
+          "lt": "Nugara tarsi žvynuota, su šviesiais plunksnų kraštais",
+          "en": "Scaly back with pale feather edges"
+        },
+        {
+          "lt": "Kojos dažnai oranžinės",
+          "en": "Legs often orange"
+        }
+      ],
+      "where_when": {
+        "lt": "Užliejamose pievose per migraciją, daugiausia balandį-gegužę; peri labai retai.",
+        "en": "On flooded meadows on passage, mostly April–May; very rare breeder."
+      },
+      "media": {
+        "card": [
+          329165,
+          329118,
+          329148
+        ],
+        "quiz": [
+          329134,
+          329249,
+          329152,
+          329088,
+          329113,
+          329153,
+          329131
+        ]
+      },
+      "sound": {
+        "type": "",
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
+      },
+      "note": {
+        "lt": "Pavasarį patinai puošiasi didelėmis spalvingomis apykaklėmis ir kovoja. Nuotraukose matai paprastesnį apdarą.",
+        "en": "In spring males grow huge coloured ruffs and fight. The photos show the plainer plumage."
+      }
+    },
+    {
+      "species_id": 2121,
+      "ebird_code": "woosan",
+      "latin": "Tringa glareola",
+      "name": {
+        "lt": "Tikutis",
+        "en": "Wood Sandpiper"
+      },
+      "plumage": {
+        "lt": "suaugęs paukštis",
+        "en": "adult"
+      },
+      "look_for": [
+        {
+          "lt": "Smulkus, rudas su baltais taškeliais nugaroje",
+          "en": "Small, brown with white spots above"
+        },
+        {
+          "lt": "Ilgas šviesus **antakis**",
+          "en": "A long pale **eyebrow**"
+        },
+        {
+          "lt": "Gelsvai žalsvos kojos",
+          "en": "Yellowish-green legs"
+        }
+      ],
+      "where_when": {
+        "lt": "Peri aukštapelkėse, per migraciją seklumose.",
+        "en": "Breeds on bogs; on passage in shallows."
+      },
+      "media": {
+        "card": [
+          327001,
+          326963,
+          326981
+        ],
+        "quiz": [
+          327002,
+          326996,
+          326965,
+          326956,
+          326953,
+          326926,
+          326987
+        ]
+      },
+      "sound": {
+        "type": "",
+        "chosen": [],
+        "describe": {
+          "lt": "Skrendant „čif-čif-čif“.",
+          "en": "A \"chiff-if-if\" in flight."
+        },
+        "status": "no recordings: not a bird you tell apart by voice"
+      }
+    },
+    {
+      "species_id": 2116,
+      "ebird_code": "grnsan",
+      "latin": "Tringa ochropus",
+      "name": {
+        "lt": "Brastinis tilvikas",
+        "en": "Green Sandpiper"
+      },
+      "plumage": {
+        "lt": "suaugęs paukštis",
+        "en": "adult"
+      },
+      "look_for": [
+        {
+          "lt": "Tamsi, beveik juoda nugara",
+          "en": "Very dark, almost black back"
+        },
+        {
+          "lt": "Ryškiai baltas **antuodegis** skrendant",
+          "en": "Bright white **rump** in flight"
+        },
+        {
+          "lt": "Krūtinė tamsiai dryžuota, pilvas baltas",
+          "en": "Streaked breast and white belly"
+        }
+      ],
+      "where_when": {
+        "lt": "Miško upeliuose ir grioviuose nuo kovo; peri medžiuose, strazdų lizduose.",
+        "en": "Forest streams and ditches from March; nests in trees in old thrush nests."
+      },
+      "media": {
+        "card": [
+          326063,
+          326079,
+          326106
+        ],
+        "quiz": [
+          326001,
+          326000,
+          325999,
+          326075,
+          326107,
+          326086,
+          326149,
+          326048
+        ]
+      },
+      "media_from": {
+        "course": "nw-europe-advanced",
+        "week": 12
+      },
+      "sound": {
+        "type": "",
+        "chosen": [],
+        "describe": {
+          "lt": "Skambus, aukštas „tlui-vit-vit“.",
+          "en": "A ringing \"tluee-weet-weet\"."
+        },
+        "status": "no recordings: not a bird you tell apart by voice"
+      }
+    },
+    {
+      "species_id": 2070,
+      "ebird_code": "eurcur",
+      "latin": "Numenius arquata",
+      "name": {
+        "lt": "Didžioji kuolinga",
+        "en": "Curlew"
+      },
+      "plumage": {
+        "lt": "suaugęs paukštis",
+        "en": "adult"
+      },
+      "look_for": [
+        {
+          "lt": "Labai ilgas žemyn lenktas snapas",
+          "en": "Very long down-curved bill"
+        },
+        {
+          "lt": "Didelis, rusvai dryžuotas",
+          "en": "Big, brown and streaked"
+        },
+        {
+          "lt": "Baltas pleištas ant nugaros skrendant",
+          "en": "White wedge up the back in flight"
+        }
+      ],
+      "where_when": {
+        "lt": "Peri retai šlapiose pievose ir pelkėse; matomas migruojant. Nyksta, todėl saugoma.",
+        "en": "A scarce breeder in wet meadows and bogs; seen on passage. Declining and protected."
+      },
+      "media": {
+        "card": [
+          321035,
+          321101,
+          321098
+        ],
+        "quiz": [
+          321010,
+          320997,
+          321064,
+          321014,
+          321021,
+          321122,
+          321109,
+          321082
+        ]
+      },
+      "media_from": {
+        "course": "nl-beginners",
+        "week": 18
+      },
+      "sound": {
+        "type": "",
+        "chosen": [],
+        "describe": {
+          "lt": "Skambus „kuor-li“.",
+          "en": "A loud \"cur-lee\"."
+        },
+        "status": "no recordings: not a bird you tell apart by voice"
+      }
+    }
+  ],
+  "compare": {
+    "after_species_id": 2116,
+    "species_ids": [
+      2121,
+      2116
+    ],
+    "title": {
+      "lt": "Tikutis ar brastinis tilvikas?",
+      "en": "Wood or Green Sandpiper?"
+    },
+    "text": {
+      "lt": "Tikutis rudesnis, taškuotas, gelsvomis kojomis ir ilgu antakiu. Brastinis tilvikas beveik juodai baltas, antakis trumpas.",
+      "en": "The Wood Sandpiper is browner and spotted, with yellowish legs and a long eyebrow. The Green Sandpiper looks black and white, with a short eyebrow."
+    }
+  },
+  "quiz": {
+    "questions": 10,
+    "photos_from": "quiz",
+    "answers_from": "this lesson",
+    "review_from": [
+      16,
+      17
+    ],
+    "review_questions": 3,
+    "position": "last step of the lesson"
+  },
+  "outside": {
+    "lt": "Balandį ar gegužę nueik prie balos ar užlietos pievos. Kas ten vaikščioja? Pažiūrėk į snapus.",
+    "en": "In April or May visit a flooded meadow or pool. Who is wading? Look at the bills."
+  },
+  "outside_shown": "on the done screen, after the quiz",
+  "next": {
+    "lt": "Kitą savaitę: dideli šlapžemių paukščiai.",
+    "en": "Next week: big birds of the wetland."
+  },
+  "flow": [
+    "intro",
+    "bird:1978",
+    "bird:2138",
+    "bird:2121",
+    "bird:2116",
+    "bird:2070",
+    "quiz",
+    "done"
+  ]
+}

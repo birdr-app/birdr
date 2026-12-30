@@ -1,0 +1,22 @@
+{
+  "code": "casfin",
+  "name": {
+    "en": "Cassin's Finch",
+    "nl": "Cassinroodmus"
+  },
+  "latin": "Haemorhous cassinii",
+  "look_for": [
+    {
+      "en": "Male has **red cap**, pinkish breast",
+      "nl": "Mannetje met **rode kruin**, roze borst"
+    },
+    {
+      "en": "Female **streaked** brown and white",
+      "nl": "Vrouwtje **gestreept** bruin en wit"
+    },
+    {
+      "en": "Peaked **head**, long straight bill",
+      "nl": "**Kop** met hoge kruin, lange rechte snavel"
+    }
+  ]
+}

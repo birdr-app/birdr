@@ -1,0 +1,22 @@
+{
+  "code": "fibwoo1",
+  "name": {
+    "en": "Fire-bellied Woodpecker",
+    "nl": "Vuurbuikspecht"
+  },
+  "latin": "Chloropicus pyrrhogaster",
+  "look_for": [
+    {
+      "en": "Scarlet belly stripe and red **rump**",
+      "nl": "Scharlaken streep op de buik en rode **stuit**"
+    },
+    {
+      "en": "White **face** with black moustache and eye-stripe",
+      "nl": "Wit **gezicht** met zwarte snor- en oogstreep"
+    },
+    {
+      "en": "Male has a red **crown**; female's is black",
+      "nl": "Mannetje met rode **kruin**, vrouwtje met zwarte"
+    }
+  ]
+}

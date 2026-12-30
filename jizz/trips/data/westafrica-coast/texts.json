@@ -1,0 +1,101 @@
+{
+  "country": "WESTAFRICA-COAST",
+  "intro": {
+    "en": "West Africa is where the East Atlantic flyway ends. The waders, terns, gulls and ducks of the northern European coasts and the Arctic winter here, roughly from August to April, and many young birds stay all year as non-breeding birds. The big sites are the Banc d'Arguin in Mauritania, Djoudj and the Langue de Barbarie in Senegal, the Saloum delta, Tanji in The Gambia, the Bijagós islands, the Keta and Songor lagoons in Ghana and the Lagos lagoon in Nigeria, with pelicans and flamingos on top. This pack adds 51 species.",
+    "nl": "West-Afrika is waar de Oost-Atlantische trekroute eindigt. De steltlopers, sterns, meeuwen en eenden van de noordelijke Europese kusten en de Arctis overwinteren hier, grofweg van augustus tot april, en veel jonge vogels blijven het hele jaar als niet-broedvogels. De grote plekken zijn de Banc d'Arguin in Mauritanië, Djoudj en de Langue de Barbarie in Senegal, de Saloum-delta, Tanji in Gambia, de Bijagós-eilanden, de lagunes van Keta en Songor in Ghana en de lagune van Lagos in Nigeria, met pelikanen en flamingo's als extraatje. Dit pakket voegt 51 soorten toe."
+  },
+  "units": {
+    "pelicans-flamingos-and-spoonbill": {
+      "title": {
+        "en": "Pelicans, flamingos and spoonbill",
+        "nl": "Pelikanen, flamingo's en lepelaar"
+      },
+      "intro": {
+        "en": "Big white and pink birds of the lagoons and deltas. Great White Pelican gathers in large numbers at Djoudj and the Banc d'Arguin, and Pink-backed Pelican is smaller and greyer, nesting in trees from the Saloum delta south. Greater Flamingo is tall and pale pink, Lesser Flamingo is shorter and darker with a deep red bill, and Eurasian Spoonbill and Glossy Ibis wade in the shallows.",
+        "nl": "Grote witte en roze vogels van lagunes en delta's. De roze pelikaan verzamelt zich in grote aantallen bij Djoudj en de Banc d'Arguin, en de kleine pelikaan is kleiner en grijzer en nestelt in bomen vanaf de Saloum-delta naar het zuiden. De flamingo is groot en lichtroze, de kleine flamingo is kleiner en donkerder met een dieprode snavel, en de lepelaar en de zwarte ibis waden door het ondiepe water."
+      }
+    },
+    "ducks-and-seabirds": {
+      "title": {
+        "en": "Ducks, cormorant, gannet and skuas",
+        "nl": "Eenden, aalscholver, gent en jagers"
+      },
+      "intro": {
+        "en": "Garganey, Northern Shoveler and Northern Pintail winter in huge flocks on the freshwater marshes of Djoudj. Great Cormorant fishes in creeks and lagoons, and Northern Gannet and the two skuas are seabirds that you see from headlands or a boat in winter. Pomarine Skua passes along this coast in large numbers in spring and autumn.",
+        "nl": "De zomertaling, de slobeend en de pijlstaart overwinteren in enorme groepen op de zoetwatermoerassen van Djoudj. De aalscholver vist in kreken en lagunes, en de jan-van-gent en de twee jagers zijn zeevogels die je in de winter vanaf kapen of een boot ziet. De middelste jager trekt in het voorjaar en de herfst in groten getale langs deze kust."
+      }
+    },
+    "plovers-and-oystercatcher": {
+      "title": {
+        "en": "Plovers, oystercatcher and avocet",
+        "nl": "Plevieren, scholekster en kluut"
+      },
+      "intro": {
+        "en": "Plovers and their relatives feed on mudflats and sandy shores. Common Ringed, Grey and Kentish Plovers are winter visitors, while White-fronted Plover lives here all year and is paler and sandier than Kentish, so look at each small plover carefully. Pied Avocet sweeps its upturned bill through shallows, and Collared Pratincole hawks insects at dusk.",
+        "nl": "Plevieren en hun verwanten foerageren op slikken en zandige kusten. De bontbekplevier, de zilverplevier en de strandplevier zijn wintergasten, terwijl de vale strandplevier hier het hele jaar leeft en lichter en zandkleuriger is dan de strandplevier, dus bekijk elke kleine plevier goed. De kluut zwiept met zijn opgewipte snavel door ondiep water, en de vorkstaartplevier jaagt in de schemering op insecten."
+      }
+    },
+    "curlews-and-godwits": {
+      "title": {
+        "en": "Curlews, godwits and turnstone",
+        "nl": "Wulpen, grutto's en steenloper"
+      },
+      "intro": {
+        "en": "The big, long-billed waders gather in thousands on the Banc d'Arguin and the Bijagós. Eurasian Curlew and Whimbrel have downcurved bills, Bar-tailed Godwit feeds on the tidal flats and Black-tailed Godwit on rice fields and floodplains. Terek Sandpiper has an upturned bill and bobs as it runs, and Ruddy Turnstone flips seaweed on rocky shores.",
+        "nl": "De grote steltlopers met lange snavels verzamelen zich bij duizenden op de Banc d'Arguin en de Bijagós. De wulp en de regenwulp hebben een gebogen snavel, de rosse grutto foerageert op de kwelders en slikken en de grutto op rijstvelden en uiterwaarden. De terekruiter heeft een opgewipte snavel en wipt terwijl hij rent, en de steenloper keert wier om op rotskusten."
+      }
+    },
+    "redshanks-and-ruff": {
+      "title": {
+        "en": "Redshanks, Ruff and Red Knot",
+        "nl": "Tureluurs, kemphaan en kanoet"
+      },
+      "intro": {
+        "en": "Medium-sized waders of mudflats and marshes. Red Knot comes in dense flocks at the Banc d'Arguin, Ruff winters in big flocks on Sahel wetlands such as Djoudj, and Common and Spotted Redshank feed along creek edges. Marsh Sandpiper is a slim, pale, long-legged bird with a needle-thin bill.",
+        "nl": "Middelgrote steltlopers van slikken en moerassen. De kanoet komt in dichte groepen voor op de Banc d'Arguin, de kemphaan overwintert in grote groepen op wetlands in de Sahel zoals Djoudj, en de tureluur en de zwarte ruiter foerageren langs kreekoevers. De poelruiter is een slanke, lichte vogel met lange poten en een naaldfijne snavel."
+      }
+    },
+    "small-waders": {
+      "title": {
+        "en": "Small waders",
+        "nl": "Kleine steltlopers"
+      },
+      "intro": {
+        "en": "Flocks of small waders move together on beaches and mudflats. Little Stint is the smallest, Dunlin is larger with a slightly drooped bill, and Curlew Sandpiper has a downcurved bill and a white rump in flight. Sanderling is the pale one that chases the waves along the sand.",
+        "nl": "Groepen kleine steltlopers trekken samen over stranden en slikken. De kleine strandloper is de kleinste, de bonte strandloper is groter met een licht gebogen snavel, en de krombekstrandloper heeft een gebogen snavel en een witte stuit in vlucht. De drieteenstrandloper is de lichte die langs het zand achter de golven aan rent."
+      }
+    },
+    "gulls": {
+      "title": {
+        "en": "Gulls",
+        "nl": "Meeuwen"
+      },
+      "intro": {
+        "en": "Lesser Black-backed Gull and Yellow-legged Gull are the big winter gulls, and Black-headed Gull is a visitor too. Grey-headed Gull is a resident with a pale grey hood and pale eye, and Slender-billed Gull is pale with a long neck and bill. Audouin's Gull winters along the coast from Mauritania to Senegal and has a dark red bill with a yellow tip.",
+        "nl": "De kleine mantelmeeuw en de geelpootmeeuw zijn de grote wintermeeuwen, en de kokmeeuw is ook een gast. De grijskopmeeuw is een standvogel met een lichtgrijze kap en een licht oog, en de dunbekmeeuw is bleek met een lange hals en snavel. Audouins meeuw overwintert langs de kust van Mauritanië tot Senegal en heeft een donkerrode snavel met een gele punt."
+      }
+    },
+    "big-terns": {
+      "title": {
+        "en": "Large terns",
+        "nl": "Grote sterns"
+      },
+      "intro": {
+        "en": "Large terns rest in tight rows on the beach, so go by bill colour. Caspian Tern is the biggest, with a thick red bill, and West African Crested Tern is a large tern with a heavy orange bill. Lesser Crested Tern is slimmer with a thinner orange bill, Sandwich Tern has a black bill with a yellow tip, and Gull-billed Tern has a short, thick black bill.",
+        "nl": "Grote sterns rusten dicht tegen elkaar op het strand, dus ga op de kleur van de snavel af. De reuzenstern is de grootste, met een dikke rode snavel, en de Afrikaanse koningsstern is een grote stern met een zware oranje snavel. De Bengaalse stern is slanker met een dunnere oranje snavel, de grote stern heeft een zwarte snavel met een gele punt, en de lachstern heeft een korte, dikke zwarte snavel."
+      }
+    },
+    "small-and-marsh-terns": {
+      "title": {
+        "en": "Small terns and marsh terns",
+        "nl": "Kleine sterns en moerassterns"
+      },
+      "intro": {
+        "en": "Little Tern is tiny with a yellow bill and a white forehead, and Common Tern is the slim sea tern with a red bill and legs in summer. The marsh terns, Black, Whiskered and White-winged Black, hawk insects over lagoons and fresh water and look pale grey and white with dark ear patches outside the breeding season.",
+        "nl": "De dwergstern is klein met een gele snavel en een wit voorhoofd, en de visdief is de slanke zeestern met een rode snavel en poten in de zomer. De moerassterns, de zwarte stern, de witwangstern en de witvleugelstern, jagen op insecten boven lagunes en zoet water en zien er buiten het broedseizoen lichtgrijs en wit uit met donkere oorvlekken."
+      }
+    }
+  },
+  "groups": {},
+  "species": {}
+}

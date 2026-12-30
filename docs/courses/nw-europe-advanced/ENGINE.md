@@ -32,3 +32,28 @@ not ported.
 - `GET /api/courses/<slug>/practice-birds/?key=<id>|<plumage>&key=...` returns quiz material for
   due birds wherever in the course they were taught, plus all bird names and look-alike groups.
 - The practice page asks ten questions from the birds that are due, in all three question modes.
+
+## Sounds: who gets recordings, and song or call
+
+Recordings are only for birds you find or tell apart by voice (`jizz/courses/sound_policy.py`): songbirds
+(Passeriformes), geese, swans, cranes, owls, nightjar, cuckoo, rails and crakes, quail and woodpeckers.
+Gulls, terns, seabirds, ducks, raptors and waders get photos only (`sound.chosen: []`; the lesson page and the
+apps then show no player, and a quiz falls back to a photo question for that bird).
+
+- `sound.want` in a lesson file sets what a bird needs: `song`, `call`, `both` (a song, a call, then the best
+  of either), `flight` (flight calls, e.g. night migrants) or `none`. Absent = the group's default (songbirds:
+  song; geese, swans, cranes, woodpeckers: call). A bird outside the voice groups stays silent unless
+  `sound.force: true` (Woodcock in week 36: its roding call is the point of the lesson).
+- Each recording's xeno-canto details are stored in `MediaSound` (`media/models.py`): `type_raw` and `sound_kinds`
+  ("song", "call", "flight call", ...), quality A-E, length, background species, country, recordist, playback
+  used. `manage.py backfill_xeno_canto_details` fills them for every xeno-canto audio row (resumable; `--species-ids`,
+  `--limit`, `--dry-run`); the scraper stores them for new recordings.
+- `manage.py pick_course_sounds <course> [--dry-run] [--week N] [--report file.md]` rewrites `sound.chosen` from
+  that data (`jizz/courses/sound_pick.py`): kind first (pure song for a song bird, pure call for a call bird,
+  mixed recordings last; begging calls and mimicry never), then quality, no background species, no playback,
+  nearest country (order per course in `COUNTRY_ORDER`), shorter, different recordists; up to three per bird.
+  It also drops `photo_sound`/`sound` counts from `quiz.modes` of lessons with nothing to play.
+  Run it on the database whose media ids the lesson files use (production), after the backfill. The translated
+  editions follow the English file; the beginners courses are picked separately (`nl-beginners`, `uk-beginners`).
+- The picks are still chosen on metadata only: listen before use, especially the calls of the Siberian leaf warblers.
+

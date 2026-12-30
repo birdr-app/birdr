@@ -1,0 +1,22 @@
+{
+  "code": "btweye2",
+  "name": {
+    "en": "Brown-throated Wattle-eye",
+    "nl": "Bruinkeellelvliegenvanger"
+  },
+  "latin": "Platysteira cyanea",
+  "look_for": [
+    {
+      "en": "Male: glossy black above, black breast band",
+      "nl": "Mannetje: glanzend zwart boven, zwarte borstband"
+    },
+    {
+      "en": "Female: grey above, maroon **throat**",
+      "nl": "Vrouwtje: grijs boven, kastanjebruine **keel**"
+    },
+    {
+      "en": "Red **wattle** over the **eye**, white wingbar",
+      "nl": "Rode **lel** boven het **oog**, witte vleugelstreep"
+    }
+  ]
+}

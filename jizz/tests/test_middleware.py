@@ -50,12 +50,12 @@ class SocialAuthRedirectUriMiddlewareTestCase(TestCase):
 
     def test_login_path_with_redirect_uri_stores_in_session(self):
         middleware = SocialAuthRedirectUriMiddleware(self.get_response)
-        request = self.factory.get('/auth/login/apple/', {'redirect_uri': 'https://app.example/callback'})
+        request = self.factory.get('/auth/login/apple/', {'redirect_uri': 'https://motmot.club/login/google'})
         request.session = {}
 
         middleware(request)
 
-        self.assertEqual(request.session.get('social_auth_redirect_uri'), 'https://app.example/callback')
+        self.assertEqual(request.session.get('social_auth_redirect_uri'), 'https://motmot.club/login/google')
 
     def test_login_path_without_redirect_uri_does_not_set_session(self):
         middleware = SocialAuthRedirectUriMiddleware(self.get_response)
@@ -175,6 +175,13 @@ class MarketingHostRedirectMiddlewareTestCase(TestCase):
     def test_oauth_start_stays_on_motmot_once_registered_there(self):
         response = self.get('/auth/login/google-oauth2/', 'motmot.club')
         self.assertFalse(response.get('Location', '').startswith('https://birdr.pro'))
+
+    @override_settings(OAUTH_URLS={'google-oauth2': 'https://motmot.club'})
+    def test_google_can_move_to_motmot_while_apple_stays_on_birdr(self):
+        google = self.get('/auth/login/google-oauth2/', 'motmot.club')
+        self.assertFalse(google.get('Location', '').startswith('https://birdr.pro'))
+        apple = self.get('/auth/login/apple-id/', 'motmot.club')
+        self.assertRedirectsTo(apple, 'https://birdr.pro/auth/login/apple-id/', status=302)
 
     @override_settings(MARKETING_URL='')
     def test_no_redirect_without_marketing_url(self):

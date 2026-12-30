@@ -1,0 +1,22 @@
+{
+  "code": "forela1",
+  "name": {
+    "en": "Forest Elaenia",
+    "nl": "Boselenia"
+  },
+  "latin": "Myiopagis gaimardii",
+  "look_for": [
+    {
+      "en": "Dark **crown** with a hidden pale stripe",
+      "nl": "Donkere **kruin** met een verborgen lichte streep"
+    },
+    {
+      "en": "Two yellowish **wing bars**",
+      "nl": "Twee gelige **vleugelstrepen**"
+    },
+    {
+      "en": "Short bill, yellow **belly**; stays in canopy",
+      "nl": "Korte snavel, gele **buik**; blijft in de kronen"
+    }
+  ]
+}

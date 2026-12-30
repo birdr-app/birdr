@@ -1,0 +1,22 @@
+{
+  "code": "wesblu1",
+  "name": {
+    "en": "Western Bluebill",
+    "nl": "Roodborstblauwsnavel"
+  },
+  "latin": "Spermophaga haematina",
+  "look_for": [
+    {
+      "en": "Male: black **head** and back, red underparts",
+      "nl": "Mannetje: zwarte **kop** en rug, rode onderkant"
+    },
+    {
+      "en": "Blue **bill** with a red tip",
+      "nl": "Blauwe **snavel** met rode punt"
+    },
+    {
+      "en": "Female has a red **face**, white-spotted **belly**",
+      "nl": "Vrouwtje met rood **gezicht** en wit gestippelde **buik**"
+    }
+  ]
+}

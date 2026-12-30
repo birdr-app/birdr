@@ -31,6 +31,7 @@ class SpeciesLanguageFromAppTests(SimpleTestCase):
         self.assertEqual(species_language_from_app_language('pt-BR'), 'pt_BR')
         self.assertEqual(species_language_from_app_language('pt'), 'pt_BR')
         self.assertEqual(species_language_from_app_language('ja-JP'), 'ja')
+        self.assertEqual(species_language_from_app_language('lt-LT'), 'lt')
         self.assertEqual(species_language_from_app_language('xx'), 'en')
 
 

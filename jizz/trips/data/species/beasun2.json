@@ -1,0 +1,22 @@
+{
+  "code": "beasun2",
+  "name": {
+    "en": "Beautiful Sunbird",
+    "nl": "Groenbuikfeeënhoningzuiger"
+  },
+  "latin": "Cinnyris pulchellus",
+  "look_for": [
+    {
+      "en": "Male: metallic green with a scarlet **breast** band",
+      "nl": "Mannetje: metaalgroen met een scharlakenrode **borst**band"
+    },
+    {
+      "en": "Long, thin central **tail** feathers",
+      "nl": "Lange, dunne middelste **staartpennen**"
+    },
+    {
+      "en": "Female: dull olive above, pale yellow below",
+      "nl": "Vrouwtje: dof olijf boven, lichtgeel onder"
+    }
+  ]
+}

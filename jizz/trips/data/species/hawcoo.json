@@ -1,0 +1,22 @@
+{
+  "code": "hawcoo",
+  "name": {
+    "en": "Hawaiian Coot",
+    "nl": "Hawaïmeerkoet"
+  },
+  "latin": "Fulica alai",
+  "look_for": [
+    {
+      "en": "Slate-grey **body**, big white **shield**",
+      "nl": "Leigrijs **lijf**, groot wit **schild**"
+    },
+    {
+      "en": "White patch under the **tail**",
+      "nl": "Witte vlek onder de **staart**"
+    },
+    {
+      "en": "Swims and walks at pond edges",
+      "nl": "Zwemt en loopt langs vijverranden"
+    }
+  ]
+}

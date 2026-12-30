@@ -1,0 +1,22 @@
+{
+  "code": "ruewea1",
+  "name": {
+    "en": "Rüppell's Weaver",
+    "nl": "Rüppells wever"
+  },
+  "latin": "Ploceus galbula",
+  "look_for": [
+    {
+      "en": "Male yellow with a chestnut **face**",
+      "nl": "Man geel met een kastanjebruin **gezicht**"
+    },
+    {
+      "en": "Red eye and a stout dark **bill**",
+      "nl": "Rood oog en een stevige donkere **snavel**"
+    },
+    {
+      "en": "Female dull with streaked **back**; nests in colonies",
+      "nl": "Vrouw dof met gestreepte **rug**; broedt in kolonies"
+    }
+  ]
+}

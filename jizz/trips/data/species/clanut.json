@@ -1,0 +1,22 @@
+{
+  "code": "clanut",
+  "name": {
+    "en": "Clark's Nutcracker",
+    "nl": "Grijze notenkraker"
+  },
+  "latin": "Nucifraga columbiana",
+  "look_for": [
+    {
+      "en": "Pale **grey** body, black wings",
+      "nl": "Lichtgrijs **lijf**, zwarte vleugels"
+    },
+    {
+      "en": "White **patches** in wing and tail sides",
+      "nl": "Witte **vlekken** in vleugel en staartzijden"
+    },
+    {
+      "en": "Long, straight black **bill**, harsh calls",
+      "nl": "Lange, rechte zwarte **snavel**, harde roep"
+    }
+  ]
+}

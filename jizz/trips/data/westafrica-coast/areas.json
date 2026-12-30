@@ -1,0 +1,83 @@
+{
+  "note": "Coastal wetlands, mangroves and waders: Banc d'Arguin, Nouakchott and Diawling (Mauritania), Djoudj and the Langue de Barbarie, the Saloum delta (Senegal), the Bijagos and Cacheu (Guinea-Bissau), Sakumo, Songor and Keta lagoon (Ghana), Lome, Cotonou and Lagos lagoons. Coordinates typed by hand; edit by hand.",
+  "areas": [
+    {
+      "name": "Banc d'Arguin (MR)",
+      "lat": 19.85,
+      "lon": -16.3,
+      "weight": 1
+    },
+    {
+      "name": "Nouakchott coast (MR)",
+      "lat": 18.1,
+      "lon": -16.0,
+      "weight": 1
+    },
+    {
+      "name": "Diawling (MR)",
+      "lat": 16.6,
+      "lon": -16.35,
+      "weight": 1
+    },
+    {
+      "name": "Djoudj (SN)",
+      "lat": 16.37,
+      "lon": -16.25,
+      "weight": 1
+    },
+    {
+      "name": "Langue de Barbarie, Saint-Louis (SN)",
+      "lat": 15.95,
+      "lon": -16.5,
+      "weight": 1
+    },
+    {
+      "name": "Saloum delta, Sangomar (SN)",
+      "lat": 13.75,
+      "lon": -16.65,
+      "weight": 1
+    },
+    {
+      "name": "Tanji (GM)",
+      "lat": 13.34,
+      "lon": -16.79,
+      "weight": 1
+    },
+    {
+      "name": "Cacheu (GW)",
+      "lat": 12.28,
+      "lon": -16.17,
+      "weight": 1
+    },
+    {
+      "name": "Bijagos, Orango (GW)",
+      "lat": 11.1,
+      "lon": -16.05,
+      "weight": 1
+    },
+    {
+      "name": "Sakumo and Songor (GH)",
+      "lat": 5.75,
+      "lon": 0.1,
+      "weight": 1
+    },
+    {
+      "name": "Keta lagoon (GH)",
+      "lat": 5.92,
+      "lon": 0.98,
+      "weight": 1
+    },
+    {
+      "name": "Lome lagoon (TG)",
+      "lat": 6.15,
+      "lon": 1.25,
+      "weight": 1
+    },
+    {
+      "name": "Lagos lagoon (NG)",
+      "lat": 6.45,
+      "lon": 3.5,
+      "weight": 1
+    }
+  ]
+}

@@ -1,0 +1,319 @@
+{
+  "course": "lt-beginners",
+  "week": 6,
+  "slug": "gulls-made-simple",
+  "part": 1,
+  "kind": "species",
+  "season": "any",
+  "minutes": 10,
+  "title": {
+    "lt": "Kirai be vargo",
+    "en": "Gulls made simple"
+  },
+  "subtitle": {
+    "lt": "Keturi kirai nuo ežero iki pajūrio",
+    "en": "Four gulls from lake to coast"
+  },
+  "intro": {
+    "lt": "Kirai atrodo vienodi, kol nežinai, kur žiūrėti. Trys dalykai pasako beveik viską: galva, kojos ir snapas. Dydis taip pat padeda.\n\nRudagalvį pamatysi prie ežerų ir upių, mažąjį retai ir tik kai kur, o paprastasis ir sidabrinis kirai dažniausi prie jūros ir Klaipėdoje, žiemą ir miestuose. Jauni kirai rudi ir margi; juos paliksime vėlesniam kartui.",
+    "en": "Gulls all look the same until you know where to look. Three things tell you almost everything: the head, the legs and the bill. Size helps too.\n\nThe Black-headed Gull is on lakes and rivers, the Little Gull is local and uncommon, and the Common and Herring Gulls are commonest on the coast and in Klaipėda, in winter in towns too. Young gulls are brown and mottled; we'll leave them for later."
+  },
+  "words": [
+    {
+      "term": {
+        "lt": "sparno galas",
+        "en": "wingtip"
+      },
+      "explain": {
+        "lt": "Ilgųjų sparno plunksnų galas.",
+        "en": "The end of the long flight feathers."
+      }
+    }
+  ],
+  "words_shown": "inline: bold on the bird cards, with the explanation under the look-for lines",
+  "birds": [
+    {
+      "species_id": 2241,
+      "ebird_code": "bkhgul",
+      "latin": "Chroicocephalus ridibundus",
+      "name": {
+        "lt": "Rudagalvis kiras",
+        "en": "Black-headed Gull"
+      },
+      "plumage": {
+        "lt": "suaugęs paukštis, vasarą ir žiemą",
+        "en": "adult, summer and winter"
+      },
+      "look_for": [
+        {
+          "lt": "Vasarą šokoladinė galva, žiemą tik tamsi dėmė už akies",
+          "en": "Chocolate-brown head in summer, a dark spot behind the eye in winter"
+        },
+        {
+          "lt": "Raudonas snapas ir raudonos kojos",
+          "en": "Red bill and red legs"
+        },
+        {
+          "lt": "Baltas **sparno galas** priekyje",
+          "en": "A white leading edge to the **wingtip**"
+        }
+      ],
+      "where_when": {
+        "lt": "Dažniausias kiras ant ežerų, nuo kovo iki spalio; kolonijomis peri salelėse ir pelkėse.",
+        "en": "The commonest gull on lakes, March to October; nests in colonies on islets and marshes."
+      },
+      "media": {
+        "card": [
+          343145,
+          343199,
+          343159
+        ],
+        "quiz": [
+          343161,
+          343109,
+          343144,
+          343107,
+          343098,
+          343110,
+          343146,
+          343249,
+          343214,
+          343169,
+          343158,
+          343157,
+          343261
+        ]
+      },
+      "media_from": {
+        "course": "nl-beginners",
+        "week": 6
+      },
+      "sound": {
+        "type": "",
+        "chosen": [],
+        "describe": {
+          "lt": "Šaižus „krijar“.",
+          "en": "A harsh \"kree-ar\"."
+        },
+        "status": "no recordings: not a bird you tell apart by voice"
+      }
+    },
+    {
+      "species_id": 2261,
+      "ebird_code": "mewgul",
+      "latin": "Larus canus",
+      "name": {
+        "lt": "Paprastasis kiras",
+        "en": "Common Gull"
+      },
+      "plumage": {
+        "lt": "suaugęs paukštis",
+        "en": "adult"
+      },
+      "look_for": [
+        {
+          "lt": "Balta galva, žiemą dryžuota",
+          "en": "White head, streaked in winter"
+        },
+        {
+          "lt": "Geltonai žalsvas plonas snapas ir kojos",
+          "en": "Thin greenish-yellow bill and legs"
+        },
+        {
+          "lt": "Juodas **sparno galas** su baltomis dėmėmis",
+          "en": "Black **wingtip** with white spots"
+        }
+      ],
+      "where_when": {
+        "lt": "Prie jūros ir upių, žiemą gausesnis pajūryje; peri vietomis ant ežerų salų ir stogų.",
+        "en": "By the sea and rivers, more common on the coast in winter; breeds locally on lake islands and roofs."
+      },
+      "media": {
+        "card": [
+          346492,
+          346446,
+          346448
+        ],
+        "quiz": [
+          346511,
+          346502,
+          346556,
+          346597,
+          346532,
+          346582,
+          346587,
+          346534,
+          346445,
+          346469,
+          346535
+        ]
+      },
+      "media_from": {
+        "course": "nl-beginners",
+        "week": 6
+      },
+      "sound": {
+        "type": "",
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
+      },
+      "dont_confuse": {
+        "lt": "Sidabrinis kiras: daug didesnis, su raudona dėme ant snapo.",
+        "en": "Herring Gull: much bigger, with a red spot on the bill."
+      }
+    },
+    {
+      "species_id": 11038,
+      "ebird_code": "euhgul1",
+      "latin": "Larus argentatus",
+      "name": {
+        "lt": "Sidabrinis kiras",
+        "en": "Herring Gull"
+      },
+      "plumage": {
+        "lt": "suaugęs paukštis",
+        "en": "adult"
+      },
+      "look_for": [
+        {
+          "lt": "Didelis, sidabriškai pilka nugara",
+          "en": "Big, with a silver-grey back"
+        },
+        {
+          "lt": "Geltonas snapas su raudona dėme",
+          "en": "Yellow bill with a red spot"
+        },
+        {
+          "lt": "Rausvos kojos ir juodas **sparno galas**",
+          "en": "Pink legs and black **wingtip**"
+        }
+      ],
+      "where_when": {
+        "lt": "Pajūryje, uostuose ir sąvartynuose, ištisus metus; žiemą daugiau.",
+        "en": "Coast, harbours and rubbish tips, all year; more in winter."
+      },
+      "media": {
+        "card": [
+          1179658,
+          1179627,
+          1179669
+        ],
+        "quiz": [
+          1179579,
+          1179548,
+          1179576,
+          1179573,
+          1179527,
+          1179589,
+          1179577,
+          1179521
+        ]
+      },
+      "media_from": {
+        "course": "nl-beginners",
+        "week": 6
+      },
+      "sound": {
+        "type": "",
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
+      }
+    },
+    {
+      "species_id": 2228,
+      "ebird_code": "litgul",
+      "latin": "Hydrocoloeus minutus",
+      "name": {
+        "lt": "Mažasis kiras",
+        "en": "Little Gull"
+      },
+      "plumage": {
+        "lt": "suaugęs paukštis, vasarą",
+        "en": "adult, summer"
+      },
+      "look_for": [
+        {
+          "lt": "Mažiausias kiras, balandžio dydžio",
+          "en": "The smallest gull, pigeon-sized"
+        },
+        {
+          "lt": "Visiškai juoda galva ir maža raudona snapo viršūnė",
+          "en": "A jet-black head and a small dark-red bill"
+        },
+        {
+          "lt": "Pilkas **sparno galas** be juodos spalvos, tamsi apačia",
+          "en": "Pale grey **wingtip** with no black, dark underside"
+        }
+      ],
+      "where_when": {
+        "lt": "Peri keliose Lietuvos pelkėse ir ežeruose, pavyzdžiui, Žuvinto apylinkėse; migruojant matyti ir prie jūros. Skraido lengvai, tarsi žuvėdra.",
+        "en": "Breeds in a few Lithuanian marshes and lakes, such as around Žuvintas; on migration also seen on the coast. Flies lightly, like a tern."
+      },
+      "media": {
+        "card": [
+          341023,
+          341025,
+          341018
+        ],
+        "quiz": [
+          341026,
+          341024,
+          341031
+        ]
+      },
+      "sound": {
+        "type": "",
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
+      },
+      "dont_confuse": {
+        "lt": "Rudagalvis kiras: didesnis, ruda galva, baltas sparno kraštas.",
+        "en": "Black-headed Gull: bigger, brown head, white wing edge."
+      }
+    }
+  ],
+  "compare": {
+    "after_species_id": 2228,
+    "species_ids": [
+      2241,
+      2228
+    ],
+    "title": {
+      "lt": "Rudagalvis ar mažasis kiras?",
+      "en": "Black-headed or Little Gull?"
+    },
+    "text": {
+      "lt": "Rudagalvio galva iš tikrųjų ruda, o ne juoda, o sparno priekis baltas. Mažasis kiras daug smulkesnis, juoda galva ir tamsiais pasparniais.",
+      "en": "The Black-headed Gull's head is really brown, and the front of its wing is white. The Little Gull is much smaller, with a black head and dark underwings."
+    }
+  },
+  "quiz": {
+    "questions": 8,
+    "photos_from": "quiz",
+    "answers_from": "this lesson",
+    "review_from": [
+      4,
+      5
+    ],
+    "review_questions": 2,
+    "position": "last step of the lesson"
+  },
+  "outside": {
+    "lt": "Prie vandens pažiūrėk į kirų kojas. Raudonos, geltonos ar rausvos? Pabandyk kiekvieną pavadinti.",
+    "en": "By the water, check the gulls' legs. Red, yellow or pink? Try to name each one."
+  },
+  "outside_shown": "on the done screen, after the quiz",
+  "next": {
+    "lt": "Kitą savaitę: žąsys ir gulbės per migraciją.",
+    "en": "Next week: geese and swans on passage."
+  },
+  "flow": [
+    "intro",
+    "bird:2241",
+    "bird:2261",
+    "bird:11038",
+    "bird:2228",
+    "quiz",
+    "done"
+  ]
+}

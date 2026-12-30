@@ -1,0 +1,22 @@
+{
+  "code": "firgat1",
+  "name": {
+    "en": "Firewood-gatherer",
+    "nl": "Sprokkelaar"
+  },
+  "latin": "Anumbius annumbi",
+  "look_for": [
+    {
+      "en": "Small rufous **forehead** patch",
+      "nl": "Kleine rosse **voorhoofdsvlek**"
+    },
+    {
+      "en": "White **throat** edged with black spots",
+      "nl": "Witte **keel** omzoomd met zwarte vlekjes"
+    },
+    {
+      "en": "White-tipped long tail; builds huge stick nests",
+      "nl": "Lange staart met witte punt"
+    }
+  ]
+}

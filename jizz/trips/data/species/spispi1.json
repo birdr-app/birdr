@@ -1,0 +1,22 @@
+{
+  "code": "spispi1",
+  "name": {
+    "en": "Spix's Spinetail",
+    "nl": "Chiclistekelstaart"
+  },
+  "latin": "Synallaxis spixi",
+  "look_for": [
+    {
+      "en": "Rufous **cap** and wings",
+      "nl": "Roestrood **petje** en roestrode vleugels"
+    },
+    {
+      "en": "Grey underparts with a dark **throat** patch",
+      "nl": "Grijze onderzijde met donkere **keelvlek**"
+    },
+    {
+      "en": "Long olive-brown tail, skulks in scrub",
+      "nl": "Lange olijfbruine staart, sluipt door struikgewas"
+    }
+  ]
+}

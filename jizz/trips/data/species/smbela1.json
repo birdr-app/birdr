@@ -1,0 +1,22 @@
+{
+  "code": "smbela1",
+  "name": {
+    "en": "Small-billed Elaenia",
+    "nl": "Kortsnavelelenia"
+  },
+  "latin": "Elaenia parvirostris",
+  "look_for": [
+    {
+      "en": "Clear white **eye-ring**",
+      "nl": "Duidelijke witte **oogring**"
+    },
+    {
+      "en": "Two or three pale **wingbars**",
+      "nl": "Twee of drie lichte **vleugelstrepen**"
+    },
+    {
+      "en": "Small bill, little or no crest",
+      "nl": "Klein snaveltje, weinig of geen kuif"
+    }
+  ]
+}

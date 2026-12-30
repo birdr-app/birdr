@@ -18,13 +18,15 @@ from rest_framework.generics import (
     RetrieveUpdateAPIView,
 )
 from rest_framework.pagination import PageNumberPagination
-from rest_framework.permissions import AllowAny, IsAuthenticated
+from rest_framework.permissions import AllowAny, IsAdminUser, IsAuthenticated
 from rest_framework.response import Response
 from rest_framework.views import APIView
 from rest_framework_simplejwt.exceptions import AuthenticationFailed
 from rest_framework_simplejwt.tokens import RefreshToken
 from rest_framework_simplejwt.authentication import JWTAuthentication
 from jizz.authentication import PlayerTokenAuthentication
+from jizz.game_access import is_host
+from jizz.safe_redirects import is_allowed_oauth_redirect, web_origin_for_mail
 from rest_framework_social_oauth2.views import ConvertTokenView
 from django.conf import settings
 from django.shortcuts import redirect
@@ -76,6 +78,7 @@ from jizz.models import (
     DailyChallengeRound,
     DeviceToken,
 )
+from media.collect import collect_more_photos
 from media.models import IMAGE_SOURCES, Media, MediaReview, FlagMedia
 from jizz.serializers import (
     AnswerSerializer,
@@ -93,7 +96,6 @@ from jizz.serializers import (
     SpeciesReviewStatsSerializer,
     SpeciesWithMediaReviewSerializer,
     PlayerSerializer,
-    QuestionSerializer,
     QuestionPlaySerializer,
     SpeciesCoverSerializer,
     SpeciesDetailSerializer,
@@ -147,7 +149,7 @@ class CountryDetailView(DetailView):
         return context
 
 
-class CountryViewSet(viewsets.ModelViewSet):
+class CountryViewSet(viewsets.ReadOnlyModelViewSet):
     serializer_class = CountrySerializer
     queryset = Country.objects.exclude(countryspecies__isnull=True).all()
     pagination_class = None
@@ -538,6 +540,16 @@ class FirstAssertionReviewView(CreateAPIView):
         return Response(out.data, status=status.HTTP_201_CREATED)
 
 
+class MediaReviewCollectView(APIView):
+    """Staff: search the photo sources again for a species, like "Get pics" in the admin. Takes a while."""
+
+    permission_classes = [IsAdminUser]
+
+    def post(self, request, species_id):
+        new = collect_more_photos(get_object_or_404(Species, id=species_id))
+        return Response({'added': sum(1 for media in new if not media.hide)})
+
+
 class FlagMediaView(ListCreateAPIView):
     """View for flagging media items."""
     serializer_class = FlagMediaSerializer
@@ -660,24 +672,26 @@ class MediaReviewSpeciesListView(APIView):
         source = _review_source_param(request)
         language = (request.query_params.get('language') or '').strip()
 
-        if country_code:
-            country_species_ids = set(
-                CountrySpecies.objects.exclude(
-                    status__in=['introduced', 'extirpated', 'uncertain', 'unknown']
-                ).filter(country__code=country_code.upper()).values_list('species_id', flat=True)
-            )
-            stats = get_species_media_review_stats(media_type, country_species_ids, source=source)
-        else:
-            stats = get_species_media_review_stats(media_type, source=source)
-
-        species_ids = species_ids_for_review_level(stats, level)
+        only_id = None
         if species_id_param:
             try:
                 only_id = int(species_id_param)
             except (ValueError, TypeError):
-                only_id = None
-            if only_id is not None:
-                species_ids = [species_id for species_id in species_ids if species_id == only_id]
+                pass
+
+        scope = None
+        if country_code:
+            scope = set(
+                CountrySpecies.objects.exclude(
+                    status__in=['introduced', 'extirpated', 'uncertain', 'unknown']
+                ).filter(country__code=country_code.upper()).values_list('species_id', flat=True)
+            )
+        # One species is counted fresh (not from the cache), so photos just collected for it show at once.
+        if only_id is not None:
+            scope = {only_id} if scope is None else scope & {only_id}
+        stats = get_species_media_review_stats(media_type, scope, source=source)
+
+        species_ids = species_ids_for_review_level(stats, level)
 
         paginator = self.pagination_class()
         page_ids = paginator.paginate_queryset(species_ids, request, view=self)
@@ -730,11 +744,11 @@ class MediaReviewSpeciesListView(APIView):
         return paginator.get_paginated_response(serializer.data)
 
 
-class GameListView(ListCreateAPIView, GetPlayerMixin):
+class GameCreateView(CreateAPIView, GetPlayerMixin):
+    """POST only. A list would hand out every game token."""
+
     serializer_class = GameSerializer
     queryset = Game.objects.all()
-    filter_backends = [DjangoFilterBackend]
-    filterset_fields = ["country"]
 
     def perform_create(self, serializer):
         player = self.get_player_from_request(self.request)
@@ -851,9 +865,12 @@ class AnswerView(CreateAPIView):
 
     def perform_create(self, serializer):
         answer = serializer.save()
+        game = answer.question.game
+        # Only the host's answer closes the round; it must not end it for everyone else.
+        if not is_host(answer.player_score.player, game):
+            return
         answer.question.done = True
         answer.question.save()
-        game = answer.question.game
         if not answer.correct and _stop_game_if_jokers_exhausted(game):
             return
         game.add_question()
@@ -940,11 +957,6 @@ class QuestionNextMediaView(APIView):
                 'sounds': data['sounds'][:1],
             }
         )
-
-
-class QuestionDetailView(RetrieveUpdateAPIView):
-    serializer_class = QuestionSerializer
-    queryset = Question.objects.all()
 
 
 class PlayerScorePagination(PageNumberPagination):
@@ -1352,6 +1364,9 @@ class OAuthCompleteView(APIView):
         # Apple: we stored the app callback (birdr://) separately; redirect user there with tokens
         if request.session.get('social_auth_app_callback'):
             redirect_uri = request.session['social_auth_app_callback']
+        # The GET parameter is the client's to choose, so check whatever we ended up with.
+        if redirect_uri != settings.SOCIAL_AUTH_LOGIN_REDIRECT_URL and not is_allowed_oauth_redirect(redirect_uri):
+            redirect_uri = settings.SOCIAL_AUTH_LOGIN_REDIRECT_URL
         
         # Call the social_django complete view to finish OAuth
         # This will authenticate the user and create/update the social auth association
@@ -1578,9 +1593,7 @@ class RegisterView(APIView):
                 UserProfile.objects.get_or_create(user=user)
                 
                 # Send welcome email
-                frontend_url = request.data.get('frontend_url', request.build_absolute_uri('/').rstrip('/'))
-                if 'localhost' in frontend_url or '127.0.0.1' in frontend_url:
-                    frontend_url = 'http://localhost:3000'
+                frontend_url = web_origin_for_mail(request.data.get('frontend_url'))
                 from jizz.notifications import send_welcome_email
                 send_welcome_email(user, site_url=frontend_url)
                 
@@ -1896,7 +1909,7 @@ class PasswordResetRequestView(APIView):
                 uid = urlsafe_base64_encode(force_bytes(user.pk))
                 
                 # Create reset URL
-                frontend_url = request.data.get('frontend_url', 'http://localhost:3000')
+                frontend_url = web_origin_for_mail(request.data.get('frontend_url'))
                 reset_url = f"{frontend_url}/reset-password/{uid}/{token}/"
                 
                 # Send HTML email

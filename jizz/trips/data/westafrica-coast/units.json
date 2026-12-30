@@ -1,0 +1,314 @@
+{
+  "country": "WESTAFRICA-COAST",
+  "groups": [
+    {
+      "slug": "waterfowl",
+      "name": {
+        "en": "Waterfowl",
+        "nl": "Watervogels"
+      },
+      "species": [
+        "gargan",
+        "norsho",
+        "norpin"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "shorebirds",
+      "name": {
+        "en": "Shorebirds",
+        "nl": "Steltlopers"
+      },
+      "species": [
+        "euroys1",
+        "pieavo1",
+        "dunlin",
+        "bkbplo",
+        "corplo",
+        "whfplo1",
+        "kenplo1",
+        "eurcur",
+        "batgod",
+        "bktgod",
+        "tersan",
+        "marsan",
+        "comred1",
+        "spored",
+        "rudtur",
+        "redkno",
+        "ruff",
+        "cursan",
+        "sander",
+        "litsti",
+        "colpra",
+        "whimbr5"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "skuas-and-jaegers",
+      "name": {
+        "en": "Skuas and Jaegers",
+        "nl": "Jagers"
+      },
+      "species": [
+        "pomjae",
+        "parjae"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "gulls-terns-and-skimmers",
+      "name": {
+        "en": "Gulls, Terns, and Skimmers",
+        "nl": "Meeuwen, Sterns en Schaarbekken"
+      },
+      "species": [
+        "royter2",
+        "slbgul1",
+        "comter",
+        "bkhgul",
+        "grhgul",
+        "audgul1",
+        "yelgul1",
+        "lbbgul",
+        "litter1",
+        "gubter2",
+        "caster1",
+        "whiter2",
+        "blkter",
+        "whwter",
+        "santer1",
+        "lecter2"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "flamingos",
+      "name": {
+        "en": "Flamingos",
+        "nl": "Flamingo's"
+      },
+      "species": [
+        "lesfla1",
+        "grefla3"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "frigatebirds-boobies-and-gannets",
+      "name": {
+        "en": "Frigatebirds, Boobies, and Gannets",
+        "nl": "Fregatvogels en Genten"
+      },
+      "species": [
+        "norgan"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "cormorants-and-anhingas",
+      "name": {
+        "en": "Cormorants and Anhingas",
+        "nl": "Aalscholvers en Slangehalsvogels"
+      },
+      "species": [
+        "grecor"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "herons-ibis-and-allies",
+      "name": {
+        "en": "Herons, Ibis, and Allies",
+        "nl": "Reigers, Ibissen en aanverwanten"
+      },
+      "species": [
+        "eurspo1",
+        "gloibi"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "pelicans",
+      "name": {
+        "en": "Pelicans",
+        "nl": "Pelikanen"
+      },
+      "species": [
+        "grwpel1",
+        "pibpel1"
+      ],
+      "endemics": []
+    }
+  ],
+  "first_day": [],
+  "units": [
+    {
+      "slug": "pelicans-flamingos-and-spoonbill",
+      "title": {
+        "en": "Pelicans, flamingos and spoonbill",
+        "nl": "Pelikanen, flamingo’s en lepelaar"
+      },
+      "groups": [
+        "pelicans",
+        "flamingos",
+        "herons-ibis-and-allies"
+      ],
+      "species": [
+        "grwpel1",
+        "grefla3",
+        "eurspo1",
+        "gloibi",
+        "lesfla1",
+        "pibpel1"
+      ]
+    },
+    {
+      "slug": "ducks-and-seabirds",
+      "title": {
+        "en": "Ducks, cormorant, gannet and skuas",
+        "nl": "Eenden, aalscholver, jan-van-gent en jagers"
+      },
+      "groups": [
+        "waterfowl",
+        "cormorants-and-anhingas",
+        "frigatebirds-boobies-and-gannets",
+        "skuas-and-jaegers"
+      ],
+      "species": [
+        "gargan",
+        "grecor",
+        "norsho",
+        "norgan",
+        "pomjae",
+        "norpin",
+        "parjae"
+      ]
+    },
+    {
+      "slug": "plovers-and-oystercatcher",
+      "title": {
+        "en": "Plovers, oystercatcher and avocet",
+        "nl": "Plevieren, scholekster en kluut"
+      },
+      "groups": [
+        "shorebirds"
+      ],
+      "species": [
+        "corplo",
+        "colpra",
+        "pieavo1",
+        "bkbplo",
+        "euroys1",
+        "kenplo1",
+        "whfplo1"
+      ]
+    },
+    {
+      "slug": "curlews-and-godwits",
+      "title": {
+        "en": "Curlews, godwits and turnstone",
+        "nl": "Wulpen, grutto’s en steenloper"
+      },
+      "groups": [
+        "shorebirds"
+      ],
+      "species": [
+        "whimbr5",
+        "batgod",
+        "bktgod",
+        "rudtur",
+        "eurcur",
+        "tersan"
+      ]
+    },
+    {
+      "slug": "redshanks-and-ruff",
+      "title": {
+        "en": "Redshanks, Ruff and Red Knot",
+        "nl": "Tureluurs, kemphaan en kanoet"
+      },
+      "groups": [
+        "shorebirds"
+      ],
+      "species": [
+        "ruff",
+        "comred1",
+        "redkno",
+        "marsan",
+        "spored"
+      ]
+    },
+    {
+      "slug": "small-waders",
+      "title": {
+        "en": "Small waders",
+        "nl": "Kleine steltlopers"
+      },
+      "groups": [
+        "shorebirds"
+      ],
+      "species": [
+        "dunlin",
+        "sander",
+        "litsti",
+        "cursan"
+      ]
+    },
+    {
+      "slug": "gulls",
+      "title": {
+        "en": "Gulls",
+        "nl": "Meeuwen"
+      },
+      "groups": [
+        "gulls-terns-and-skimmers"
+      ],
+      "species": [
+        "lbbgul",
+        "grhgul",
+        "bkhgul",
+        "audgul1",
+        "slbgul1",
+        "yelgul1"
+      ]
+    },
+    {
+      "slug": "big-terns",
+      "title": {
+        "en": "Large terns",
+        "nl": "Grote sterns"
+      },
+      "groups": [
+        "gulls-terns-and-skimmers"
+      ],
+      "species": [
+        "caster1",
+        "santer1",
+        "gubter2",
+        "royter2",
+        "lecter2"
+      ]
+    },
+    {
+      "slug": "small-and-marsh-terns",
+      "title": {
+        "en": "Small terns and marsh terns",
+        "nl": "Kleine sterns en moerassterns"
+      },
+      "groups": [
+        "gulls-terns-and-skimmers"
+      ],
+      "species": [
+        "blkter",
+        "comter",
+        "litter1",
+        "whiter2",
+        "whwter"
+      ]
+    }
+  ],
+  "endemic_units": []
+}

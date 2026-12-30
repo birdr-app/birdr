@@ -1,0 +1,22 @@
+{
+  "code": "rucspi1",
+  "name": {
+    "en": "Rufous-capped Spinetail",
+    "nl": "Roodkopstekelstaart"
+  },
+  "latin": "Synallaxis ruficapilla",
+  "look_for": [
+    {
+      "en": "Rufous **cap** with a buff eyebrow",
+      "nl": "Rosse **kruin** met beige wenkbrauwstreep"
+    },
+    {
+      "en": "Rufous **wings**, buffy underparts",
+      "nl": "Rosse **vleugels**, beige onderdelen"
+    },
+    {
+      "en": "Long ragged tail, hides in thickets",
+      "nl": "Lange rafelige staart, verschuilt zich in struiken"
+    }
+  ]
+}

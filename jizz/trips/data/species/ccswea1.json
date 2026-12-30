@@ -1,0 +1,22 @@
+{
+  "code": "ccswea1",
+  "name": {
+    "en": "Chestnut-crowned Sparrow-Weaver",
+    "nl": "Roestwangwever"
+  },
+  "latin": "Plocepasser superciliosus",
+  "look_for": [
+    {
+      "en": "Chestnut **crown** and bold white **eyebrow**",
+      "nl": "Kastanjebruine **kruin** en brede witte **wenkbrauwstreep**"
+    },
+    {
+      "en": "Brown **back**, white underparts",
+      "nl": "Bruine **rug**, witte onderkant"
+    },
+    {
+      "en": "Builds untidy grass nests in groups",
+      "nl": "Bouwt rommelige grasnesten in groepjes"
+    }
+  ]
+}

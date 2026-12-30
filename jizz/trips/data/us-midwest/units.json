@@ -1,0 +1,178 @@
+{
+  "country": "US-MIDWEST",
+  "groups": [
+    {
+      "slug": "grouse-quail-and-allies",
+      "name": {
+        "en": "Grouse, Quail, and Allies",
+        "nl": "Hoenders, Kwartels en aanverwanten"
+      },
+      "species": [
+        "grpchi"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "cuckoos",
+      "name": {
+        "en": "Cuckoos",
+        "nl": "Koekoes"
+      },
+      "species": [
+        "bkbcuc"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "tyrant-flycatchers-pewees-kingbirds-and-allies",
+      "name": {
+        "en": "Tyrant Flycatchers: Pewees, Kingbirds, and Allies",
+        "nl": "Tirannen: Peewees, Koningstirannen en aanverwanten"
+      },
+      "species": [
+        "yebfly"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "wrens",
+      "name": {
+        "en": "Wrens",
+        "nl": "Winterkoningen"
+      },
+      "species": [
+        "sedwre1"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "old-world-sparrows",
+      "name": {
+        "en": "Old World Sparrows",
+        "nl": "Mussen van de Oude Wereld"
+      },
+      "species": [
+        "eutspa"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "new-world-sparrows",
+      "name": {
+        "en": "New World Sparrows",
+        "nl": "Gorzen van de Nieuwe Wereld"
+      },
+      "species": [
+        "clcspa",
+        "amtspa",
+        "harspa",
+        "henspa"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "wood-warblers",
+      "name": {
+        "en": "Wood-Warblers",
+        "nl": "Amerikaanse zangers"
+      },
+      "species": [
+        "gowwar",
+        "conwar",
+        "mouwar",
+        "kirwar"
+      ],
+      "endemics": []
+    }
+  ],
+  "first_day": [],
+  "units": [
+    {
+      "slug": "prairie-and-sedge",
+      "title": {
+        "en": "Prairie and sedge birds",
+        "nl": "Vogels van prairie en zeggeveld"
+      },
+      "groups": [
+        "grouse-quail-and-allies",
+        "new-world-sparrows",
+        "wrens"
+      ],
+      "species": [
+        "grpchi",
+        "henspa",
+        "sedwre1",
+        "clcspa"
+      ],
+      "species_names": [
+        "Greater Prairie-Chicken",
+        "Henslow's Sparrow",
+        "Sedge Wren",
+        "Clay-coloured Sparrow"
+      ]
+    },
+    {
+      "slug": "winter-sparrows",
+      "title": {
+        "en": "Winter sparrows and a town sparrow",
+        "nl": "Wintergorzen en een stadsmus"
+      },
+      "groups": [
+        "new-world-sparrows",
+        "old-world-sparrows"
+      ],
+      "species": [
+        "amtspa",
+        "harspa",
+        "eutspa"
+      ],
+      "species_names": [
+        "American Tree Sparrow",
+        "Harris's Sparrow",
+        "Eurasian Tree Sparrow"
+      ]
+    },
+    {
+      "slug": "north-woods-warblers",
+      "title": {
+        "en": "Warblers of the north woods",
+        "nl": "Zangers van de noordelijke bossen"
+      },
+      "groups": [
+        "wood-warblers"
+      ],
+      "species": [
+        "kirwar",
+        "gowwar",
+        "conwar",
+        "mouwar"
+      ],
+      "species_names": [
+        "Kirtland's Warbler",
+        "Golden-winged Warbler",
+        "Connecticut Warbler",
+        "Mourning Warbler"
+      ]
+    },
+    {
+      "slug": "north-woods-cuckoo-flycatcher",
+      "title": {
+        "en": "A cuckoo and a flycatcher",
+        "nl": "Een koekoek en een vliegenvanger"
+      },
+      "groups": [
+        "cuckoos",
+        "tyrant-flycatchers-pewees-kingbirds-and-allies"
+      ],
+      "species": [
+        "bkbcuc",
+        "yebfly"
+      ],
+      "species_names": [
+        "Black-billed Cuckoo",
+        "Yellow-bellied Flycatcher"
+      ]
+    }
+  ],
+  "endemic_units": []
+}

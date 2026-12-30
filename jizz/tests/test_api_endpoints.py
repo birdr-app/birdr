@@ -348,11 +348,18 @@ class ApiGamesTestCase(TestCase):
             host=self.player,
         )
 
-    def test_games_list_returns_200(self):
+    def test_games_list_is_not_available(self):
         response = self.client.get('/api/games/')
-        self.assertEqual(response.status_code, status.HTTP_200_OK)
-        self.assertIn('results', response.data)
-        self.assertIsInstance(response.data['results'], list)
+        self.assertEqual(response.status_code, status.HTTP_405_METHOD_NOT_ALLOWED)
+
+    def test_current_highscore_leaves_out_answers(self):
+        PlayerScore.objects.create(player=self.player, game=self.game, score=100)
+        response = self.client.get(f'/api/games/{self.game.token}/')
+        highscore = response.data['current_highscore']
+        self.assertEqual(highscore['score'], 100)
+        self.assertEqual(highscore['name'], 'Host')
+        self.assertNotIn('answers', highscore)
+        self.assertNotIn('last_answer', highscore)
 
     def test_games_create_returns_201_with_player_token(self):
         _player_auth(self.client, self.player)
@@ -590,34 +597,14 @@ class ApiQuestionAnswerTestCase(TestCase):
         shared = AnswerSerializer(row, context={'game': self.game}).data
         self.assertIsNone(shared['media_link'])
 
-class ApiQuestionDetailTestCase(TestCase):
-    """GET/PUT /api/questions/<pk>/."""
+class QuestionDetailRemovedTestCase(TestCase):
+    """A question by its sequential id would give away the game token and allow edits."""
 
-    def setUp(self):
-        self.client = APIClient()
-        self.country = Country.objects.get_or_create(code='NL', defaults={'name': 'Netherlands'})[0]
-        self.species = Species.objects.create(name='S', name_latin='S', code='S01')
-        CountrySpecies.objects.create(country=self.country, species=self.species, status='native')
-        Media.objects.create(species=self.species, type='image', url='https://x.com/1.jpg', source='test')
-        self.player = Player.objects.create(name='P', language='en')
-        self.game = Game.objects.create(
-            country=self.country, level='beginner', length=5, media='images',
-            host=self.player,
-        )
-        self.question = self.game.add_question()
-
-    def test_question_detail_get_returns_200(self):
-        response = self.client.get(f'/api/questions/{self.question.id}/')
-        self.assertEqual(response.status_code, status.HTTP_200_OK)
-        self.assertEqual(response.data['id'], self.question.id)
-
-    def test_question_detail_put_returns_200(self):
-        response = self.client.patch(
-            f'/api/questions/{self.question.id}/',
-            {'done': True},
-            format='json',
-        )
-        self.assertEqual(response.status_code, status.HTTP_200_OK)
+    def test_question_detail_is_not_routed(self):
+        client = APIClient()
+        for method in ('get', 'patch', 'put'):
+            with self.subTest(method=method):
+                self.assertEqual(getattr(client, method)('/api/questions/1/').status_code, 404)
 
 
 class QuestionMediaReadyApiTestCase(TestCase):

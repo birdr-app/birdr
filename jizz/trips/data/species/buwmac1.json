@@ -1,0 +1,22 @@
+{
+  "code": "buwmac1",
+  "name": {
+    "en": "Blue-winged Macaw",
+    "nl": "Blauwvleugelara"
+  },
+  "latin": "Primolius maracana",
+  "look_for": [
+    {
+      "en": "Small macaw with bare white **face**",
+      "nl": "Kleine ara met een naakt wit **gezicht**"
+    },
+    {
+      "en": "Red **forehead**, red patches on back and belly",
+      "nl": "Rood **voorhoofd**, rode vlekken op rug en buik"
+    },
+    {
+      "en": "Blue flight feathers, long pointed tail",
+      "nl": "Blauwe slagpennen, lange spitse staart"
+    }
+  ]
+}

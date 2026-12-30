@@ -1,0 +1,22 @@
+{
+  "code": "plapar1",
+  "name": {
+    "en": "Plain Parakeet",
+    "nl": "Tiricaparkiet"
+  },
+  "latin": "Brotogeris tirica",
+  "look_for": [
+    {
+      "en": "Almost all bright green, pointed **tail**",
+      "nl": "Bijna helemaal felgroen, spitse **staart**"
+    },
+    {
+      "en": "Small pinkish **bill**",
+      "nl": "Kleine roze **snavel**"
+    },
+    {
+      "en": "Bluish **wing** feathers, noisy flocks in town",
+      "nl": "Blauwige **vleugelveren**, luidruchtige groepjes in de stad"
+    }
+  ]
+}

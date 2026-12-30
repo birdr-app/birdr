@@ -1,0 +1,22 @@
+{
+  "code": "monqua",
+  "name": {
+    "en": "Montezuma Quail",
+    "nl": "Montezumabergkwartel"
+  },
+  "latin": "Cyrtonyx montezumae",
+  "look_for": [
+    {
+      "en": "Male has a **harlequin** face, black and white",
+      "nl": "Mannetje met zwartwitte **harlekijnkop**"
+    },
+    {
+      "en": "Round, **short-tailed** quail with spotted flanks",
+      "nl": "Ronde kwartel met **korte staart**, gespikkelde flanken"
+    },
+    {
+      "en": "Freezes in **grass** under oaks",
+      "nl": "Blijft stil in het **gras** onder eiken"
+    }
+  ]
+}

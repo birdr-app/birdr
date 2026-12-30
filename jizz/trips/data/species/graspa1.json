@@ -1,0 +1,22 @@
+{
+  "code": "graspa1",
+  "name": {
+    "en": "Grassland Sparrow",
+    "nl": "Graslandgors"
+  },
+  "latin": "Ammodramus humeralis",
+  "look_for": [
+    {
+      "en": "Yellow spot between bill and eye",
+      "nl": "Gele vlek tussen snavel en oog"
+    },
+    {
+      "en": "Streaked back, plain buffy **breast**",
+      "nl": "Gestreepte rug, egaal vaalgele **borst**"
+    },
+    {
+      "en": "Sings from fence posts in grassland",
+      "nl": "Zingt vanaf weidepalen in grasland"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "code": "mabpar",
+  "name": {
+    "en": "Maroon-bellied Parakeet",
+    "nl": "Bruinoorparkiet"
+  },
+  "latin": "Pyrrhura frontalis",
+  "look_for": [
+    {
+      "en": "Maroon patch on the **belly**",
+      "nl": "Kastanjerode vlek op de **buik**"
+    },
+    {
+      "en": "Scaly pale **breast**, brown ear patch",
+      "nl": "Geschubde lichte **borst**, bruine oorvlek"
+    },
+    {
+      "en": "White **eye-ring**, long maroon tail below",
+      "nl": "Witte **oogring**, lange staart van onderen kastanjerood"
+    }
+  ]
+}

@@ -105,8 +105,6 @@ class AdvancedCoursePagesTestCase(TestCase):
         self.assertIn('Early Beta Preview', page)
         self.assertIn('action="/site/feedback/"', page)
         self.assertIn('name="topic" value="Advanced birding course (early beta preview)"', page)
-        # The finished beginners courses carry no such banner.
-        self.assertNotIn('Early Beta Preview', self.client.get('/site/bird-course/').content.decode())
         practice = self.client.get('/site/advanced-bird-course/practice/')
         self.assertEqual(practice.status_code, 200)
         text = practice.content.decode()
@@ -118,15 +116,168 @@ class AdvancedCoursePagesTestCase(TestCase):
         from jizz.courses.content import course_lessons
         from jizz.marketing.course import ADVANCED_COURSE, lesson_path
 
-        for course, expected in ((ADVANCED_COURSE, True), ('uk-beginners', False)):
+        for course in (ADVANCED_COURSE, 'uk-beginners'):
             week = course_lessons(course)[0]['week']
             response = self.client.get(lesson_path(week, course), follow=True)
             self.assertEqual(response.status_code, 200)
             page = response.content.decode()
-            self.assertEqual('Early Beta Preview' in page, expected, course)
-            if expected:
-                self.assertIn('name="topic" value="Advanced birding course (early beta preview)"', page)
+            self.assertIn('Early Beta Preview', page, course)
+            self.assertIn('name="topic" value="', page, course)
+
+    def test_beta_banner_topics_name_the_course(self):
+        for url, topic in (
+            ('/site/bird-course/', 'Beginners course, UK (early beta preview)'),
+            ('/site/vogelcursus/', 'Beginners course, Dutch (early beta preview)'),
+            ('/site/gevorderde-vogelcursus/', 'Advanced birding course, Dutch (early beta preview)'),
+        ):
+            page = self.client.get(url, follow=True).content.decode()
+            self.assertIn('Early Beta Preview', page, url)
+            self.assertIn(f'name="topic" value="{topic}"', page, url)
+        self.assertIn('Deze cursus is nog in ontwikkeling', self.client.get('/site/vogelcursus/', follow=True).content.decode())
+
+    def test_every_course_has_the_beta_banner_in_its_own_language(self):
+        from jizz.marketing.course import SITES, course_overview
+
+        for slug, site in SITES.items():
+            beta = site['ui']['beta']
+            self.assertEqual(beta['badge'], 'Early Beta Preview', slug)
+            self.assertTrue(beta['topic'].endswith('(early beta preview)'), slug)
+            self.assertEqual(beta['title'] == 'Deze cursus is nog in ontwikkeling', site['locale'] == 'nl', slug)
+        self.assertTrue(all(row['beta'] for row in course_overview()))
 
     def test_other_languages_go_to_the_english_page_and_unknown_lessons_are_404(self):
         self.assertEqual(self.client.get('/nl/site/advanced-bird-course/').status_code, 302)
         self.assertEqual(self.client.get('/site/advanced-bird-course/lesson-99-nothing/').status_code, 404)
+
+
+class CoursesOverviewTestCase(TestCase):
+    def test_overview_lists_every_course_by_level(self):
+        from jizz.marketing.course import COURSE_OVERVIEW, SITES
+
+        response = self.client.get('/site/courses/')
+        self.assertEqual(response.status_code, 200)
+        page = response.content.decode()
+        self.assertIn('Beginners courses', page)
+        self.assertIn('Advanced courses', page)
+        for course, _level, region, language in COURSE_OVERVIEW:
+            self.assertIn(SITES[course]['ui']['h1'], page)
+            self.assertIn(f'{region} · {language}', page)
+        self.assertIn('name="request_country"', page)
+        self.assertIn('action="/site/feedback/"', page)
+
+    def test_english_top_menu_points_to_the_overview(self):
+        page = self.client.get('/site/').content.decode()
+        self.assertIn('<a href="/site/courses/">Bird courses</a>', page)
+        self.assertNotIn('>Bird course</a>', page)
+
+    def test_other_languages_go_to_the_english_overview(self):
+        response = self.client.get('/nl/site/courses/')
+        self.assertEqual(response.status_code, 302)
+        self.assertEqual(response['Location'], '/site/courses/')
+
+    def test_course_request_is_stored_as_feedback(self):
+        from django.core import mail
+        import time
+
+        from django.core.signing import Signer
+        from jizz.models import Feedback
+
+        with self.settings(EMAIL_BACKEND='django.core.mail.backends.locmem.EmailBackend'):
+            response = self.client.post('/site/feedback/', {
+                'request_country': 'Spain',
+                'request_language': 'Spanish',
+                'request_level': 'beginners',
+                'comment': '',
+                # The form must have been open for a few seconds, or it is taken for a bot.
+                'started': Signer(salt='marketing-feedback').sign(str(int(time.time()) - 3)),
+                'next': '/site/courses/',
+                'anchor': 'request-course',
+                'website': '',
+            })
+        self.assertEqual(response['Location'], '/site/courses/?sent=1#request-course')
+        self.assertEqual(Feedback.objects.get().comment, 'Course request: beginners course for Spain in Spanish')
+        self.assertEqual(len(mail.outbox), 1)
+
+    def test_overview_api_lists_the_same_courses(self):
+        from jizz.marketing.course import COURSE_OVERVIEW
+
+        response = self.client.get('/api/courses/')
+        self.assertEqual(response.status_code, 200)
+        rows = response.json()['courses']
+        self.assertEqual([r['course'] for r in rows], [c[0] for c in COURSE_OVERVIEW])
+        first = rows[0]
+        self.assertEqual(
+            sorted(first), ['beta', 'course', 'href', 'language', 'lessons', 'level', 'region', 'title'],
+        )
+        self.assertTrue(first['href'].startswith('/'))
+
+    def test_texts_api_gives_each_course_its_own_language(self):
+        from jizz.marketing.course import COURSE_OVERVIEW
+
+        for course, *_ in COURSE_OVERVIEW:
+            response = self.client.get(f'/api/courses/{course}/texts/')
+            self.assertEqual(response.status_code, 200, course)
+            data = response.json()
+            self.assertIn(data['locale'], ('nl', 'en', 'fr', 'lt'))
+            for key in ('right', 'wrong', 'next_question', 'bird_n_of', 'back_to_course', 'look_for', 'kicker'):
+                self.assertTrue(data['texts'].get(key), (course, key))
+        nl = self.client.get('/api/courses/nl-beginners/texts/').json()
+        self.assertEqual(nl['locale'], 'nl')
+        self.assertFalse(nl['srs'])
+        advanced = self.client.get('/api/courses/nw-europe-advanced/texts/').json()
+        self.assertEqual(advanced['locale'], 'en')
+        self.assertTrue(advanced['srs'])
+        self.assertEqual(self.client.get('/api/courses/nope/texts/').status_code, 404)
+
+
+class CourseStatsPageTestCase(TestCase):
+    def setUp(self):
+        from datetime import timedelta
+
+        from django.contrib.auth.models import User
+        from django.utils import timezone
+
+        from jizz.models import CourseBirdResult, CourseLessonResult, Species
+
+        now = timezone.now()
+        self.a = User.objects.create_user('a', 'a@example.com', 'x')
+        self.b = User.objects.create_user('b', 'b@example.com', 'x')
+        for user, weeks in ((self.a, (1, 2, 3)), (self.b, (1,))):
+            for week in weeks:
+                CourseLessonResult.objects.create(
+                    user=user, course='uk-beginners', week=week, score=8, total=10, completed_at=now - timedelta(days=1),
+                )
+        self.species = Species.objects.create(name='Common Gull', name_latin='Larus canus')
+        for user, right, wrong in ((self.a, 3, 9), (self.b, 2, 1)):
+            CourseBirdResult.objects.create(
+                user=user, course='nw-europe-advanced', species=self.species, plumage='adult',
+                box=1, due_at=now, last_seen=now, right=right, wrong=wrong,
+            )
+
+    def test_page_counts_players_lessons_and_hardest_birds_without_naming_anyone(self):
+        response = self.client.get('/data/courses/')
+        self.assertEqual(response.status_code, 200)
+        page = response.content.decode()
+        self.assertIn('Courses', page)
+        self.assertIn('Common Gull', page)
+        self.assertNotIn('a@example.com', page)
+        courses = {c['course']: c for c in response.context['stats']['courses']}
+        uk = courses['uk-beginners']
+        self.assertEqual((uk['players'], uk['lessons_completed'], uk['active_7d']), (2, 4, 2))
+        self.assertEqual([(s['week'], s['players']) for s in uk['funnel']], [(1, 2), (2, 1), (3, 1)])
+        self.assertEqual(uk['funnel'][1]['share'], 50.0)
+        self.assertEqual(uk['average_score'], 80.0)
+        advanced = courses['nw-europe-advanced']['srs']
+        self.assertEqual((advanced['players'], advanced['answers']), (2, 15))
+        self.assertEqual(advanced['hardest'][0]['wrong_percent'], 66.7)
+        self.assertEqual(sum(response.context['stats']['series'][1]['data']), 4)
+        self.assertEqual(response.context['stats']['total_players'], 2)
+
+    def test_page_is_fine_with_no_data(self):
+        from jizz.models import CourseBirdResult, CourseLessonResult
+
+        CourseLessonResult.objects.all().delete()
+        CourseBirdResult.objects.all().delete()
+        response = self.client.get('/data/courses/?granularity=week')
+        self.assertEqual(response.status_code, 200)
+        self.assertIn('No signed-in player has completed a lesson yet.', response.content.decode())

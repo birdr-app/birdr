@@ -1,0 +1,22 @@
+{
+  "code": "bramer1",
+  "name": {
+    "en": "Brazilian Merganser",
+    "nl": "Braziliaanse zaagbek"
+  },
+  "latin": "Mergus octosetaceus",
+  "look_for": [
+    {
+      "en": "Long, wispy **crest** on a dark head",
+      "nl": "Lange, sliertige **kuif** aan donkere kop"
+    },
+    {
+      "en": "Grey body, white wing patch, red legs",
+      "nl": "Grijs lijf, witte vleugelvlek, rode poten"
+    },
+    {
+      "en": "Only on clear, rocky, fast-flowing rivers",
+      "nl": "Alleen op heldere, rotsige, snelstromende rivieren"
+    }
+  ]
+}

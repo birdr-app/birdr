@@ -80,28 +80,39 @@
         },
         "chosen": [
           {
+            "media_id": 1312706,
+            "xeno_canto": "XC1079136",
+            "type": "song",
+            "country": "Germany",
+            "quality": "A",
+            "seconds": 87.0,
+            "background_species": 0,
+            "recordist": "Amselforscher"
+          },
+          {
             "media_id": 1312715,
             "xeno_canto": "XC1075814",
             "type": "song",
             "country": "Spain",
             "quality": "A",
-            "seconds": 51.5,
+            "seconds": 51.0,
             "background_species": 0,
             "recordist": "Marc Anderson"
           },
           {
-            "media_id": 1312716,
-            "xeno_canto": "XC1075796",
+            "media_id": 1312709,
+            "xeno_canto": "XC1078115",
             "type": "song",
-            "country": "Spain",
+            "country": "Germany",
             "quality": "A",
-            "seconds": 82.9,
+            "seconds": 91.0,
             "background_species": 0,
-            "recordist": "Marc Anderson"
+            "recordist": "Amselforscher"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto song, Netherlands, Belgium, Germany first, quality A, no other birds"
       },
       "media": {
         "card": [
@@ -151,28 +162,39 @@
         },
         "chosen": [
           {
-            "media_id": 1315592,
-            "xeno_canto": "XC1080724",
+            "media_id": 1350806,
+            "xeno_canto": "XC1197154",
             "type": "song",
-            "country": "United Kingdom",
+            "country": "Greece",
             "quality": "A",
-            "seconds": 41.7,
+            "seconds": 36.0,
             "background_species": 0,
-            "recordist": "David Darrell-Lambert"
+            "recordist": "Walter Wallner"
           },
           {
-            "media_id": 1315603,
-            "xeno_canto": "XC1072480",
+            "media_id": 1350807,
+            "xeno_canto": "XC1197153",
             "type": "song",
-            "country": "France",
+            "country": "Greece",
             "quality": "A",
-            "seconds": 37.9,
+            "seconds": 64.0,
             "background_species": 0,
-            "recordist": "Pablo Guillemaud"
+            "recordist": "Walter Wallner"
+          },
+          {
+            "media_id": 1350808,
+            "xeno_canto": "XC1197142",
+            "type": "song",
+            "country": "Greece",
+            "quality": "A",
+            "seconds": 134.0,
+            "background_species": 0,
+            "recordist": "Walter Wallner"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 19
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto song, Netherlands, Belgium, Germany first, quality A, no other birds"
       },
       "media": {
         "card": [
@@ -228,9 +250,19 @@
             "type": "song",
             "country": "France",
             "quality": "A",
-            "seconds": 62.1,
+            "seconds": 62.0,
             "background_species": 0,
             "recordist": "François Guibert"
+          },
+          {
+            "media_id": 1308223,
+            "xeno_canto": "XC1060173",
+            "type": "song",
+            "country": "United Kingdom",
+            "quality": "A",
+            "seconds": 152.0,
+            "background_species": 0,
+            "recordist": "Michał Jezierski"
           },
           {
             "media_id": 1308207,
@@ -243,8 +275,9 @@
             "recordist": "Marc Anderson"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto song, Netherlands, Belgium, Germany first, quality A, no other birds"
       },
       "media": {
         "card": [
@@ -289,7 +322,7 @@
         "nl": "Tuinen, parken en bossen. Zingt al op zonnige dagen in januari en gaat door tot in de zomer."
       },
       "sound": {
-        "type": "song",
+        "type": "song and call",
         "describe": {
           "nl": "\"Tie-tuu, tie-tuu, tie-tuu\": twee tonen, steeds hetzelfde ritme. De koolmees kent veel varianten. Hoor je iets wat je niet kent? Grote kans dat het een koolmees is."
         },
@@ -300,9 +333,19 @@
             "type": "song",
             "country": "Netherlands",
             "quality": "A",
-            "seconds": 79.1,
+            "seconds": 79.0,
             "background_species": 0,
             "recordist": "Joost van Bruggen"
+          },
+          {
+            "media_id": 1288051,
+            "xeno_canto": "XC1072503",
+            "type": "call",
+            "country": "France",
+            "quality": "A",
+            "seconds": 72.0,
+            "background_species": 1,
+            "recordist": "Pablo Guillemaud"
           },
           {
             "media_id": 1288057,
@@ -310,13 +353,15 @@
             "type": "song",
             "country": "France",
             "quality": "A",
-            "seconds": 63.8,
+            "seconds": 63.0,
             "background_species": 0,
             "recordist": "Jack Berteau"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 16
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 16,
+        "want": "both",
+        "pick": "xeno-canto both, Netherlands, Belgium, Germany first, quality A, no other birds"
       },
       "media": {
         "card": [
@@ -373,7 +418,7 @@
             "type": "song",
             "country": "Netherlands",
             "quality": "A",
-            "seconds": 73.8,
+            "seconds": 73.0,
             "background_species": 0,
             "recordist": "Abe Bakker"
           },
@@ -383,13 +428,24 @@
             "type": "song",
             "country": "France",
             "quality": "A",
-            "seconds": 127.5,
+            "seconds": 127.0,
             "background_species": 0,
             "recordist": "Olivier SWIFT"
+          },
+          {
+            "media_id": 1298456,
+            "xeno_canto": "XC988039",
+            "type": "song",
+            "country": "Netherlands",
+            "quality": "A",
+            "seconds": 45.0,
+            "background_species": 3,
+            "recordist": "Arend Wassink"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 19
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 19,
+        "pick": "xeno-canto song, Netherlands, Belgium, Germany first, quality A, no other birds"
       },
       "note": {
         "nl": "Zijn tweelingbroer de fitis ziet er bijna hetzelfde uit, maar zingt heel anders: dat komt in een vervolgcursus."
@@ -436,11 +492,31 @@
         "nl": "Zingt van februari tot juli vanuit bomen in bossen, parken en tuinen, steeds hetzelfde liedje."
       },
       "sound": {
-        "type": "song",
+        "type": "song and call",
         "describe": {
           "nl": "Zo'n twee seconden: een reeks tonen die steeds sneller gaat en daalt, als een aanloop, en aan het eind een sprongetje met een krul."
         },
         "chosen": [
+          {
+            "media_id": 1326217,
+            "xeno_canto": "XC1079231",
+            "type": "song",
+            "country": "Spain",
+            "quality": "A",
+            "seconds": 47.0,
+            "background_species": 0,
+            "recordist": "Marc Anderson"
+          },
+          {
+            "media_id": 1326228,
+            "xeno_canto": "XC1023759",
+            "type": "call",
+            "country": "Spain",
+            "quality": "A",
+            "seconds": 62.0,
+            "background_species": 0,
+            "recordist": "Paul Driver"
+          },
           {
             "media_id": 1326230,
             "xeno_canto": "XC1013520",
@@ -450,20 +526,12 @@
             "seconds": 76.0,
             "background_species": 0,
             "recordist": "Romuald Mikusek"
-          },
-          {
-            "media_id": 1326214,
-            "xeno_canto": "XC1079234",
-            "type": "song",
-            "country": "Spain",
-            "quality": "A",
-            "seconds": 68.2,
-            "background_species": 0,
-            "recordist": "Marc Anderson"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 19
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 19,
+        "want": "both",
+        "pick": "xeno-canto both, Netherlands, Belgium, Germany first, quality A, no other birds"
       },
       "media": {
         "card": [

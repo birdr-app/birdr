@@ -1,0 +1,41 @@
+{
+ "note": "Places a birding visitor goes, typed by hand, for GeoModel scores.",
+ "areas": [
+  {
+   "name": "Mambukal, Negros",
+   "lat": 10.51,
+   "lon": 123.1,
+   "weight": 1
+  },
+  {
+   "name": "Twin Lakes, Negros Oriental",
+   "lat": 9.35,
+   "lon": 123.18,
+   "weight": 0.8
+  },
+  {
+   "name": "Sibaliw, Panay",
+   "lat": 11.82,
+   "lon": 122.17,
+   "weight": 0.8
+  },
+  {
+   "name": "Alcoy and Tabunan forest, Cebu",
+   "lat": 9.7,
+   "lon": 123.5,
+   "weight": 0.6
+  },
+  {
+   "name": "Sablayan, Mindoro",
+   "lat": 12.84,
+   "lon": 120.77,
+   "weight": 0.8
+  },
+  {
+   "name": "Puerto Galera, Mindoro",
+   "lat": 13.48,
+   "lon": 120.93,
+   "weight": 0.5
+  }
+ ]
+}

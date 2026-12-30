@@ -1,0 +1,22 @@
+{
+  "code": "duspar1",
+  "name": {
+    "en": "Dusky Parrot",
+    "nl": "Bruin margrietje"
+  },
+  "latin": "Pionus fuscus",
+  "look_for": [
+    {
+      "en": "Dark **brownish** parrot, can look black",
+      "nl": "Donker **bruinige** papegaai, lijkt soms zwart"
+    },
+    {
+      "en": "Blue-grey **head** with whitish speckled cheeks",
+      "nl": "Blauwgrijze **kop** met witgespikkelde wangen"
+    },
+    {
+      "en": "Red under the **tail**, blue flight feathers",
+      "nl": "Rood onder de **staart**, blauwe vleugelpennen"
+    }
+  ]
+}

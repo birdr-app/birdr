@@ -1,0 +1,51 @@
+{
+  "country": "CAUCASUS-FOREST",
+  "intro": {
+    "en": "Beech, oak and fir cover the lower slopes, and in the far south-east the ancient Hyrcanian forest reaches into Azerbaijan. Go to Lagodekhi, Borjomi, Dilijan, Zagatala or Talysh.",
+    "nl": "Beuk, eik en spar bedekken de lagere hellingen, en in het uiterste zuidoosten reikt het oeroude Hyrcaanse woud tot in Azerbeidzjan. Ga naar Lagodechi, Bordzjomi, Dilidzjan, Zagatala of Talysj."
+  },
+  "groups": {},
+  "units": {
+    "pigeons-and-doves": {
+      "title": {
+        "en": "Over the forest",
+        "nl": "Boven het bos"
+      },
+      "intro": {
+        "en": "Eagle, hawks and storks over the trees, a dove in old trunks and the Woodcock at dusk.",
+        "nl": "Arend, sperwerachtigen en ooievaar boven de bomen, een duif in oude stammen en de houtsnip in de schemering."
+      }
+    },
+    "owls": {
+      "title": {
+        "en": "Tawny Owl and woodpeckers",
+        "nl": "Bosuil en spechten"
+      },
+      "intro": {
+        "en": "Listen for drumming and calls in spring. Size and red on the head separate the woodpeckers.",
+        "nl": "Luister in het voorjaar naar geroffel en roepen. Grootte en rood op de kop onderscheiden de spechten."
+      }
+    },
+    "tits-chickadees-and-titmice": {
+      "title": {
+        "en": "Small birds in the canopy",
+        "nl": "Kleintjes in de kruinen"
+      },
+      "intro": {
+        "en": "Green Warbler, Goldcrest, Krüper’s Nuthatch and Caspian Tit. Learn their calls; they stay high.",
+        "nl": "Groene fitis, goudhaan, Turkse boomklever en Iraanse rouwmees. Leer hun roep; ze blijven hoog."
+      }
+    },
+    "treecreepers": {
+      "title": {
+        "en": "Flycatchers, finches and treecreeper",
+        "nl": "Vliegenvangers, vinken en boomkruiper"
+      },
+      "intro": {
+        "en": "Quiet woodland birds. Look for a flash of white in the wing or tail, or a heavy bill.",
+        "nl": "Stille bosvogels. Let op een flits wit in vleugel of staart, of een zware snavel."
+      }
+    }
+  },
+  "species": {}
+}

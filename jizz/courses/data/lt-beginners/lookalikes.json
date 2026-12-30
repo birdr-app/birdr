@@ -1,0 +1,26 @@
+{
+  "about": "Groups of birds in this course that beginners mix up. The quiz offers them as wrong answers for each other first, once both have been taught. Names are only for reading; the ids count.",
+  "groups": [
+    {"name": "gulls", "ids": [2241, 2261, 11038, 2228]},
+    {"name": "small brown birds", "ids": [9815, 9838, 9925, 10200, 7249]},
+    {"name": "tits", "ids": [7132, 7122, 8443]},
+    {"name": "crows", "ids": [6986, 7001, 6956, 6942, 6914]},
+    {"name": "pigeons", "ids": [579, 571]},
+    {"name": "black birds", "ids": [8861, 8649, 6956, 7001, 3918]},
+    {"name": "thrushes", "ids": [8861, 8855, 8854, 8859, 8929]},
+    {"name": "grey geese", "ids": [77, 79, 82]},
+    {"name": "black and white geese", "ids": [85, 82]},
+    {"name": "white swans", "ids": [93, 98]},
+    {"name": "diving ducks", "ids": [202, 220, 218]},
+    {"name": "dabbling ducks", "ids": [165, 175, 152, 149]},
+    {"name": "birds of prey", "ids": [2944, 2787, 2824, 3980, 2874]},
+    {"name": "cuckoo and sparrowhawk", "ids": [1137, 2874]},
+    {"name": "warblers", "ids": [7854, 7464, 7479]},
+    {"name": "night singers", "ids": [9125, 8855]},
+    {"name": "woodpeckers", "ids": [3813, 3918]},
+    {"name": "swallows", "ids": [7643, 7651, 7601, 1352]},
+    {"name": "finches", "ids": [10072, 10129, 10141, 10051, 10116, 9925]},
+    {"name": "waders", "ids": [1978, 2138, 2121, 2116, 2102, 2070]},
+    {"name": "storks, herons and crane", "ids": [2509, 2503, 2652, 2648, 1936]}
+  ]
+}

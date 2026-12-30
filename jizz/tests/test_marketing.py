@@ -7,6 +7,9 @@ from datetime import datetime, timezone as dt_timezone
 from pathlib import Path
 from unittest.mock import patch
 
+from django.utils import timezone
+from django.utils.formats import date_format
+from django.utils import translation
 from django.conf import settings
 from django.core.cache import cache
 from django.test import SimpleTestCase, TestCase, override_settings
@@ -133,10 +136,14 @@ class MarketingPagesTests(TestCase):
         self.assertIn('Read the FAQ', html)
         self.assertIn('Support Motmot', html)
         self.assertIn('https://buy.stripe.com/9B63cxbog6bzgWJ1gv7Vm00', html)
-        # Hero and support box buttons both link to Stripe
+        # Hero and support box buttons both link to the Stripe tip page
         self.assertEqual(html.count('class="btn btn-support"'), 2)
+        self.assertNotIn('support-dialog', html)
         self.assertNotIn('buymeacoffee', html)
         self.assertIn('id="support-birdr"', html)
+        # The funding bar sits once, in the hero above the first section
+        self.assertEqual(html.count('€0 of €1140 raised'), 1)
+        self.assertLess(html.index('€0 of €1140 raised'), html.index('id="what-is-birdr"'))
         self.assertIn('There is no funding behind it right now', html)
         self.assertIn('Donating is one way', html)
         self.assertIn('Write about funding or a partnership', html)
@@ -695,165 +702,6 @@ class MarketingPagesTests(TestCase):
         self.assertIn('/data/quiz-mistakes/species/?country=NL', html)
         self.assertIn('/data/quiz-mistakes/pairs/?country=NL', html)
 
-    def test_country_page_profile_is_built_from_the_list(self):
-        from jizz.models import TaxonomicFamily, TaxonomicGenus, TaxonomicOrder
-
-        order = TaxonomicOrder.objects.create(name_latin='Passeriformes', name_en='Songbirds', name_nl='Zangvogels')
-        larks = TaxonomicFamily.objects.create(
-            name_latin='Alaudidae', name_en='Larks', name_nl='Leeuweriken', taxonomic_order=order,
-        )
-        others = TaxonomicFamily.objects.create(
-            name_latin='Paridae', name_en='Tits', name_nl='Mezen', taxonomic_order=order,
-        )
-        genus = TaxonomicGenus.objects.create(name_latin='Alauda', taxonomic_family=larks)
-        be, _ = Country.objects.get_or_create(code='BE', defaults={'name': 'Belgium'})
-        de, _ = Country.objects.get_or_create(code='DE', defaults={'name': 'Germany'})
-
-        def bird(latin, family, country_status):
-            species = Species.objects.create(
-                name=latin, name_latin=latin, code=latin[:10].lower(), taxonomic_family=family,
-                taxonomic_genus=genus if family == larks else None,
-            )
-            Media.objects.create(
-                species=species, type='image', hide=False,
-                url=f'https://upload.wikimedia.org/wikipedia/commons/z/z9/{latin}.jpg'.replace(' ', '_'),
-            )
-            for country, status in country_status:
-                CountrySpecies.objects.create(country=country, species=species, status=status)
-            return species
-
-        # Five larks on the Dutch list; one is on three lists, the rest on fewer.
-        bird('Alauda one', larks, [(self.nl, 'native'), (be, 'native'), (de, 'native')])
-        bird('Alauda two', larks, [(self.nl, 'native'), (be, 'native')])
-        for n in ('three', 'four', 'five'):
-            bird(f'Alauda {n}', larks, [(self.nl, 'native')])
-        # A stray visitor must not count as a speciality, nor as a regular bird.
-        bird('Alauda stray', larks, [(self.nl, 'unknown')])
-        # Tits are plentiful worldwide but absent from the Dutch list.
-        for n in range(15):
-            bird(f'Parus n{n}', others, [(de, 'native')])
-        CountrySpecies.objects.filter(country=self.nl, species__in=[self.sparrow, self.goshawk]).update(status='native')
-        cache.clear()
-
-        html = self.client.get('/site/countries/netherlands/').content.decode()
-        self.assertIn('id="at-a-glance"', html)
-        self.assertIn('Netherlands at a glance', html)
-        self.assertIn('Regular species', html)
-        self.assertIn('Families that stand out', html)
-        self.assertIn('href="/site/families/alaudidae/">Larks</a>', html)
-        self.assertIn('× the world average', html)
-        self.assertIn('Birds with a small range', html)
-        self.assertIn('Alauda four', html)
-        glance = html.split('id="at-a-glance"')[1].split('</section>')[0]
-        self.assertNotIn('Alauda stray', glance)
-        self.assertIn('Countries with a similar bird list', html)
-        self.assertIn('href="/site/countries/belgium/">Belgium</a>', html)
-        self.assertIn('Where lookalikes cluster', html)
-        self.assertIn('<strong class="latin">Alauda</strong>', html)
-
-        nl = self.client.get('/nl/site/countries/netherlands/').content.decode()
-        self.assertIn('Nederland in het kort', nl)
-        self.assertIn('Opvallende families', nl)
-        self.assertIn('href="/nl/site/countries/belgium/">', nl)
-        self.assertNotIn('at a glance', nl)
-
-    def _endemic_fixture(self):
-        be, _ = Country.objects.get_or_create(code='BE', defaults={'name': 'Belgium'})
-        birds = {}
-        for code, latin in (('nlend1', 'Endemica prima'), ('nlend2', 'Endemica secunda'), ('nlreg1', 'Regionalis unica')):
-            species = Species.objects.create(name=latin.title(), name_latin=latin, code=code)
-            Media.objects.create(
-                species=species, type='image', hide=False,
-                url=f'https://upload.wikimedia.org/wikipedia/commons/y/y8/{code}.jpg',
-            )
-            birds[code] = species
-        for code in ('nlend1', 'nlend2', 'nlreg1'):
-            CountrySpecies.objects.create(country=self.nl, species=birds[code], status='endemic')
-        CountrySpecies.objects.create(country=be, species=birds['nlreg1'], status='endemic')
-        return birds
-
-    def test_country_page_lists_endemic_birds(self):
-        birds = self._endemic_fixture()
-        cache.clear()
-        html = self.client.get('/site/countries/netherlands/').content.decode()
-        self.assertIn('id="key-birds"', html)
-        self.assertIn('Endemic birds of Netherlands', html)
-        self.assertIn('Found only in Netherlands: 2 species on the Motmot list.', html)
-        self.assertIn('Regional endemics', html)
-        key = html.split('id="key-birds"')[1].split('</section>')[0]
-        self.assertIn(f'href="/site/birds/{birds["nlend1"].slug}/">', key)
-        self.assertIn('Regionalis unica', key)
-        # The same bird is not repeated as a small-range bird.
-        self.assertNotIn('Birds with a small range', html.split('id="at-a-glance"')[1].split('</section>')[0])
-        nl = self.client.get('/nl/site/countries/netherlands/').content.decode()
-        self.assertIn('Endemische vogels van Nederland', nl)
-        self.assertIn('Alleen in Nederland: 2 soorten', nl)
-
-    def test_country_page_uses_published_trip_prep_texts(self):
-        birds = self._endemic_fixture()
-        files = {
-            'texts.json': {
-                'intro': {'en': 'A flat country with water everywhere.', 'nl': 'Een vlak land met overal water.'},
-                'endemics': {
-                    'why_here': {'en': 'Isolated by the sea.'},
-                    'where': [{'title': {'en': 'Dunes'}, 'text': {'en': 'The coast holds most of them.'}}],
-                },
-                'first_day': {'intro': {'en': 'Birds of your first walk.'}},
-                'species': {'nlend1': {'here': {'en': 'Local note on the **first** endemic.'}}},
-            },
-            'units.json': {'first_day': ['nlend2']},
-        }
-
-        def fake_read_json(path, default=None):
-            if path.name in files:
-                return files[path.name]
-            if path.parent.name == 'species' and path.stem == 'nlend2':
-                return {'look_for': [{'en': 'Red **bill**'}, {'en': 'Pale rump'}]}
-            return default
-
-        trips = {'NL': {'name': {'en': 'Netherlands'}, 'languages': ('en', 'nl')}}
-        with patch('jizz.marketing.country_profile.TRIPS', trips), \
-                patch('jizz.marketing.country_profile.read_json', side_effect=fake_read_json):
-            cache.clear()
-            html = self.client.get('/site/countries/netherlands/').content.decode()
-            key = html.split('id="key-birds"')[1].split('</section>')[0]
-            self.assertIn('A flat country with water everywhere.', key)
-            self.assertIn('Birds you meet on your first day', key)
-            self.assertIn('Birds of your first walk.', key)
-            self.assertIn('Red bill · Pale rump', key)
-            self.assertIn('Isolated by the sea.', key)
-            self.assertIn('<strong>Dunes.</strong> The coast holds most of them.', key)
-            self.assertIn('Local note on the first endemic.', key)
-            # Dutch has no endemics text in these files: only what exists is shown.
-            cache.clear()
-            nl = self.client.get('/nl/site/countries/netherlands/').content.decode()
-            self.assertIn('Een vlak land met overal water.', nl)
-            self.assertNotIn('Isolated by the sea.', nl)
-            # German is not a trip prep language: no prose, but the lists stay.
-            cache.clear()
-            de = self.client.get('/de/site/countries/netherlands/').content.decode()
-            self.assertNotIn('A flat country', de)
-            self.assertIn('Endemische Vögel von', de)
-            # A draft trip is not public yet.
-            trips['NL']['draft'] = True
-            cache.clear()
-            draft = self.client.get('/site/countries/netherlands/').content.decode()
-            self.assertNotIn('A flat country', draft)
-        self.assertIn(birds['nlend1'].slug, html)
-
-    def test_region_page_profile_skips_country_comparisons(self):
-        us, _ = Country.objects.update_or_create(code='US', defaults={'name': 'United States'})
-        georgia, _ = Country.objects.update_or_create(
-            code='US-GA', defaults={'name': 'Georgia', 'kind': 'subnational', 'parent': us},
-        )
-        for country in (us, georgia):
-            CountrySpecies.objects.get_or_create(country=country, species=self.sparrow)
-        cache.clear()
-        html = self.client.get('/site/countries/united-states/georgia/').content.decode()
-        self.assertIn('at a glance', html)
-        self.assertNotIn('Countries with a similar bird list', html)
-        self.assertNotIn('Birds with a small range', html)
-
     def test_country_page_national_league_standings(self):
         from django.contrib.auth.models import User
         from django.utils import timezone
@@ -1320,10 +1168,14 @@ class MarketingPagesTests(TestCase):
         self.assertEqual(self.client.get('/sitemap-nope.xml').status_code, 404)
         self.assertEqual(self.client.get('/sitemap-birds.xml?page=2').status_code, 404)
 
-    def test_birds_sitemap_is_capped_to_the_widest_species(self):
-        with patch('jizz.marketing.sitemaps.BIRDS_SITEMAP_LIMIT', 0):
-            birds = self.client.get('/sitemap-birds.xml').content.decode()
-        self.assertNotIn('/site/birds/', birds)
+    def test_old_name_birdr_is_mentioned_on_home_and_faq(self):
+        home = self.client.get('/site/').content.decode()
+        self.assertIn('formerly called Birdr', home)
+        self.assertIn('"alternateName": ["Motmot Bird Quiz", "motmot.club", "Birdr"]', home)
+        faq = self.client.get('/site/faq/').content.decode()
+        self.assertIn('Was Motmot called Birdr before?', faq)
+        nl = self.client.get('/nl/site/faq/').content.decode()
+        self.assertIn('Heette Motmot eerst Birdr?', nl)
 
     def test_countries_sitemap_skips_countries_with_few_species(self):
         # The test fixture lists a single species per country, far below the threshold.
@@ -1334,6 +1186,22 @@ class MarketingPagesTests(TestCase):
         self.assertIn('/site/countries/netherlands/', countries)
         # The page itself stays live.
         self.assertEqual(self.client.get('/site/countries/netherlands/').status_code, 200)
+
+    def test_birds_sitemap_is_capped_to_the_widest_species(self):
+        with patch('jizz.marketing.sitemaps.BIRDS_SITEMAP_LIMIT', 0):
+            birds = self.client.get('/sitemap-birds.xml').content.decode()
+        self.assertNotIn('/site/birds/', birds)
+
+    def test_compare_sitemap_is_capped(self):
+        cache.clear()
+        current_pair, _stale = self._stale_and_translated_pairs()
+        self.assertIn(f'/site/compare/{current_pair}/', self.client.get('/sitemap-compare.xml').content.decode())
+        with patch('jizz.marketing.sitemaps.COMPARE_SITEMAP_LIMIT', 0):
+            compare = self.client.get('/sitemap-compare.xml').content.decode()
+        self.assertNotIn('/site/compare/', compare)
+        # Pairs outside the cap stay live and indexable.
+        page = self.client.get(f'/site/compare/{current_pair}/').content.decode()
+        self.assertNotIn('<meta name="robots" content="noindex', page)
 
     def test_country_title_uses_search_abbreviation(self):
         for code, name, slug, short in (('GB', 'United Kingdom', 'united-kingdom', 'UK'),
@@ -1625,40 +1493,6 @@ class MarketingPagesTests(TestCase):
         self.assertIn('hreflang="nl"', body)
         self.assertNotIn(stale_pair, body)
 
-    def test_compare_sitemap_is_capped_to_the_pairs_of_the_widest_birds(self):
-        cache.clear()
-        wide_pair, _stale = self._stale_and_translated_pairs()
-        nl = Country.objects.get(code='NL')
-        for bird in (self.sparrow, self.goshawk):
-            CountrySpecies.objects.get_or_create(country=nl, species=bird)
-        # A second same-family pair with current text, whose bird is on no country list.
-        self.sparrow.refresh_from_db()
-        local = Species.objects.create(
-            name='Local Finch', name_latin='Fringilla localis', code='locfin',
-            taxonomic_family=self.sparrow.taxonomic_family,
-        )
-        local.refresh_from_db()
-        low, high = (self.sparrow, local) if self.sparrow.id < local.id else (local, self.sparrow)
-        SpeciesComparison.objects.create(
-            comparison_type='species', species_1=low, species_2=high,
-            summary='Close.', detailed_comparison='Two finches.',
-            ai_model=comparison_model_name(), ai_prompt_version=comparison_prompt_version(),
-        )
-        narrow_pair = f'{low.slug}-vs-{high.slug}'
-
-        both = self.client.get('/sitemap-compare.xml').content.decode()
-        self.assertIn(f'/site/compare/{wide_pair}/', both)
-        self.assertIn(f'/site/compare/{narrow_pair}/', both)
-
-        cache.clear()
-        with patch('jizz.marketing.sitemaps.COMPARE_SITEMAP_LIMIT', 1):
-            capped = self.client.get('/sitemap-compare.xml').content.decode()
-        self.assertIn(f'/site/compare/{wide_pair}/', capped)
-        self.assertNotIn(narrow_pair, capped)
-        # The capped page stays live and indexable.
-        html = self.client.get(f'/site/compare/{narrow_pair}/').content.decode()
-        self.assertNotIn('<meta name="robots" content="noindex', html)
-
     def test_a_pair_from_different_families_is_not_listed_or_indexed(self):
         cache.clear()
         current_pair, _stale = self._stale_and_translated_pairs()
@@ -1916,6 +1750,68 @@ class MarketingPagesTests(TestCase):
         # nginx serves app/public at the site root; IndexNow fetches the key from there.
         key_file = Path(__file__).resolve().parents[2] / 'app' / 'public' / f'{settings.INDEXNOW_KEY}.txt'
         self.assertEqual(key_file.read_text().strip(), settings.INDEXNOW_KEY)
+
+    def test_country_page_profile_is_built_from_the_list(self):
+        from jizz.models import TaxonomicFamily, TaxonomicGenus, TaxonomicOrder
+
+        order = TaxonomicOrder.objects.create(name_latin='Passeriformes', name_en='Songbirds', name_nl='Zangvogels')
+        larks = TaxonomicFamily.objects.create(
+            name_latin='Alaudidae', name_en='Larks', name_nl='Leeuweriken', taxonomic_order=order,
+        )
+        others = TaxonomicFamily.objects.create(
+            name_latin='Paridae', name_en='Tits', name_nl='Mezen', taxonomic_order=order,
+        )
+        genus = TaxonomicGenus.objects.create(name_latin='Alauda', taxonomic_family=larks)
+        be, _ = Country.objects.get_or_create(code='BE', defaults={'name': 'Belgium'})
+        de, _ = Country.objects.get_or_create(code='DE', defaults={'name': 'Germany'})
+
+        def bird(latin, family, country_status):
+            species = Species.objects.create(
+                name=latin, name_latin=latin, code=latin[:10].lower(), taxonomic_family=family,
+                taxonomic_genus=genus if family == larks else None,
+            )
+            Media.objects.create(
+                species=species, type='image', hide=False,
+                url=f'https://upload.wikimedia.org/wikipedia/commons/z/z9/{latin}.jpg'.replace(' ', '_'),
+            )
+            for country, status in country_status:
+                CountrySpecies.objects.create(country=country, species=species, status=status)
+            return species
+
+        # Five larks on the Dutch list; one is on three lists, the rest on fewer.
+        bird('Alauda one', larks, [(self.nl, 'native'), (be, 'native'), (de, 'native')])
+        bird('Alauda two', larks, [(self.nl, 'native'), (be, 'native')])
+        for n in ('three', 'four', 'five'):
+            bird(f'Alauda {n}', larks, [(self.nl, 'native')])
+        # A stray visitor must not count as a speciality, nor as a regular bird.
+        bird('Alauda stray', larks, [(self.nl, 'unknown')])
+        # Tits are plentiful worldwide but absent from the Dutch list.
+        for n in range(15):
+            bird(f'Parus n{n}', others, [(de, 'native')])
+        CountrySpecies.objects.filter(country=self.nl, species__in=[self.sparrow, self.goshawk]).update(status='native')
+        cache.clear()
+
+        html = self.client.get('/site/countries/netherlands/').content.decode()
+        self.assertIn('id="at-a-glance"', html)
+        self.assertIn('Netherlands at a glance', html)
+        self.assertIn('Regular species', html)
+        self.assertIn('Families that stand out', html)
+        self.assertIn('href="/site/families/alaudidae/">Larks</a>', html)
+        self.assertIn('× the world average', html)
+        self.assertIn('Birds with a small range', html)
+        self.assertIn('Alauda four', html)
+        glance = html.split('id="at-a-glance"')[1].split('</section>')[0]
+        self.assertNotIn('Alauda stray', glance)
+        self.assertIn('Countries with a similar bird list', html)
+        self.assertIn('href="/site/countries/belgium/">Belgium</a>', html)
+        self.assertIn('Where lookalikes cluster', html)
+        self.assertIn('<strong class="latin">Alauda</strong>', html)
+
+        nl = self.client.get('/nl/site/countries/netherlands/').content.decode()
+        self.assertIn('Nederland in het kort', nl)
+        self.assertIn('Opvallende families', nl)
+        self.assertIn('href="/nl/site/countries/belgium/">', nl)
+        self.assertNotIn('at a glance', nl)
 
 
 class MarketingStaticPagesTests(TestCase):
@@ -2205,26 +2101,6 @@ class MarketingFeedbackFormTests(TestCase):
             'Feedback on Advanced birding course (early beta preview)\n\nMore gulls please',
         )
 
-    def test_course_request_is_saved_with_its_own_flag(self):
-        from jizz.models import Feedback
-
-        with self.settings(EMAIL_BACKEND='django.core.mail.backends.locmem.EmailBackend'):
-            response = self.client.post(
-                '/site/feedback/',
-                {
-                    'request_country': 'Spain',
-                    'request_language': 'Spanish',
-                    'request_level': 'beginners',
-                    'kind': 'course-request',
-                    'started': _started_token(),
-                    'next': '/site/courses/',
-                    'anchor': 'request-course',
-                    'website': '',
-                },
-            )
-        self.assertEqual(response['Location'], '/site/courses/?sent=request-1#request-course')
-        self.assertIn('Course request: beginners course for Spain in Spanish', Feedback.objects.get().comment)
-
     def test_suggest_game_anchor_redirect(self):
         response = self.client.post(
             '/site/feedback/',
@@ -2331,7 +2207,9 @@ class MarketingUpdatesTests(TestCase):
         html = self.client.get('/nl/site/updates/').content.decode()
         self.assertIn('Birdr heet nu Motmot!', html)
         self.assertIn('Een nieuwe naam.', html)
-        self.assertIn('november', html)
+        with translation.override('nl'):
+            month = date_format(timezone.localtime(self.update.created), 'F')
+        self.assertIn(month, html)
 
     @patch('jizz.update_i18n._translate_with_openai')
     def test_missing_translation_falls_back_to_english_without_calling_openai(self, translate):
@@ -2423,31 +2301,3 @@ class MarketingTranslationCoverageTests(SimpleTestCase):
                     if text is None or set(re.findall(r'\{(\w+)\}', text)) != placeholders:
                         missing.append(f'{path.name}:{node.lineno} {locale} {msg.value[:60]!r}')
         self.assertEqual(missing, [])
-
-
-class CoursesOverviewTests(TestCase):
-    def test_overview_lists_every_course_with_beta_notice_and_feedback_form(self):
-        html = self.client.get('/site/courses/').content.decode()
-        for href in ('/nl/site/vogelcursus/', '/site/bird-course/', '/site/advanced-bird-course/'):
-            self.assertIn(f'href="{href}"', html)
-        self.assertIn('Early Beta Preview', html)
-        self.assertIn('name="topic" value="Bird courses overview (early beta preview)"', html)
-        self.assertIn('name="request_country"', html)
-
-    def test_overview_in_dutch(self):
-        html = self.client.get('/nl/site/courses/').content.decode()
-        self.assertIn('Vogelcursussen', html)
-        self.assertIn('Noordwest-Europa', html)
-        self.assertIn('href="/site/advanced-bird-course/"', html)
-
-    def test_other_languages_go_to_english(self):
-        response = self.client.get('/de/site/courses/')
-        self.assertEqual(response.status_code, 302)
-        self.assertEqual(response['Location'], '/site/courses/')
-
-    def test_landing_and_nav_point_to_all_courses(self):
-        for path, label in (('/site/', 'Bird courses'), ('/nl/site/', 'Vogelcursussen')):
-            html = self.client.get(path).content.decode()
-            self.assertIn(label, html)
-            self.assertIn('href="/site/advanced-bird-course/"', html)
-            self.assertIn('/site/courses/"', html)

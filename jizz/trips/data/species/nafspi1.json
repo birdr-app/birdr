@@ -1,0 +1,22 @@
+{
+  "code": "nafspi1",
+  "name": {
+    "en": "Naked-faced Spiderhunter",
+    "nl": "Naaktwangspinnenjager"
+  },
+  "latin": "Arachnothera clarae",
+  "look_for": [
+    {
+      "en": "Bare orange skin at base of **bill**",
+      "nl": "Kale oranje huid bij de **snavelbasis**"
+    },
+    {
+      "en": "Long curved **bill**, olive with yellowish **belly**",
+      "nl": "Lange gebogen **snavel**, olijfgroen, gelige **buik**"
+    },
+    {
+      "en": "Faintly streaked **chest**; often at banana flowers",
+      "nl": "Vaag gestreepte **borst**; vaak bij bananenbloemen"
+    }
+  ]
+}

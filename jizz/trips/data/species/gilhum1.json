@@ -1,0 +1,22 @@
+{
+  "code": "gilhum1",
+  "name": {
+    "en": "Gilded Hummingbird",
+    "nl": "Gouden saffierkolibrie"
+  },
+  "latin": "Hylocharis chrysura",
+  "look_for": [
+    {
+      "en": "Red **bill** with a black tip",
+      "nl": "Rode **snavel** met zwarte punt"
+    },
+    {
+      "en": "Glittering golden-green body",
+      "nl": "Glinsterend goudgroen lijf"
+    },
+    {
+      "en": "Bright golden-bronze **tail**",
+      "nl": "Glanzend goudbronzen **staart**"
+    }
+  ]
+}

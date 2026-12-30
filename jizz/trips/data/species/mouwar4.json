@@ -1,0 +1,22 @@
+{
+  "code": "mouwar4",
+  "name": {
+    "en": "Negros Leaf Warbler",
+    "nl": "Luzonboszanger"
+  },
+  "latin": "Phylloscopus nigrorum",
+  "look_for": [
+    {
+      "en": "Dark **crown** without a central stripe",
+      "nl": "Donkere **kruin** zonder middenstreep"
+    },
+    {
+      "en": "Pale **eyebrow** above a dark eye stripe",
+      "nl": "Lichte **wenkbrauwstreep** boven donkere oogstreep"
+    },
+    {
+      "en": "Yellowish-olive warbler with a faint **wingbar**",
+      "nl": "Geelgroene zanger met vage **vleugelstreep**"
+    }
+  ]
+}

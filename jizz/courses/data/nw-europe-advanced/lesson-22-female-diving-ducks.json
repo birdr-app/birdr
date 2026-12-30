@@ -119,44 +119,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A low, growling “kurr-kurr” from the female."
         },
-        "chosen": [
-          {
-            "media_id": 1195402,
-            "xeno_canto": "XC590631",
-            "type": "alarm call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 52,
-            "background_species": 0,
-            "recordist": "Simon Elliott"
-          },
-          {
-            "media_id": 1195393,
-            "xeno_canto": "XC730564",
-            "type": "alarm call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 59,
-            "background_species": 0,
-            "recordist": "Stanislas Wroza"
-          },
-          {
-            "media_id": 1195396,
-            "xeno_canto": "XC667392",
-            "type": "alarm call, call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 61,
-            "background_species": 0,
-            "recordist": "Quentin Giraud"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "The standard female diving duck. Some have a bit of white at the bill base, which makes people think of Scaup."
@@ -256,44 +224,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A low, soft, purring “arr-arr” from the female."
         },
-        "chosen": [
-          {
-            "media_id": 1195409,
-            "xeno_canto": "XC142583",
-            "type": "call",
-            "country": "United States",
-            "quality": "A",
-            "seconds": 11,
-            "background_species": 0,
-            "recordist": "Andrew Spencer"
-          },
-          {
-            "media_id": 1195418,
-            "xeno_canto": "XC862263",
-            "type": "call, Traffic.",
-            "country": "Ireland",
-            "quality": "B",
-            "seconds": 15,
-            "background_species": 0,
-            "recordist": "Paul Kelly"
-          },
-          {
-            "media_id": 1195424,
-            "xeno_canto": "XC210266",
-            "type": "call",
-            "country": "Norway",
-            "quality": "B",
-            "seconds": 13,
-            "background_species": 0,
-            "recordist": "Stein Ø. Nilsen"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "Look at the width of the white patch: Scaup has a broad band round the bill, while a Tufted has a smudge. The rounder head and the grey back also help."
@@ -393,44 +329,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A soft, rough “krr-krr” and a hoarse “karr”."
         },
-        "chosen": [
-          {
-            "media_id": 1195344,
-            "xeno_canto": "XC706937",
-            "type": "call",
-            "country": "Belgium",
-            "quality": "A",
-            "seconds": 49,
-            "background_species": 0,
-            "recordist": "Alain Malengreau"
-          },
-          {
-            "media_id": 1195332,
-            "xeno_canto": "XC918474",
-            "type": "call, whistle",
-            "country": "France",
-            "quality": "A",
-            "seconds": 31,
-            "background_species": 0,
-            "recordist": "Sonothèque ADVL"
-          },
-          {
-            "media_id": 1195343,
-            "xeno_canto": "XC769835",
-            "type": "Nocturnal calls",
-            "country": "France",
-            "quality": "A",
-            "seconds": 32,
-            "background_species": 0,
-            "recordist": "Dominique Guillerme"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "A tubby, brownish-grey duck with a sloping head that rises to a peak. She is much plainer than the male."
@@ -514,44 +418,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A low, harsh “gaa-gaa” and a soft purr."
         },
-        "chosen": [
-          {
-            "media_id": 1195369,
-            "xeno_canto": "XC712563",
-            "type": "flight call",
-            "country": "Poland",
-            "quality": "A",
-            "seconds": 8,
-            "background_species": 0,
-            "recordist": "Paweł Malczyk"
-          },
-          {
-            "media_id": 1195375,
-            "xeno_canto": "XC296088",
-            "type": "call",
-            "country": "Italy",
-            "quality": "A",
-            "seconds": 17,
-            "background_species": 0,
-            "recordist": "Marco Dragonetti"
-          },
-          {
-            "media_id": 1195376,
-            "xeno_canto": "XC220832",
-            "type": "call, song",
-            "country": "Poland",
-            "quality": "A",
-            "seconds": 16,
-            "background_species": 0,
-            "recordist": "Jarek Matusiak"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "The rich brown is the best mark: if a diving duck looks chestnut and dark, check the white undertail."
@@ -647,44 +519,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A low, grating “krr-krr” and a rough, hoarse call."
         },
-        "chosen": [
-          {
-            "media_id": 1195263,
-            "xeno_canto": "XC996808",
-            "type": "call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 20,
-            "background_species": 0,
-            "recordist": "David Darrell-Lambert"
-          },
-          {
-            "media_id": 1195273,
-            "xeno_canto": "XC523179",
-            "type": "call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 6,
-            "background_species": 0,
-            "recordist": "Andrew Harrop"
-          },
-          {
-            "media_id": 1195274,
-            "xeno_canto": "XC479714",
-            "type": "call",
-            "country": "Netherlands",
-            "quality": "A",
-            "seconds": 23,
-            "background_species": 0,
-            "recordist": "Hans Groot"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "A pale-faced duck with a dark cap, like a dabbling duck that has gone diving. Many in the UK are escapes from collections."
@@ -752,44 +592,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "Rarely heard; a low, soft purring “brrr”."
         },
-        "chosen": [
-          {
-            "media_id": 1195358,
-            "xeno_canto": "XC100902",
-            "type": "call",
-            "country": "United States",
-            "quality": "A",
-            "seconds": 12,
-            "background_species": 0,
-            "recordist": "Andrew Spencer"
-          },
-          {
-            "media_id": 1195356,
-            "xeno_canto": "XC1012781",
-            "type": "flight call",
-            "country": "Canada",
-            "quality": "A",
-            "seconds": 14,
-            "background_species": 0,
-            "recordist": "Stanislas Wroza"
-          },
-          {
-            "media_id": 1195350,
-            "xeno_canto": "XC333894",
-            "type": "call",
-            "country": "Canada",
-            "quality": "A",
-            "seconds": 34,
-            "background_species": 0,
-            "recordist": "James Bradley"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "A smart, quiet duck of the west, found by scanning flocks of Tufted and Pochard. The ring on the bill, not the neck, gives it its name."
@@ -889,44 +697,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "Silent in winter; a short, harsh “gack” in flight."
         },
-        "chosen": [
-          {
-            "media_id": 1195645,
-            "xeno_canto": "XC998246",
-            "type": "call",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 45,
-            "background_species": 0,
-            "recordist": "Lars Edenius"
-          },
-          {
-            "media_id": 1195662,
-            "xeno_canto": "XC621986",
-            "type": "flight call",
-            "country": "Poland",
-            "quality": "A",
-            "seconds": 84,
-            "background_species": 3,
-            "recordist": "Jarek Matusiak"
-          },
-          {
-            "media_id": 1195657,
-            "xeno_canto": "XC715620",
-            "type": "call, song",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 121,
-            "background_species": 2,
-            "recordist": "Alan Dalton"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "The wings whistle in flight. Females have a brown head and a white collar, a clean-cut pattern."
@@ -983,9 +759,7 @@
     ],
     "review_questions": 3,
     "modes": {
-      "photo": 6,
-      "photo_sound": 3,
-      "sound": 3
+      "photo": 12
     },
     "position": "last step of the lesson"
   },

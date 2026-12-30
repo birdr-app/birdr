@@ -1,0 +1,490 @@
+{
+  "country": "ARABIA",
+  "intro": {
+    "en": "Arabia in winter is full of birds: waders and flamingos on the tidal flats, eagles over wetlands and tips, wheatears and larks in the desert. This trip covers 140 widespread species in Saudi Arabia, Oman, the Emirates, Qatar, Bahrain, Kuwait and Yemen, best from November to April. Five region packs add the specialities of the south-west, Dhofar, the deserts, the coasts and Socotra.",
+    "nl": "Arabië is in de winter vol vogels: steltlopers en flamingo's op het wad, arenden boven moerassen en vuilstorten, tapuiten en leeuweriken in de woestijn. Deze reis omvat 140 wijdverspreide soorten in Saoedi-Arabië, Oman, de Emiraten, Qatar, Bahrein, Koeweit en Jemen, het best van november tot april. Vijf streekpakketten voegen de specialiteiten van het zuidwesten, Dhofar, de woestijnen, de kusten en Socotra toe."
+  },
+  "groups": {
+    "waterfowl": {
+      "here": {
+        "en": "Four ducks, all easiest in winter on lagoons, sewage farms and irrigation ponds. Northern Shoveler and teal are usually the first you notice.",
+        "nl": "Vier eenden, in de winter het makkelijkst te zien op lagunes, rioolvijvers en irrigatieplassen. De slobeend en de wintertaling vallen meestal als eerste op."
+      }
+    },
+    "grouse-quail-and-allies": {
+      "here": {
+        "en": "One widespread species here, the Grey Francolin, common locally in farmland and parks in the east. You often hear its loud calls before you see it running for cover.",
+        "nl": "Eén wijdverspreide soort, de grijze frankolijn, plaatselijk gewoon op akkers en in parken in het oosten. Vaak hoor je zijn luide roep voordat je hem dekking ziet zoeken."
+      }
+    },
+    "pigeons-and-doves": {
+      "here": {
+        "en": "Five species in towns, farms and dry bush. Laughing Dove is the one you'll meet first; European Turtle Dove passes through in spring and autumn.",
+        "nl": "Vijf soorten in steden, boerderijen en droog struweel. De palmtortel zie je als eerste; de zomertortel trekt in voor- en najaar door."
+      }
+    },
+    "swifts": {
+      "here": {
+        "en": "Two very similar swifts. Common Swift passes through in spring and autumn, while Pallid Swift is mostly around from late autumn to early summer. Telling them apart takes good light and patience.",
+        "nl": "Twee erg op elkaar lijkende gierzwaluwen. De gierzwaluw trekt door in voor- en najaar, de vale gierzwaluw is er vooral van de late herfst tot de vroege zomer. Ze uit elkaar houden vraagt goed licht en geduld."
+      }
+    },
+    "rails-gallinules-and-allies": {
+      "here": {
+        "en": "Two species on fresh water with reeds, from park lakes to treated wastewater. Moorhen is the more widespread of the two.",
+        "nl": "Twee soorten op zoet water met riet, van parkvijvers tot gezuiverd afvalwater. Het waterhoen is de meest verspreide van de twee."
+      }
+    },
+    "shorebirds": {
+      "here": {
+        "en": "Twenty-six species, one of the highlights of a winter trip. Tidal flats on the Gulf and Arabian Sea coasts hold big flocks, and Red-wattled Lapwing and Black-winged Stilt are often the first you see.",
+        "nl": "Zesentwintig soorten, een van de hoogtepunten van een winterreis. Op de wadplaten aan de Golf en de Arabische Zee staan grote groepen, en de Indische kievit en de steltkluut zie je vaak als eerste."
+      }
+    },
+    "gulls-terns-and-skimmers": {
+      "here": {
+        "en": "Eight widespread gulls and terns along the coast and on inland pools. Black-headed Gull is usually first; Sooty Gull, dark with a two-coloured bill, is the local speciality.",
+        "nl": "Acht wijdverspreide meeuwen en sterns langs de kust en op plassen in het binnenland. De kokmeeuw zie je meestal als eerste; de donkere Hemprichs meeuw met zijn tweekleurige snavel is de specialiteit van de streek."
+      }
+    },
+    "flamingos": {
+      "here": {
+        "en": "Greater Flamingo is easy at coastal lagoons and shallow bays, often in large flocks close to cities.",
+        "nl": "De flamingo is makkelijk te zien in kustlagunes en ondiepe baaien, vaak in grote groepen vlak bij steden."
+      }
+    },
+    "grebes": {
+      "here": {
+        "en": "Little Grebe lives on ponds, reservoirs and wastewater lakes. Listen for its high trill from the reeds.",
+        "nl": "De dodaars leeft op vijvers, stuwmeren en plassen met gezuiverd water. Let op zijn hoge triller uit het riet."
+      }
+    },
+    "cormorants-and-anhingas": {
+      "here": {
+        "en": "Great Cormorant is a common winter visitor to coasts and larger lakes. On the sea, check dark cormorants for the Socotra Cormorant of the coast pack.",
+        "nl": "De aalscholver is een gewone wintergast aan kusten en op grotere plassen. Kijk op zee bij donkere aalscholvers ook of het een Arabische aalscholver uit het kustpakket is."
+      }
+    },
+    "herons-ibis-and-allies": {
+      "here": {
+        "en": "Nine herons, egrets, ibises and spoonbills around creeks, mangroves and pools. Western Reef-Heron on the shore and Western Cattle-Egret on green fields are the ones you meet first.",
+        "nl": "Negen reigers, zilverreigers, ibissen en lepelaars bij kreken, mangroven en plassen. De westelijke rifreiger aan de kust en de westelijke koereiger op groene velden zie je als eerste."
+      }
+    },
+    "vultures-hawks-and-allies": {
+      "here": {
+        "en": "Thirteen raptors, many of them winter visitors. Rubbish tips and wetlands are the best places for Steppe Eagle and the other large eagles; several species are scarce.",
+        "nl": "Dertien roofvogels, waarvan veel wintergasten. Vuilstorten en moerassen zijn de beste plekken voor de steppearend en de andere grote arenden; een aantal soorten is schaars."
+      }
+    },
+    "hoopoes": {
+      "here": {
+        "en": "Common Hoopoe walks over lawns, farms and roadsides, probing for insects. Residents are joined by visitors in winter.",
+        "nl": "De hop loopt over gazons, akkers en bermen en prikt in de grond naar insecten. In de winter krijgen de standvogels gezelschap van gasten."
+      }
+    },
+    "bee-eaters": {
+      "here": {
+        "en": "Three species. The small Arabian Green Bee-eater is the one to expect in winter; European and Blue-cheeked mostly pass through in spring and autumn.",
+        "nl": "Drie soorten. In de winter verwacht je de kleine Arabische groene bijeneter; de gewone en de groene bijeneter trekken vooral in voorjaar en najaar door."
+      }
+    },
+    "rollers-and-allies": {
+      "here": {
+        "en": "Two rollers on wires and posts. Indian Roller is a resident in the east, mainly Oman and the Emirates, while European Roller passes through in spring and autumn.",
+        "nl": "Twee scharrelaars op draden en paaltjes. De Indische scharrelaar is standvogel in het oosten, vooral in Oman en de Emiraten; de gewone scharrelaar trekt door in voorjaar en najaar."
+      }
+    },
+    "falcons-and-caracaras": {
+      "here": {
+        "en": "Common Kestrel is the one you'll see daily, hovering over fields and city blocks. Lesser Kestrel passes through on migration, and Peregrine visits coasts and wetlands in small numbers.",
+        "nl": "De torenvalk zie je dagelijks, biddend boven akkers en woonwijken. De kleine torenvalk trekt door en de slechtvalk bezoekt in klein aantal kusten en moerassen."
+      }
+    },
+    "parrots-parakeets-and-allies": {
+      "here": {
+        "en": "Ring-necked Parakeet was introduced and now lives in city parks and gardens. Its screeching call gives it away.",
+        "nl": "De halsbandparkiet is ingevoerd en leeft nu in stadsparken en tuinen. Zijn schelle gekrijs verraadt hem."
+      }
+    },
+    "shrikes": {
+      "here": {
+        "en": "Six shrikes that perch in the open on bushes and wires. Great Grey Shrike is the resident you meet first; Isabelline Shrike is a common winter visitor, and the other four are mostly seen on passage.",
+        "nl": "Zes klauwieren die open en bloot op struiken en draden zitten. De klapekster is de standvogel die je als eerste ziet; de Daurische klauwier is een gewone wintergast en de andere vier zie je vooral op doortrek."
+      }
+    },
+    "jays-magpies-crows-and-ravens": {
+      "here": {
+        "en": "House Crow is noisy and common in coastal towns. Brown-necked Raven takes over in open desert.",
+        "nl": "De huiskraai is luidruchtig en gewoon in kuststeden. In de open woestijn neemt de bruinnekraaf het over."
+      }
+    },
+    "larks": {
+      "here": {
+        "en": "Five larks in open country. Crested Lark is everywhere along tracks and fields; the desert specialists need a drive into quiet gravel plains and dunes.",
+        "nl": "Vijf leeuweriken in open terrein. De kuifleeuwerik zit overal langs paden en akkers; voor de woestijnspecialisten rijd je naar rustige grindvlakten en duinen."
+      }
+    },
+    "cisticolas-and-allies": {
+      "here": {
+        "en": "Two small, long-tailed prinias in reeds, tall grass and scrub: Graceful Prinia mainly in the west and south (also in Bahrain), Delicate Prinia mainly in the east. Follow the buzzing song.",
+        "nl": "Twee kleine prinia's met lange staart in riet, hoog gras en struweel: de gestreepte prinia vooral in het westen en zuiden (ook in Bahrein), de oostelijke vooral in het oosten. Volg de snorrende zang."
+      }
+    },
+    "reed-warblers-and-allies": {
+      "here": {
+        "en": "Three plain warblers that are easier to hear than to see. Clamorous and Common Reed Warbler keep to reeds, Eastern Olivaceous Warbler to bushes and trees.",
+        "nl": "Drie onopvallende zangers die je eerder hoort dan ziet. De Indische karekiet en de kleine karekiet houden zich in het riet op, de oostelijke vale spotvogel in struiken en bomen."
+      }
+    },
+    "martins-and-swallows": {
+      "here": {
+        "en": "Three species hunting over wetlands and farmland, mostly on migration and in winter. Barn Swallow is the one you'll see first.",
+        "nl": "Drie soorten die boven moerassen en akkers jagen, vooral tijdens de trek en in de winter. De boerenzwaluw zie je als eerste."
+      }
+    },
+    "bulbuls": {
+      "here": {
+        "en": "Two noisy garden birds. White-eared Bulbul lives mainly along the Gulf, White-spectacled Bulbul in the west and south, so which one you meet first depends on where you land.",
+        "nl": "Twee luidruchtige tuinvogels. De witoorbuulbuul leeft vooral langs de Golf, de Arabische buulbuul in het westen en zuiden, dus welke je als eerste ziet hangt af van waar je landt."
+      }
+    },
+    "leaf-warblers": {
+      "here": {
+        "en": "Common Chiffchaff winters in gardens, farms and reeds. Willow Warbler passes through in spring and autumn.",
+        "nl": "De tjiftjaf overwintert in tuinen, op boerderijen en in riet. De fitis trekt door in voorjaar en najaar."
+      }
+    },
+    "sylviid-warblers": {
+      "here": {
+        "en": "Four warblers in bushes and acacias, mostly visitors. Lesser Whitethroat is the one you're likeliest to find; Menetries's Warbler stays low and hidden.",
+        "nl": "Vier grasmussen in struiken en acacia's, vooral gasten. De braamsluiper vind je het vaakst; de Ménétries' zwartkop blijft laag en verstopt."
+      }
+    },
+    "laughingthrushes-and-allies": {
+      "here": {
+        "en": "Arabian Babbler moves in family parties through acacia scrub and dry wadis. Once you find one, expect several more.",
+        "nl": "De Arabische babbelaar trekt in familiegroepjes door acaciastruweel en droge wadi's. Zie je er één, dan volgen er meestal meer."
+      }
+    },
+    "starlings-and-mynas": {
+      "here": {
+        "en": "Common Myna is established in towns across much of the peninsula. You'll probably see it on your first day.",
+        "nl": "De treurmaina is in een groot deel van het schiereiland in steden ingeburgerd. Waarschijnlijk zie je hem al op de eerste dag."
+      }
+    },
+    "old-world-flycatchers": {
+      "here": {
+        "en": "Fourteen species, including wheatears, redstarts, chats and rock thrushes. Check posts, rocks and bare ground; Isabelline and Desert Wheatear and Siberian Stonechat are good early finds.",
+        "nl": "Veertien soorten, waaronder tapuiten, roodstaarten, roodborsttapuiten en rotslijsters. Let op paaltjes, rotsen en kale grond; Izabeltapuit, woestijntapuit en Aziatische roodborsttapuit vind je al snel."
+      }
+    },
+    "sunbirds-and-spiderhunters": {
+      "here": {
+        "en": "Purple Sunbird is the common sunbird in the east, at flowering trees in gardens and wadis. Outside the breeding season males can look yellow below, with a dark stripe down the middle.",
+        "nl": "De purperhoningzuiger is de gewone honingzuiger in het oosten, bij bloeiende bomen in tuinen en wadi's. Buiten het broedseizoen kunnen de mannetjes van onderen geel zijn, met een donkere streep over het midden."
+      }
+    },
+    "estrildids": {
+      "here": {
+        "en": "Indian Silverbill lives in small flocks in farmland, grassy parks and reed edges, mainly in the east.",
+        "nl": "Het loodbekje leeft in kleine groepjes op akkers, in grazige parken en langs rietkragen, vooral in het oosten."
+      }
+    },
+    "old-world-sparrows": {
+      "here": {
+        "en": "House Sparrow is common around people. Spanish Sparrow visits farmland in flocks, mostly in winter.",
+        "nl": "De huismus is gewoon bij mensen. De Spaanse mus bezoekt in groepen het boerenland, vooral in de winter."
+      }
+    },
+    "wagtails-and-pipits": {
+      "here": {
+        "en": "Eight wagtails and pipits, mostly winter visitors and migrants on wet fields, lawns and pond edges. White Wagtail is the first you'll see.",
+        "nl": "Acht kwikstaarten en piepers, vooral wintergasten en doortrekkers op natte velden, gazons en oevers. De witte kwikstaart zie je als eerste."
+      }
+    }
+  },
+  "first_day": {
+    "title": {
+      "en": "Your first day",
+      "nl": "Je eerste dag"
+    },
+    "intro": {
+      "en": "Twenty birds you're likely to meet near your hotel, in a city park or at the first wetland. Learn these and most of what moves around you already has a name.",
+      "nl": "Twintig vogels die je waarschijnlijk bij je hotel, in een stadspark of bij het eerste moeras tegenkomt. Ken je deze, dan heeft het meeste dat om je heen beweegt al een naam."
+    }
+  },
+  "units": {
+    "waterfowl": {
+      "title": {
+        "en": "Ducks and a francolin",
+        "nl": "Eenden en een frankolijn"
+      },
+      "intro": {
+        "en": "Four ducks on lagoons and treated wastewater, and one gamebird of farmland. Out of breeding plumage, look at the bill and the tail shape of the ducks.",
+        "nl": "Vier eenden op lagunes en zuiveringsvijvers, en een hoen van het boerenland. Let bij eenden buiten prachtkleed op de snavel en de vorm van de staart."
+      }
+    },
+    "pigeons-and-doves": {
+      "title": {
+        "en": "Pigeons and doves",
+        "nl": "Duiven"
+      },
+      "intro": {
+        "en": "Five doves of towns, farms and dry bush. Size, tail length and the pattern on neck and wings tell them apart.",
+        "nl": "Vijf duiven van steden, boerderijen en droog struweel. Formaat, staartlengte en de tekening op hals en vleugels onderscheiden ze."
+      }
+    },
+    "swifts": {
+      "title": {
+        "en": "Swifts, Moorhen and Coot",
+        "nl": "Gierzwaluwen, waterhoen en meerkoet"
+      },
+      "intro": {
+        "en": "Two swifts in the sky and two dark water birds below. Check the colour of the bill and forehead on the water, and the throat patch and tone of the swifts.",
+        "nl": "Twee gierzwaluwen in de lucht en twee donkere watervogels eronder. Kijk op het water naar de kleur van snavel en voorhoofd, en bij de gierzwaluwen naar de keelvlek en de tint."
+      }
+    },
+    "shorebirds-1": {
+      "title": {
+        "en": "Lapwing, stilt and plovers",
+        "nl": "Kievit, steltkluut en plevieren"
+      },
+      "intro": {
+        "en": "Start with the obvious ones on pool edges and lawns, then work down to the waders on the mud. Leg colour and head pattern help most; the pratincole stands out by its forked tail.",
+        "nl": "Begin met de opvallende soorten aan de waterkant en op gazons, en dan de steltlopers op het slik. Pootkleur en koptekening helpen het meest; de vorkstaartplevier valt op door zijn gevorkte staart."
+      }
+    },
+    "shorebirds-2": {
+      "title": {
+        "en": "Long bills and pale plovers",
+        "nl": "Lange snavels en bleke plevieren"
+      },
+      "intro": {
+        "en": "Curlew, godwit and snipe show how much bill shape says. The small and medium plovers are harder: compare size, bill and breast band.",
+        "nl": "Wulp, grutto en watersnip laten zien hoeveel de snavelvorm zegt. De kleine en middelgrote plevieren zijn lastiger: vergelijk formaat, snavel en borstband."
+      }
+    },
+    "shorebirds-3": {
+      "title": {
+        "en": "Redshanks and sandpipers",
+        "nl": "Ruiters en oeverloper"
+      },
+      "intro": {
+        "en": "Six slim waders that feed in shallow water. Look at leg colour first, then the bill, then the rump when they fly.",
+        "nl": "Zes slanke steltlopers die in ondiep water voedsel zoeken. Kijk eerst naar de pootkleur, dan de snavel en bij het opvliegen de stuit."
+      }
+    },
+    "shorebirds-4": {
+      "title": {
+        "en": "Small waders in flocks",
+        "nl": "Kleine steltlopers in groepen"
+      },
+      "intro": {
+        "en": "Flocks on beaches and mudflats, mostly in grey winter plumage. Compare size, bill curve and how each one moves.",
+        "nl": "Groepen op stranden en wadplaten, meestal in grijs winterkleed. Vergelijk formaat, de kromming van de snavel en hoe elke soort beweegt."
+      }
+    },
+    "gulls-terns-and-skimmers-1": {
+      "title": {
+        "en": "Four gulls",
+        "nl": "Vier meeuwen"
+      },
+      "intro": {
+        "en": "Gulls of harbours, beaches and lagoons. Bill colour, head shape and the tone of the back do the work.",
+        "nl": "Meeuwen van havens, stranden en lagunes. Snavelkleur, kopvorm en de tint van de rug doen het werk."
+      }
+    },
+    "gulls-terns-and-skimmers-2": {
+      "title": {
+        "en": "Big terns and marsh terns",
+        "nl": "Grote sterns en moerassterns"
+      },
+      "intro": {
+        "en": "Two heavy-billed terns, the fish-diving Caspian and the insect-hunting Gull-billed, and two small ones that dip over pools. In winter their caps look faded or streaked.",
+        "nl": "Twee sterns met een zware snavel, de naar vis duikende reuzenstern en de op insecten jagende lachstern, en twee kleine die boven plassen voedsel oppikken. In de winter is hun kap vaal of gestreept."
+      }
+    },
+    "flamingos": {
+      "title": {
+        "en": "Flamingo, cormorant and grebe",
+        "nl": "Flamingo, aalscholver en dodaars"
+      },
+      "intro": {
+        "en": "Three very different water birds that share lagoons and reservoirs. All three are easy to name.",
+        "nl": "Drie heel verschillende watervogels die lagunes en stuwmeren delen. Alle drie zijn makkelijk te herkennen."
+      }
+    },
+    "herons-ibis-and-allies-1": {
+      "title": {
+        "en": "Egrets, small herons and spoonbill",
+        "nl": "Zilverreigers, reigers en lepelaar"
+      },
+      "intro": {
+        "en": "Waders of creeks, mangroves and pools. Reef-heron comes in white and dark forms, so look at the bill and legs as well as the colour.",
+        "nl": "Reigers van kreken, mangroven en plassen. De rifreiger bestaat in een witte en een donkere vorm, dus kijk ook naar snavel en poten."
+      }
+    },
+    "herons-ibis-and-allies-2": {
+      "title": {
+        "en": "Bigger herons and an ibis",
+        "nl": "Grotere reigers en een ibis"
+      },
+      "intro": {
+        "en": "Herons of wetlands and green fields, plus a dark ibis with a curved bill. Size and neck shape tell you a lot.",
+        "nl": "Reigers van moerassen en groene velden, met een donkere ibis met kromme snavel. Formaat en halsvorm zeggen veel."
+      }
+    },
+    "vultures-hawks-and-allies-1": {
+      "title": {
+        "en": "Vulture, eagles and more",
+        "nl": "Aasgier, arenden en meer"
+      },
+      "intro": {
+        "en": "Look up over tips, farms and wetlands. Tail shape and the pattern of the underwing matter most; several of these are scarce.",
+        "nl": "Kijk omhoog boven vuilstorten, akkers en moerassen. De vorm van de staart en de tekening onder de vleugel zijn het belangrijkst; een aantal is schaars."
+      }
+    },
+    "vultures-hawks-and-allies-2": {
+      "title": {
+        "en": "Raptors over marsh and coast",
+        "nl": "Roofvogels boven moeras en kust"
+      },
+      "intro": {
+        "en": "Steppe Eagle and Black Kite gather where food is easy, harriers glide low and Osprey fishes along the shore. Watch how each one holds its wings.",
+        "nl": "Steppearend en zwarte wouw verzamelen zich waar makkelijk voedsel is, kiekendieven zweven laag en de visarend vist langs de kust. Let op hoe elke soort de vleugels houdt."
+      }
+    },
+    "hoopoes": {
+      "title": {
+        "en": "Hoopoe and bee-eaters",
+        "nl": "Hop en bijeneters"
+      },
+      "intro": {
+        "en": "Colourful birds with long, curved bills. For the bee-eaters, check the throat colour and the length of the central tail feathers.",
+        "nl": "Kleurige vogels met een lange, gebogen snavel. Kijk bij de bijeneters naar de keelkleur en de lengte van de middelste staartpennen."
+      }
+    },
+    "rollers-and-allies": {
+      "title": {
+        "en": "Rollers, falcons and parakeet",
+        "nl": "Scharrelaars, valken en parkiet"
+      },
+      "intro": {
+        "en": "Birds you often spot on a wire, post or ledge. The two rollers flash bright blue wings; for the falcons, compare size, face pattern and hunting style.",
+        "nl": "Vogels die je vaak op een draad, paal of richel ziet. De twee scharrelaars laten felblauwe vleugels zien; let bij de valken op formaat, koptekening en jachtwijze."
+      }
+    },
+    "shrikes": {
+      "title": {
+        "en": "Shrikes",
+        "nl": "Klauwieren"
+      },
+      "intro": {
+        "en": "Upright hunters with hooked bills on the top of a bush. Compare the mask, the back colour and the tail.",
+        "nl": "Rechtop zittende jagers met een haaksnavel boven op een struik. Vergelijk het masker, de rugkleur en de staart."
+      }
+    },
+    "jays-magpies-crows-and-ravens": {
+      "title": {
+        "en": "Crow and raven",
+        "nl": "Kraai en raaf"
+      },
+      "intro": {
+        "en": "One crow of towns and one raven of the desert. Size, the grey collar and the place you see it settle most cases.",
+        "nl": "Een kraai van de stad en een raaf van de woestijn. Formaat, de grijze kraag en de plek waar je hem ziet beslissen meestal."
+      }
+    },
+    "larks": {
+      "title": {
+        "en": "Larks",
+        "nl": "Leeuweriken"
+      },
+      "intro": {
+        "en": "Brown birds that walk on open ground. Look at bill shape, crest and tail, and watch for the bold wing pattern of the Hoopoe-Lark in flight.",
+        "nl": "Bruine vogels die over open grond lopen. Kijk naar snavelvorm, kuif en staart, en let op de opvallende vleugeltekening van de witbandleeuwerik in de vlucht."
+      }
+    },
+    "cisticolas-and-allies": {
+      "title": {
+        "en": "Prinias and reed warblers",
+        "nl": "Prinia's en rietzangers"
+      },
+      "intro": {
+        "en": "Small brown birds of reeds, scrub and bushes. Tail length picks out the prinias; for the three plain warblers, voice helps a lot.",
+        "nl": "Kleine bruine vogels van riet, struweel en struiken. Aan de lange staart herken je de prinia's; bij de drie onopvallende zangers helpt het geluid enorm."
+      }
+    },
+    "sylviid-warblers": {
+      "title": {
+        "en": "Myna, babbler and warblers",
+        "nl": "Maina, babbelaar en grasmussen"
+      },
+      "intro": {
+        "en": "The myna and the babbler are hard to miss. The warblers slip through bushes, so look for throat, head and tail.",
+        "nl": "De maina en de babbelaar kun je moeilijk missen. De grasmussen glippen door struiken, dus let op keel, kop en staart."
+      }
+    },
+    "old-world-flycatchers-1": {
+      "title": {
+        "en": "Redstarts, chats and wheatears",
+        "nl": "Roodstaarten en tapuiten"
+      },
+      "intro": {
+        "en": "Small ground and bush birds, many of them flicking their tails. The tail colour and pattern is the first thing to catch.",
+        "nl": "Kleine vogels van grond en struik, veel met een wippende staart. Probeer eerst de kleur en tekening van de staart te zien."
+      }
+    },
+    "old-world-flycatchers-2": {
+      "title": {
+        "en": "Wheatears and rock thrushes",
+        "nl": "Tapuiten en rotslijsters"
+      },
+      "intro": {
+        "en": "Birds that sit upright on a perch and drop or sally for insects. For wheatears, the black shape on the white tail is the key.",
+        "nl": "Vogels die rechtop op een uitkijkpost zitten en vandaar insecten pakken. Bij tapuiten draait het om het zwarte patroon op de witte staart."
+      }
+    },
+    "sunbirds-and-spiderhunters": {
+      "title": {
+        "en": "Sunbird, sparrows and silverbill",
+        "nl": "Honingzuiger, mussen en loodbekje"
+      },
+      "intro": {
+        "en": "Small birds of gardens and farms. A thin curved bill, a thick seed bill and a silver-grey one settle most of it; check the sparrows' crown and flanks.",
+        "nl": "Kleine vogels van tuinen en boerderijen. Een dunne kromme snavel, een dikke zaadsnavel en een zilvergrijze snavel zeggen al veel; let bij de mussen op kruin en flanken."
+      }
+    },
+    "wagtails-and-pipits-1": {
+      "title": {
+        "en": "Wagtails",
+        "nl": "Kwikstaarten"
+      },
+      "intro": {
+        "en": "Slim birds that walk and pump their long tails on wet ground. Head colour and wing bars separate them.",
+        "nl": "Slanke vogels die over natte grond lopen en met hun lange staart wippen. Kopkleur en vleugelstrepen houden ze uit elkaar."
+      }
+    },
+    "wagtails-and-pipits-2": {
+      "title": {
+        "en": "Pipits",
+        "nl": "Piepers"
+      },
+      "intro": {
+        "en": "Streaked brown birds of fields and wetlands. Listen to the call and check how strong the streaks are.",
+        "nl": "Gestreepte bruine vogels van velden en moerassen. Luister naar de roep en kijk hoe sterk de strepen zijn."
+      }
+    },
+    "martins-and-swallows": {
+      "title": {
+        "en": "Swallows, bulbuls and leaf warblers",
+        "nl": "Zwaluwen, buulbuuls en boszangers"
+      },
+      "intro": {
+        "en": "Three hunters over water and fields, two noisy garden bulbuls and two small greenish warblers. The bulbuls are easy; take your time with Chiffchaff and Willow Warbler.",
+        "nl": "Drie jagers boven water en akkers, twee luidruchtige buulbuuls en twee kleine groenige zangers. De buulbuuls zijn makkelijk; neem de tijd voor tjiftjaf en fitis."
+      }
+    }
+  },
+  "species": {}
+}

@@ -1,6 +1,6 @@
 """Supported app UI languages (BCP-47). Distinct from bird-name `UserProfile.language`."""
 
-APP_LANGUAGES = frozenset({'en', 'nl', 'es', 'fr', 'de', 'it', 'pt-BR', 'ja'})
+APP_LANGUAGES = frozenset({'en', 'nl', 'es', 'fr', 'de', 'it', 'pt-BR', 'ja', 'lt'})
 
 # App UI locale -> SpeciesName.language_id (underscores, e.g. pt_BR).
 SPECIES_LANGUAGE_FROM_APP = {
@@ -12,6 +12,7 @@ SPECIES_LANGUAGE_FROM_APP = {
     'it': 'it',
     'pt-BR': 'pt_BR',
     'ja': 'ja',
+    'lt': 'lt',
 }
 
 

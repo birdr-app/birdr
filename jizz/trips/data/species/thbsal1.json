@@ -1,0 +1,22 @@
+{
+  "code": "thbsal1",
+  "name": {
+    "en": "Thick-billed Saltator",
+    "nl": "Diksnavelsaltator"
+  },
+  "latin": "Saltator maxillosus",
+  "look_for": [
+    {
+      "en": "Thick orange **bill** with dark ridge",
+      "nl": "Dikke oranje **snavel** met donkere bovenrand"
+    },
+    {
+      "en": "Black **mask** and white eyebrow",
+      "nl": "Zwart **masker** en witte wenkbrauwstreep"
+    },
+    {
+      "en": "Green back, grey and buff underparts",
+      "nl": "Groene rug, grijze en beige onderdelen"
+    }
+  ]
+}

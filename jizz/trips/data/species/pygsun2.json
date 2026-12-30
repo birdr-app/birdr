@@ -1,0 +1,22 @@
+{
+  "code": "pygsun2",
+  "name": {
+    "en": "Pygmy Sunbird",
+    "nl": "Kleine honingzuiger"
+  },
+  "latin": "Hedydipna platura",
+  "look_for": [
+    {
+      "en": "Male: metallic green **head** and back",
+      "nl": "Mannetje: metaalgroene **kop** en rug"
+    },
+    {
+      "en": "Very long, thin central **tail** feathers",
+      "nl": "Zeer lange, dunne middelste **staartpennen**"
+    },
+    {
+      "en": "Yellow **belly**; female dull olive, short **tail**",
+      "nl": "Gele **buik**; vrouwtje dof olijf, korte **staart**"
+    }
+  ]
+}

@@ -13,6 +13,9 @@ import { authService } from '../api/services/auth.service';
 import { profileService } from '../api/services/profile.service';
 import { useAuthProfile } from './auth-profile-context';
 import {
+  initialPlayLevel,
+  PLAY_LEVEL_ORDER,
+  PLAY_LEVEL_STORAGE_KEY,
   playLevelFromSettings,
   settingsFromPlayLevel,
   type PlayLevel,
@@ -49,7 +52,21 @@ const AppContextProvider: FC<Props> = ({children}) => {
     applyProfile,
   } = useAuthProfile();
   const appliedUserRef = useRef<string | null>(null);
-  const [level, setLevel] = useState<string>('advanced');
+  const [startLevel] = useState<PlayLevel>(() => {
+    try {
+      const initial = initialPlayLevel(
+        localStorage.getItem(PLAY_LEVEL_STORAGE_KEY),
+        !!localStorage.getItem('player-token'),
+      );
+      // Stored at once: a first Survival or League game also creates a player,
+      // which must not turn a new player into an "existing" one on reload.
+      localStorage.setItem(PLAY_LEVEL_STORAGE_KEY, initial);
+      return initial;
+    } catch {
+      return 'beginner';
+    }
+  });
+  const [level, setLevel] = useState<string>(() => settingsFromPlayLevel(startLevel).level);
   const [country, setCountryState] = useState<Country>(() => {
     const code = readStoredCountryCode();
     return code ? {code, name: code} : {code: '', name: ''};
@@ -93,8 +110,8 @@ const AppContextProvider: FC<Props> = ({children}) => {
   const [soundsScope, setSoundsScope] = useState<'all' | 'passerines'>('all')
   const [species, setSpecies] = useState<Species[]>([])
   const [game, setGame] = useState<Game | undefined>(undefined)
-  const [rarity, setRarity] = useState<'familiar' | 'regular' | 'exceptional'>('regular')
-  const [playLevel, setPlayLevelState] = useState<PlayLevel>('advanced')
+  const [rarity, setRarity] = useState<'familiar' | 'regular' | 'exceptional'>(() => settingsFromPlayLevel(startLevel).rarity)
+  const [playLevel, setPlayLevelState] = useState<PlayLevel>(startLevel)
   const setPlayLevel = useCallback((pl: PlayLevel) => {
     setPlayLevelState(pl);
     const preset = settingsFromPlayLevel(pl);
@@ -139,6 +156,19 @@ const AppContextProvider: FC<Props> = ({children}) => {
     }
   }
 
+  const saveLevelToProfile = useCallback((value: string | null) => {
+    if (!value || !authService.getAccessToken()) return;
+    profileService
+      .updateProfile({ play_level: value })
+      .then((updated) => applyProfile(updated))
+      .catch(() => {});
+  }, [applyProfile]);
+
+  const rememberPlayLevel = useCallback((value: PlayLevel) => {
+    localStorage.setItem(PLAY_LEVEL_STORAGE_KEY, value);
+    saveLevelToProfile(value);
+  }, [saveLevelToProfile]);
+
   // Apply profile prefs once per login (not on every visibility refresh).
   useEffect(() => {
     if (!profileReady) return;
@@ -148,6 +178,15 @@ const AppContextProvider: FC<Props> = ({children}) => {
     if (appliedUserRef.current === userKey) return;
     appliedUserRef.current = userKey;
     if (!profile) return;
+    // The level follows the account; a level chosen before signing in is saved to it.
+    // A link that names a level wins over both.
+    const profileLevel = PLAY_LEVEL_ORDER.find((l) => l === profile.play_level);
+    if (!profileLevel) {
+      saveLevelToProfile(localStorage.getItem(PLAY_LEVEL_STORAGE_KEY));
+    } else if (!new URLSearchParams(window.location.search).has('level')) {
+      setPlayLevel(profileLevel);
+      localStorage.setItem(PLAY_LEVEL_STORAGE_KEY, profileLevel);
+    }
     if (profile.country_code) {
       setCountry({
         code: profile.country_code,
@@ -183,7 +222,7 @@ const AppContextProvider: FC<Props> = ({children}) => {
       setVisualStyleState(nextStyle);
       writeStoredVisualStyle(nextStyle);
     }
-  }, [profileReady, isAuthenticated, profile, setCountry]);
+  }, [profileReady, isAuthenticated, profile, setCountry, setPlayLevel, saveLevelToProfile]);
 
   useEffect(() => {
     if (!profileReady || country.code) return;
@@ -442,6 +481,7 @@ const AppContextProvider: FC<Props> = ({children}) => {
       const data = await response.json();
       if (data) {
         localStorage.setItem('game-token', data.token)
+        rememberPlayLevel(playLevel)
         setGame(data)
         return data as Game
       }
@@ -547,6 +587,7 @@ const AppContextProvider: FC<Props> = ({children}) => {
       setRarity,
       playLevel,
       setPlayLevel,
+      rememberPlayLevel,
       level,
       setLevel,
       taxOrder,

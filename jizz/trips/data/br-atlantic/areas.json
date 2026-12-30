@@ -1,0 +1,151 @@
+{
+  "note": "Sample areas for GeoModel scores: the busiest eBird hotspots of the regions below. Edit by hand to add or drop places; weight 1 unless a place matters more.",
+  "source": "eBird hotspots (eBird API, Cornell Lab of Ornithology)",
+  "ebird_regions": [
+    "BR-SP",
+    "BR-RJ",
+    "BR-ES"
+  ],
+  "areas": [
+    {
+      "name": "PARNA do Itatiaia--apenas listas históricas, use um ponto mais preciso",
+      "lat": -22.4066,
+      "lon": -44.6242,
+      "weight": 1,
+      "loc_id": "L935809",
+      "region": "BR-RJ",
+      "checklists": 11207,
+      "species": 555
+    },
+    {
+      "name": "Carapicuíba--Condomínio Palos Verdes",
+      "lat": -23.5768,
+      "lon": -46.8415,
+      "weight": 1,
+      "loc_id": "L8117628",
+      "region": "BR-SP",
+      "checklists": 9767,
+      "species": 164
+    },
+    {
+      "name": "PE Intervales",
+      "lat": -24.2699,
+      "lon": -48.3986,
+      "weight": 1,
+      "loc_id": "L972187",
+      "region": "BR-SP",
+      "checklists": 7480,
+      "species": 539
+    },
+    {
+      "name": "São Paulo--Rua Dona Brígida",
+      "lat": -23.5837,
+      "lon": -46.6299,
+      "weight": 1,
+      "loc_id": "L9866542",
+      "region": "BR-SP",
+      "checklists": 5318,
+      "species": 69
+    },
+    {
+      "name": "Rio Claro--Campus da UNESP",
+      "lat": -22.3936,
+      "lon": -47.5442,
+      "weight": 1,
+      "loc_id": "L3701953",
+      "region": "BR-SP",
+      "checklists": 4160,
+      "species": 250
+    },
+    {
+      "name": "Niterói--Icaraí",
+      "lat": -22.9054,
+      "lon": -43.1027,
+      "weight": 1,
+      "loc_id": "L6422927",
+      "region": "BR-RJ",
+      "checklists": 3925,
+      "species": 78
+    },
+    {
+      "name": "Tapiraí--Trilha dos Tucanos Lodge",
+      "lat": -24.0037,
+      "lon": -47.5612,
+      "weight": 1,
+      "loc_id": "L3007221",
+      "region": "BR-SP",
+      "checklists": 3683,
+      "species": 460
+    },
+    {
+      "name": "Rancho Moura",
+      "lat": -23.5881,
+      "lon": -48.2542,
+      "weight": 1,
+      "loc_id": "L31949947",
+      "region": "BR-SP",
+      "checklists": 3569,
+      "species": 221
+    },
+    {
+      "name": "Jardim Botânico do Rio de Janeiro",
+      "lat": -22.9674,
+      "lon": -43.2241,
+      "weight": 1,
+      "loc_id": "L494684",
+      "region": "BR-RJ",
+      "checklists": 2749,
+      "species": 307
+    },
+    {
+      "name": "Reserva Ecológica de Guapiaçu (REGUA)",
+      "lat": -22.4509,
+      "lon": -42.7709,
+      "weight": 1,
+      "loc_id": "L612882",
+      "region": "BR-RJ",
+      "checklists": 2691,
+      "species": 525
+    },
+    {
+      "name": "Nova Friburgo--Ecolodge Itororó",
+      "lat": -22.3103,
+      "lon": -42.4968,
+      "weight": 1,
+      "loc_id": "L4802409",
+      "region": "BR-RJ",
+      "checklists": 2417,
+      "species": 410
+    },
+    {
+      "name": "Linhares--Reserva Natural Vale",
+      "lat": -19.1526,
+      "lon": -40.0329,
+      "weight": 1,
+      "loc_id": "L2429274",
+      "region": "BR-ES",
+      "checklists": 1929,
+      "species": 395
+    },
+    {
+      "name": "Reserva Kaetés (PCSA/IMD)",
+      "lat": -20.5037,
+      "lon": -41.0401,
+      "weight": 1,
+      "loc_id": "L16009314",
+      "region": "BR-ES",
+      "checklists": 1385,
+      "species": 328
+    },
+    {
+      "name": "Santa Clara--Quintal do Périco",
+      "lat": -20.8175,
+      "lon": -41.8964,
+      "weight": 1,
+      "loc_id": "L11034373",
+      "region": "BR-RJ",
+      "checklists": 1046,
+      "species": 197
+    }
+  ]
+}

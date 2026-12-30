@@ -112,44 +112,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "At the colony a harsh, cackling “ag-ag-ag-aaar”, a hoarse chuckle."
         },
-        "chosen": [
-          {
-            "media_id": 1223070,
-            "xeno_canto": "XC1031275",
-            "type": "call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 36,
-            "background_species": 0,
-            "recordist": "Meena Haribal"
-          },
-          {
-            "media_id": 1223077,
-            "xeno_canto": "XC666877",
-            "type": "call",
-            "country": "Ireland",
-            "quality": "A",
-            "seconds": 31,
-            "background_species": 0,
-            "recordist": "Irish Wildlife Sounds"
-          },
-          {
-            "media_id": 1223073,
-            "xeno_canto": "XC979686",
-            "type": "call, song",
-            "country": "France",
-            "quality": "A",
-            "seconds": 210,
-            "background_species": 0,
-            "recordist": "Stanislas Wroza"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "It looks like a gull, but is not related to one: the stiff wings, thick neck and tubular nostrils give it away. It can spit stinking oil at intruders."
@@ -218,34 +186,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "At the colony at night, a wild, crowing, cackling “kaah-kok-kok-aah”."
         },
-        "chosen": [
-          {
-            "media_id": 1223519,
-            "xeno_canto": "XC1042285",
-            "type": "nocturnal flight call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 33,
-            "background_species": 0,
-            "recordist": "Stanislas Wroza"
-          },
-          {
-            "media_id": 1223524,
-            "xeno_canto": "XC1023582",
-            "type": "song",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 46,
-            "background_species": 0,
-            "recordist": "David Boyle"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "The commonest shearwater in the region. Flocks of thousands pass headlands in July and August. A big flock appears black, then white, as they tilt."
@@ -316,34 +262,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "Rarely heard at sea; a hoarse, rolling cackle at the colony."
         },
-        "chosen": [
-          {
-            "media_id": 1223556,
-            "xeno_canto": "XC645385",
-            "type": "call, song",
-            "country": "Spain",
-            "quality": "A",
-            "seconds": 155,
-            "background_species": 2,
-            "recordist": "Maties"
-          },
-          {
-            "media_id": 1223557,
-            "xeno_canto": "XC580257",
-            "type": "song, hatchling or nestling",
-            "country": "Spain",
-            "quality": "A",
-            "seconds": 52,
-            "background_species": 0,
-            "recordist": "eloisa matheu"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 8
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "A critically endangered bird that moves north in late summer to feed off the western coasts of Europe, with a peak in August and September."
@@ -430,44 +354,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "Silent at sea; rarely recorded."
         },
-        "chosen": [
-          {
-            "media_id": 1223477,
-            "xeno_canto": "XC1054712",
-            "type": "call, song",
-            "country": "New Zealand",
-            "quality": "A",
-            "seconds": 370,
-            "background_species": 0,
-            "recordist": "Jenna Hoverd/David Boyle"
-          },
-          {
-            "media_id": 1223481,
-            "xeno_canto": "XC1011959",
-            "type": "song",
-            "country": "New Zealand",
-            "quality": "A",
-            "seconds": 21,
-            "background_species": 0,
-            "recordist": "David Boyle"
-          },
-          {
-            "media_id": 1223480,
-            "xeno_canto": "XC341686",
-            "type": "song",
-            "country": "New Zealand",
-            "quality": "A",
-            "seconds": 154,
-            "background_species": 0,
-            "recordist": "Olivier SWIFT"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "A bird that has made a figure-of-eight over the Atlantic, from New Zealand and Chile. The silver stripe under the wing is the best mark."
@@ -530,34 +422,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "Silent at sea."
         },
-        "chosen": [
-          {
-            "media_id": 1223440,
-            "xeno_canto": "XC936582",
-            "type": "call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 11,
-            "background_species": 0,
-            "recordist": "Sven Normant"
-          },
-          {
-            "media_id": 1223438,
-            "xeno_canto": "XC310326",
-            "type": "call",
-            "country": "South Africa",
-            "quality": "A",
-            "seconds": 49,
-            "background_species": 1,
-            "recordist": "Derren Fox"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 18
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "Another visitor from the South Atlantic. If you see a dark-capped, white-collared shearwater, check the white rump band."
@@ -607,44 +477,12 @@
       },
       "where_data": {},
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "Silent at sea; a loud, wailing “kee-aw” at the colony."
         },
-        "chosen": [
-          {
-            "media_id": 1343851,
-            "xeno_canto": "XC1015526",
-            "type": "call, flight call",
-            "country": "Spain",
-            "quality": "A",
-            "seconds": 62,
-            "background_species": 0,
-            "recordist": "Rubén Barone"
-          },
-          {
-            "media_id": 1343867,
-            "xeno_canto": "XC835456",
-            "type": "flight call, song",
-            "country": "Portugal",
-            "quality": "A",
-            "seconds": 63,
-            "background_species": 0,
-            "recordist": "Pere Josa"
-          },
-          {
-            "media_id": 1343863,
-            "xeno_canto": "XC987627",
-            "type": "song",
-            "country": "Portugal",
-            "quality": "A",
-            "seconds": 68,
-            "background_species": 0,
-            "recordist": "David Darrell-Lambert"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "The big, heavy one. The wings are broad and the glide is slow and relaxed, like a large gull with a different bill."
@@ -708,44 +546,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "At the colony at night, a purring trill that ends in a hiccup, “prrrr-chikka”."
         },
-        "chosen": [
-          {
-            "media_id": 1222950,
-            "xeno_canto": "XC748779",
-            "type": "call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 52,
-            "background_species": 0,
-            "recordist": "Tristan Guillebot de Nerville"
-          },
-          {
-            "media_id": 1222946,
-            "xeno_canto": "XC957958",
-            "type": "song",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 38,
-            "background_species": 0,
-            "recordist": "Leander Khil"
-          },
-          {
-            "media_id": 1222960,
-            "xeno_canto": "XC738805",
-            "type": "song",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": null,
-            "background_species": 0,
-            "recordist": "Shaun Micklewright"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "Tiny, black, with a white rump. It dances over the wave tops like a bat in daytime, and it is the smallest seabird in the north Atlantic."
@@ -816,44 +622,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "At the colony at night, a purring chatter ending in a crooning “oo-ah”."
         },
-        "chosen": [
-          {
-            "media_id": 1222975,
-            "xeno_canto": "XC256948",
-            "type": "call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 42,
-            "background_species": 0,
-            "recordist": "Steph"
-          },
-          {
-            "media_id": 1222978,
-            "xeno_canto": "XC667990",
-            "type": "nocturnal flight call, song",
-            "country": "Ireland",
-            "quality": "A",
-            "seconds": 5,
-            "background_species": 0,
-            "recordist": "Irish Wildlife Sounds"
-          },
-          {
-            "media_id": 1222973,
-            "xeno_canto": "XC663893",
-            "type": "song",
-            "country": "Denmark",
-            "quality": "A",
-            "seconds": 46,
-            "background_species": 0,
-            "recordist": "Simon S. Christiansen"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "The seawatching bird of autumn gales. It can appear in inland places after a strong storm, exhausted."
@@ -902,9 +676,7 @@
     ],
     "review_questions": 3,
     "modes": {
-      "photo": 6,
-      "photo_sound": 4,
-      "sound": 2
+      "photo": 12
     },
     "position": "last step of the lesson"
   },

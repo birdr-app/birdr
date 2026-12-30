@@ -1,0 +1,22 @@
+{
+  "code": "gryvir",
+  "name": {
+    "en": "Grey Vireo",
+    "nl": "Grijze vireo"
+  },
+  "latin": "Vireo vicinior",
+  "look_for": [
+    {
+      "en": "Plain **grey**, pale underparts",
+      "nl": "Effen **grijs**, lichte onderkant"
+    },
+    {
+      "en": "Thin white **eye-ring**, faint wing bar",
+      "nl": "Dunne witte **oogring**, vage vleugelstreep"
+    },
+    {
+      "en": "Flicks its **tail** in juniper scrub",
+      "nl": "Beweegt de **staart** in jeneverbesstruweel"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "code": "casplo1",
+  "name": {
+    "en": "Caspian Plover",
+    "nl": "Kaspische plevier"
+  },
+  "latin": "Anarhynchus asiaticus",
+  "look_for": [
+    {
+      "en": "Broad white **eyebrow**, long legs, slim body",
+      "nl": "Brede witte **wenkbrauw**, lange poten, slank lijf"
+    },
+    {
+      "en": "Summer male: chestnut **breast**, black lower border",
+      "nl": "Zomerman: kastanjebruine **borst**, zwarte onderrand"
+    },
+    {
+      "en": "Female and winter: grey-brown **breast band**",
+      "nl": "Vrouw en winter: grijsbruine **borstband**"
+    }
+  ]
+}

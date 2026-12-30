@@ -1,0 +1,22 @@
+{
+  "code": "viewea2",
+  "name": {
+    "en": "Chestnut-and-black Weaver",
+    "nl": "Bruin-zwarte wever"
+  },
+  "latin": "Ploceus castaneofuscus",
+  "look_for": [
+    {
+      "en": "Male mostly black with a chestnut **belly**",
+      "nl": "Mannetje overwegend zwart met kastanjebruine **buik**"
+    },
+    {
+      "en": "Female dull olive-brown, paler underneath",
+      "nl": "Vrouwtje doffe olijfbruin, lichter eronder"
+    },
+    {
+      "en": "Female has a rufous tinge on the **rump**",
+      "nl": "Vrouwtje met een roodbruine gloed op de **stuit**"
+    }
+  ]
+}

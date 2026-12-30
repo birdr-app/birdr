@@ -1,0 +1,22 @@
+{
+  "code": "bargol",
+  "name": {
+    "en": "Barrow's Goldeneye",
+    "nl": "IJslandse brilduiker"
+  },
+  "latin": "Bucephala islandica",
+  "look_for": [
+    {
+      "en": "Male **head** glossed purple, white crescent",
+      "nl": "Mannetje met purperglanzende **kop**, witte halve maan"
+    },
+    {
+      "en": "Black **back**, white spots along the side",
+      "nl": "Zwarte **rug**, witte vlekken langs de zij"
+    },
+    {
+      "en": "Steep **forehead**; female has a yellow bill",
+      "nl": "Steile **kop**; vrouwtje heeft een gele snavel"
+    }
+  ]
+}

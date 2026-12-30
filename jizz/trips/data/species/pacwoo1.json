@@ -1,0 +1,22 @@
+{
+  "code": "pacwoo1",
+  "name": {
+    "en": "Pale-crested Woodpecker",
+    "nl": "Bleekkuifspecht"
+  },
+  "latin": "Celeus lugubris",
+  "look_for": [
+    {
+      "en": "Pale straw-coloured **head** with a shaggy crest",
+      "nl": "Strogele **kop** met een ruige kuif"
+    },
+    {
+      "en": "Dark brown **body** and wings",
+      "nl": "Donkerbruin **lijf** en donkere vleugels"
+    },
+    {
+      "en": "Male with a red **cheek stripe**",
+      "nl": "Man met een rode **wangstreep**"
+    }
+  ]
+}

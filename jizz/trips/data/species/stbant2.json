@@ -1,0 +1,22 @@
+{
+  "code": "stbant2",
+  "name": {
+    "en": "Stripe-backed Antbird",
+    "nl": "Witbaardmiervogel"
+  },
+  "latin": "Myrmorchilus strigilatus",
+  "look_for": [
+    {
+      "en": "Back striped black, rufous and white",
+      "nl": "Rug zwart, roestbruin en wit gestreept"
+    },
+    {
+      "en": "Long white eyebrow; male black bib",
+      "nl": "Lange witte wenkbrauwstreep; man zwarte bef"
+    },
+    {
+      "en": "Walks on the ground, long tail raised",
+      "nl": "Loopt over de grond, lange staart omhoog"
+    }
+  ]
+}

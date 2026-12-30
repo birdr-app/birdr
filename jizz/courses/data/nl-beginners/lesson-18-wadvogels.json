@@ -66,34 +66,12 @@
         "nl": "Het hele jaar op het wad en op weilanden langs de kust, in de winter in grote aantallen. Broedt op heide en in graslanden."
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "nl": "Een weemoedig, fluitend \"tuu-ie\", ver over het wad te horen. In het voorjaar ook een borrelende triller die steeds sneller gaat."
         },
-        "chosen": [
-          {
-            "media_id": 1218618,
-            "xeno_canto": "XC996167",
-            "type": "call",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 44.4,
-            "background_species": 0,
-            "recordist": "Lars Edenius"
-          },
-          {
-            "media_id": 1218633,
-            "xeno_canto": "XC731275",
-            "type": "call",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 32.7,
-            "background_species": 0,
-            "recordist": "Lars Edenius"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "nl": "De grootste steltloper van Europa. De regenwulp lijkt erop, maar is kleiner, met een kortere snavel en strepen op de kop."
@@ -140,34 +118,12 @@
         "nl": "Vooral van augustus tot mei op het wad. Zoekt wormen diep in het slik en zit bij hoogwater in grote, dichte groepen op de vluchtplaats."
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "nl": "Meestal stil; in de vlucht soms korte, nasale roepjes."
         },
-        "chosen": [
-          {
-            "media_id": 1218647,
-            "xeno_canto": "XC742406",
-            "type": "nocturnal flight call",
-            "country": "Netherlands",
-            "quality": "A",
-            "seconds": 74.0,
-            "background_species": 0,
-            "recordist": "Gosse Hoekstra"
-          },
-          {
-            "media_id": 1218650,
-            "xeno_canto": "XC596909",
-            "type": "flight call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 33.2,
-            "background_species": 0,
-            "recordist": "Stanislas Wroza"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "nl": "In het voorjaar krijgt het mannetje een steenrode kop, borst en buik: daar komt de naam vandaan."
@@ -217,34 +173,12 @@
         "nl": "De talrijkste steltloper op het wad, vooral van augustus tot mei. Bij hoogwater in dichte groepen; vliegt in zwermen die draaien als één vogel."
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "nl": "Een schor, gerekt \"trrieh\" in de vlucht."
         },
-        "chosen": [
-          {
-            "media_id": 1219878,
-            "xeno_canto": "XC282218",
-            "type": "call (social calls)",
-            "country": "Poland",
-            "quality": "A",
-            "seconds": 34.6,
-            "background_species": 0,
-            "recordist": "Jarek Matusiak"
-          },
-          {
-            "media_id": 1219883,
-            "xeno_canto": "XC172379",
-            "type": "call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 58.9,
-            "background_species": 0,
-            "recordist": "Michele Peron"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "nl": "In het voorjaar en aan het eind van de zomer zie je ook bonte strandlopers die half in zomer- en half in winterkleed zijn."
@@ -291,34 +225,12 @@
         "nl": "Van augustus tot mei op zandstranden langs de Noordzeekust en op de Waddeneilanden. Rent achter elke terugtrekkende golf aan en vlucht weer voor de volgende."
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "nl": "Een kort, scherp \"twik\", vaak in de vlucht."
         },
-        "chosen": [
-          {
-            "media_id": 1219867,
-            "xeno_canto": "XC938622",
-            "type": "call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 14.4,
-            "background_species": 0,
-            "recordist": "Sonothèque ADVL"
-          },
-          {
-            "media_id": 1219855,
-            "xeno_canto": "XC589109",
-            "type": "flight call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 31.2,
-            "background_species": 0,
-            "recordist": "Stanislas Wroza"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "nl": "Hij heeft geen achterteen, alleen drie tenen naar voren: vandaar de naam."
@@ -365,34 +277,12 @@
         "nl": "Vooral van augustus tot mei, op stenen dijken, pieren en havenhoofden langs de hele kust. Keert stenen en wier om, op zoek naar kleine diertjes."
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "nl": "Een snel, ratelend \"tukketuk-tuk\" in de vlucht."
         },
-        "chosen": [
-          {
-            "media_id": 1219588,
-            "xeno_canto": "XC1031757",
-            "type": "nocturnal flight call",
-            "country": "Belgium",
-            "quality": "A",
-            "seconds": 35.3,
-            "background_species": 0,
-            "recordist": "Christophe Gruwier"
-          },
-          {
-            "media_id": 1219590,
-            "xeno_canto": "XC673874",
-            "type": "nocturnal flight call",
-            "country": "Germany",
-            "quality": "A",
-            "seconds": 55.6,
-            "background_species": 0,
-            "recordist": "Mathis Pfreundt"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "nl": "In de zomer heeft hij een oranjebruine rug en een zwart-witte kop."

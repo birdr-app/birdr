@@ -69,6 +69,36 @@
             cursor: pointer;
         }
 
+        button.btn:disabled {
+            opacity: 0.75;
+            cursor: progress;
+        }
+
+        .spinner {
+            display: inline-block;
+            width: 0.8em;
+            height: 0.8em;
+            margin-right: 0.4em;
+            border: 2px solid currentColor;
+            border-right-color: transparent;
+            border-radius: 50%;
+            vertical-align: -0.05em;
+            animation: usage-spin 0.7s linear infinite;
+        }
+
+        @keyframes usage-spin {
+            to { transform: rotate(360deg); }
+        }
+
+        #usage-status:empty { display: none; }
+        #usage-status.error { color: #990000; font-weight: 600; }
+
+        #usage-results { transition: opacity 0.2s; }
+        #usage-results[aria-busy="true"] {
+            opacity: 0.4;
+            pointer-events: none;
+        }
+
         .staff-badge {
             display: inline-block;
             margin-left: 0.5rem;
@@ -149,8 +179,11 @@
                 <option value="websocket" {% if event_type == "websocket" %}selected{% endif %}>WebSocket</option>
             </select>
         </label>
-        <button type="submit" class="btn">Update</button>
+        <button type="submit" class="btn" id="usage-submit">Update</button>
     </form>
+    <p class="muted" id="usage-status" role="status"></p>
+
+    <div id="usage-results">
 
     <div class="summary-grid">
         <div class="summary-card">
@@ -259,7 +292,7 @@
 
     <h2>Top IP addresses</h2>
     <p class="muted">Distinct client IPs in the filtered range. Location is resolved from the IP address (GeoIP).</p>
-    <table class="data-table">
+    <table class="data-table" id="ip-table">
         <thead>
             <tr>
                 <th>IP address</th>
@@ -279,6 +312,7 @@
             {% endfor %}
         </tbody>
     </table>
+    </div>
 
     {{ chart_json|json_script:"usage-data" }}
 {% endblock %}
@@ -401,6 +435,44 @@
                 timelineChart = pathsChart = platformChart = deviceChart = eventTypeChart = null;
             }
 
+            // Cells are filled with textContent; the last one holds the event count.
+            function addRow(tbody, cells) {
+                const tr = document.createElement("tr");
+                cells.forEach((value, i) => {
+                    const td = document.createElement("td");
+                    if (i === cells.length - 1) td.className = "num";
+                    td.append(value);
+                    tr.appendChild(td);
+                });
+                tbody.appendChild(tr);
+                return tr;
+            }
+
+            // The first page load has this table from the server, so only a fetched payload has top_ips.
+            function updateIpTable(payload, query) {
+                if (!payload.top_ips) return;
+                const tbody = document.querySelector("#ip-table tbody");
+                tbody.innerHTML = "";
+                payload.top_ips.forEach((row) => {
+                    const link = document.createElement("a");
+                    const params = new URLSearchParams(query);
+                    params.set("ip", row.ip_address);
+                    link.href = "?" + params.toString();
+                    link.textContent = row.ip_address;
+                    const location = document.createElement("span");
+                    if (row.geo_country_code) {
+                        const code = document.createElement("strong");
+                        code.textContent = row.geo_country_code;
+                        location.append(code, " · ");
+                    }
+                    location.append(row.geo_label);
+                    addRow(tbody, [link, location, row.events]).firstChild.className = "mono";
+                });
+                if (!payload.top_ips.length) {
+                    tbody.innerHTML = '<tr><td colspan="3">No IP addresses recorded for this filter.</td></tr>';
+                }
+            }
+
             function updateSummary(payload) {
                 document.getElementById("total-events").textContent = payload.total_events;
                 document.getElementById("unique-sessions").textContent = payload.unique_sessions;
@@ -412,9 +484,7 @@
                 const tbody = document.querySelector("#country-table tbody");
                 tbody.innerHTML = "";
                 payload.by_country.slice(0, 15).forEach((row) => {
-                    const tr = document.createElement("tr");
-                    tr.innerHTML = `<td>${row.country_code}</td><td class="num">${row.events}</td>`;
-                    tbody.appendChild(tr);
+                    addRow(tbody, [row.country_code, row.events]);
                 });
             }
 
@@ -422,10 +492,7 @@
                 const tbody = document.querySelector(`#${tableId} tbody`);
                 tbody.innerHTML = "";
                 (rows || []).slice(0, 15).forEach((row) => {
-                    const tr = document.createElement("tr");
-                    const label = row.label || row[labelKey] || row.value || "—";
-                    tr.innerHTML = `<td>${label}</td><td class="num">${row.events}</td>`;
-                    tbody.appendChild(tr);
+                    addRow(tbody, [row.label || row[labelKey] || row.value || "—", row.events]);
                 });
                 if (!rows || !rows.length) {
                     tbody.innerHTML = `<tr><td colspan="2">${emptyMessage}</td></tr>`;
@@ -621,15 +688,38 @@
                 Object.entries(params).forEach(([key, value]) => {
                     if (value) query.set(key, String(value));
                 });
-                const response = await fetch(apiUrl + "?" + query.toString(), {
-                    headers: { Accept: "application/json" },
-                });
-                if (!response.ok) return;
-                const payload = await response.json();
-                render(payload);
-                if (updateUrl) {
-                    window.history.replaceState(null, "", pageUrl + "?" + query.toString());
+                setLoading(true);
+                try {
+                    const response = await fetch(apiUrl + "?" + query.toString(), {
+                        headers: { Accept: "application/json" },
+                    });
+                    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+                    const payload = await response.json();
+                    render(payload);
+                    updateIpTable(payload, query);
+                    if (updateUrl) {
+                        window.history.replaceState(null, "", pageUrl + "?" + query.toString());
+                    }
+                    setLoading(false);
+                } catch (error) {
+                    setLoading(false);
+                    statusLine.textContent = `Could not load the numbers (${error.message}). The figures below are the previous ones.`;
+                    statusLine.classList.add("error");
                 }
+            }
+
+            const submitButton = document.getElementById("usage-submit");
+            const statusLine = document.getElementById("usage-status");
+            const results = document.getElementById("usage-results");
+
+            function setLoading(loading) {
+                submitButton.disabled = loading;
+                submitButton.innerHTML = loading
+                    ? '<span class="spinner" aria-hidden="true"></span>Loading…'
+                    : "Update";
+                results.setAttribute("aria-busy", String(loading));
+                statusLine.classList.remove("error");
+                statusLine.textContent = loading ? "Loading the numbers. A long date range can take a few seconds." : "";
             }
 
             form.addEventListener("submit", (event) => {

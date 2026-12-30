@@ -1,0 +1,22 @@
+{
+  "code": "whrsan",
+  "name": {
+    "en": "White-rumped Sandpiper",
+    "nl": "Bonapartes strandloper"
+  },
+  "latin": "Calidris fuscicollis",
+  "look_for": [
+    {
+      "en": "Small wader with a white **rump** in flight",
+      "nl": "Kleine steltloper met een witte **stuit** in de vlucht"
+    },
+    {
+      "en": "Wings reach past the **tail** tip",
+      "nl": "Vleugels reiken voorbij de **staartpunt**"
+    },
+    {
+      "en": "Streaked **flanks**, pale base to the lower bill",
+      "nl": "Gestreepte **flanken**, bleke basis van de onderste snavel"
+    }
+  ]
+}

@@ -7,8 +7,6 @@ GET  /api/trips/<cc>/progress/        the player's known species and groups (JWT
 POST /api/trips/<cc>/answers/         store a unit quiz as a trip_prep game
 """
 
-import unicodedata
-
 from django.core.cache import cache
 from django.http import Http404
 from rest_framework.permissions import AllowAny
@@ -16,16 +14,16 @@ from rest_framework.response import Response
 from rest_framework.views import APIView
 
 from jizz.trips.api import (
-    overview_counts,
+    cached_overview,
+    overview_language,
     players_for_request,
     record_answers,
     trip_language,
     trip_payload,
     trip_progress,
     trip_seasonality,
-    trip_summary,
 )
-from jizz.trips.content import TRIPS, is_region, resolve_trip
+from jizz.trips.content import TRIPS, resolve_trip
 
 CACHE_SECONDS = 10 * 60
 MAX_ANSWERS = 60
@@ -43,19 +41,9 @@ class TripListView(APIView):
     authentication_classes = []
 
     def get(self, request):
-        lang = (request.query_params.get('lang') or 'en').lower()[:2]
-        trips = []
-        for code in TRIPS:
-            if is_region(code) or TRIPS[code].get('draft'):
-                continue  # a pack is listed under its country; a draft trip has no content yet
-            counts = cache.get(f'trip-overview:{code}')
-            if counts is None:
-                counts = overview_counts(code)
-                cache.set(f'trip-overview:{code}', counts, CACHE_SECONDS)
-            trips.append({**trip_summary(code, trip_language(code, lang)), **counts})
-        # By name in the reader's language; accents and case don't count (Australië sits with the A's).
-        trips.sort(key=lambda t: unicodedata.normalize('NFKD', t['name']).encode('ascii', 'ignore').decode().lower())
-        return Response(trips)
+        response = Response(cached_overview(overview_language(request.query_params.get('lang'))))
+        response['Cache-Control'] = 'public, max-age=300'
+        return response
 
 
 class TripDetailView(APIView):

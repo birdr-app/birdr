@@ -2,6 +2,9 @@
 
 from __future__ import annotations
 
+import json
+from pathlib import Path
+
 _LOCALES = ('nl', 'es', 'fr', 'de', 'it', 'pt-BR', 'ja')
 
 # Each entry: English msgid, then translations in _LOCALES order.
@@ -37,6 +40,10 @@ _ENTRIES: list[tuple[str, tuple[str, ...]]] = [
     ('Facebook group', ('Facebookgroep', 'Grupo de Facebook', 'Groupe Facebook', 'Facebook-Gruppe', 'Gruppo Facebook', 'Grupo do Facebook', 'Facebookグループ')),
     ('GitHub issues', ('GitHub-issues', 'Incidencias de GitHub', 'Tickets GitHub', 'GitHub-Issues', 'Issue GitHub', 'Issues no GitHub', 'GitHubのissue')),
     ('Support Motmot', ('Steun Motmot', 'Apoya Motmot', 'Soutenir Motmot', 'Motmot unterstützen', 'Sostieni Motmot', 'Apoie o Motmot', 'Motmotを支援')),
+    ('Running costs for {year}', ('Kosten voor {year}', 'Costes de {year}', 'Frais pour {year}', 'Laufende Kosten {year}', 'Costi per il {year}', 'Custos de {year}', '{year}年の運営費')),
+    ('€{raised} of €{goal} raised', ('€{raised} van €{goal} opgehaald', '€{raised} de €{goal} recaudados', '€{raised} sur €{goal} récoltés', '€{raised} von €{goal} gesammelt', '€{raised} di €{goal} raccolti', '€{raised} de €{goal} arrecadados', '€{goal}のうち€{raised}が集まりました')),
+    ('Hosting and AI tokens cost about €{monthly} a month.', ('Hosting en AI-tokens kosten ongeveer €{monthly} per maand.', 'El hosting y los tokens de IA cuestan unos €{monthly} al mes.', 'L’hébergement et les jetons d’IA coûtent environ €{monthly} par mois.', 'Hosting und KI-Tokens kosten etwa €{monthly} im Monat.', 'Hosting e token IA costano circa €{monthly} al mese.', 'Hospedagem e tokens de IA custam cerca de €{monthly} por mês.', 'ホスティングとAIトークンに毎月約€{monthly}かかります。')),
+    ('Buy me a coffee', ('Trakteer me op koffie', 'Invítame a un café', 'Offre-moi un café', 'Spendier mir einen Kaffee', 'Offrimi un caffè', 'Me pague um café', 'コーヒーをおごる')),
     ('Write about funding or a partnership', ('Schrijf over financiering of een partnership', 'Escribe sobre financiación o una colaboración', 'Écrire au sujet d’un financement ou d’un partenariat', 'Über Finanzierung oder eine Partnerschaft schreiben', 'Scrivi su finanziamenti o una partnership', 'Escreva sobre financiamento ou uma parceria', '資金やパートナーシップについて書く')),
     ('Join the Facebook group', ('Word lid van de Facebookgroep', 'Únete al grupo de Facebook', 'Rejoindre le groupe Facebook', 'Der Facebook-Gruppe beitreten', 'Unisciti al gruppo Facebook', 'Entre no grupo do Facebook', 'Facebookグループに参加')),
     ('Submit a ticket', ('Ticket indienen', 'Enviar un ticket', 'Ouvrir un ticket', 'Ticket einreichen', 'Apri un ticket', 'Abrir um ticket', 'チケットを送る')),
@@ -701,3 +708,6 @@ for msgid, translations in (*_ENTRIES, *EXTRA_ENTRIES, *PAGES_ENTRIES, *UI_ENTRI
         raise ValueError(f'Bad translation count for {msgid!r}')
     for code, text in zip(_LOCALES, translations):
         CATALOGS[code][msgid] = text
+
+# Lithuanian is kept as its own {msgid: translation} file, outside the tuples above.
+CATALOGS['lt'] = json.loads((Path(__file__).resolve().parent / 'catalogs_lt.json').read_text(encoding='utf-8'))

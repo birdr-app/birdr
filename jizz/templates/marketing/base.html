@@ -912,8 +912,26 @@
     }
     @media (min-width: 860px) {
       .support-home { grid-template-columns: minmax(0, 1fr) 360px; }
-      .support-home .support-form { grid-column: 2; grid-row: 1 / span 10; }
+      .support-home .support-form,
+      .support-home .support-goal { grid-column: 2; grid-row: 1 / span 10; }
     }
+    .support-goal { display: grid; gap: 8px; text-align: center; padding: 8px 0 4px; }
+    .support-goal p { margin: 0; }
+    .home-hero .support-goal {
+      max-width: 380px;
+      margin: 6px 0 14px;
+      padding: 18px 20px;
+      background: var(--card);
+      color: var(--ink);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-ledge);
+    }
+    .home-hero .support-goal p { color: inherit; }
+    .support-goal-title, .support-goal-figure { font-weight: 700; }
+    .support-goal-bar { height: 18px; border-radius: 999px; background: var(--line); overflow: hidden; }
+    .support-goal-bar span { display: block; height: 100%; background: var(--birdr-800); }
+    .support-goal-note { font-size: 0.9rem; }
+    .support-goal .btn { justify-self: center; margin-top: 6px; }
     .support-form {
       display: grid;
       justify-items: center;
@@ -1005,6 +1023,7 @@
       box-shadow: var(--shadow-ledge);
     }
     .quote p { margin: 0 0 10px; }
+    .species-results .tip { display: block; font-size: 0.9rem; }
     .org-grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
@@ -1151,7 +1170,6 @@
     .species-results { list-style: none; padding: 0; margin: 0; columns: 2; column-gap: 32px; }
     .species-results li { margin: 0 0 10px; break-inside: avoid; }
     .species-results .latin { display: block; font-size: 0.9rem; }
-    .species-results .tip { display: block; font-size: 0.9rem; }
     @media (max-width: 640px) { .species-results { columns: 1; } }
     details summary { font-weight: 700; cursor: pointer; }
     .latin { font-style: italic; color: var(--birdr-600); }
@@ -1448,7 +1466,6 @@
       cursor: pointer;
     }
     .login-dialog-close:hover { background: var(--birdr-50); }
-    /* The widget shows its own title; keep ours for screen readers only */
     .login-form p { margin: 0 0 12px; }
     .login-form label { display: block; font-size: 0.85rem; font-weight: 600; margin: 0 0 4px; }
     .login-form input {
@@ -1689,7 +1706,7 @@
         <a href="{{ '/site/birds/'|mpath }}"{% if nav_section == 'species' %} aria-current="page"{% endif %}>{% mt "Species" %}</a>
         <a href="{{ '/site/countries/'|mpath }}"{% if nav_section == 'countries' %} aria-current="page"{% endif %}>{% mt "Countries" %}</a>
         <a href="{{ '/site/community/'|mpath }}"{% if nav_section == 'community' %} aria-current="page"{% endif %}>{% mt "Community" %}</a>
-        {% if locale == 'nl' %}<a href="{{ '/site/courses/'|mpath }}"{% if nav_section == 'course' %} aria-current="page"{% endif %}>Cursussen</a>{% elif locale == 'en' %}<a href="{{ '/site/courses/'|mpath }}"{% if nav_section == 'course' %} aria-current="page"{% endif %}>Courses</a>{% endif %}
+        {% if locale == 'nl' %}<a href="{{ '/site/vogelcursus/'|mpath }}"{% if nav_section == 'course' %} aria-current="page"{% endif %}>Vogelcursus</a>{% elif locale == 'lt' %}<a href="{{ '/site/pauksciu-kursas/'|mpath }}"{% if nav_section == 'course' %} aria-current="page"{% endif %}>Paukščių kursas</a>{% elif locale == 'en' %}<a href="{{ '/site/courses/'|mpath }}"{% if nav_section == 'course' %} aria-current="page"{% endif %}>Bird courses</a>{% endif %}
         {% if not nav_user_name %}
         <a class="nav-login" id="nav-login" href="{{ login_href }}" rel="nofollow" aria-haspopup="dialog" aria-controls="login-dialog">{% mt "Log in" %}</a>
         {% endif %}
@@ -1754,7 +1771,7 @@
           <li><a href="{{ '/site/countries/'|mpath }}">{% mt "Quizzes by country" %}</a></li>
           <li><a href="{{ '/site/national-league/'|mpath }}">{% mt "National League" %}</a></li>
           <li><a href="{{ '/site/survival/'|mpath }}">{% mt "Survival" %}</a></li>
-          {% if locale == 'nl' %}<li><a href="{{ '/site/courses/'|mpath }}">Alle cursussen</a></li><li><a href="{{ '/site/vogelcursus/'|mpath }}">Vogelcursus voor beginners</a></li>{% elif locale == 'en' %}<li><a href="{{ '/site/courses/'|mpath }}">All courses</a></li><li><a href="{{ '/site/bird-course/'|mpath }}">Bird course for beginners</a></li><li><a href="{{ '/site/advanced-bird-course/'|mpath }}">Advanced birding course</a></li>{% endif %}
+          {% if locale == 'nl' %}<li><a href="{{ '/site/vogelcursus/'|mpath }}">Vogelcursus voor beginners</a></li><li><a href="{{ '/site/gevorderde-vogelcursus/'|mpath }}">Gevorderde vogelcursus</a></li>{% elif locale == 'lt' %}<li><a href="{{ '/site/pauksciu-kursas/'|mpath }}">Paukščių kursas pradedantiesiems</a></li>{% elif locale == 'en' %}<li><a href="{{ '/site/bird-course/'|mpath }}">Bird course for beginners</a></li><li><a href="{{ '/site/advanced-bird-course/'|mpath }}">Advanced birding course</a></li>{% endif %}
         </ul>
       </div>
       <div>

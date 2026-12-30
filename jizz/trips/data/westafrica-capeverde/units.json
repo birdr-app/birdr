@@ -1,0 +1,251 @@
+{
+  "country": "WESTAFRICA-CAPEVERDE",
+  "groups": [
+    {
+      "slug": "pigeons-and-doves",
+      "name": {
+        "en": "Pigeons and Doves",
+        "nl": "Duiven"
+      },
+      "species": [
+        "eucdov"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "swifts",
+      "name": {
+        "en": "Swifts",
+        "nl": "Gierzwaluwen"
+      },
+      "species": [
+        "aleswi1"
+      ],
+      "endemics": [
+        "aleswi1"
+      ]
+    },
+    {
+      "slug": "shorebirds",
+      "name": {
+        "en": "Shorebirds",
+        "nl": "Steltlopers"
+      },
+      "species": [
+        "crccou1"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "tropicbirds",
+      "name": {
+        "en": "Tropicbirds",
+        "nl": "Keerkringvogels"
+      },
+      "species": [
+        "rebtro"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "storm-petrels",
+      "name": {
+        "en": "Storm-Petrels",
+        "nl": "Stormvogeltjes"
+      },
+      "species": [
+        "cavstp1",
+        "wfspet"
+      ],
+      "endemics": [
+        "cavstp1"
+      ]
+    },
+    {
+      "slug": "petrels-shearwaters-and-diving-petrels",
+      "name": {
+        "en": "Petrels, Shearwaters, and Diving-Petrels",
+        "nl": "Stormvogels en Pijlstormvogels"
+      },
+      "species": [
+        "feapet3",
+        "bulpet",
+        "cavshe1",
+        "litshe2",
+        "scoshe1"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "frigatebirds-boobies-and-gannets",
+      "name": {
+        "en": "Frigatebirds, Boobies, and Gannets",
+        "nl": "Fregatvogels en Genten"
+      },
+      "species": [
+        "brnboo"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "jays-magpies-crows-and-ravens",
+      "name": {
+        "en": "Jays, Magpies, Crows, and Ravens",
+        "nl": "Gaaien, Eksters, Kraaien en Raven"
+      },
+      "species": [
+        "brnrav1"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "larks",
+      "name": {
+        "en": "Larks",
+        "nl": "Leeuweriken"
+      },
+      "species": [
+        "grhlar1",
+        "batlar1",
+        "bcslar1",
+        "razsky1"
+      ],
+      "endemics": [
+        "razsky1"
+      ]
+    },
+    {
+      "slug": "reed-warblers-and-allies",
+      "name": {
+        "en": "Reed Warblers and Allies",
+        "nl": "Karekieten en aanverwanten"
+      },
+      "species": [
+        "cvswar1"
+      ],
+      "endemics": [
+        "cvswar1"
+      ]
+    },
+    {
+      "slug": "sylviid-warblers",
+      "name": {
+        "en": "Sylviid Warblers",
+        "nl": "Grasmussen"
+      },
+      "species": [
+        "blackc1",
+        "spewar2"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "old-world-sparrows",
+      "name": {
+        "en": "Old World Sparrows",
+        "nl": "Mussen van de Oude Wereld"
+      },
+      "species": [
+        "spaspa1",
+        "cavspa1"
+      ],
+      "endemics": [
+        "cavspa1"
+      ]
+    }
+  ],
+  "first_day": [],
+  "units": [
+    {
+      "slug": "island-endemics",
+      "title": {
+        "en": "The land endemics and their sparrow cousin",
+        "nl": "De endemische landvogels en hun musachtige neef"
+      },
+      "groups": [
+        "old-world-sparrows",
+        "swifts",
+        "larks",
+        "reed-warblers-and-allies"
+      ],
+      "species": [
+        "spaspa1",
+        "cavspa1",
+        "aleswi1",
+        "razsky1",
+        "cvswar1"
+      ]
+    },
+    {
+      "slug": "petrels-and-shearwaters",
+      "title": {
+        "en": "Petrels and shearwaters",
+        "nl": "Stormvogels en pijlstormvogels"
+      },
+      "groups": [
+        "petrels-shearwaters-and-diving-petrels"
+      ],
+      "species": [
+        "scoshe1",
+        "feapet3",
+        "cavshe1",
+        "litshe2",
+        "bulpet"
+      ]
+    },
+    {
+      "slug": "storm-petrels-tropicbird-booby",
+      "title": {
+        "en": "Storm-petrels, tropicbird and booby",
+        "nl": "Stormvogeltjes, tropicvogel en rotsgent"
+      },
+      "groups": [
+        "storm-petrels",
+        "tropicbirds",
+        "frigatebirds-boobies-and-gannets"
+      ],
+      "species": [
+        "cavstp1",
+        "wfspet",
+        "rebtro",
+        "brnboo"
+      ]
+    },
+    {
+      "slug": "desert-birds",
+      "title": {
+        "en": "Desert birds of the flat islands",
+        "nl": "Woestijnvogels van de vlakke eilanden"
+      },
+      "groups": [
+        "shorebirds",
+        "larks",
+        "jays-magpies-crows-and-ravens"
+      ],
+      "species": [
+        "crccou1",
+        "grhlar1",
+        "batlar1",
+        "bcslar1",
+        "brnrav1"
+      ]
+    },
+    {
+      "slug": "migrants-and-doves",
+      "title": {
+        "en": "Warblers and doves",
+        "nl": "Zangers en duiven"
+      },
+      "groups": [
+        "pigeons-and-doves",
+        "sylviid-warblers"
+      ],
+      "species": [
+        "eucdov",
+        "blackc1",
+        "spewar2"
+      ]
+    }
+  ],
+  "endemic_units": []
+}

@@ -1,0 +1,101 @@
+{
+  "note": "Where a visitor on a normal trip through Armenia, Georgia and Azerbaijan goes (towns, valleys and lowland sites), for GeoModel scores (trip_prep_geoscore). `packs` is the route mix of the region packs: each pack's areas share the weight given. The country cut uses these own areas only. The model has no elevation input. Coordinates typed by hand, not eBird hotspots; edit by hand.",
+  "packs": {
+    "CAUCASUS-HIGH": 3,
+    "CAUCASUS-FOREST": 2,
+    "CAUCASUS-STEPPE": 3,
+    "CAUCASUS-WETLANDS": 3
+  },
+  "areas": [
+    {
+      "name": "Tbilisi (GE)",
+      "lat": 41.72,
+      "lon": 44.79,
+      "weight": 1
+    },
+    {
+      "name": "Telavi and the Alazani valley (GE)",
+      "lat": 41.92,
+      "lon": 45.47,
+      "weight": 1
+    },
+    {
+      "name": "Kutaisi (GE)",
+      "lat": 42.27,
+      "lon": 42.7,
+      "weight": 1
+    },
+    {
+      "name": "Borjomi (GE)",
+      "lat": 41.84,
+      "lon": 43.39,
+      "weight": 1
+    },
+    {
+      "name": "Batumi (GE)",
+      "lat": 41.64,
+      "lon": 41.63,
+      "weight": 1
+    },
+    {
+      "name": "Yerevan (AM)",
+      "lat": 40.18,
+      "lon": 44.51,
+      "weight": 1
+    },
+    {
+      "name": "Dilijan (AM)",
+      "lat": 40.74,
+      "lon": 44.86,
+      "weight": 1
+    },
+    {
+      "name": "Lake Sevan (AM)",
+      "lat": 40.55,
+      "lon": 45.01,
+      "weight": 1
+    },
+    {
+      "name": "Yeghegnadzor (AM)",
+      "lat": 39.76,
+      "lon": 45.33,
+      "weight": 1
+    },
+    {
+      "name": "Goris (AM)",
+      "lat": 39.51,
+      "lon": 46.34,
+      "weight": 1
+    },
+    {
+      "name": "Baku and Absheron (AZ)",
+      "lat": 40.41,
+      "lon": 49.87,
+      "weight": 1
+    },
+    {
+      "name": "Sheki (AZ)",
+      "lat": 41.2,
+      "lon": 47.17,
+      "weight": 1
+    },
+    {
+      "name": "Ganja (AZ)",
+      "lat": 40.68,
+      "lon": 46.36,
+      "weight": 1
+    },
+    {
+      "name": "Quba (AZ)",
+      "lat": 41.36,
+      "lon": 48.51,
+      "weight": 1
+    },
+    {
+      "name": "Lankaran (AZ)",
+      "lat": 38.75,
+      "lon": 48.85,
+      "weight": 1
+    }
+  ]
+}

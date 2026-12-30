@@ -1,0 +1,40 @@
+{
+  "country": "US-NORTHEAST",
+  "notes": "The Northeast from Maine to Pennsylvania and Maryland: the Atlantic coast and offshore waters, the boreal and mountain forest of northern New England and the salt marshes of the coast. Most eastern birds are widespread and sit in the country trip, so this pack holds only the regional specialities: seabirds, eiders and shore birds of the cold coast, the mountain thrush and the marsh sparrow. The list was cut from eBird records; Pink-footed Goose, Barnacle Goose, Northern Lapwing, Curlew Sandpiper, Little Gull and Little Auk were dropped because a visitor will practically never see them (vagrants, or irregular winter birds).",
+  "manual": true,
+  "add": [
+    "gbbgul",
+    "ambduc",
+    "comeid",
+    "btbwar",
+    "ameoys",
+    "norgan",
+    "grecor",
+    "blkgui",
+    "pursan",
+    "sstspa",
+    "razorb",
+    "roster",
+    "wispet",
+    "greshe",
+    "atlpuf",
+    "manshe",
+    "bicthr"
+  ],
+  "drop": [],
+  "group_overrides": {},
+  "regional_specialities": [
+    "atlpuf",
+    "bicthr",
+    "sstspa",
+    "roster",
+    "razorb",
+    "blkgui",
+    "norgan",
+    "greshe",
+    "comeid",
+    "ameoys"
+  ],
+  "first_day": [],
+  "lookalikes": []
+}

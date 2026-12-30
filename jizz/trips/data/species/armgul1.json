@@ -1,0 +1,22 @@
+{
+  "code": "armgul1",
+  "name": {
+    "en": "Armenian Gull",
+    "nl": "Armeense meeuw"
+  },
+  "latin": "Larus armenicus",
+  "look_for": [
+    {
+      "en": "Dark **band** near the tip of the bill",
+      "nl": "Donkere **band** vlak bij de snavelpunt"
+    },
+    {
+      "en": "Dark eye and yellow **legs**",
+      "nl": "Donker oog en gele **poten**"
+    },
+    {
+      "en": "Smaller than Yellow-legged Gull, common at Lake Sevan",
+      "nl": "Kleiner dan de geelpootmeeuw, algemeen aan het Sevanmeer"
+    }
+  ]
+}

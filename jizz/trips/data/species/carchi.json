@@ -1,0 +1,22 @@
+{
+  "code": "carchi",
+  "name": {
+    "en": "Carolina Chickadee",
+    "nl": "Carolinamees"
+  },
+  "latin": "Poecile carolinensis",
+  "look_for": [
+    {
+      "en": "Black **cap** and bib, white cheeks",
+      "nl": "Zwarte **kruin** en keelvlek, witte wangen"
+    },
+    {
+      "en": "Sharp-edged **bib** and plain grey wings",
+      "nl": "Scherp afgetekende **keelvlek** en effen grijze vleugels"
+    },
+    {
+      "en": "Song of four **whistles**, in the south-east",
+      "nl": "Zang van vier **fluitjes**, in het zuidoosten"
+    }
+  ]
+}

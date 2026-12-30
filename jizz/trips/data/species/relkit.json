@@ -1,0 +1,22 @@
+{
+  "code": "relkit",
+  "name": {
+    "en": "Red-legged Kittiwake",
+    "nl": "Roodpootdrieteenmeeuw"
+  },
+  "latin": "Rissa brevirostris",
+  "look_for": [
+    {
+      "en": "Bright red **legs**",
+      "nl": "Felrode **poten**"
+    },
+    {
+      "en": "Short, stubby **bill**, big dark eye",
+      "nl": "Korte, dikke **snavel**, groot donker oog"
+    },
+    {
+      "en": "Darker grey **back** than other kittiwakes",
+      "nl": "Donkerder grijze **rug** dan andere drieteenmeeuwen"
+    }
+  ]
+}

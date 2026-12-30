@@ -1,0 +1,22 @@
+{
+  "code": "comgra",
+  "name": {
+    "en": "Common Grackle",
+    "nl": "Glanstroepiaal"
+  },
+  "latin": "Quiscalus quiscula",
+  "look_for": [
+    {
+      "en": "Long **tail**, shaped like a boat's keel",
+      "nl": "Lange **staart**, gevormd als de kiel van een boot"
+    },
+    {
+      "en": "Shiny purple head, bronze body, yellow **eye**",
+      "nl": "Glanzend paarse kop, bronzen lijf, geel **oog**"
+    },
+    {
+      "en": "Struts in noisy **flocks** over lawns",
+      "nl": "Stapt in luidruchtige **groepen** over gazons"
+    }
+  ]
+}

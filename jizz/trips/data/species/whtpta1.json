@@ -1,0 +1,22 @@
+{
+  "code": "whtpta1",
+  "name": {
+    "en": "White-tailed Ptarmigan",
+    "nl": "Witstaartsneeuwhoen"
+  },
+  "latin": "Lagopus leucura",
+  "look_for": [
+    {
+      "en": "Smallest ptarmigan, **tail** white all year",
+      "nl": "Kleinste sneeuwhoen, **staart** het hele jaar wit"
+    },
+    {
+      "en": "Summer: mottled brown above, white **wings** and belly",
+      "nl": "Zomer: bruin gevlekt, witte **vleugels** en buik"
+    },
+    {
+      "en": "Winter all white, black **eye** and bill",
+      "nl": "Winter geheel wit, zwart **oog** en snavel"
+    }
+  ]
+}

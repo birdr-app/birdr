@@ -1,0 +1,22 @@
+{
+  "code": "recpar3",
+  "name": {
+    "en": "Pileated Parrot",
+    "nl": "Roodkoppapegaai"
+  },
+  "latin": "Pionopsitta pileata",
+  "look_for": [
+    {
+      "en": "Male red **forehead** and eyebrow, dark cheeks",
+      "nl": "Man met rood **voorhoofd** en wenkbrauw, donkere wangen"
+    },
+    {
+      "en": "Female green **head** without red",
+      "nl": "Vrouw met groene **kop** zonder rood"
+    },
+    {
+      "en": "Blue in the wing, fast agile flight",
+      "nl": "Blauw in de vleugel, snelle wendbare vlucht"
+    }
+  ]
+}

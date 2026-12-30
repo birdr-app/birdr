@@ -1,0 +1,22 @@
+{
+  "code": "brdowl",
+  "name": {
+    "en": "Barred Owl",
+    "nl": "Gestreepte bosuil"
+  },
+  "latin": "Strix varia",
+  "look_for": [
+    {
+      "en": "Round head, **no ear tufts**, dark eyes",
+      "nl": "Ronde kop, **geen oorpluimen**, donkere ogen"
+    },
+    {
+      "en": "Barred **chest**, streaked belly",
+      "nl": "Gebandeerde **borst**, gestreepte buik"
+    },
+    {
+      "en": "Call like **who cooks for you**",
+      "nl": "Roep als **who cooks for you**"
+    }
+  ]
+}

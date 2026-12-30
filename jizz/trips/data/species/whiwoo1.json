@@ -1,0 +1,22 @@
+{
+  "code": "whiwoo1",
+  "name": {
+    "en": "White Woodpecker",
+    "nl": "Witte specht"
+  },
+  "latin": "Melanerpes candidus",
+  "look_for": [
+    {
+      "en": "White head and body, black wings",
+      "nl": "Witte kop en lijf, zwarte vleugels"
+    },
+    {
+      "en": "Yellow bare **skin** around the eye",
+      "nl": "Gele naakte **huid** rond het oog"
+    },
+    {
+      "en": "Noisy groups in open country",
+      "nl": "Luidruchtige groepjes in open land"
+    }
+  ]
+}

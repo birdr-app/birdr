@@ -1,0 +1,22 @@
+{
+  "code": "brtbab1",
+  "name": {
+    "en": "Brown Tit-Babbler",
+    "nl": "Streepkoptimalia"
+  },
+  "latin": "Macronus striaticeps",
+  "look_for": [
+    {
+      "en": "Black **head** finely streaked with white",
+      "nl": "Zwarte **kop** met fijne witte streepjes"
+    },
+    {
+      "en": "Rufous **back**, **wings** and **tail**",
+      "nl": "Rosse **rug**, **vleugels** en **staart**"
+    },
+    {
+      "en": "Creamy **throat**, faint streaks on the **chest**",
+      "nl": "Roomwitte **keel**, vage streepjes op de **borst**"
+    }
+  ]
+}

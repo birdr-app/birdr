@@ -1,0 +1,22 @@
+{
+  "code": "fltbab1",
+  "name": {
+    "en": "Flame-templed Babbler",
+    "nl": "Geelvoorhoofdboomtimalia"
+  },
+  "latin": "Dasycrotapha speciosa",
+  "look_for": [
+    {
+      "en": "Flame-orange patch on the side of **head**",
+      "nl": "Vuuroranje vlek opzij op de **kop**"
+    },
+    {
+      "en": "Black head with white **face** streaks",
+      "nl": "Zwarte kop met witte strepen in **gezicht**"
+    },
+    {
+      "en": "Yellow **breast** with black spots",
+      "nl": "Gele **borst** met zwarte vlekken"
+    }
+  ]
+}

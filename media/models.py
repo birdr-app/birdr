@@ -325,6 +325,40 @@ class MediaBirdDetection(models.Model):
         return f"{self.status} ({self.detector_version}) for {self.media_id}"
 
 
+class MediaSound(models.Model):
+    """What xeno-canto says about an audio recording: kind of sound, quality, length, background species.
+
+    Filled by ``manage.py backfill_xeno_canto_details`` and by the xeno-canto scraper. Courses use it to
+    pick a song or a call (``jizz/courses/sound_pick.py``).
+    """
+
+    YES_NO_CHOICES = [('yes', 'Yes'), ('no', 'No'), ('unknown', 'Unknown')]
+
+    media = models.OneToOneField(Media, on_delete=models.CASCADE, related_name='sound')
+    xc_id = models.PositiveIntegerField(db_index=True)
+    type_raw = models.CharField(max_length=200, blank=True, default='', help_text='The "type" field as xeno-canto writes it.')
+    sound_kinds = models.JSONField(default=list, blank=True, help_text='Lower-case list from type_raw, e.g. ["song", "call"].')
+    sex = models.CharField(max_length=20, blank=True, default='')
+    stage = models.CharField(max_length=20, blank=True, default='')
+    quality = models.CharField(max_length=1, blank=True, default='', db_index=True, help_text='xeno-canto rating A (best) to E.')
+    length_s = models.FloatField(null=True, blank=True)
+    background = models.JSONField(default=list, blank=True, help_text='Other species heard ("also" in the API).')
+    background_count = models.PositiveSmallIntegerField(default=0)
+    country = models.CharField(max_length=100, blank=True, default='')
+    recordist = models.CharField(max_length=200, blank=True, default='')
+    recorded_on = models.DateField(null=True, blank=True)
+    animal_seen = models.CharField(max_length=7, choices=YES_NO_CHOICES, default='unknown')
+    playback_used = models.CharField(max_length=7, choices=YES_NO_CHOICES, default='unknown')
+    fetched_at = models.DateTimeField(auto_now=True)
+
+    class Meta:
+        verbose_name = 'Media sound'
+        verbose_name_plural = 'Media sounds'
+
+    def __str__(self):
+        return f"XC{self.xc_id} {self.type_raw or '?'} ({self.quality or '?'}) for {self.media_id}"
+
+
 class MediaPlumage(models.Model):
     """Sex, age and season of the bird in an image, with where the label came from.
 

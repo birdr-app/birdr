@@ -1,0 +1,22 @@
+{
+  "code": "litwea1",
+  "name": {
+    "en": "Little Weaver",
+    "nl": "Dwergmaskerwever"
+  },
+  "latin": "Ploceus luteolus",
+  "look_for": [
+    {
+      "en": "Small weaver, mostly yellow, olive **back**",
+      "nl": "Kleine wever, vooral geel, olijfgroene **rug**"
+    },
+    {
+      "en": "Male: black **mask** on the face and **throat**",
+      "nl": "Mannetje: zwart **masker** op **gezicht** en keel"
+    },
+    {
+      "en": "Female and non-breeding male: olive, pale yellow below",
+      "nl": "Vrouwtje en eclipsmannetje: olijf, lichtgeel onder"
+    }
+  ]
+}

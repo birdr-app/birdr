@@ -1,0 +1,151 @@
+{
+  "note": "Sample areas for GeoModel scores: the busiest eBird hotspots of the regions below. Edit by hand to add or drop places; weight 1 unless a place matters more.",
+  "source": "eBird hotspots (eBird API, Cornell Lab of Ornithology)",
+  "ebird_regions": [
+    "BR-RS",
+    "BR-SC",
+    "BR-PR"
+  ],
+  "areas": [
+    {
+      "name": "Foz do Iguaçu--Jardim dos beija-flores",
+      "lat": -25.55,
+      "lon": -54.5709,
+      "weight": 1,
+      "loc_id": "L10118093",
+      "region": "BR-PR",
+      "checklists": 15257,
+      "species": 197
+    },
+    {
+      "name": "Porto Alegre--Praça David Rosemblit",
+      "lat": -30.0156,
+      "lon": -51.167,
+      "weight": 1,
+      "loc_id": "L10048419",
+      "region": "BR-RS",
+      "checklists": 3014,
+      "species": 110
+    },
+    {
+      "name": "Foz do Iguaçu--PN do Iguaçu, Trilha do Poço Preto",
+      "lat": -25.6302,
+      "lon": -54.4604,
+      "weight": 1,
+      "loc_id": "L1622278",
+      "region": "BR-PR",
+      "checklists": 2194,
+      "species": 319
+    },
+    {
+      "name": "PARNA da Lagoa do Peixe",
+      "lat": -31.2587,
+      "lon": -50.9742,
+      "weight": 1,
+      "loc_id": "L21861536",
+      "region": "BR-RS",
+      "checklists": 2042,
+      "species": 322
+    },
+    {
+      "name": "Gaspar--Figueira",
+      "lat": -26.9146,
+      "lon": -48.9815,
+      "weight": 1,
+      "loc_id": "L15140106",
+      "region": "BR-SC",
+      "checklists": 1324,
+      "species": 134
+    },
+    {
+      "name": "São Leopoldo--Rost",
+      "lat": -29.7976,
+      "lon": -51.1158,
+      "weight": 1,
+      "loc_id": "L6181018",
+      "region": "BR-RS",
+      "checklists": 966,
+      "species": 190
+    },
+    {
+      "name": "PE da Serra do Tabuleiro--Hotel Plaza Caldas da Imperatriz",
+      "lat": -27.7322,
+      "lon": -48.8107,
+      "weight": 1,
+      "loc_id": "L3659384",
+      "region": "BR-SC",
+      "checklists": 953,
+      "species": 282
+    },
+    {
+      "name": "Urupema--Eco-Pousada Rio dos Touros",
+      "lat": -27.9513,
+      "lon": -49.9342,
+      "weight": 1,
+      "loc_id": "L2436038",
+      "region": "BR-SC",
+      "checklists": 858,
+      "species": 223
+    },
+    {
+      "name": "Capão do Leão--Campus UFPEL",
+      "lat": -31.8003,
+      "lon": -52.4093,
+      "weight": 1,
+      "loc_id": "L4597616",
+      "region": "BR-RS",
+      "checklists": 822,
+      "species": 191
+    },
+    {
+      "name": "PE do Espinilho",
+      "lat": -30.2033,
+      "lon": -57.5019,
+      "weight": 1,
+      "loc_id": "L3547307",
+      "region": "BR-RS",
+      "checklists": 816,
+      "species": 258
+    },
+    {
+      "name": "Antonina--área geral (apenas listas históricas - use uma localidade mais precisa)",
+      "lat": -25.4312,
+      "lon": -48.71,
+      "weight": 1,
+      "loc_id": "L4842797",
+      "region": "BR-PR",
+      "checklists": 779,
+      "species": 414
+    },
+    {
+      "name": "FLONA São Francisco de Paula",
+      "lat": -29.4239,
+      "lon": -50.3868,
+      "weight": 1,
+      "loc_id": "L2803110",
+      "region": "BR-RS",
+      "checklists": 761,
+      "species": 288
+    },
+    {
+      "name": "Joinville--Curi Biodiversidade",
+      "lat": -26.2465,
+      "lon": -49.0958,
+      "weight": 1,
+      "loc_id": "L26304417",
+      "region": "BR-SC",
+      "checklists": 663,
+      "species": 250
+    },
+    {
+      "name": "Santa Rosa de Lima--Pousada Doce Encanto",
+      "lat": -28.034,
+      "lon": -49.1502,
+      "weight": 1,
+      "loc_id": "L16243111",
+      "region": "BR-SC",
+      "checklists": 625,
+      "species": 257
+    }
+  ]
+}

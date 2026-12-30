@@ -22,6 +22,9 @@ ORGANISATIONS = (
         ('IVN ’s-Hertogenbosch', 'https://ivn-s-hertogenbosch.nl/vogels', 'NL', 'Netherlands'),
         ('IVN De Oude Landgraaf', 'https://www.ivn.nl/afdeling/landgraaf/vogelwerkgroep/', 'NL', 'Netherlands'),
         ('IVN Vecht- en Plassengebied', 'https://www.ivn.nl/afdeling/vecht-en-plassengebied/vogels/', 'NL', 'Netherlands'),
+        ('IVN Utrecht', 'https://www.ivn.nl/afdeling/utrecht/', 'NL', 'Netherlands'),
+        ('GroeneStad071', 'https://groenestad071.nl/', 'NL', 'Netherlands'),
+        ('Fatbirder', 'https://fatbirder.com/quizzes/', 'GB', 'United Kingdom'),
     )),
     ('Asia', (
         ('Japan Bird Research Association', 'https://www.bird-research.jp/en/', 'JP', 'Japan'),

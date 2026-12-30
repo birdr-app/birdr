@@ -1,0 +1,22 @@
+{
+  "code": "sencou1",
+  "name": {
+    "en": "Senegal Coucal",
+    "nl": "Senegalese spoorkoekoek"
+  },
+  "latin": "Centropus senegalensis",
+  "look_for": [
+    {
+      "en": "Black **cap**, chestnut **wings**, pale underparts",
+      "nl": "Zwarte **kap**, kastanjebruine **vleugels**, lichte onderkant"
+    },
+    {
+      "en": "Long, broad dark **tail**",
+      "nl": "Lange, brede donkere **staart**"
+    },
+    {
+      "en": "Clambers in tall grass, bubbling call",
+      "nl": "Klautert door hoog gras, borrelende roep"
+    }
+  ]
+}

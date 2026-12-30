@@ -1,0 +1,22 @@
+{
+  "code": "rebwoo",
+  "name": {
+    "en": "Red-bellied Woodpecker",
+    "nl": "Roodbuikspecht"
+  },
+  "latin": "Melanerpes carolinus",
+  "look_for": [
+    {
+      "en": "Barred black-and-white **back**, pale buff face",
+      "nl": "Zwart-wit gebandeerde **rug**, bleke roomgele kop"
+    },
+    {
+      "en": "Male red from **bill** to nape, female only on nape",
+      "nl": "Man rood van **snavel** tot nek, vrouw in de nek"
+    },
+    {
+      "en": "Pale **belly** with a faint red wash",
+      "nl": "Bleke **buik** met een vage rode waas"
+    }
+  ]
+}

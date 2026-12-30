@@ -21,6 +21,7 @@ const SCIENTIFIC_LANGUAGE_NAMES: Record<string, string> = {
   it: 'Scientifico (latino)',
   'pt-BR': 'Científico (latim)',
   ja: '学名（ラテン語）',
+  lt: 'Mokslinis (lotyniškas)',
 };
 
 export const languageNamesNl: Record<string, string> = LANGUAGE_NAMES.nl || {};

@@ -1,0 +1,868 @@
+{
+  "country": "US",
+  "intro": {
+    "en": "A trip through the United States, from city parks and feeders to prairie, marshes and coast. This trip covers 258 birds that are widespread in most of the lower 48 states, the ones you meet on almost any visit: warblers and shorebirds in spring and autumn migration, geese and ducks in winter, and the cardinals, jays and woodpeckers that stay all year. Eight regions (Northeast, Southeast, Texas, Midwest, Rockies, Pacific, Alaska and Hawaii) add the birds that belong to one part of the country.",
+    "nl": "Een reis door de Verenigde Staten, van stadsparken en voederplaatsen tot prairie, moerassen en kust. Deze reis omvat 258 vogels die in het grootste deel van de lage 48 staten algemeen zijn, de soorten die je bij bijna elk bezoek tegenkomt: zangers en steltlopers in het voor- en najaar tijdens de trek, ganzen en eenden in de winter, en de kardinalen, gaaien en spechten die het hele jaar blijven. Acht regio's (Noordoosten, Zuidoosten, Texas, Midwesten, Rocky Mountains, Pacifische kust, Alaska en Hawaï) voegen de vogels toe die bij één deel van het land horen."
+  },
+  "groups": {
+    "waterfowl": {
+      "here": {
+        "en": "Twenty-nine ducks, geese and swans. Mallard, Northern Pintail, Gadwall, Northern Shoveler, Goldeneye and Goosander are the same species as in Eurasia; Wood Duck, Bufflehead, Canada Goose and American Wigeon are American. Most of them are winter birds on lakes, ponds and coasts.",
+        "nl": "Negenentwintig eenden, ganzen en zwanen. Wilde eend, pijlstaart, krakeend, slobeend, brilduiker en grote zaagbek zijn dezelfde soorten als in Eurazië; carolinaeend, buffelkopeend, Grote Canadese gans en Amerikaanse smient zijn Amerikaans. De meeste zijn wintervogels van meren, vijvers en kusten."
+      }
+    },
+    "grouse-quail-and-allies": {
+      "here": {
+        "en": "Three ground birds of woods and farmland: Wild Turkey, Northern Bobwhite and Ruffed Grouse. The turkey you meet on woodland roads; the other two you hear more often than you see them.",
+        "nl": "Drie hoenderachtigen van bos en akkerland: kalkoen, bobwhite en kraaghoen. De kalkoen kom je tegen op bosweggetjes; de andere twee hoor je vaker dan je ze ziet."
+      }
+    },
+    "pigeons-and-doves": {
+      "here": {
+        "en": "Five pigeons and doves. Rock Dove and Collared Dove live around buildings, while Mourning Dove, with its long pointed tail, is the dove of gardens and wires. White-winged Dove and Common Ground Dove belong to the south.",
+        "nl": "Vijf duiven. Rotsduif en Turkse tortel leven bij gebouwen, terwijl de treurduif, met zijn lange puntige staart, de duif van tuinen en draden is. Witvleugeltreurduif en musduif horen bij het zuiden."
+      }
+    },
+    "cuckoos": {
+      "here": {
+        "en": "Yellow-billed Cuckoo is a shy summer visitor in leafy woods, a slim bird with big white spots under a long tail. You find it by its knocking call, not by sight.",
+        "nl": "De geelsnavelkoekoek is een schuwe zomergast in loofbos, een slanke vogel met grote witte vlekken onder een lange staart. Je vindt hem aan zijn kloppende roep, niet aan zijn uiterlijk."
+      }
+    },
+    "nightjars": {
+      "here": {
+        "en": "Common Nighthawk is not a hawk. This nightjar hunts insects in the air at dusk over towns and open country, with white bars on long pointed wings and a nasal 'peent' call.",
+        "nl": "De Amerikaanse nachtzwaluw is geen havik. Deze nachtzwaluw jaagt in de schemering in de lucht op insecten boven steden en open land, met witte banden op lange puntige vleugels en een nasale 'peent'-roep."
+      }
+    },
+    "swifts": {
+      "here": {
+        "en": "Chimney Swift is the only swift over most of the east: a cigar-shaped bird that twitters over towns and sleeps in chimneys in summer.",
+        "nl": "De schoorsteengierzwaluw is de enige gierzwaluw in het grootste deel van het oosten: een sigaarvormige vogel die in de zomer boven steden tjilpt en in schoorstenen slaapt."
+      }
+    },
+    "hummingbirds": {
+      "here": {
+        "en": "Ruby-throated Hummingbird is the only hummingbird of the east and a summer visitor to flowers and feeders. Other hummingbirds live in the west.",
+        "nl": "De robijnkeelkolibrie is de enige kolibrie van het oosten en een zomergast bij bloemen en voederers. Andere kolibries leven in het westen."
+      }
+    },
+    "rails-gallinules-and-allies": {
+      "here": {
+        "en": "Four marsh birds. American Coot and American Moorhen swim in open water; Virginia Rail and Sora hide in reeds and are mostly heard, at dawn and dusk.",
+        "nl": "Vier moerasvogels. De Amerikaanse meerkoet en het Amerikaans waterhoen zwemmen in open water; virginiaral en soraral verstoppen zich in het riet en hoor je vooral bij zonsopgang en zonsondergang."
+      }
+    },
+    "cranes": {
+      "here": {
+        "en": "Sandhill Crane is the crane of this trip: a tall grey bird of fields and wet meadows, with a red crown. Thousands gather on the Platte River in Nebraska in March.",
+        "nl": "De Canadese kraanvogel is de kraanvogel van deze reis: een hoge grijze vogel van akkers en natte weiden, met een rode kruin. In maart verzamelen zich duizenden langs de Platte River in Nebraska."
+      }
+    },
+    "shorebirds": {
+      "here": {
+        "en": "Twenty-eight waders. Dunlin, Sanderling, Red Knot, Ruddy Turnstone and Grey Plover are the same species as in Eurasia; Killdeer, the dowitchers, yellowlegs and the small peeps are American. Most of them pass through on migration, so mudflats, beaches and pond edges are best in spring and autumn.",
+        "nl": "Achtentwintig steltlopers. Bonte strandloper, drieteenstrandloper, kanoet, steenloper en zilverplevier zijn dezelfde soorten als in Eurazië; killdeerplevier, grijze snippen, geelpootruiters en de kleine strandlopers zijn Amerikaans. De meeste trekken door, dus slikken, stranden en oevers van plassen zijn het best in voor- en najaar."
+      }
+    },
+    "gulls-terns-and-skimmers": {
+      "here": {
+        "en": "Twelve gulls, terns and a skimmer. Ring-billed Gull is the gull of parking lots and lakes, Franklin's and Bonaparte's are small gulls of the interior, and terns of several kinds fish along the coasts, with Black Tern over inland marshes. Black Skimmer is the odd one, with a long lower bill.",
+        "nl": "Twaalf meeuwen, sterns en een schaarbek. De ringsnavelmeeuw is de meeuw van parkeerplaatsen en meren, Franklins meeuw en de kleine kokmeeuw zijn kleine meeuwen van het binnenland, en sterns van allerlei soorten vissen langs de kust, met de zwarte stern boven moerassen in het binnenland. De Amerikaanse schaarbek is de vreemde eend, met een lange onderkaak."
+      }
+    },
+    "grebes": {
+      "here": {
+        "en": "Four grebes. Pied-billed Grebe is the small, stubby-billed one of ponds and marshes. Slavonian, Red-necked and Black-necked Grebe are the same species as in Eurasia, called Horned, Red-necked and Eared Grebe in the US, and are mostly seen in winter.",
+        "nl": "Vier futen. De dikbekfuut is de kleine met de korte snavel van vijvers en moerassen. Kuifduiker, roodhalsfuut en geoorde fuut zijn dezelfde soorten als in Eurazië, in de VS Horned, Red-necked en Eared Grebe genoemd, en zie je vooral in de winter."
+      }
+    },
+    "loons": {
+      "here": {
+        "en": "Two divers, called loons in the US. Great Northern Diver nests on northern lakes and winters on both coasts; Red-throated Diver is a slimmer winter bird of the coast.",
+        "nl": "Twee duikers, in de VS loons genoemd. De ijsduiker broedt op noordelijke meren en overwintert aan beide kusten; de roodkeelduiker is een slankere wintervogel van de kust."
+      }
+    },
+    "cormorants-and-anhingas": {
+      "here": {
+        "en": "Double-crested Cormorant is the cormorant of the country: on lakes, rivers and coasts, with an orange throat pouch, often sitting on posts with its wings spread.",
+        "nl": "De geoorde aalscholver is de aalscholver van het land: op meren, rivieren en kusten, met een oranje keelzak, vaak zittend op palen met uitgespreide vleugels."
+      }
+    },
+    "herons-ibis-and-allies": {
+      "here": {
+        "en": "Ten herons, egrets and an ibis. Great Blue Heron is the big grey heron of almost every wetland. Great White Egret, Black-crowned Night Heron and Western Cattle-Egret are the same species as in Eurasia, while Snowy Egret, Little Blue Heron and Green Heron are American.",
+        "nl": "Tien reigers, zilverreigers en een ibis. De Amerikaanse blauwe reiger is de grote grijze reiger van bijna elk wetland. Grote zilverreiger, kwak en westelijke koereiger zijn dezelfde soorten als in Eurazië, terwijl de Amerikaanse kleine zilverreiger, de kleine blauwe reiger en de groene reiger Amerikaans zijn."
+      }
+    },
+    "pelicans": {
+      "here": {
+        "en": "Two pelicans. American White Pelican breeds on inland lakes and winters on southern coasts, and dips for fish from the surface. Brown Pelican dives into the sea along the coasts.",
+        "nl": "Twee pelikanen. De witte pelikaan broedt op meren in het binnenland, overwintert aan zuidelijke kusten en schept vis van het oppervlak. De bruine pelikaan duikt langs de kust in zee."
+      }
+    },
+    "vultures-hawks-and-allies": {
+      "here": {
+        "en": "Twelve birds of prey. Turkey Vulture and Red-tailed Hawk are the ones you see on day one, over roads and fields. Osprey and Rough-legged Buzzard also live in Eurasia; Bald Eagle, the American vultures, the kite and the buteos are American.",
+        "nl": "Twaalf roofvogels. De roodkopgier en de roodstaartbuizerd zie je al op de eerste dag, boven wegen en velden. Visarend en ruigpootbuizerd leven ook in Eurazië; de Amerikaanse zeearend, de Amerikaanse gieren, de wouw en de buizerds zijn Amerikaans."
+      }
+    },
+    "owls": {
+      "here": {
+        "en": "Five owls. Great Horned Owl and Barred Owl are the big ones of woods and farmland, Eastern Screech-Owl is small and tufted, Short-eared Owl hunts by day over open ground, and Burrowing Owl stands at its burrow in the west and in Florida.",
+        "nl": "Vijf uilen. De Amerikaanse oehoe en de gestreepte bosuil zijn de grote van bos en akkerland, de oostelijke schreeuwuil is klein met oorpluimen, de velduil jaagt overdag over open terrein en de holenuil staat bij zijn hol in het westen en in Florida."
+      }
+    },
+    "kingfishers": {
+      "here": {
+        "en": "Belted Kingfisher is the kingfisher of nearly the whole country: a shaggy-crested, blue-grey bird that rattles along rivers and ponds. The female is the more colourful, with a rusty band across the belly.",
+        "nl": "De bandijsvogel is de ijsvogel van bijna het hele land: een blauwgrijze vogel met een warrige kuif die ratelend langs rivieren en vijvers vliegt. Het vrouwtje is het kleurrijkst, met een roestkleurige band over de buik."
+      }
+    },
+    "woodpeckers": {
+      "here": {
+        "en": "Seven woodpeckers. Downy and Hairy Woodpecker are the black-and-white pair of woods and feeders; Northern Flicker is brown and often feeds on the ground. Pileated, Red-headed and Red-bellied Woodpecker are the bigger, showier birds of the east, and Yellow-bellied Sapsucker drills neat rows of holes.",
+        "nl": "Zeven spechten. Donsspecht en haarspecht zijn het zwart-witte tweetal van bossen en voederplaatsen; de gouden grondspecht is bruin en zoekt vaak op de grond naar voedsel. Helmspecht, roodkopspecht en roodbuikspecht zijn de grotere, opvallender vogels van het oosten, en de geelbuiksapspecht boort nette rijen gaatjes."
+      }
+    },
+    "falcons-and-caracaras": {
+      "here": {
+        "en": "Three falcons. American Kestrel is a small, colourful falcon of wires and fields. Merlin and Peregrine Falcon are the same species as in Eurasia, the Peregrine hunting pigeons in cities and along coasts.",
+        "nl": "Drie valken. De Amerikaanse torenvalk is een kleine, kleurrijke valk van draden en velden. Smelleken en slechtvalk zijn dezelfde soorten als in Eurazië, de slechtvalk jaagt op duiven in steden en langs kusten."
+      }
+    },
+    "tyrant-flycatchers-pewees-kingbirds-and-allies": {
+      "here": {
+        "en": "Nine tyrant flycatchers, a family found only in the Americas and unrelated to the Old World flycatchers. They sit upright and sally out for insects. Kingbirds and Eastern Phoebe are easy; the pewees and small flycatchers are best told by voice.",
+        "nl": "Negen tirannen, een familie die alleen in Amerika voorkomt en niet verwant is aan de vliegenvangers van de Oude Wereld. Ze zitten rechtop en schieten erop uit om insecten te vangen. Koningstirannen en de grijze phoebe zijn makkelijk; piewies en kleine tirannen herken je het best op het geluid."
+      }
+    },
+    "vireos": {
+      "here": {
+        "en": "Seven vireos, a family that lives only in the Americas. They look like heavy-billed warblers, but move slowly through the leaves and sing all day. Red-eyed Vireo is the one you hear in every eastern wood.",
+        "nl": "Zeven vireo's, een familie die alleen in Amerika leeft. Ze lijken op zangers met een zware snavel, maar bewegen langzaam door de bladeren en zingen de hele dag. De roodoogvireo hoor je in elk oostelijk bos."
+      }
+    },
+    "shrikes": {
+      "here": {
+        "en": "Loggerhead Shrike lives in the south and west and Northern Shrike comes down from the north in winter. Both are grey, black-masked songbirds that hunt like small raptors and impale prey on thorns and barbed wire.",
+        "nl": "De Amerikaanse klapekster leeft in het zuiden en westen en de noordelijke klapekster komt in de winter uit het noorden. Beide zijn grijze zangvogels met een zwart masker die als kleine roofvogels jagen en hun prooi aan doorns en prikkeldraad prikken."
+      }
+    },
+    "jays-magpies-crows-and-ravens": {
+      "here": {
+        "en": "Four crows and jays. American Crow is everywhere, Fish Crow is almost identical and lives in the east, Blue Jay is the bright, noisy jay of eastern woods and feeders, and Common Raven is the big crow of mountains and the north and west.",
+        "nl": "Vier kraaiachtigen. De Amerikaanse kraai is overal, de viskraai is bijna identiek en leeft in het oosten, de blauwe gaai is de felle, luidruchtige gaai van oostelijke bossen en voederplaatsen, en de raaf is de grote kraai van bergen en van het noorden en westen."
+      }
+    },
+    "tits-chickadees-and-titmice": {
+      "here": {
+        "en": "Three birds of the tit family. Black-capped and Carolina Chickadee are small, black-capped and almost identical, split mainly by range; Carolina Chickadee is found only in the US. Tufted Titmouse is a grey crested bird of eastern woods and feeders.",
+        "nl": "Drie vogels uit de mezenfamilie. Amerikaanse matkop en Carolinamees zijn klein, met een zwarte kap en vrijwel identiek, vooral te scheiden op verspreiding; de Carolinamees komt alleen in de VS voor. De tweekleurige mees is een grijze vogel met kuif van oostelijke bossen en voederplaatsen."
+      }
+    },
+    "larks": {
+      "here": {
+        "en": "Shore Lark, the Horned Lark in the US, is the only lark on this trip: a bird of bare fields, gravel roads and shores, with a yellow-and-black face and tiny black horns.",
+        "nl": "De strandleeuwerik, in de VS de Horned Lark, is de enige leeuwerik van deze reis: een vogel van kale velden, grindwegen en oevers, met een geel-zwart gezicht en twee kleine zwarte hoorntjes."
+      }
+    },
+    "martins-and-swallows": {
+      "here": {
+        "en": "Six swallows and martins. Barn Swallow and Sand Martin (the Bank Swallow in the US) are the same species as in Eurasia; Tree Swallow, Purple Martin, Cliff and Northern Rough-winged Swallow are American. Tree Swallow gathers in huge flocks on the coast in autumn.",
+        "nl": "Zes zwaluwen. Boerenzwaluw en oeverzwaluw (in de VS de Bank Swallow) zijn dezelfde soorten als in Eurazië; boomzwaluw, purperzwaluw, Amerikaanse klifzwaluw en Noord-Amerikaanse ruwvleugelzwaluw zijn Amerikaans. De boomzwaluw verzamelt zich in het najaar in enorme groepen aan de kust."
+      }
+    },
+    "kinglets": {
+      "here": {
+        "en": "Two kinglets, both tiny, restless and always flicking their wings. Golden-crowned Kinglet has a striped head with a gold crown, Ruby-crowned Kinglet a white eye-ring; many stay or pass through in winter.",
+        "nl": "Twee goudhaantjes, beide klein, onrustig en steeds met de vleugels slaand. De Amerikaanse goudhaan heeft een gestreepte kop met een gouden kruin, de roodkroonhaan een witte oogring; veel blijven of trekken door in de winter."
+      }
+    },
+    "nuthatches": {
+      "here": {
+        "en": "Two nuthatches. White-breasted Nuthatch is the large, blue-grey one that clambers head first down trunks, at feeders and in woods. Red-breasted Nuthatch is smaller, with a black eye stripe and rusty belly, and lives in conifers.",
+        "nl": "Twee boomklevers. De witborstboomklever is de grote, blauwgrijze die met de kop naar beneden langs stammen klautert, bij voederplaatsen en in bossen. De Canadese boomklever is kleiner, met een zwarte oogstreep en roestkleurige buik, en leeft in naaldbos."
+      }
+    },
+    "treecreepers": {
+      "here": {
+        "en": "Brown Creeper is the only treecreeper of North America. It climbs trunks in spirals and is easy to overlook against the bark.",
+        "nl": "De Amerikaanse boomkruiper is de enige boomkruiper van Noord-Amerika. Hij klimt in spiralen langs stammen en is tegen de bast makkelijk te missen."
+      }
+    },
+    "gnatcatchers": {
+      "here": {
+        "en": "Blue-grey Gnatcatcher is a tiny, long-tailed bird of the woodland canopy that twitches its black-and-white tail and calls with a thin, nasal mew.",
+        "nl": "De blauwgrijze muggenvanger is een kleine, langstaartige vogel van het bladerdak die met zijn zwart-witte staart trilt en een dunne, nasale miauw laat horen."
+      }
+    },
+    "wrens": {
+      "here": {
+        "en": "Four wrens. American wrens are bigger and louder than the Eurasian Wren. Carolina Wren fills eastern gardens with song, House Wren cocks its tail in thickets, Bewick's Wren lives mostly in the west and Marsh Wren sings from cattails.",
+        "nl": "Vier winterkoninkjes. Amerikaanse winterkoninkjes zijn groter en luider dan de winterkoning. De Carolinawinterkoning vult tuinen in het oosten met zang, de huiswinterkoning houdt zijn staart rechtop in struikgewas, de Bewickwinterkoning leeft vooral in het westen en de moeraswinterkoning zingt vanuit het riet."
+      }
+    },
+    "starlings-and-mynas": {
+      "here": {
+        "en": "Common Starling was brought to America in the 19th century and is now abundant in cities, farms and at feeders all across the country.",
+        "nl": "De spreeuw werd in de 19e eeuw naar Amerika gebracht en is nu overal talrijk in steden, op boerderijen en bij voederplaatsen."
+      }
+    },
+    "catbirds-mockingbirds-and-thrashers": {
+      "here": {
+        "en": "Three mimic thrushes: Northern Mockingbird in towns and gardens, Grey Catbird in thickets and Brown Thrasher at the edge of woods. All three sing long strings of phrases, many copied from other birds.",
+        "nl": "Drie spotlijsters: de noordelijke spotlijster in steden en tuinen, de katvogel in struikgewas en de rosse spotlijster aan de rand van bossen. Alle drie zingen lange reeksen frases, vaak nagebootst van andere vogels."
+      }
+    },
+    "thrushes": {
+      "here": {
+        "en": "Seven thrushes. American Robin is a big, red-breasted thrush of lawns, and Eastern Bluebird is the blue thrush of open country. Wood Thrush, Hermit Thrush, Veery, Swainson's and Grey-cheeked Thrush are spotted woodland thrushes with beautiful songs.",
+        "nl": "Zeven lijsters. De roodborstlijster is een grote lijster met rode borst van gazons, en de roodkeelsialia is de blauwe lijster van open land. Amerikaanse boslijster, heremietlijster, veery, dwerglijster en grijswangdwerglijster zijn gevlekte boslijsters met prachtige zang."
+      }
+    },
+    "waxwings": {
+      "here": {
+        "en": "Cedar Waxwing is the usual waxwing over most of the country: a sleek, crested bird with a yellow tail tip that moves in flocks to eat berries.",
+        "nl": "De cederpestvogel is de gewone pestvogel in het grootste deel van het land: een gladde vogel met kuif en gele staartpunt die in groepen rondtrekt om bessen te eten."
+      }
+    },
+    "old-world-sparrows": {
+      "here": {
+        "en": "House Sparrow was introduced in the 19th century and lives in towns, farms and at feeders. It is the only Old World sparrow on this trip; all the other sparrows are unrelated American ones.",
+        "nl": "De huismus werd in de 19e eeuw uitgezet en leeft in steden, op boerderijen en bij voederplaatsen. Het is de enige mus van de Oude Wereld op deze reis; alle andere gorzen zijn niet verwante Amerikaanse soorten."
+      }
+    },
+    "wagtails-and-pipits": {
+      "here": {
+        "en": "Buff-bellied Pipit, the American Pipit, is a slim, tail-wagging bird that winters on open fields, mudflats and shores. There are no wagtails on this trip.",
+        "nl": "De Amerikaanse waterpieper is een slanke vogel die met zijn staart wipt en overwintert op open velden, slikken en oevers. Er zijn geen kwikstaarten op deze reis."
+      }
+    },
+    "finches-euphonias-and-allies": {
+      "here": {
+        "en": "Four finches. American Goldfinch and House Finch are the feeder birds you meet first, while Pine Siskin and Purple Finch come and go with the seasons.",
+        "nl": "Vier vinken. Goudsijs en Mexicaanse roodmus zijn de voederplaatsvogels die je het eerst ziet, terwijl dennensijs en Amerikaanse roodmus komen en gaan met de seizoenen."
+      }
+    },
+    "new-world-sparrows": {
+      "here": {
+        "en": "Fifteen New World sparrows, a large family of streaky ground birds that is unrelated to House Sparrow. Song, Chipping and White-throated Sparrow are the ones you see first; the rest are easier to learn in small groups. Many come and go with the seasons, juncos and white-crowned sparrows in winter.",
+        "nl": "Vijftien gorzen van de Nieuwe Wereld, een grote familie van gestreepte grondvogels die niet verwant is aan de huismus. Zanggors, musgors en witkeelgors zie je het eerst; de rest leer je makkelijker in kleine groepen. Veel soorten komen en gaan met de seizoenen, junco's en witkruingorzen in de winter."
+      }
+    },
+    "yellow-breasted-chat": {
+      "here": {
+        "en": "Yellow-breasted Chat is a large yellow-breasted bird of thickets, once placed with the warblers and now in a family of its own. It is heard far more than seen, with a strange mix of whistles, cackles and croaks.",
+        "nl": "De geelborstzanger is een grote vogel met een gele borst in struikgewas, vroeger bij de zangers ingedeeld en nu een eigen familie. Je hoort hem veel vaker dan je hem ziet, met een vreemd mengsel van gefluit, gekakel en gekras."
+      }
+    },
+    "blackbirds": {
+      "here": {
+        "en": "Twelve birds of the blackbird family: blackbirds, grackles, a cowbird, meadowlarks, orioles and a Bobolink. They are unrelated to the Common Blackbird of Eurasia. Red-winged Blackbird and Common Grackle are abundant and often in huge flocks; the orioles and meadowlarks are the colourful ones.",
+        "nl": "Twaalf vogels uit de familie van de troepialen: troepialen, grakels, een koevogel, weidespreeuwen en een Bobolink. Ze zijn niet verwant aan de merel van Eurazië. De epauletspreeuw en de glanstroepiaal zijn talrijk en vaak in enorme groepen; de troepialen en weidespreeuwen zijn de kleurrijke."
+      }
+    },
+    "wood-warblers": {
+      "here": {
+        "en": "Thirty wood-warblers, a family found only in the Americas and unrelated to the warblers of the Old World. They are small, active, colourful insect-eaters, most of them summer visitors from the tropics. They pass through in May and September, when they are easiest to see; Yellow-rumped Warbler is the one that stays for winter.",
+        "nl": "Dertig Amerikaanse zangers, een familie die alleen in Amerika voorkomt en niet verwant is aan de zangers van de Oude Wereld. Het zijn kleine, actieve, kleurrijke insecteneters, de meeste zomergasten uit de tropen. Ze trekken door in mei en september, als ze het makkelijkst te zien zijn; de geelstuitzanger is de soort die de winter blijft."
+      }
+    },
+    "cardinals-grosbeaks-and-allies": {
+      "here": {
+        "en": "Seven cardinals, tanagers, grosbeaks and buntings. Northern Cardinal is the red crested bird of every eastern garden, Scarlet and Summer Tanager are the red birds of the woods, and Indigo Bunting and Blue Grosbeak bring the blue.",
+        "nl": "Zeven kardinalen, tangaren, bisschoppen en gorzen. De rode kardinaal is de rode vogel met kuif van elke tuin in het oosten, zwartvleugeltangare en zomertangare zijn de rode vogels van het bos, en indigogors en blauwe bisschop brengen het blauw."
+      }
+    }
+  },
+  "units": {
+    "geese-and-swans": {
+      "title": {
+        "en": "Geese and swans",
+        "nl": "Ganzen en zwanen"
+      },
+      "intro": {
+        "en": "Canada Goose is the goose of parks, lawns, golf courses and lakes across the whole country. Cackling Goose is a smaller, short-billed twin that comes mostly in winter. Snow Goose and Ross's Goose arrive in big white flocks on winter fields, Ross's being smaller with a stubby bill, and Greater White-fronted Goose has a white patch at the base of its bill. Mute Swan is introduced and lives in parks; Trumpeter Swan is native, larger, with an all-black bill, and local in the north and west.",
+        "nl": "De Grote Canadese gans is de gans van parken, gazons, golfbanen en meren in het hele land. De Kleine Canadese gans is een kleinere tweeling met een korte snavel en komt vooral in de winter. Sneeuwgans en Ross' gans komen in grote witte groepen op winterse akkers, de Ross' gans is kleiner met een korte snavel, en de kolgans heeft een witte vlek aan de basis van de snavel. De knobbelzwaan is uitgezet en leeft in parken; de trompetzwaan is een inheemse, grotere zwaan met een zwarte snavel, en komt plaatselijk voor in het noorden en westen."
+      }
+    },
+    "dabbling-ducks": {
+      "title": {
+        "en": "Dabbling ducks",
+        "nl": "Grondeleenden"
+      },
+      "intro": {
+        "en": "These ducks feed on the surface or upend in shallow ponds, marshes and flooded fields. Mallard is everywhere. American Wigeon replaces the Eurasian wigeon: the male has a white crown. The Green-winged Teal of America differs from the Eurasian one by a white vertical bar on the side instead of a horizontal stripe. Blue-winged Teal shows a sky-blue wing patch and is a summer bird of the interior, and Northern Shoveler is the one with the huge spoon-shaped bill.",
+        "nl": "Deze eenden zoeken hun voedsel aan het oppervlak of grondelend in ondiepe plassen, moerassen en overstroomde velden. De wilde eend is overal. De Amerikaanse smient komt in de plaats van de smient: het mannetje heeft een witte kruin. De Amerikaanse vorm van de wintertaling heeft een verticale witte streep op de schouder in plaats van een horizontale streep langs de zij. De blauwvleugeltaling heeft een hemelsblauw vleugelvlak en is een zomervogel van het binnenland, en de slobeend is de eend met de enorme lepelsnavel."
+      }
+    },
+    "ducks-of-wooded-water": {
+      "title": {
+        "en": "Ducks of wooded water",
+        "nl": "Eenden van bosrijk water"
+      },
+      "intro": {
+        "en": "Four ducks that nest in tree holes and live on wooded ponds, rivers and lakes. The male Wood Duck is a rainbow of colours with a swept-back crest, and the male Hooded Merganser raises a fan-shaped white crest. Bufflehead is a small, round diving duck with a big white patch on the head, and Common Goldeneye has a white spot in front of the eye.",
+        "nl": "Vier eenden die in boomholen broeden en leven op bosrijke vijvers, rivieren en meren. Het mannetje van de carolinaeend is een regenboog van kleuren met een achterover geveegde kuif, en het mannetje van de kokardezaagbek zet een waaiervormige witte kuif op. De buffelkopeend is een kleine, ronde duikeend met een grote witte vlek op de kop, en de brilduiker heeft een witte vlek voor het oog."
+      }
+    },
+    "diving-ducks": {
+      "title": {
+        "en": "Diving ducks on lakes",
+        "nl": "Duikeenden op meren"
+      },
+      "intro": {
+        "en": "These ducks dive for food on open lakes and reservoirs, mostly in winter, often in large rafts. Canvasback has a long sloping forehead and Redhead a rounder head. Ring-necked Duck has a white ring on the bill, not on the neck. Greater and Lesser Scaup are very alike; Lesser is the common one inland. Ruddy Duck is small, with a stiff tail that it cocks up.",
+        "nl": "Deze eenden duiken naar voedsel op open meren en stuwmeren, vooral in de winter en vaak in grote groepen. De grote tafeleend heeft een lang aflopend voorhoofd en de Amerikaanse tafeleend een ronder hoofd. De ringsnaveleend heeft een witte ring op de snavel, niet om de nek. Topper en kleine topper lijken sterk op elkaar; de kleine topper is de algemene in het binnenland. De rosse stekelstaart is klein, met een stijve staart die hij omhoog houdt."
+      }
+    },
+    "sea-ducks-and-mergansers": {
+      "title": {
+        "en": "Sea ducks and mergansers",
+        "nl": "Zee-eenden en zaagbekken"
+      },
+      "intro": {
+        "en": "Look for these on the coast in winter. Surf Scoter and Black Scoter ride the waves offshore, and Long-tailed Duck dives in bays and on big lakes. Red-breasted Merganser has a shaggy crest and is common on coasts, while Goosander, the American Common Merganser, is a bird of inland rivers and lakes.",
+        "nl": "Zoek deze eenden in de winter aan de kust. Brilzee-eend en Amerikaanse zee-eend dobberen op de golven voor de kust, en de ijseend duikt in baaien en op grote meren. De middelste zaagbek heeft een slordige kuif en is algemeen aan de kust, terwijl de grote zaagbek, in Amerika de Common Merganser, een vogel van rivieren en meren in het binnenland is."
+      }
+    },
+    "turkey-quail-and-grouse": {
+      "title": {
+        "en": "Turkey, quail and grouse",
+        "nl": "Kalkoen, kwartel en hoen"
+      },
+      "intro": {
+        "en": "Wild Turkey is a huge dark bird that you meet on woodland roads and field edges. Northern Bobwhite is a small, round quail of the south and east that is heard whistling its own name far more often than seen. Ruffed Grouse lives in northern and mountain forest and is a challenge: listen for the drumming of the male in spring.",
+        "nl": "De kalkoen is een enorme donkere vogel die je tegenkomt op bosweggetjes en langs veldranden. De bobwhite is een kleine, ronde kwartel van het zuiden en oosten die je vaker hoort fluiten dan ziet. Het kraaghoen leeft in noordelijke bossen en berggebieden en is een uitdaging: luister in het voorjaar naar het trommelen van het mannetje."
+      }
+    },
+    "pigeons-and-doves": {
+      "title": {
+        "en": "Pigeons and doves",
+        "nl": "Duiven"
+      },
+      "intro": {
+        "en": "Rock Dove and Collared Dove live around buildings; Collared Dove has spread across the country in recent decades. Mourning Dove is the dove of wires, gardens and roadsides, with a long pointed tail and a mournful call. White-winged Dove shows a white stripe on the wing and lives in the south and south-west. Common Ground Dove is tiny and lives in the south.",
+        "nl": "Rotsduif en Turkse tortel leven bij gebouwen; de Turkse tortel heeft zich de laatste decennia over het hele land verspreid. De treurduif is de duif van draden, tuinen en bermen, met een lange puntige staart en een klagende roep. De witvleugeltreurduif heeft een witte streep op de vleugel en leeft in het zuiden en zuidwesten. De musduif is piepklein en leeft in het zuiden."
+      }
+    },
+    "summer-visitors-of-the-air": {
+      "title": {
+        "en": "Summer visitors of the air",
+        "nl": "Zomergasten in de lucht"
+      },
+      "intro": {
+        "en": "Four summer birds that you mostly see on the wing. Chimney Swift is a cigar-shaped swift that twitters over towns and sleeps in chimneys. Common Nighthawk hunts at dusk, with white bars across long pointed wings. Ruby-throated Hummingbird is the only hummingbird of the east, at flowers and feeders. Yellow-billed Cuckoo is a shy bird of leafy woods, found by its knocking call.",
+        "nl": "Vier zomervogels die je vooral in de lucht ziet. De schoorsteengierzwaluw is een sigaarvormige gierzwaluw die boven dorpen en steden tjilpt en in schoorstenen slaapt. De Amerikaanse nachtzwaluw jaagt in de schemering, met witte banden op lange puntige vleugels. De robijnkeelkolibrie is de enige kolibrie van het oosten, bij bloemen en voederers. De geelsnavelkoekoek is een schuwe vogel van loofbos en verraadt zich door zijn kloppende roep."
+      }
+    },
+    "rails-coots-and-crane": {
+      "title": {
+        "en": "Marsh birds and Sandhill Crane",
+        "nl": "Moerasvogels en kraanvogel"
+      },
+      "intro": {
+        "en": "American Coot is the easy one: a slate-grey bird with a white bill that swims on ponds and lakes. American Moorhen shows a red bill and white flanks. Virginia Rail and Sora are shy marsh birds that you hear at dawn and dusk and rarely see. Sandhill Crane is tall and grey with a red crown, in fields and wet meadows, and gathers by the thousands on the Platte River in Nebraska in March.",
+        "nl": "De Amerikaanse meerkoet is de makkelijke: een leigrijze vogel met een witte snavel die op vijvers en meren zwemt. Het Amerikaans waterhoen heeft een rode snavel en witte flanken. Virginiaral en soraral zijn schuwe moerasvogels die je bij zonsopgang en zonsondergang hoort en zelden ziet. De Canadese kraanvogel is groot en grijs met een rode kruin, op akkers en natte weiden, en verzamelt zich in maart bij duizenden langs de Platte River in Nebraska."
+      }
+    },
+    "plovers-stilt-and-avocet": {
+      "title": {
+        "en": "Plovers, stilt and avocet",
+        "nl": "Plevieren, steltkluut en kluut"
+      },
+      "intro": {
+        "en": "Killdeer is the plover of fields, lawns and parking lots, far from water, with two black bands across the chest. Semipalmated Plover is smaller with one band, and Piping Plover is a pale beach bird that is scarce and protected. Grey Plover is a mudflat bird in winter. Black-necked Stilt and American Avocet are tall wetland waders of the south and west, with long legs and, in the avocet, an upcurved bill.",
+        "nl": "De killdeerplevier is de plevier van akkers, gazons en parkeerplaatsen, ver van water, met twee zwarte banden over de borst. De Amerikaanse bontbekplevier is kleiner en heeft één band, en de dwergplevier is een bleke strandvogel die schaars en beschermd is. De zilverplevier is in de winter een vogel van slikken. Amerikaanse steltkluut en Amerikaanse kluut zijn hoge steltlopers van het zuiden en westen, met lange poten en bij de kluut een omhoog gebogen snavel."
+      }
+    },
+    "godwit-willet-and-yellowlegs": {
+      "title": {
+        "en": "Godwit, willet and yellowlegs",
+        "nl": "Grutto, willet en ruiters"
+      },
+      "intro": {
+        "en": "Marbled Godwit has a long, slightly upturned bill and a warm cinnamon colour. Saltmarsh Willet looks plain grey until it flies and shows a bold black-and-white wing; look for it on the Atlantic and Gulf coasts. Greater and Lesser Yellowlegs are grey, long-legged and noisy, the greater with a longer, heavier bill. Spotted Sandpiper bobs its tail along shores, and Solitary Sandpiper is a dark, lone bird of ponds on migration.",
+        "nl": "De marmergrutto heeft een lange, licht omhoog gebogen snavel en een warme kaneelkleur. De moeraswillet lijkt effen grijs tot hij opvliegt en een opvallende zwart-witte vleugel laat zien; zoek hem aan de Atlantische kust en de Golf van Mexico. Grote en kleine geelpootruiter zijn grijs, langpotig en luidruchtig, de grote met een langere, zwaardere snavel. De Amerikaanse oeverloper wipt met zijn staart langs oevers, en de Amerikaanse bosruiter is een donkere eenling op vijvers tijdens de trek."
+      }
+    },
+    "peeps": {
+      "title": {
+        "en": "Small sandpipers, the peeps",
+        "nl": "Kleine strandlopers"
+      },
+      "intro": {
+        "en": "Americans call these small sandpipers peeps, and they are a challenge. Least Sandpiper is the smallest, with yellowish legs. Semipalmated and Western Sandpiper have black legs, the Western with a longer, drooping bill. Baird's and White-rumped Sandpiper have long wings that reach beyond the tail, and the White-rumped shows a white rump in flight. Pectoral Sandpiper is taller, with a streaked chest that ends in a sharp line. Most pass through in spring and autumn.",
+        "nl": "Amerikanen noemen deze kleine strandlopers peeps, en ze zijn een uitdaging. De kleinste strandloper is werkelijk de kleinste, met gelige poten. Grijze strandloper en Alaskastrandloper hebben zwarte poten, de Alaskastrandloper met een langere, naar beneden gebogen snavel. Bairds strandloper en Bonapartes strandloper hebben lange vleugels die voorbij de staart reiken, en de Bonapartes strandloper toont in vlucht een witte stuit. De gestreepte strandloper is hoger, met een gestreepte borst die scherp wordt afgesneden. De meeste trekken in voor- en najaar door."
+      }
+    },
+    "dowitchers-snipe-and-woodcock": {
+      "title": {
+        "en": "Dowitchers, snipe and woodcock",
+        "nl": "Grijze snippen, snip en houtsnip"
+      },
+      "intro": {
+        "en": "Short-billed and Long-billed Dowitcher feed with a sewing-machine motion and look almost alike; the call and the habitat tell them apart, Short-billed on coastal flats and Long-billed in fresh water. Wilson's Snipe hides in wet meadows and flies off in a zigzag, and American Woodcock is a round, big-eyed bird of damp woods, seen in display flight at dusk. Stilt Sandpiper wades on long legs in shallow pools, and Wilson's Phalarope spins in circles on prairie ponds.",
+        "nl": "Kleine en grote grijze snip eten met een naaimachinebeweging en lijken sterk op elkaar; de roep en het leefgebied maken het verschil, de kleine op kustslikken en de grote in zoet water. De Amerikaanse watersnip houdt zich schuil in natte weiden en vliegt in zigzag op, en de Amerikaanse houtsnip is een ronde vogel met grote ogen in vochtig bos, die je in de schemering ziet baltsen. De steltstrandloper waadt op lange poten door ondiepe poelen, en de grote franjepoot draait rondjes op vijvers in de prairie."
+      }
+    },
+    "beach-sandpipers": {
+      "title": {
+        "en": "Sandpipers of the beach",
+        "nl": "Strandlopers aan zee"
+      },
+      "intro": {
+        "en": "These are the sandpipers of winter beaches and mudflats. Sanderling runs in and out with the waves. Ruddy Turnstone flips seaweed and stones, with orange legs and a harlequin face. Dunlin has a drooping bill and a black belly in summer, and Red Knot is a plump, grey passage bird, best known from Delaware Bay in May.",
+        "nl": "Dit zijn de strandlopers van winterse stranden en slikken. De drieteenstrandloper rent met de golven mee heen en weer. De steenloper keert zeewier en stenen om, met oranje poten en een clownsgezicht. De bonte strandloper heeft een gebogen snavel en in de zomer een zwarte buik, en de kanoet is een gedrongen, grijze trekvogel, vooral bekend van Delaware Bay in mei."
+      }
+    },
+    "gulls": {
+      "title": {
+        "en": "Gulls",
+        "nl": "Meeuwen"
+      },
+      "intro": {
+        "en": "Ring-billed Gull is the everyday gull of parking lots, lakes and fields, with a black ring on its yellow bill. Bonaparte's Gull is small and tern-like, with a white wedge on the wing. Franklin's Gull is a summer bird of the prairies. Lesser Black-backed Gull, with yellow legs, is a regular on the Atlantic coast and Great Lakes, and Iceland Gull is a pale winter visitor from the north.",
+        "nl": "De ringsnavelmeeuw is de gewone meeuw van parkeerplaatsen, meren en akkers, met een zwarte ring op de gele snavel. De kleine kokmeeuw is klein en sternachtig, met een witte wig op de vleugel. Franklins meeuw is een zomervogel van de prairie. De kleine mantelmeeuw, met gele poten, komt geregeld voor aan de Atlantische kust en bij de Grote Meren, en de kleine burgemeester is een bleke wintergast uit het noorden."
+      }
+    },
+    "terns-and-skimmer": {
+      "title": {
+        "en": "Terns and the Black Skimmer",
+        "nl": "Sterns en de Amerikaanse schaarbek"
+      },
+      "intro": {
+        "en": "Terns hover and plunge-dive for fish. Royal Tern has a big orange bill and shaggy black cap and Caspian Tern is the largest, with a thick red bill. Forster's and Common Tern look alike; Forster's is paler with an orange bill tipped black. Least Tern is tiny and nests on beaches, and Black Tern flutters over inland marshes in summer. Black Skimmer flies low and skims the water with its long lower bill.",
+        "nl": "Sterns hangen biddend in de lucht en storten zich op vis. De Amerikaanse koningsstern heeft een grote oranje snavel en een warrige zwarte kap, en de reuzenstern is de grootste, met een dikke rode snavel. Forsters stern en visdief lijken op elkaar; Forsters stern is bleker met een oranje snavel met zwarte punt. De Amerikaanse dwergstern is piepklein en broedt op stranden, en de zwarte stern fladdert in de zomer over moerassen in het binnenland. De Amerikaanse schaarbek vliegt laag en schept met zijn lange onderkaak water."
+      }
+    },
+    "grebes-and-divers": {
+      "title": {
+        "en": "Grebes and divers",
+        "nl": "Futen en duikers"
+      },
+      "intro": {
+        "en": "In the US divers are called loons. Great Northern Diver, the Common Loon, nests on northern lakes and winters on both coasts; Red-throated Diver is a slimmer winter bird with an upturned bill. Pied-billed Grebe has a stubby, chicken-like bill and lives on ponds and marshes. Slavonian, Red-necked and Black-necked Grebe are best looked for on lakes and coasts in winter; in the US they are the Horned, Red-necked and Eared Grebe.",
+        "nl": "In de Verenigde Staten heten de duikers loons. De ijsduiker, in Amerika de Common Loon, broedt op noordelijke meren en overwintert aan beide kusten; de roodkeelduiker is een slankere wintervogel met een omhoog wijzende snavel. De dikbekfuut heeft een korte, kippachtige snavel en leeft op vijvers en in moerassen. Kuifduiker, roodhalsfuut en geoorde fuut zoek je het best in de winter op meren en aan de kust; in de VS heten ze Horned, Red-necked en Eared Grebe."
+      }
+    },
+    "pelicans-cormorant-and-kingfisher": {
+      "title": {
+        "en": "Pelicans, cormorant and kingfisher",
+        "nl": "Pelikanen, aalscholver en ijsvogel"
+      },
+      "intro": {
+        "en": "Four fish-eaters of the water's edge. American White Pelican is huge and white with black wingtips and scoops fish from the surface of inland lakes, while Brown Pelican dives into the sea along the coasts. Double-crested Cormorant sits on posts with its wings spread, and has an orange throat pouch. Belted Kingfisher perches over rivers and ponds and rattles when it flies; the female is the more colourful, with a rusty band.",
+        "nl": "Vier viseters van de waterkant. De witte pelikaan is enorm en wit met zwarte vleugelpunten en schept vis van het oppervlak van meren in het binnenland, terwijl de bruine pelikaan langs de kust in zee duikt. De geoorde aalscholver zit met uitgespreide vleugels op palen en heeft een oranje keelzak. De bandijsvogel zit boven rivieren en vijvers en ratelt tijdens het vliegen; het vrouwtje is het kleurrijkst, met een roestkleurige band."
+      }
+    },
+    "herons-and-egrets": {
+      "title": {
+        "en": "Herons and egrets",
+        "nl": "Reigers en zilverreigers"
+      },
+      "intro": {
+        "en": "Great Blue Heron is the big grey heron you find on almost every wetland. Great White Egret is its white counterpart and Western Cattle-Egret follows cattle in fields. Snowy Egret has a black bill and yellow feet, and Little Blue Heron is slate blue as an adult but white as a young bird, with greenish legs. They are most numerous in the south.",
+        "nl": "De Amerikaanse blauwe reiger is de grote grijze reiger die je op bijna elk wetland vindt. De grote zilverreiger is zijn witte tegenhanger en de westelijke koereiger volgt vee op velden. De Amerikaanse kleine zilverreiger heeft een zwarte snavel en gele voeten, en de kleine blauwe reiger is als volwassen vogel leiblauw maar als jonge vogel wit, met groenige poten. Ze zijn het talrijkst in het zuiden."
+      }
+    },
+    "night-herons-bittern-and-ibis": {
+      "title": {
+        "en": "Night herons, bittern and ibis",
+        "nl": "Kwakken, roerdomp en ibis"
+      },
+      "intro": {
+        "en": "Shy herons that you find at dusk or in cover. Green Heron is small and dark, and crouches at the edge of ponds. Black-crowned and Yellow-crowned Night Heron are stocky and hunched, the yellow-crowned with a black-and-white head and mostly in the south. American Bittern freezes in reeds with its bill pointing up. White-faced Ibis is a dark bird with a red face, in wet fields and marshes in the west and Texas.",
+        "nl": "Schuwe reigers die je in de schemering of in dekking vindt. De groene reiger is klein en donker en zit gehurkt aan de rand van vijvers. Kwak en geelkruinkwak zijn gedrongen en gebogen, de geelkruinkwak met een zwart-witte kop en vooral in het zuiden. De Noord-Amerikaanse roerdomp verstijft in het riet met de snavel omhoog. De witmaskeribis is een donkere vogel met een rood gezicht, op natte velden en in moerassen in het westen en in Texas."
+      }
+    },
+    "vultures-osprey-and-eagle": {
+      "title": {
+        "en": "Vultures, Osprey and Bald Eagle",
+        "nl": "Gieren, visarend en zeearend"
+      },
+      "intro": {
+        "en": "Turkey Vulture is the big dark bird that rocks side to side in the sky, with wings held in a shallow V and a bare red head. American Black Vulture is shorter-tailed, with white wingtip patches, and mainly lives in the south and east. Osprey is white below and fishes over water. Bald Eagle is big, with a white head and tail when adult, and is found near big lakes, rivers and coasts.",
+        "nl": "De roodkopgier is de grote donkere vogel die in de lucht van links naar rechts wiegt, met de vleugels in een ondiepe V en een kale rode kop. De zwarte gier heeft een kortere staart, met witte vlekken op de vleugelpunten, en leeft vooral in het zuiden en oosten. De visarend is wit van onderen en vist boven water. De Amerikaanse zeearend is groot, met als volwassen vogel een witte kop en staart, en komt voor bij grote meren, rivieren en kusten."
+      }
+    },
+    "buteos": {
+      "title": {
+        "en": "Buteos, the soaring hawks",
+        "nl": "Buizerds"
+      },
+      "intro": {
+        "en": "Red-tailed Hawk is the common one on roadside poles and over fields, with a red tail and a dark belly band. Red-shouldered Hawk has a red-barred chest and a loud, screaming call in wet woods. Broad-winged Hawk is a woodland bird that migrates in big flocks in autumn. Swainson's Hawk is a summer bird of the prairies and the west. Rough-legged Buzzard comes down from the Arctic for the winter and hovers over open fields.",
+        "nl": "De roodstaartbuizerd is de algemene soort op palen langs de weg en boven velden, met een rode staart en een donkere buikband. De roodschouderbuizerd heeft een roodgebandeerde borst en een luide, krijsende roep in natte bossen. De breedvleugelbuizerd is een bosvogel die in het najaar in grote groepen trekt. De prairiebuizerd is een zomervogel van de prairie en het westen. De ruigpootbuizerd komt in de winter uit het Noordpoolgebied en bidt boven open velden."
+      }
+    },
+    "falcons-and-fast-hawks": {
+      "title": {
+        "en": "Falcons, kite and fast hawks",
+        "nl": "Valken, wouw en snelle haviken"
+      },
+      "intro": {
+        "en": "American Kestrel is a small, colourful falcon that perches on wires and hovers over fields. Merlin is a compact dark falcon of open country and coasts, and Peregrine Falcon hunts pigeons in cities and along coasts. Northern Harrier glides low over marshes and fields with a white rump. Sharp-shinned Hawk is a small bird hunter that raids feeders, and Mississippi Kite is a graceful grey bird of the south and plains in summer.",
+        "nl": "De Amerikaanse torenvalk is een kleine, kleurrijke valk die op draden zit en boven velden bidt. Het smelleken is een compacte donkere valk van open land en kusten, en de slechtvalk jaagt op duiven in steden en langs kusten. De Amerikaanse blauwe kiekendief glijdt laag over moerassen en velden met een witte stuit. De Amerikaanse sperwer is een kleine vogeljager die voederplaatsen bezoekt, en de Mississippiwouw is een sierlijke grijze vogel van het zuiden en de prairies in de zomer."
+      }
+    },
+    "owls": {
+      "title": {
+        "en": "Owls",
+        "nl": "Uilen"
+      },
+      "intro": {
+        "en": "Great Horned Owl is big, with ear tufts, and hoots at dusk in woods and farmland. Eastern Screech-Owl is small and tufted, found by its trilling call, in woods and gardens. Barred Owl has dark eyes and a call that sounds like 'who cooks for you', in wet woods. Short-eared Owl flies by day over open fields and marshes in winter, and Burrowing Owl stands by its burrow on open ground in the west and in Florida.",
+        "nl": "De Amerikaanse oehoe is groot, met oorpluimen, en hoet in de schemering in bos en op akkerland. De oostelijke schreeuwuil is klein en heeft oorpluimen, en verraadt zich door zijn trillende roep, in bossen en tuinen. De gestreepte bosuil heeft donkere ogen en een roep die klinkt als 'who cooks for you', in natte bossen. De velduil vliegt in de winter overdag over open velden en moerassen, en de holenuil staat bij zijn hol op open terrein in het westen en in Florida."
+      }
+    },
+    "big-woodpeckers": {
+      "title": {
+        "en": "Black-and-white woodpeckers",
+        "nl": "Zwart-witte spechten"
+      },
+      "intro": {
+        "en": "Downy Woodpecker is the small, short-billed one at feeders, and Hairy Woodpecker looks the same but is larger with a long bill. Pileated Woodpecker is the size of a crow with a red crest, in mature forest. Yellow-bellied Sapsucker drills neat rows of small holes in trunks and winters in the south.",
+        "nl": "De donsspecht is de kleine soort met korte snavel bij voederplaatsen, en de haarspecht lijkt hetzelfde maar is groter met een lange snavel. De Noord-Amerikaanse helmspecht is zo groot als een kraai en heeft een rode kuif, in oud bos. De geelbuiksapspecht boort nette rijen kleine gaatjes in stammen en overwintert in het zuiden."
+      }
+    },
+    "red-woodpeckers-and-flicker": {
+      "title": {
+        "en": "Red-headed woodpeckers and flicker",
+        "nl": "Rode spechten en de grondspecht"
+      },
+      "intro": {
+        "en": "Red-bellied Woodpecker has a black-and-white barred back and a red cap, and hardly any red on the belly. Red-headed Woodpecker has a fully red head and big white wing patches. Northern Flicker is brown with spots, shows a white rump in flight and often feeds on the ground, on ants.",
+        "nl": "De roodbuikspecht heeft een zwart-wit gebandeerde rug en een rode kap, en nauwelijks rood op de buik. De roodkopspecht heeft een helemaal rode kop en grote witte vleugelvlakken. De gouden grondspecht is bruin met stippen, laat in vlucht een witte stuit zien en zoekt vaak op de grond naar mieren."
+      }
+    },
+    "kingbirds-and-phoebe": {
+      "title": {
+        "en": "Kingbirds and other big flycatchers",
+        "nl": "Koningstirannen en grotere tirannen"
+      },
+      "intro": {
+        "en": "Tyrant flycatchers sit upright and sally out for insects. Eastern Kingbird has a white tip to its tail and lives in the east in summer. Western Kingbird has a yellow belly and sits on fences in the west and prairies. Great Crested Flycatcher has a rusty tail and a loud whistle in woods. Eastern Phoebe wags its tail and nests under bridges and eaves.",
+        "nl": "Tirannen zitten rechtop en schieten erop uit om insecten te vangen. De oostelijke koningstiran heeft een witte staartpunt en leeft in de zomer in het oosten. De westelijke koningstiran heeft een gele buik en zit op hekken in het westen en op de prairie. De grote kuiftiran heeft een roestbruine staart en een luid gefluit in bossen. De grijze phoebe kwispelt met zijn staart en broedt onder bruggen en dakranden."
+      }
+    },
+    "pewees-and-small-flycatchers": {
+      "title": {
+        "en": "Pewees and small flycatchers",
+        "nl": "Piewies en kleine tirannen"
+      },
+      "intro": {
+        "en": "These are best told by voice. Olive-sided Flycatcher sits high on a dead branch and calls 'quick, three beers'. Eastern Wood-Pewee sings a slow 'pee-a-wee'. Acadian, Willow and Least Flycatcher are small, olive and look nearly the same, with wing bars and an eye-ring: the song and habitat decide, Acadian in wet forest, Willow in shrubby thickets and Least in open woods.",
+        "nl": "Deze vogels herken je het best op het geluid. De sparrenpiewie zit hoog op een dode tak en roept 'quick, three beers'. De oostelijke bospiewie zingt een trage 'pee-a-wee'. Beukenfeetiran, wilgenfeetiran en kleine feetiran zijn klein, olijfkleurig en lijken bijna op elkaar, met vleugelbanden en een oogring: zang en leefgebied beslissen, de beukenfeetiran in nat bos, de wilgenfeetiran in struikgewas en de kleine feetiran in open bos."
+      }
+    },
+    "vireos": {
+      "title": {
+        "en": "Vireos",
+        "nl": "Vireo’s"
+      },
+      "intro": {
+        "en": "Vireos are greenish songbirds with a thick, slightly hooked bill that move slowly through foliage and sing all day. Red-eyed Vireo is the one you hear in every eastern wood, with a grey cap and a white eyebrow. Eastern Warbling Vireo and Philadelphia Vireo are plainer, and Yellow-throated Vireo has a bright yellow breast. White-eyed Vireo and Bell's Vireo live in thickets, and Blue-headed Vireo has a blue-grey head with white spectacles.",
+        "nl": "Vireo's zijn groenige zangvogels met een dikke, licht gehaakte snavel die langzaam door het gebladerte klimmen en de hele dag zingen. De roodoogvireo hoor je in elk oostelijk bos, met een grijze kap en een witte wenkbrauwstreep. De oostelijke orpheusvireo en de Philadelphiavireo zijn eenvoudiger gekleurd, en de geelborstvireo heeft een heldergele borst. De witoogvireo en Bellvireo leven in struikgewas, en de brilvireo heeft een blauwgrijze kop met een witte bril."
+      }
+    },
+    "shrikes-lark-and-pipit": {
+      "title": {
+        "en": "Shrikes, lark and pipit",
+        "nl": "Klapeksters, leeuwerik en piepers"
+      },
+      "intro": {
+        "en": "Open country birds of fields and roadsides. Loggerhead Shrike lives in the south and west and impales prey on barbed wire and thorns; Northern Shrike comes down from the north in winter. Shore Lark, the Horned Lark in the US, walks on bare ground, with a yellow-and-black face and tiny black horns. Buff-bellied Pipit is the American Pipit: a slim, tail-wagging bird of winter fields and mudflats.",
+        "nl": "Vogels van open land, akkers en bermen. De Amerikaanse klapekster leeft in het zuiden en westen en prikt zijn prooi aan prikkeldraad en doorns; de noordelijke klapekster komt in de winter uit het noorden. De strandleeuwerik, in de VS de Horned Lark, loopt over kale grond, met een geel-zwart gezicht en twee kleine zwarte hoorntjes. De Amerikaanse waterpieper is een slanke vogel die met zijn staart wipt, op winterse velden en slikken."
+      }
+    },
+    "starling-sparrow-and-waxwing": {
+      "title": {
+        "en": "Starling, House Sparrow and waxwing",
+        "nl": "Spreeuw, huismus en pestvogel"
+      },
+      "intro": {
+        "en": "Common Starling and House Sparrow were brought to America in the 19th century and are now everywhere in towns, farms and feeders. Cedar Waxwing is a sleek, crested bird with a yellow tip to its tail that moves in flocks to eat berries; it is the usual waxwing of most of the country.",
+        "nl": "De spreeuw en de huismus werden in de 19e eeuw naar Amerika gebracht en leven nu overal in steden, op boerderijen en bij voederplaatsen. De cederpestvogel is een gladde vogel met een kuif en een gele staartpunt die in groepen rondtrekt om bessen te eten; het is de gewone pestvogel van het grootste deel van het land."
+      }
+    },
+    "jays-and-crows": {
+      "title": {
+        "en": "Jays and crows",
+        "nl": "Gaaien en kraaien"
+      },
+      "intro": {
+        "en": "American Crow is the common black crow everywhere. Fish Crow looks almost the same and lives in the east; its nasal 'uh-uh' call is the clue. Blue Jay is the bright, noisy jay of eastern woods and feeders. Common Raven is larger than a crow, with a wedge-shaped tail and a deep croak, and lives in the mountains, the north and the west.",
+        "nl": "De Amerikaanse kraai is de gewone zwarte kraai die je overal ziet. De viskraai lijkt er bijna op en leeft in het oosten; zijn nasale 'uh-uh' is de aanwijzing. De blauwe gaai is de felle, luidruchtige gaai van oostelijke bossen en voederplaatsen. De raaf is groter dan een kraai, met een wigvormige staart en een diepe roep, en leeft in de bergen, het noorden en het westen."
+      }
+    },
+    "chickadees-and-titmouse": {
+      "title": {
+        "en": "Chickadees and titmouse",
+        "nl": "Matkoppen en kuifmees"
+      },
+      "intro": {
+        "en": "Chickadees are tiny, curious members of the tit family with a black cap and bib. Black-capped Chickadee lives in the north and Carolina Chickadee in the south; they look almost the same and meet in a narrow band where they interbreed. Carolina Chickadee is found only in the US. Tufted Titmouse is a grey bird with a crest and big dark eye, at feeders in the east.",
+        "nl": "Matkoppen zijn kleine, nieuwsgierige mezen met een zwarte kap en een zwarte bef. De Amerikaanse matkop leeft in het noorden en de Carolinamees in het zuiden; ze lijken bijna op elkaar en ontmoeten elkaar in een smalle zone waar ze kruisen. De Carolinamees komt alleen in de VS voor. De tweekleurige mees is een grijze vogel met een kuif en een groot donker oog, bij voederplaatsen in het oosten."
+      }
+    },
+    "nuthatches-and-creeper": {
+      "title": {
+        "en": "Nuthatches and Brown Creeper",
+        "nl": "Boomklevers en boomkruiper"
+      },
+      "intro": {
+        "en": "White-breasted Nuthatch is the big, blue-grey nuthatch that climbs head first down trunks, at feeders and in woods. Red-breasted Nuthatch is smaller, with a black eye stripe and a rusty belly, and lives in conifers. Brown Creeper creeps up trunks in spirals, with a thin curved bill, and is easy to miss against the bark.",
+        "nl": "De witborstboomklever is de grote, blauwgrijze boomklever die met de kop naar beneden langs stammen loopt, bij voederplaatsen en in bossen. De Canadese boomklever is kleiner, met een zwarte oogstreep en een roestkleurige buik, en leeft in naaldbos. De Amerikaanse boomkruiper kruipt in spiralen omhoog langs stammen, met een dunne gebogen snavel, en is tegen de bast makkelijk te missen."
+      }
+    },
+    "kinglets-and-gnatcatcher": {
+      "title": {
+        "en": "Kinglets and gnatcatcher",
+        "nl": "Goudhaantjes en muggenvanger"
+      },
+      "intro": {
+        "en": "Kinglets are tiny and restless, always flicking their wings. Golden-crowned Kinglet has a striped head with a gold crown, and Ruby-crowned Kinglet has a bold white eye-ring and shows its red crown only when excited. Blue-grey Gnatcatcher is a slender, long-tailed bird of the woodland canopy that twitches its black-and-white tail.",
+        "nl": "Goudhaantjes zijn klein en onrustig en slaan steeds met hun vleugels. De Amerikaanse goudhaan heeft een gestreepte kop met een gouden kruin, en de roodkroonhaan heeft een opvallende witte oogring en laat zijn rode kruin alleen zien als hij opgewonden is. De blauwgrijze muggenvanger is een slanke, langstaartige vogel van het bladerdak die met zijn zwart-witte staart trilt."
+      }
+    },
+    "wrens": {
+      "title": {
+        "en": "Wrens",
+        "nl": "Winterkoningen"
+      },
+      "intro": {
+        "en": "American wrens are bigger and louder than the Eurasian Wren. Carolina Wren is rusty with a bold white eyebrow, and its loud song fills eastern gardens. Northern House Wren is small and brown with a cocked tail, in gardens and thickets. Bewick's Wren has a long tail with white corners and lives mostly in the west, and Eastern Marsh Wren sings from cattails.",
+        "nl": "Amerikaanse winterkoninkjes zijn groter en luider dan de winterkoning. De Carolinawinterkoning is roestkleurig met een witte wenkbrauwstreep, en zijn luide zang vult tuinen in het oosten. De huiswinterkoning is klein en bruin met een omhoog gehouden staart, in tuinen en struikgewas. De Bewickwinterkoning heeft een lange staart met witte hoeken en leeft vooral in het westen, en de moeraswinterkoning zingt vanuit het riet."
+      }
+    },
+    "robin-bluebird-and-mimics": {
+      "title": {
+        "en": "Robin, bluebird and mimic thrushes",
+        "nl": "Lijster, sialia en spotlijsters"
+      },
+      "intro": {
+        "en": "American Robin is a big thrush with a brick-red breast that hops across lawns, and no relation to the Eurasian Robin. Eastern Bluebird is blue above and orange below, on posts and wires in open country. The mimic thrushes sing long strings of copied phrases: Northern Mockingbird is grey with white wing patches, Grey Catbird is slate with a mewing call, and Brown Thrasher is rusty with a long tail and a streaked breast.",
+        "nl": "De roodborstlijster is een grote lijster met een baksteenrode borst die over gazons hupt, en is niet verwant aan het roodborstje. De roodkeelsialia is blauw van boven en oranje van onder, op palen en draden in open land. De spotlijsters zingen lange reeksen nagebootste frases: de noordelijke spotlijster is grijs met witte vleugelvlekken, de katvogel is leigrijs met een miauwende roep, en de rosse spotlijster is roestkleurig met een lange staart en een gestreepte borst."
+      }
+    },
+    "spotted-woodland-thrushes": {
+      "title": {
+        "en": "Spotted woodland thrushes",
+        "nl": "Gevlekte boslijsters"
+      },
+      "intro": {
+        "en": "These shy forest thrushes have spotted breasts and some of the most beautiful songs. Wood Thrush has a flute-like song and bold spots, and Hermit Thrush has a rusty tail and a clear, rising song. Veery is reddish above, with faint spots. Swainson's Thrush has a buff eye-ring and Grey-cheeked Thrush has a grey face; both pass through on migration.",
+        "nl": "Deze schuwe bosluisters hebben gevlekte borsten en enkele van de mooiste liederen. De Amerikaanse boslijster heeft een fluitende zang en opvallende vlekken, en de heremietlijster heeft een roestkleurige staart en een heldere, stijgende zang. De veery is roodbruin van boven, met vage vlekken. De dwerglijster heeft een bruingele oogring en de grijswangdwerglijster een grijs gezicht; beide trekken door."
+      }
+    },
+    "swallows-and-martins": {
+      "title": {
+        "en": "Swallows and martins",
+        "nl": "Zwaluwen"
+      },
+      "intro": {
+        "en": "Barn Swallow has a forked tail and a rusty throat, and nests in barns and under bridges. Tree Swallow is glossy blue above and white below, and gathers in huge flocks on the coast in autumn. Purple Martin is the largest, dark and heavy, and nests in martin houses in the east. Cliff Swallow has a pale rump and nests under bridges. Northern Rough-winged is plain brown, and Sand Martin, the Bank Swallow, has a brown breast band.",
+        "nl": "De boerenzwaluw heeft een gevorkte staart en een roestrode keel en broedt in schuren en onder bruggen. De boomzwaluw is glanzend blauw van boven en wit van onder en verzamelt zich in het najaar in enorme groepen aan de kust. De purperzwaluw is de grootste, donker en zwaar, en broedt in het oosten in speciale nestkasten. De Amerikaanse klifzwaluw heeft een bleke stuit en broedt onder bruggen. De Noord-Amerikaanse ruwvleugelzwaluw is effen bruin, en de oeverzwaluw, in Amerika de Bank Swallow, heeft een bruine borstband."
+      }
+    },
+    "finches": {
+      "title": {
+        "en": "Finches",
+        "nl": "Vinken"
+      },
+      "intro": {
+        "en": "American Goldfinch is bright yellow with a black cap in summer and plain olive in winter, and loves thistle feeders. House Finch has a red head and breast and a streaked belly, and is the most common bird at feeders. Purple Finch is more raspberry-red and heavy-billed, and Pine Siskin is a streaky little finch with yellow wing flashes that arrives in flocks in some winters.",
+        "nl": "De goudsijs is in de zomer felgeel met een zwarte kap en in de winter effen olijfkleurig, en is dol op voederzaad. De Mexicaanse roodmus heeft een rode kop en borst en een gestreepte buik en is de algemeenste vogel bij voederplaatsen. De Amerikaanse roodmus is meer frambozenrood met een zware snavel, en de dennensijs is een gestreept vinkje met gele vleugelflitsen dat in sommige winters in groepen komt."
+      }
+    },
+    "sparrows-with-rusty-caps": {
+      "title": {
+        "en": "Sparrows with rusty caps",
+        "nl": "Gorzen met een roestbruine kruin"
+      },
+      "intro": {
+        "en": "American sparrows are streaky ground birds and not related to House Sparrow. Chipping Sparrow is neat, with a rusty cap and a black line through the eye, on lawns. Field Sparrow has a pink bill and a white eye-ring, in old fields. Swamp Sparrow is rusty-capped with a grey face, in marshes. Lark Sparrow has a harlequin face pattern and white tail corners, on dry open ground.",
+        "nl": "Amerikaanse gorzen zijn gestreepte grondvogels en niet verwant aan de huismus. De musgors is netjes, met een roestbruine kruin en een zwarte oogstreep, op gazons. De veldgors heeft een roze snavel en een witte oogring, op oude velden. De moerasgors heeft een roestbruine kruin en een grijs gezicht, in moerassen. De roodoorgors heeft een clownsgezicht en witte staarthoeken, op droge open grond."
+      }
+    },
+    "winter-sparrows": {
+      "title": {
+        "en": "Winter sparrows and juncos",
+        "nl": "Wintergorzen en junco"
+      },
+      "intro": {
+        "en": "These sparrows fill the fields and feeders in winter. White-throated Sparrow has a striped head, a white throat and a clear whistled song. White-crowned Sparrow has bold black-and-white head stripes. Dark-eyed Junco is slate or brown above and white below, with white outer tail feathers. Fox Sparrow is big and rusty and scratches in the leaf litter.",
+        "nl": "Deze gorzen vullen in de winter de velden en voederplaatsen. De witkeelgors heeft een gestreepte kop, een witte keel en een heldere gefloten zang. De witkruingors heeft opvallende zwart-witte kopstrepen. De grijze junco is leigrijs of bruin van boven en wit van onder, met witte buitenste staartveren. De roodstaartgors is groot en roestkleurig en scharrelt in het bladstrooisel."
+      }
+    },
+    "streaky-sparrows": {
+      "title": {
+        "en": "Streaky sparrows of fields and edges",
+        "nl": "Gestreepte gorzen van velden en randen"
+      },
+      "intro": {
+        "en": "Song Sparrow is the common one, with breast streaks that meet in a central spot and a tail it pumps in flight. Lincoln's Sparrow has fine buff streaks and lives in thickets. Savannah Sparrow has a yellow patch in front of the eye and lives in grass. Vesper Sparrow shows white outer tail feathers on dirt roads. Grasshopper Sparrow has a flat head and a buzzing, insect-like song, in tall grass.",
+        "nl": "De zanggors is de gewone, met borststrepen die samenkomen in een centrale vlek en een staart die hij tijdens het vliegen laat pompen. De Lincolngors heeft fijne bruingele strepen en leeft in struikgewas. De savannahgors heeft een gele vlek voor het oog en leeft in gras. De avondgors toont witte buitenste staartveren op zandwegen. De sprinkhaangors heeft een platte kop en een zoemende, insectachtige zang, in hoog gras."
+      }
+    },
+    "towhees-and-chat": {
+      "title": {
+        "en": "Towhees and Yellow-breasted Chat",
+        "nl": "Towies en geelborstzanger"
+      },
+      "intro": {
+        "en": "Towhees are big sparrows that scratch in leaf litter with both feet. Eastern Towhee has a black hood, rusty flanks and a song that sounds like 'drink your tea'. Spotted Towhee has white spots on its back and lives in the west. Yellow-breasted Chat is a large yellow-breasted bird of thickets, with a strange mix of whistles, cackles and croaks, heard far more than seen.",
+        "nl": "Towies zijn grote gorzen die met beide poten in het bladstrooisel scharrelen. De roodflanktowie heeft een zwarte kap, roestkleurige flanken en een zang die klinkt als 'drink your tea'. De gevlekte towie heeft witte vlekjes op de rug en leeft in het westen. De geelborstzanger is een grote vogel met een gele borst in struikgewas, met een vreemd mengsel van gefluit, gekakel en gekras, veel vaker gehoord dan gezien."
+      }
+    },
+    "blackbirds-grackles-and-cowbird": {
+      "title": {
+        "en": "Blackbirds, grackles and cowbird",
+        "nl": "Troepialen, grakels en koevogel"
+      },
+      "intro": {
+        "en": "Red-winged Blackbird is the abundant one: the male has red-and-yellow shoulders and sings from cattails and fence posts. Yellow-headed Blackbird lives in western marshes. Brewer's Blackbird has a pale eye and walks in parking lots in the west, and Rusty Blackbird is a declining winter bird of wet woods. Brown-headed Cowbird lays its eggs in other birds' nests. Common Grackle is bronze and long-tailed, and Great-tailed Grackle is a bigger, noisy bird of Texas and the south.",
+        "nl": "De epauletspreeuw is de talrijke: het mannetje heeft rood-gele schouders en zingt vanuit riet en op hekpalen. De geelkoptroepiaal leeft in moerassen in het westen. De Brewertroepiaal heeft een licht oog en loopt op parkeerplaatsen in het westen, en de zwarte troepiaal is een afnemende wintervogel van natte bossen. De bruinkopkoevogel legt zijn eieren in nesten van andere vogels. De glanstroepiaal is bronskleurig met een lange staart, en de langstaarttroepiaal is een grotere, luidruchtige vogel van Texas en het zuiden."
+      }
+    },
+    "meadowlarks-orioles-and-bobolink": {
+      "title": {
+        "en": "Meadowlarks, orioles and Bobolink",
+        "nl": "Weidespreeuwen, troepialen en Bobolink"
+      },
+      "intro": {
+        "en": "Eastern and Western Meadowlark look almost alike, with a yellow breast and a black V; the song tells them apart, and they overlap in the Midwest and Texas. Bobolink is a summer bird of hayfields, black below and white above in the male. Baltimore Oriole is orange and black and hangs its nest in a tree; Orchard Oriole is smaller, chestnut and black, in the south and east.",
+        "nl": "Witkaak- en geelkaakweidespreeuw lijken bijna op elkaar, met een gele borst en een zwarte V; de zang maakt het verschil, en ze overlappen in het Midwesten en in Texas. De Bobolink is een zomervogel van hooilanden, bij het mannetje zwart van onder en wit van boven. De Baltimoretroepiaal is oranje en zwart en hangt zijn nest in een boom; de tuintroepiaal is kleiner, kastanjebruin en zwart, in het zuiden en oosten."
+      }
+    },
+    "yellow-warblers-with-black-marks": {
+      "title": {
+        "en": "Yellow warblers with black marks",
+        "nl": "Gele zangers met zwarte tekening"
+      },
+      "intro": {
+        "en": "Wood-warblers are small, active insect-eaters that are best seen in May and September. Common Yellowthroat has a black mask and hides in marshes and thickets. Wilson's Warbler has a black cap, Hooded Warbler a black hood around a yellow face and Kentucky Warbler black sideburns, on the forest floor. Canada Warbler has a necklace of dark streaks, and Prothonotary Warbler is golden yellow with blue-grey wings, in swamps.",
+        "nl": "Amerikaanse zangers zijn kleine, actieve insecteneters die je het best in mei en september ziet. De gewone maskerzanger heeft een zwart masker en verstopt zich in moerassen en struikgewas. De Wilsons zanger heeft een zwarte kap, de monnikszanger een zwarte kap rond een geel gezicht en de Kentuckyzanger zwarte bakkebaarden, op de bosbodem. De Canadese zanger heeft een ketting van donkere strepen, en de citroenzanger is goudgeel met blauwgrijze vleugels, in moerasbossen."
+      }
+    },
+    "greenish-and-scrub-warblers": {
+      "title": {
+        "en": "Greenish and scrub warblers",
+        "nl": "Groenige zangers en struikzangers"
+      },
+      "intro": {
+        "en": "Here the colours are quieter. Orange-crowned Warbler is a dull olive bird with a hidden orange crown. Nashville Warbler has a grey head with a white eye-ring, and Tennessee Warbler is plain greenish and passes through on migration. Pine Warbler sings a trill in pine woods. Blue-winged Warbler is yellow with blue-grey wings, and Prairie Warbler is yellow with black flank streaks that bobs its tail in scrub.",
+        "nl": "Hier zijn de kleuren rustiger. De groene zanger is een doffe olijfkleurige vogel met een verborgen oranje kruin. De Nashvillezanger heeft een grijze kop en een witte oogring, en de Tennesseezanger is effen groenig en trekt door. De dennenzanger zingt een trilling in dennenbos. De blauwvleugelzanger is geel met blauwgrijze vleugels, en de prairiezanger is geel met zwarte flankstrepen en wipt met zijn staart in struikgewas."
+      }
+    },
+    "boldly-patterned-warblers": {
+      "title": {
+        "en": "Boldly patterned warblers",
+        "nl": "Zangers met opvallende kleuren"
+      },
+      "intro": {
+        "en": "Five of the showiest warblers of the eastern forest. Blackburnian Warbler has a fiery orange throat, Chestnut-sided Warbler has chestnut flanks and a yellow cap, and Magnolia Warbler is yellow with a black necklace and white tail band. Cape May Warbler is striped like a tiger. Bay-breasted Warbler has a chestnut crown and flanks. Cape May and Bay-breasted mainly pass through on migration.",
+        "nl": "Vijf van de opvallendste zangers van het oostelijke bos. De sparrenzanger heeft een vuurrode oranje keel, de roestflankzanger heeft kastanjebruine flanken en een gele kap, en de magnoliazanger is geel met een zwarte ketting en een witte staartband. De tijgerzanger is gestreept als een tijger. De kastanjezanger heeft een kastanjebruine kruin en flanken. Tijgerzanger en kastanjezanger trekken vooral door."
+      }
+    },
+    "ground-and-trunk-warblers": {
+      "title": {
+        "en": "Warblers on the ground and trunks",
+        "nl": "Zangers op de grond en langs stammen"
+      },
+      "intro": {
+        "en": "These warblers are not always in the trees. Ovenbird walks on the forest floor with a streaked breast and a loud 'teacher, teacher' song. Northern and Louisiana Waterthrush walk and bob along streams, the Louisiana whiter below with a broader white eyebrow. Worm-eating Warbler has a striped head and lives on wooded slopes. Black-and-white Warbler creeps along trunks like a nuthatch, and Palm Warbler bobs its tail in open, bushy places.",
+        "nl": "Deze zangers zitten niet altijd in de bomen. De ovenvogel loopt over de bosbodem met een gestreepte borst en een luide 'teacher, teacher'-zang. Noordelijke en Louisianawaterlijster lopen en wippen langs beken, de Louisiana met een witter onderlijf en een bredere witte wenkbrauw. De streepkopzanger heeft een gestreepte kop en leeft op beboste hellingen. De bonte zanger kruipt langs stammen als een boomklever, en de palmzanger wipt met zijn staart op open, struikachtige plekken."
+      }
+    },
+    "treetop-warblers": {
+      "title": {
+        "en": "Warblers of the treetops",
+        "nl": "Zangers van de boomtoppen"
+      },
+      "intro": {
+        "en": "These four stay high up in the canopy, so look up. Northern Parula is blue-grey with a yellow chest and nests in mossy trees. Yellow-throated Warbler has a grey back, a yellow throat and a white eyebrow, in pines and sycamores. Black-throated Green Warbler has a yellow face and black throat, in tall conifers. Cerulean Warbler is sky blue and rare, at the top of oak woods.",
+        "nl": "Deze vier blijven hoog in het bladerdak, dus kijk omhoog. De brilparulazanger is blauwgrijs met een gele borst en broedt in met mos begroeide bomen. De geelkeelzanger heeft een grijze rug, een gele keel en een witte wenkbrauw, in dennen en plataan. De gele zwartkeelzanger heeft een geel gezicht en een zwarte keel, in hoge naaldbomen. De azuurzanger is hemelsblauw en zeldzaam, in de top van eikenbos."
+      }
+    },
+    "common-migrant-warblers": {
+      "title": {
+        "en": "Yellow-rump, redstart and Blackpoll",
+        "nl": "Geelstuit, roodstaart en zwartkop"
+      },
+      "intro": {
+        "en": "Yellow-rumped Warbler is the warbler most visitors meet first: grey and streaked with a yellow patch on the rump, in big flocks along coasts and in thickets in winter. American Redstart is black with orange patches and fans its tail. Blackpoll Warbler passes through on migration, and in autumn flies out over the Atlantic to South America.",
+        "nl": "De geelstuitzanger is de zanger die de meeste bezoekers het eerst zien: grijs en gestreept met een gele vlek op de stuit, in grote groepen langs kusten en in struikgewas in de winter. De Amerikaanse roodstaart is zwart met oranje vlekken en spreidt zijn staart. De zwartkopzanger trekt door en vliegt in het najaar over de Atlantische Oceaan naar Zuid-Amerika."
+      }
+    },
+    "cardinal-and-tanagers": {
+      "title": {
+        "en": "Cardinal and tanagers",
+        "nl": "Kardinaal en tangaren"
+      },
+      "intro": {
+        "en": "Northern Cardinal is the red, crested bird of eastern gardens and feeders that stays all year; the female is brown with red touches. Summer Tanager is all red and lives in southern woods. Scarlet Tanager is bright red with black wings and sings high in eastern forest in summer.",
+        "nl": "De rode kardinaal is de rode vogel met kuif van tuinen en voederplaatsen in het oosten en blijft het hele jaar; het vrouwtje is bruin met rode accenten. De zomertangare is helemaal rood en leeft in zuidelijke bossen. De zwartvleugeltangare is felrood met zwarte vleugels en zingt in de zomer hoog in oostelijk bos."
+      }
+    },
+    "grosbeaks-bunting-and-dickcissel": {
+      "title": {
+        "en": "Grosbeaks, bunting and Dickcissel",
+        "nl": "Kardinalen, gors en Dickcissel"
+      },
+      "intro": {
+        "en": "Rose-breasted Grosbeak is black and white with a red bib, in woods in summer. Blue Grosbeak is deep blue with chestnut wing bars and a huge bill, in the south. Indigo Bunting is small and all blue, and sings from wires and treetops. Dickcissel looks like a small meadowlark, with a yellow breast and black bib, and sings in prairie in summer.",
+        "nl": "De roodborstkardinaal is zwart-wit met een rode bef, in de zomer in bossen. De blauwe bisschop is diepblauw met kastanjebruine vleugelbanden en een enorme snavel, in het zuiden. De indigogors is klein en helemaal blauw en zingt vanaf draden en boomtoppen. De Dickcissel lijkt op een kleine weidespreeuw, met een gele borst en een zwarte bef, en zingt in de zomer in de prairie."
+      }
+    }
+  },
+  "first_day": {
+    "title": {
+      "en": "Your first day in the United States",
+      "nl": "Je eerste dag in de Verenigde Staten"
+    },
+    "intro": {
+      "en": "Twenty birds you are very likely to meet on the first day: at feeders and in parks, on lakes and ponds, along roads and over fields.",
+      "nl": "Twintig vogels die je de eerste dag vrijwel zeker tegenkomt: bij voederplaatsen en in parken, op meren en vijvers, langs wegen en boven velden."
+    }
+  },
+  "endemics": {
+    "why_here": {
+      "en": "The United States shares most of its birds with Canada and Mexico, so only a few species breed inside its borders and nowhere else. On this trip there are two, both in the east and south: Carolina Chickadee and Fish Crow. Each is the twin of a more widespread bird, Black-capped Chickadee and American Crow, so they are a good test of looking and listening.",
+      "nl": "De Verenigde Staten delen de meeste vogels met Canada en Mexico, dus er zijn maar weinig soorten die binnen de landsgrenzen broeden en nergens anders. Op deze reis zijn dat er twee, allebei in het oosten en zuiden: de Carolinamees en de viskraai. Elk is de tweeling van een algemenere vogel, de Amerikaanse matkop en de Amerikaanse kraai, dus ze zijn een goede test voor kijken en luisteren."
+    },
+    "where": [
+      {
+        "title": {
+          "en": "Woods and gardens of the south-east",
+          "nl": "Bossen en tuinen van het zuidoosten"
+        },
+        "text": {
+          "en": "Carolina Chickadee lives in woods, parks and gardens across the south-east, where it comes to feeders. Its song has four notes, where Black-capped Chickadee sings two, and the two meet in a narrow band across the middle of the country.",
+          "nl": "De Carolinamees leeft in bossen, parken en tuinen in het hele zuidoosten en komt naar voederplaatsen. Zijn zang heeft vier tonen, waar de Amerikaanse matkop er twee zingt, en de twee ontmoeten elkaar in een smalle zone dwars door het midden van het land."
+        }
+      },
+      {
+        "title": {
+          "en": "Coasts, rivers and car parks of the east",
+          "nl": "Kusten, rivieren en parkeerplaatsen van het oosten"
+        },
+        "text": {
+          "en": "Fish Crow lives near water along the east and Gulf coasts and big rivers, and also in towns and parking lots. It looks like American Crow; its short, nasal 'uh-uh' call is the way to tell them apart.",
+          "nl": "De viskraai leeft bij water langs de oost- en Golfkust en grote rivieren, en ook in steden en op parkeerplaatsen. Hij lijkt op de Amerikaanse kraai; zijn korte, nasale 'uh-uh' is de manier om ze uit elkaar te houden."
+        }
+      }
+    ],
+    "families": [],
+    "units": {
+      "endemics-1": {
+        "title": {
+          "en": "Two birds found only in the US",
+          "nl": "Twee vogels die alleen in de VS leven"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "code": "rufcou1",
+  "name": {
+    "en": "Rufous Coucal",
+    "nl": "Rosse spoorkoekoek"
+  },
+  "latin": "Centropus unirufus",
+  "look_for": [
+    {
+      "en": "Entirely rufous, with a long **tail**",
+      "nl": "Helemaal roestbruin, met een lange **staart**"
+    },
+    {
+      "en": "Pale greenish-yellow **bill**",
+      "nl": "Bleek groengele **snavel**"
+    },
+    {
+      "en": "Yellow-orange ring around the **eye**",
+      "nl": "Geeloranje ring rond het **oog**"
+    }
+  ]
+}

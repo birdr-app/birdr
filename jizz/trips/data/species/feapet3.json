@@ -1,0 +1,22 @@
+{
+  "code": "feapet3",
+  "name": {
+    "en": "Cape Verde Petrel",
+    "nl": "Kaapverdische stormvogel"
+  },
+  "latin": "Pterodroma feae",
+  "look_for": [
+    {
+      "en": "Grey back with a dark **W** across the wings",
+      "nl": "Grijze rug met een donkere **W** over de vleugels"
+    },
+    {
+      "en": "White **belly**, dark **underwings**",
+      "nl": "Witte **buik**, donkere **onderzijde** van de vleugels"
+    },
+    {
+      "en": "Fast, swooping flight; at colonies only after dark",
+      "nl": "Snelle, scherende vlucht; bij kolonies alleen 's nachts"
+    }
+  ]
+}

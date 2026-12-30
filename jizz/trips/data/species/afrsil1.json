@@ -1,0 +1,22 @@
+{
+  "code": "afrsil1",
+  "name": {
+    "en": "African Silverbill",
+    "nl": "Zilverbekje"
+  },
+  "latin": "Euodice cantans",
+  "look_for": [
+    {
+      "en": "Small, pale sandy-brown **body**",
+      "nl": "Klein, bleek zandbruin **lijf**"
+    },
+    {
+      "en": "Silvery-grey **bill**",
+      "nl": "Zilvergrijze **snavel**"
+    },
+    {
+      "en": "Long, pointed dark **tail**",
+      "nl": "Lange, spitse donkere **staart**"
+    }
+  ]
+}

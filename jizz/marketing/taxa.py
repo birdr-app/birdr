@@ -80,7 +80,7 @@ def taxa_index() -> dict:
             'slug': group.slug,
             'names': {
                 field: getattr(group, field)
-                for field in ('name_en', 'name_nl', 'name_es', 'name_fr', 'name_de', 'name_it', 'name_pt_br', 'name_ja')
+                for field in ('name_en', 'name_nl', 'name_es', 'name_fr', 'name_de', 'name_it', 'name_pt_br', 'name_ja', 'name_lt')
             },
             'count': count,
             'url': reverse('marketing-group', kwargs={'slug': group.slug}),

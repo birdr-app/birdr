@@ -1,0 +1,22 @@
+{
+  "code": "phitai1",
+  "name": {
+    "en": "Visayan Tailorbird",
+    "nl": "Filipijnse snijdervogel"
+  },
+  "latin": "Orthotomus castaneiceps",
+  "look_for": [
+    {
+      "en": "Chestnut **cap** reaching below the eye",
+      "nl": "Kastanjebruine **pet** tot onder het oog"
+    },
+    {
+      "en": "Grey **nape**, greenish back",
+      "nl": "Grijze **nek**, groenige rug"
+    },
+    {
+      "en": "Grey streaked **throat**, pale greenish belly",
+      "nl": "Grijze gestreepte **keel**, bleekgroenige buik"
+    }
+  ]
+}

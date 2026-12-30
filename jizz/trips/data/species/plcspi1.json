@@ -1,0 +1,22 @@
+{
+  "code": "plcspi1",
+  "name": {
+    "en": "Plain-crowned Spinetail",
+    "nl": "Cayennestekelstaart"
+  },
+  "latin": "Synallaxis gujanensis",
+  "look_for": [
+    {
+      "en": "Plain brown **crown**, no rufous cap",
+      "nl": "Effen bruine **kruin**, geen rosse pet"
+    },
+    {
+      "en": "Rufous **wings** and long tail",
+      "nl": "Rosse **vleugels** en lange staart"
+    },
+    {
+      "en": "Greyish below; skulks in wet **scrub**",
+      "nl": "Grijzig van onderen; verstopt zich in nat **struweel**"
+    }
+  ]
+}

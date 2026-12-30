@@ -1,0 +1,22 @@
+{
+  "code": "lusbab1",
+  "name": {
+    "en": "Luzon Striped-Babbler",
+    "nl": "Gestreepte boomtimalia"
+  },
+  "latin": "Zosterornis striatus",
+  "look_for": [
+    {
+      "en": "Heavy black streaks on **breast** and belly",
+      "nl": "Zware zwarte strepen op **borst** en buik"
+    },
+    {
+      "en": "Grey face with a striped **moustache**",
+      "nl": "Grijs gezicht met gestreepte **baardstreep**"
+    },
+    {
+      "en": "Reddish-brown **back**, wings and tail",
+      "nl": "Roodbruine **rug**, vleugels en staart"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "code": "spipig3",
+  "name": {
+    "en": "Spotted Imperial-Pigeon",
+    "nl": "Hoefijzermuskaatduif"
+  },
+  "latin": "Ducula carola",
+  "look_for": [
+    {
+      "en": "Male: white crescent across a dark grey **breast**",
+      "nl": "Man: witte halve maan op donkergrijze **borst**"
+    },
+    {
+      "en": "Dark chestnut **belly**",
+      "nl": "Donker kastanjebruine **buik**"
+    },
+    {
+      "en": "Grey **wings** and back with black spots",
+      "nl": "Grijze **vleugels** en rug met zwarte vlekken"
+    }
+  ]
+}

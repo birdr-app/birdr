@@ -1,0 +1,22 @@
+{
+  "code": "whlori1",
+  "name": {
+    "en": "White-lored Oriole",
+    "nl": "Witteugelwielewaal"
+  },
+  "latin": "Oriolus albiloris",
+  "look_for": [
+    {
+      "en": "White spot between **bill** and eye",
+      "nl": "Witte vlek tussen **snavel** en oog"
+    },
+    {
+      "en": "Reddish **bill**, unlike other orioles here",
+      "nl": "Roodachtige **snavel**, anders dan andere wielewalen hier"
+    },
+    {
+      "en": "Yellow, with darker **wings** and tail",
+      "nl": "Geel, met donkerdere **vleugels** en staart"
+    }
+  ]
+}

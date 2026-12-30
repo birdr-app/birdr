@@ -1,0 +1,22 @@
+{
+  "code": "gowcac1",
+  "name": {
+    "en": "Golden-winged Cacique",
+    "nl": "Goudvleugelbuidelspreeuw"
+  },
+  "latin": "Cacicus chrysopterus",
+  "look_for": [
+    {
+      "en": "Golden-yellow patch on the **wing**",
+      "nl": "Goudgele vlek op de **vleugel**"
+    },
+    {
+      "en": "Yellow **rump**, black body",
+      "nl": "Gele **stuit**, zwart lijf"
+    },
+    {
+      "en": "Pale pointed **bill**",
+      "nl": "Lichte spitse **snavel**"
+    }
+  ]
+}

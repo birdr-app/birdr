@@ -1,0 +1,344 @@
+{
+  "course": "lt-beginners",
+  "week": 19,
+  "slug": "big-birds-of-the-wetland",
+  "part": 2,
+  "kind": "species",
+  "season": "any",
+  "minutes": 12,
+  "title": {
+    "lt": "Dideli šlapžemių paukščiai",
+    "en": "Big birds of the wetland"
+  },
+  "subtitle": {
+    "lt": "Keturi milžinai",
+    "en": "Four giants"
+  },
+  "intro": {
+    "lt": "Šioje pamokoje paukščiai dideli ir įspūdingi: pilkoji gervė, juodasis gandras, didysis baltasis garnys ir didysis kormoranas.\n\nKai kuriuos pamatyti lengva, kiti slapūs. Juodasis gandras įrašytas į Lietuvos raudonąją knygą ir gyvena ramiuose miškuose.",
+    "en": "These birds are big and impressive: Common Crane, Black Stork, Great White Egret and Great Cormorant.\n\nSome are easy, some shy. The Black Stork is in the Lithuanian Red Data Book and lives in quiet forests."
+  },
+  "words": [
+    {
+      "term": {
+        "lt": "uodegos kuokštas",
+        "en": "bustle"
+      },
+      "explain": {
+        "lt": "Puošnios plunksnos virš gervės uodegos.",
+        "en": "The drooping feathers over a crane's tail."
+      }
+    }
+  ],
+  "words_shown": "inline: bold on the bird cards, with the explanation under the look-for lines",
+  "birds": [
+    {
+      "species_id": 1936,
+      "ebird_code": "comcra",
+      "latin": "Grus grus",
+      "name": {
+        "lt": "Pilkoji gervė",
+        "en": "Crane"
+      },
+      "plumage": {
+        "lt": "suaugęs paukštis",
+        "en": "adult"
+      },
+      "look_for": [
+        {
+          "lt": "Aukšta, pilka, su **uodegos kuokštu**",
+          "en": "Tall and grey with a drooping **bustle**"
+        },
+        {
+          "lt": "Juoda galva su balta juosta ir raudona dėme",
+          "en": "Black head with white stripe and a red crown"
+        },
+        {
+          "lt": "Skrenda ištiesusi kaklą ir kojas",
+          "en": "Flies with neck and legs stretched"
+        }
+      ],
+      "where_when": {
+        "lt": "Pelkėse ir drėgnuose miškuose nuo kovo iki spalio; rudenį dideli pulkai laukuose, pavyzdžiui, prie Žuvinto.",
+        "en": "Bogs and wet forests from March to October; big autumn flocks on fields, for instance around Žuvintas."
+      },
+      "media": {
+        "card": [
+          300540,
+          300564,
+          300574
+        ],
+        "quiz": [
+          300555,
+          300531,
+          300529,
+          300622,
+          300510,
+          300547,
+          300553,
+          300546
+        ]
+      },
+      "sound": {
+        "type": "call",
+        "chosen": [
+          {
+            "media_id": 1216988,
+            "xeno_canto": "XC1042982",
+            "type": "call",
+            "country": "Germany",
+            "quality": "A",
+            "seconds": 135.0,
+            "background_species": 0,
+            "recordist": "WINDELS Martin"
+          },
+          {
+            "media_id": 1216994,
+            "xeno_canto": "XC1037520",
+            "type": "call",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 31.0,
+            "background_species": 0,
+            "recordist": "Lars Edenius"
+          },
+          {
+            "media_id": 1216983,
+            "xeno_canto": "XC1079347",
+            "type": "call",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 81.0,
+            "background_species": 0,
+            "recordist": "Marc Anderson"
+          }
+        ],
+        "want": "call",
+        "describe": {
+          "lt": "Garsus, trimituojantis „krū“, girdimas už kilometrų.",
+          "en": "A loud bugling \"kroo\" heard for kilometres."
+        },
+        "available": 20,
+        "pick": "xeno-canto call, Lithuania, Latvia, Poland first, quality A, no other birds",
+        "status": "chosen on stored xeno-canto details; listen before use"
+      },
+      "dont_confuse": {
+        "lt": "Pilkasis garnys: skrenda įtraukęs kaklą.",
+        "en": "Grey Heron: flies with its neck drawn in."
+      }
+    },
+    {
+      "species_id": 2503,
+      "ebird_code": "blasto1",
+      "latin": "Ciconia nigra",
+      "name": {
+        "lt": "Juodasis gandras",
+        "en": "Black Stork"
+      },
+      "plumage": {
+        "lt": "suaugęs paukštis",
+        "en": "adult"
+      },
+      "look_for": [
+        {
+          "lt": "Juodas su baltu pilvu",
+          "en": "Black with a white belly"
+        },
+        {
+          "lt": "Raudonas snapas ir kojos",
+          "en": "Red bill and legs"
+        },
+        {
+          "lt": "Žaliai violetinis blizgesys",
+          "en": "Green-purple gloss"
+        }
+      ],
+      "where_when": {
+        "lt": "Senuose miškuose prie upelių nuo balandžio iki rugsėjo; baikštus.",
+        "en": "Old forests near streams from April to September; very shy."
+      },
+      "media": {
+        "card": [
+          377839,
+          377924,
+          377819
+        ],
+        "quiz": [
+          377931,
+          377929,
+          377818,
+          377773,
+          377881,
+          377925,
+          377907
+        ]
+      },
+      "sound": {
+        "type": "",
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
+      },
+      "dont_confuse": {
+        "lt": "Baltasis gandras: baltas kūnas.",
+        "en": "White Stork: white body."
+      }
+    },
+    {
+      "species_id": 2648,
+      "ebird_code": "greegr",
+      "latin": "Ardea alba",
+      "name": {
+        "lt": "Didysis baltasis garnys",
+        "en": "Great White Egret"
+      },
+      "plumage": {
+        "lt": "suaugęs paukštis",
+        "en": "adult"
+      },
+      "look_for": [
+        {
+          "lt": "Visas baltas garnys",
+          "en": "An all-white heron"
+        },
+        {
+          "lt": "Ilgas smailus geltonas ar tamsus snapas",
+          "en": "Long dagger bill, yellow or dark"
+        },
+        {
+          "lt": "Ilgos tamsios kojos",
+          "en": "Long dark legs"
+        }
+      ],
+      "where_when": {
+        "lt": "Vis dažnesnis ežeruose ir žuvininkystės tvenkiniuose, ypač vasaros pabaigoje.",
+        "en": "Increasingly common on lakes and fish ponds, especially in late summer."
+      },
+      "media": {
+        "card": [
+          399122,
+          399201,
+          399138
+        ],
+        "quiz": [
+          399125,
+          399119,
+          399115,
+          399137,
+          399130,
+          399248,
+          399265,
+          399236
+        ]
+      },
+      "media_from": {
+        "course": "nl-beginners",
+        "week": 19
+      },
+      "sound": {
+        "type": "",
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
+      }
+    },
+    {
+      "species_id": 2552,
+      "ebird_code": "grecor",
+      "latin": "Phalacrocorax carbo",
+      "name": {
+        "lt": "Didysis kormoranas",
+        "en": "Cormorant"
+      },
+      "plumage": {
+        "lt": "suaugęs paukštis",
+        "en": "adult"
+      },
+      "look_for": [
+        {
+          "lt": "Juodas, ilgu kaklu",
+          "en": "Black with a long neck"
+        },
+        {
+          "lt": "Geltona plika oda prie snapo",
+          "en": "Yellow skin at the base of the bill"
+        },
+        {
+          "lt": "Džiovina išskleistus sparnus",
+          "en": "Dries its wings spread out"
+        }
+      ],
+      "where_when": {
+        "lt": "Nuo kovo iki spalio Kuršių mariose ir ežeruose; didžiausia kolonija Juodkrantėje.",
+        "en": "March to October on the Curonian Lagoon and lakes; the biggest colony is at Juodkrantė."
+      },
+      "media": {
+        "card": [
+          385786,
+          385769
+        ],
+        "quiz": [
+          385808,
+          385768,
+          385788,
+          385817,
+          385829,
+          385697,
+          385701,
+          385820
+        ]
+      },
+      "media_from": {
+        "course": "nl-beginners",
+        "week": 19
+      },
+      "sound": {
+        "type": "",
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
+      }
+    }
+  ],
+  "compare": {
+    "after_species_id": 2503,
+    "species_ids": [
+      2509,
+      2503
+    ],
+    "title": {
+      "lt": "Baltasis ar juodasis gandras?",
+      "en": "White or Black Stork?"
+    },
+    "text": {
+      "lt": "Baltasis gyvena sodybose, baltas su juodais sparnų galais. Juodasis baikštus miško gyventojas, juodas su baltu pilvu.",
+      "en": "The White Stork lives by farms and is white with black flight feathers. The Black Stork is a shy forest bird, black with a white belly."
+    }
+  },
+  "quiz": {
+    "questions": 8,
+    "photos_from": "quiz",
+    "answers_from": "this lesson",
+    "review_from": [
+      17,
+      18
+    ],
+    "review_questions": 2,
+    "position": "last step of the lesson"
+  },
+  "outside": {
+    "lt": "Ankstų rytą klausykis gervių. Ar girdi jų trimitavimą? Jei matai juodą gandrą, stebėk iš toli.",
+    "en": "Listen for cranes early in the morning. If you see a Black Stork, watch from a distance."
+  },
+  "outside_shown": "on the done screen, after the quiz",
+  "next": {
+    "lt": "Kitą savaitę: baigiamoji viktorina.",
+    "en": "Next week: the final test."
+  },
+  "flow": [
+    "intro",
+    "bird:1936",
+    "bird:2503",
+    "bird:2648",
+    "bird:2552",
+    "quiz",
+    "done"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "code": "motduc",
+  "name": {
+    "en": "Mottled Duck",
+    "nl": "Gevlekte eend"
+  },
+  "latin": "Anas fulvigula",
+  "look_for": [
+    {
+      "en": "Dark brown, like a female **Mallard**",
+      "nl": "Donkerbruin, als een vrouwtje **wilde eend**"
+    },
+    {
+      "en": "Plain buff **face**, dark cap",
+      "nl": "Egaal lichtbruin **gezicht**, donkere kruin"
+    },
+    {
+      "en": "Unmarked **bill**, yellow-olive in male",
+      "nl": "Ongetekende **snavel**, geelolijf bij het mannetje"
+    }
+  ]
+}

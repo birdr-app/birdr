@@ -1,0 +1,52 @@
+{
+  "areas": [
+    {
+      "name": "Stepantsminda, Kazbegi (GE)",
+      "lat": 42.66,
+      "lon": 44.64,
+      "weight": 1
+    },
+    {
+      "name": "Jvari Pass (GE)",
+      "lat": 42.51,
+      "lon": 44.45,
+      "weight": 1
+    },
+    {
+      "name": "Mestia, Svaneti (GE)",
+      "lat": 43.04,
+      "lon": 42.73,
+      "weight": 1
+    },
+    {
+      "name": "Omalo, Tusheti (GE)",
+      "lat": 42.37,
+      "lon": 45.63,
+      "weight": 1
+    },
+    {
+      "name": "Laza and Shahdag (AZ)",
+      "lat": 41.27,
+      "lon": 48.11,
+      "weight": 1
+    },
+    {
+      "name": "Khinalig (AZ)",
+      "lat": 41.18,
+      "lon": 48.13,
+      "weight": 1
+    },
+    {
+      "name": "Mount Aragats (AM)",
+      "lat": 40.47,
+      "lon": 44.18,
+      "weight": 1
+    },
+    {
+      "name": "Zangezur highlands, Kajaran (AM)",
+      "lat": 39.15,
+      "lon": 46.1,
+      "weight": 1
+    }
+  ]
+}

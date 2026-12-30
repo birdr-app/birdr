@@ -1,0 +1,22 @@
+{
+  "code": "pitman1",
+  "name": {
+    "en": "Pin-tailed Manakin",
+    "nl": "Pijlstaartmanakin"
+  },
+  "latin": "Ilicura militaris",
+  "look_for": [
+    {
+      "en": "Male black and white with red **crown** and rump",
+      "nl": "Man zwart-wit met rode **kruin** en stuit"
+    },
+    {
+      "en": "Two long spikes in the male's **tail**",
+      "nl": "Twee lange pennen in de **staart** van de man"
+    },
+    {
+      "en": "Female olive-green with a short point",
+      "nl": "Vrouw olijfgroen met een kort staartpuntje"
+    }
+  ]
+}

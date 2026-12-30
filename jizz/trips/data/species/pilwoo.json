@@ -1,0 +1,22 @@
+{
+  "code": "pilwoo",
+  "name": {
+    "en": "Pileated Woodpecker",
+    "nl": "Noord-Amerikaanse helmspecht"
+  },
+  "latin": "Dryocopus pileatus",
+  "look_for": [
+    {
+      "en": "Crow-sized woodpecker, mostly **black**",
+      "nl": "Specht zo groot als een kraai, vooral **zwart**"
+    },
+    {
+      "en": "Flaming red **crest**, white stripes on the face",
+      "nl": "Vuurrode **kuif**, witte strepen op de kop"
+    },
+    {
+      "en": "Digs big **oblong** holes in trees",
+      "nl": "Hakt grote **langwerpige** gaten in bomen"
+    }
+  ]
+}

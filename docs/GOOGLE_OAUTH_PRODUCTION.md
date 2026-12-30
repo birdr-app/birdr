@@ -38,7 +38,7 @@ location ~ ^/$ { proxy_pass http://jizz; }   # marketing home
 regex (one server block for motmot.club, birdr.pro and their www hosts) reads:
 
 ```nginx
-location ~ ^/(nl|es|pt-BR|ja|jp|it|de|fr|site|g|s|admin|flocks|data|open|updates|staff|api|auth|token|country|robots\.txt|sitemap(-[a-z]+)?\.xml)(/|$) {
+location ~ ^/(nl|es|pt-BR|ja|lt|jp|it|de|fr|site|g|s|admin|flocks|data|open|updates|staff|api|auth|token|country|robots\.txt|sitemap(-[a-z]+)?\.xml)(/|$) {
 ```
 
 **Legacy page paths (to apply, November 2026):** the website used to live without `/site/` (`/birds/<slug>/`,
@@ -373,6 +373,12 @@ If the redirect URI in the console does not match exactly (including trailing sl
 - Apple (Services ID `pro.birdr.login`): domain `motmot.club`, return URL `https://motmot.club/auth/complete/apple-id/`.
 
 Then set `OAUTH_URL=https://motmot.club` in production and restart.
+
+**Google first, Apple later.** To move only Google, register just the Google redirect URI and JavaScript origin above
+(and add `motmot.club` under **OAuth consent screen → Authorized domains**), then set
+`OAUTH_URL_GOOGLE=https://motmot.club` and restart. Apple keeps using `OAUTH_URL` (`birdr.pro`) until its Services ID
+accepts the motmot.club return URL. Check: `curl -sI 'https://motmot.club/auth/login/google-oauth2/'` must no longer
+redirect to `birdr.pro`, and signing in with Google from `https://motmot.club/` must come back logged in.
 
 **Fixing "Error 400: redirect_uri_mismatch"**
 

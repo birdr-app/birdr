@@ -1,0 +1,22 @@
+{
+  "code": "bagcot1",
+  "name": {
+    "en": "Black-and-gold Cotinga",
+    "nl": "Zwart-gouden cotinga"
+  },
+  "latin": "Lipaugus ater",
+  "look_for": [
+    {
+      "en": "Male glossy black with golden **wing** stripe",
+      "nl": "Man glanzend zwart met gouden **vleugelstreep**"
+    },
+    {
+      "en": "Male has a yellow **bill**",
+      "nl": "Man heeft een gele **snavel**"
+    },
+    {
+      "en": "Female olive-green; thin high whistle",
+      "nl": "Vrouw olijfgroen"
+    }
+  ]
+}

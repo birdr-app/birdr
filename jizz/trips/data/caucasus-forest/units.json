@@ -1,0 +1,236 @@
+{
+  "country": "CAUCASUS-FOREST",
+  "groups": [
+    {
+      "slug": "pigeons-and-doves",
+      "name": {
+        "en": "Pigeons and Doves",
+        "nl": "Duiven"
+      },
+      "species": [
+        "stodov1"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "shorebirds",
+      "name": {
+        "en": "Shorebirds",
+        "nl": "Steltlopers"
+      },
+      "species": [
+        "eurwoo"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "storks",
+      "name": {
+        "en": "Storks",
+        "nl": "Ooievaars"
+      },
+      "species": [
+        "blasto1"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "vultures-hawks-and-allies",
+      "name": {
+        "en": "Vultures, Hawks, and Allies",
+        "nl": "Gieren, Arenden, Buizerds, Haviken en aanverwanten"
+      },
+      "species": [
+        "leseag1",
+        "levspa1",
+        "norgos1"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "owls",
+      "name": {
+        "en": "Owls",
+        "nl": "Uilen"
+      },
+      "species": [
+        "tawowl1"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "woodpeckers",
+      "name": {
+        "en": "Woodpeckers",
+        "nl": "Spechten"
+      },
+      "species": [
+        "blawoo1",
+        "miswoo1",
+        "leswoo1"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "tits-chickadees-and-titmice",
+      "name": {
+        "en": "Tits, Chickadees, and Titmice",
+        "nl": "Mezen"
+      },
+      "species": [
+        "castit2"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "leaf-warblers",
+      "name": {
+        "en": "Leaf Warblers",
+        "nl": "Boszangers"
+      },
+      "species": [
+        "grnwar1"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "kinglets",
+      "name": {
+        "en": "Kinglets",
+        "nl": "Goudhanen"
+      },
+      "species": [
+        "goldcr1"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "nuthatches",
+      "name": {
+        "en": "Nuthatches",
+        "nl": "Boom- en Rotsklevers"
+      },
+      "species": [
+        "krunut1"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "treecreepers",
+      "name": {
+        "en": "Treecreepers",
+        "nl": "Boomkruipers"
+      },
+      "species": [
+        "eurtre1"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "old-world-flycatchers",
+      "name": {
+        "en": "Old World Flycatchers",
+        "nl": "Vliegenvangers van de Oude Wereld"
+      },
+      "species": [
+        "semfly1",
+        "rebfly"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "finches-euphonias-and-allies",
+      "name": {
+        "en": "Finches, Euphonias, and Allies",
+        "nl": "Vinken, Euphonia's en aanverwanten"
+      },
+      "species": [
+        "hawfin",
+        "eurbul",
+        "redcro"
+      ],
+      "endemics": []
+    }
+  ],
+  "first_day": [],
+  "units": [
+    {
+      "slug": "pigeons-and-doves",
+      "title": {
+        "en": "Pigeons and Doves, Shorebirds, Storks and Vultures, Hawks, and Allies",
+        "nl": "Duiven, Steltlopers, Ooievaars en Gieren, Arenden, Buizerds, Haviken en aanverwanten"
+      },
+      "groups": [
+        "pigeons-and-doves",
+        "shorebirds",
+        "storks",
+        "vultures-hawks-and-allies"
+      ],
+      "species": [
+        "leseag1",
+        "stodov1",
+        "levspa1",
+        "blasto1",
+        "norgos1",
+        "eurwoo"
+      ]
+    },
+    {
+      "slug": "owls",
+      "title": {
+        "en": "Owls and Woodpeckers",
+        "nl": "Uilen en Spechten"
+      },
+      "groups": [
+        "owls",
+        "woodpeckers"
+      ],
+      "species": [
+        "tawowl1",
+        "blawoo1",
+        "miswoo1",
+        "leswoo1"
+      ]
+    },
+    {
+      "slug": "tits-chickadees-and-titmice",
+      "title": {
+        "en": "Tits, Chickadees, and Titmice, Leaf Warblers, Kinglets and Nuthatches",
+        "nl": "Mezen, Boszangers, Goudhanen en Boom- en Rotsklevers"
+      },
+      "groups": [
+        "tits-chickadees-and-titmice",
+        "leaf-warblers",
+        "kinglets",
+        "nuthatches"
+      ],
+      "species": [
+        "grnwar1",
+        "goldcr1",
+        "krunut1",
+        "castit2"
+      ]
+    },
+    {
+      "slug": "treecreepers",
+      "title": {
+        "en": "Treecreepers, Old World Flycatchers and Finches, Euphonias, and Allies",
+        "nl": "Boomkruipers, Vliegenvangers van de Oude Wereld en Vinken, Euphonia's en aanverwanten"
+      },
+      "groups": [
+        "treecreepers",
+        "old-world-flycatchers",
+        "finches-euphonias-and-allies"
+      ],
+      "species": [
+        "redcro",
+        "rebfly",
+        "hawfin",
+        "eurbul",
+        "eurtre1",
+        "semfly1"
+      ]
+    }
+  ],
+  "endemic_units": []
+}

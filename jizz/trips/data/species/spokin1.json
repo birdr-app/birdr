@@ -1,0 +1,22 @@
+{
+  "code": "spokin1",
+  "name": {
+    "en": "Spotted Kingfisher",
+    "nl": "Luzonbosijsvogel"
+  },
+  "latin": "Actenoides lindsayi",
+  "look_for": [
+    {
+      "en": "Green **upperparts** spotted with buff",
+      "nl": "Groene **bovendelen** met vaalgele vlekken"
+    },
+    {
+      "en": "Scaly green pattern on white **underparts**",
+      "nl": "Groene schubtekening op witte **onderzijde**"
+    },
+    {
+      "en": "Orange **collar**, blue moustache, sits still in forest",
+      "nl": "Oranje **halsband**, blauwe snorstreep, zit stil"
+    }
+  ]
+}

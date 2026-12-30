@@ -124,6 +124,37 @@ TRIPS: dict[str, dict] = {
         'parent': 'ZA',
     },
     'KH': {'name': {'en': 'Cambodia', 'nl': 'Cambodja'}, 'languages': ('en', 'nl')},
+    'BR': {'name': {'en': 'Brazil', 'nl': 'Brazilië'}, 'languages': ('en', 'nl')},
+    'BR-ATLANTIC': {
+        'name': {'en': 'Atlantic Forest', 'nl': 'Atlantisch regenwoud'},
+        'languages': ('en', 'nl'),
+        'parent': 'BR',
+    },
+    'BR-PANTANAL': {
+        'name': {'en': 'Pantanal', 'nl': 'Pantanal'},
+        'languages': ('en', 'nl'),
+        'parent': 'BR',
+    },
+    'BR-CERRADO': {
+        'name': {'en': 'Cerrado', 'nl': 'Cerrado'},
+        'languages': ('en', 'nl'),
+        'parent': 'BR',
+    },
+    'BR-AMAZON': {
+        'name': {'en': 'Amazon', 'nl': 'Amazone'},
+        'languages': ('en', 'nl'),
+        'parent': 'BR',
+    },
+    'BR-NORTHEAST': {
+        'name': {'en': 'North-east', 'nl': 'Noordoosten'},
+        'languages': ('en', 'nl'),
+        'parent': 'BR',
+    },
+    'BR-SOUTH': {
+        'name': {'en': 'South', 'nl': 'Zuiden'},
+        'languages': ('en', 'nl'),
+        'parent': 'BR',
+    },
     'CO': {'name': {'en': 'Colombia', 'nl': 'Colombia'}, 'languages': ('en', 'nl')},
     'CO-CARIBBEAN': {
         'name': {'en': 'Caribbean coast and Santa Marta', 'nl': 'Caribische kust en Santa Marta'},
@@ -273,6 +304,9 @@ TRIPS: dict[str, dict] = {
         'languages': ('en', 'nl'),
         'countries': ['GB', 'IE'],
     },
+    # Some photos are unreviewed picks: see each scope.json and approve them on /trip-photos.
+    'FR': {'name': {'en': 'France', 'nl': 'Frankrijk'}, 'languages': ('en', 'nl')},
+    'IS': {'name': {'en': 'Iceland', 'nl': 'IJsland'}, 'languages': ('en', 'nl')},
     # South-eastern Europe: one trip over 11 countries (a row per country in the trip list), with three packs.
     # Some photos are unreviewed picks: see each scope.json and approve them on /trip-photos.
     'SEEUROPE': {
@@ -298,90 +332,252 @@ TRIPS: dict[str, dict] = {
         'parent': 'SEEUROPE',
         'countries': ['SI', 'HR', 'BA', 'ME', 'BG', 'RO', 'RS'],
     },
-    # The Alps: Switzerland and Austria as one trip (a row per country in the trip list), with four packs. Draft:
-    # the photos are unreviewed picks, see each scope.json and approve them on /trip-photos.
+    # The Alps: Switzerland and Austria as one trip (a row per country in the trip list), with four packs.
+    # Some photos are unreviewed picks, see each scope.json and approve them on /trip-photos.
     'ALPS': {
-        'name': {'en': 'Switzerland and Austria: the Alps', 'nl': 'Zwitserland en Oostenrijk: de Alpen'},
+        'name': {'en': 'Alps', 'nl': 'Alpen'},
         'languages': ('en', 'nl'),
         'countries': ['CH', 'AT'],
-        'draft': True,
     },
     'ALPS-HIGH': {
         'name': {'en': 'High Alps above the tree line', 'nl': 'Hoge Alpen boven de boomgrens'},
         'languages': ('en', 'nl'),
         'parent': 'ALPS',
         'countries': ['CH', 'AT'],
-        'draft': True,
     },
     'ALPS-FOREST': {
         'name': {'en': 'Mountain forests and alpine valleys', 'nl': 'Berg- en dalbossen van de Alpen'},
         'languages': ('en', 'nl'),
         'parent': 'ALPS',
         'countries': ['CH', 'AT'],
-        'draft': True,
     },
     'ALPS-LAKES': {
         'name': {'en': 'Lakes and wetlands', 'nl': 'Meren en moerassen'},
         'languages': ('en', 'nl'),
         'parent': 'ALPS',
         'countries': ['CH', 'AT'],
-        'draft': True,
     },
     'ALPS-WARM': {
         'name': {'en': 'Warm valleys and the Pannonian steppe', 'nl': 'Warme dalen en de Pannonische steppe'},
         'languages': ('en', 'nl'),
         'parent': 'ALPS',
         'countries': ['AT', 'CH'],
-        'draft': True,
     },
     # The Nordics: Norway, Sweden and Finland as one trip (a row per country in the trip list), with three packs.
-    # Draft: the photos are unreviewed picks, see each scope.json and approve them on /trip-photos.
+    # Some photos are unreviewed picks, see each scope.json and approve them on /trip-photos.
     'NORDICS': {
-        'name': {'en': 'Norway, Sweden and Finland: the Nordics', 'nl': 'Noorwegen, Zweden en Finland: de Noordse landen'},
+        'name': {'en': 'Nordics', 'nl': 'Noordse landen'},
         'languages': ('en', 'nl'),
         'countries': ['NO', 'SE', 'FI'],
-        'draft': True,
     },
     'NORDICS-TAIGA': {
         'name': {'en': 'Taiga forests and bogs', 'nl': 'Taigabossen en venen'},
         'languages': ('en', 'nl'),
         'parent': 'NORDICS',
         'countries': ['FI', 'SE', 'NO'],
-        'draft': True,
     },
     'NORDICS-FJELL': {
         'name': {'en': 'Fjell and tundra', 'nl': 'Fjell en toendra'},
         'languages': ('en', 'nl'),
         'parent': 'NORDICS',
         'countries': ['NO', 'SE', 'FI'],
-        'draft': True,
     },
     'NORDICS-COAST': {
         'name': {'en': 'Seabird cliffs and the Arctic coast', 'nl': 'Vogelrotsen en de Arctische kust'},
         'languages': ('en', 'nl'),
         'parent': 'NORDICS',
         'countries': ['NO', 'SE', 'FI'],
-        'draft': True,
     },
-    # Madagascar: country trip over the classic route plus three packs. Photos not yet approved on /trip-photos.
-    'MG': {'name': {'en': 'Madagascar', 'nl': 'Madagaskar'}, 'languages': ('en', 'nl'), 'draft': True},
+    # The United States: country trip of the widespread birds (best-month records in at least four of the six lower-48
+    # regions) plus eight region packs by group of states. Published: some photos are unreviewed picks, approve them on /trip-photos.
+    'US': {'name': {'en': 'United States', 'nl': 'Verenigde Staten'}, 'languages': ('en', 'nl')},
+    'US-NORTHEAST': {
+        'name': {'en': 'Northeast', 'nl': 'Noordoosten'},
+        'languages': ('en', 'nl'),
+        'parent': 'US',
+    },
+    'US-SOUTHEAST': {
+        'name': {'en': 'Southeast and Florida', 'nl': 'Zuidoosten en Florida'},
+        'languages': ('en', 'nl'),
+        'parent': 'US',
+    },
+    'US-TEXAS': {
+        'name': {'en': 'Texas and the Gulf Coast', 'nl': 'Texas en de Golfkust'},
+        'languages': ('en', 'nl'),
+        'parent': 'US',
+    },
+    'US-MIDWEST': {
+        'name': {'en': 'Great Lakes and the Plains', 'nl': 'Grote Meren en de Prairies'},
+        'languages': ('en', 'nl'),
+        'parent': 'US',
+    },
+    'US-ROCKIES': {
+        'name': {'en': 'Rockies and the Southwest', 'nl': 'Rocky Mountains en het Zuidwesten'},
+        'languages': ('en', 'nl'),
+        'parent': 'US',
+    },
+    'US-PACIFIC': {
+        'name': {'en': 'Pacific coast and Northwest', 'nl': 'Pacifische kust en Noordwesten'},
+        'languages': ('en', 'nl'),
+        'parent': 'US',
+    },
+    'US-ALASKA': {
+        'name': {'en': 'Alaska', 'nl': 'Alaska'},
+        'languages': ('en', 'nl'),
+        'parent': 'US',
+    },
+    'US-HAWAII': {
+        'name': {'en': 'Hawaii', 'nl': 'Hawaï'},
+        'languages': ('en', 'nl'),
+        'parent': 'US',
+    },
+    # West Africa: Mauritania to Nigeria as one trip (a row per country in the trip list), with five packs.
+    # Cabo Verde is a pack but not a row: its birds are not the mainland's. Some photos are unreviewed picks,
+    # see each scope.json and approve them on /trip-photos.
+    'WESTAFRICA': {
+        'name': {'en': 'West Africa', 'nl': 'West-Afrika'},
+        'languages': ('en', 'nl'),
+        'countries': ['MR', 'SN', 'GM', 'GW', 'GN', 'SL', 'LR', 'CI', 'GH', 'TG', 'BJ', 'NG', 'ML', 'BF', 'NE'],
+    },
+    'WESTAFRICA-GAMBIA': {
+        'name': {'en': 'The Gambia and Senegal', 'nl': 'Gambia en Senegal'},
+        'languages': ('en', 'nl'),
+        'parent': 'WESTAFRICA',
+        'countries': ['GM', 'SN'],
+    },
+    'WESTAFRICA-FOREST': {
+        'name': {'en': 'Upper Guinea rainforest', 'nl': 'Regenwoud van Boven-Guinea'},
+        'languages': ('en', 'nl'),
+        'parent': 'WESTAFRICA',
+        'countries': ['GH', 'CI', 'LR', 'SL', 'GN'],
+    },
+    'WESTAFRICA-SAHEL': {
+        'name': {'en': 'Savanna and Sahel', 'nl': 'Savanne en Sahel'},
+        'languages': ('en', 'nl'),
+        'parent': 'WESTAFRICA',
+        'countries': ['ML', 'BF', 'NE', 'NG', 'BJ', 'GH', 'TG', 'SN', 'MR'],
+    },
+    'WESTAFRICA-COAST': {
+        'name': {'en': 'Coastal wetlands and waders', 'nl': 'Kustwetlanden en steltlopers'},
+        'languages': ('en', 'nl'),
+        'parent': 'WESTAFRICA',
+        'countries': ['MR', 'SN', 'GM', 'GW', 'GH', 'TG', 'BJ', 'NG', 'GN', 'SL'],
+    },
+    'WESTAFRICA-CAPEVERDE': {
+        'name': {'en': 'Cabo Verde', 'nl': 'Kaapverdië'},
+        'languages': ('en', 'nl'),
+        'parent': 'WESTAFRICA',
+        'countries': ['CV'],
+    },
+    # Madagascar: country trip over the classic route plus three packs. Photos are unreviewed picks, approve them on /trip-photos.
+    'MG': {'name': {'en': 'Madagascar', 'nl': 'Madagaskar'}, 'languages': ('en', 'nl')},
     'MG-NORTH': {
         'name': {'en': 'Far north: Masoala to Ankarana', 'nl': 'Verre noorden: Masoala tot Ankarana'},
         'languages': ('en', 'nl'),
         'parent': 'MG',
-        'draft': True,
     },
     'MG-WEST': {
         'name': {'en': 'Dry forests of the west', 'nl': 'Droogbossen van het westen'},
         'languages': ('en', 'nl'),
         'parent': 'MG',
-        'draft': True,
     },
     'MG-SOUTH': {
         'name': {'en': 'Spiny forest and the south-west', 'nl': 'Doornbos en het zuidwesten'},
         'languages': ('en', 'nl'),
         'parent': 'MG',
-        'draft': True,
+    },
+    # The Caucasus: Armenia, Georgia and Azerbaijan as one trip, with four packs.
+    'CAUCASUS': {
+        'name': {'en': 'Caucasus', 'nl': 'Kaukasus'},
+        'languages': ('en', 'nl'),
+        'countries': ['AM', 'GE', 'AZ'],
+    },
+    'CAUCASUS-HIGH': {
+        'name': {'en': 'High Caucasus', 'nl': 'Hoge Kaukasus'},
+        'languages': ('en', 'nl'),
+        'parent': 'CAUCASUS',
+        'countries': ['AM', 'GE', 'AZ'],
+    },
+    'CAUCASUS-FOREST': {
+        'name': {'en': 'Caucasus forests', 'nl': 'Bossen van de Kaukasus'},
+        'languages': ('en', 'nl'),
+        'parent': 'CAUCASUS',
+        'countries': ['AM', 'GE', 'AZ'],
+    },
+    'CAUCASUS-STEPPE': {
+        'name': {'en': 'Steppe, semi-desert and gorges', 'nl': 'Steppe, halfwoestijn en kloven'},
+        'languages': ('en', 'nl'),
+        'parent': 'CAUCASUS',
+        'countries': ['AM', 'GE', 'AZ'],
+    },
+    'CAUCASUS-WETLANDS': {
+        'name': {'en': 'Batumi, coasts and wetlands', 'nl': 'Batumi, kusten en moerassen'},
+        'languages': ('en', 'nl'),
+        'parent': 'CAUCASUS',
+        'countries': ['AM', 'GE', 'AZ'],
+    },
+    # The Arabian Peninsula: seven countries as one trip (a row per country in the trip list), with five packs.
+    # Some photos are unreviewed picks: see each scope.json and approve them on /trip-photos.
+    'ARABIA': {
+        'name': {'en': 'Arabian Peninsula', 'nl': 'Arabisch Schiereiland'},
+        'languages': ('en', 'nl'),
+        'countries': ['SA', 'YE', 'OM', 'AE', 'QA', 'BH', 'KW'],
+    },
+    'ARABIA-SOUTHWEST': {
+        'name': {'en': 'Asir and Yemen highlands', 'nl': 'Asir en het Jemenitische hoogland'},
+        'languages': ('en', 'nl'),
+        'parent': 'ARABIA',
+        'countries': ['SA', 'YE'],
+    },
+    'ARABIA-DHOFAR': {
+        'name': {'en': 'Dhofar and the monsoon south', 'nl': 'Dhofar en het moessonzuiden'},
+        'languages': ('en', 'nl'),
+        'parent': 'ARABIA',
+        'countries': ['OM', 'YE'],
+    },
+    'ARABIA-DESERT': {
+        'name': {'en': 'Desert and steppe', 'nl': 'Woestijn en steppe'},
+        'languages': ('en', 'nl'),
+        'parent': 'ARABIA',
+        'countries': ['SA', 'OM', 'AE', 'QA', 'KW', 'BH', 'YE'],
+    },
+    'ARABIA-COAST': {
+        'name': {'en': 'Coasts, mudflats and islands', 'nl': 'Kusten, wadplaten en eilanden'},
+        'languages': ('en', 'nl'),
+        'parent': 'ARABIA',
+        'countries': ['OM', 'AE', 'SA', 'QA', 'BH', 'KW', 'YE'],
+    },
+    'ARABIA-SOCOTRA': {
+        'name': {'en': 'Socotra', 'nl': 'Socotra'},
+        'languages': ('en', 'nl'),
+        'parent': 'ARABIA',
+        'countries': ['YE'],
+    },
+    # The Philippines: the widespread birds, with four packs by island group.
+    # Many photos are unreviewed picks: see each scope.json and approve them on /trip-photos.
+    'PH': {
+        'name': {'en': 'Philippines', 'nl': 'Filipijnen'},
+        'languages': ('en', 'nl'),
+    },
+    'PH-LUZON': {
+        'name': {'en': 'Luzon', 'nl': 'Luzon'},
+        'languages': ('en', 'nl'),
+        'parent': 'PH',
+    },
+    'PH-PALAWAN': {
+        'name': {'en': 'Palawan', 'nl': 'Palawan'},
+        'languages': ('en', 'nl'),
+        'parent': 'PH',
+    },
+    'PH-VISAYAS': {
+        'name': {'en': 'Visayas and Mindoro', 'nl': 'Visayas en Mindoro'},
+        'languages': ('en', 'nl'),
+        'parent': 'PH',
+    },
+    'PH-MINDANAO': {
+        'name': {'en': 'Mindanao, Bohol, Leyte and Samar', 'nl': 'Mindanao, Bohol, Leyte en Samar'},
+        'languages': ('en', 'nl'),
+        'parent': 'PH',
     },
 }
 

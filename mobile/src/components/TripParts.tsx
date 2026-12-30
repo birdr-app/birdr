@@ -52,7 +52,7 @@ export const tripStyles = StyleSheet.create({
 });
 
 /** A rounded photo, optionally with a label on it. Tap it to see the whole photo, zoomable. */
-export function TripPhoto({ media, ratio = 16 / 10, label, alt }: { media: TripMedia; ratio?: number; label?: string; alt?: string }) {
+export function TripPhoto({ media, ratio = 16 / 10, label, alt, height }: { media: TripMedia; ratio?: number; label?: string; alt?: string; height?: number }) {
   const { t } = useTranslation();
   const [open, setOpen] = useState(false);
   return (
@@ -63,7 +63,7 @@ export function TripPhoto({ media, ratio = 16 / 10, label, alt }: { media: TripM
         accessibilityRole="imagebutton"
         accessibilityLabel={alt || t('expand_image_fullscreen_label')}
         accessibilityHint={t('expand_image_fullscreen_hint')}
-        style={[styles.photoFrame, { aspectRatio: ratio }]}
+        style={[styles.photoFrame, height ? { height } : { aspectRatio: ratio }]}
       >
         <Image source={{ uri: ratio === 1 ? playPreviewSrc(media.url) : playFullSrc(media.url) }} style={styles.photo} resizeMode="contain" accessibilityIgnoresInvertColors />
         {label ? (

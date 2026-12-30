@@ -1,0 +1,22 @@
+{
+  "code": "sprgro",
+  "name": {
+    "en": "Spruce Grouse",
+    "nl": "Bossneeuwhoen"
+  },
+  "latin": "Canachites canadensis",
+  "look_for": [
+    {
+      "en": "Male black **throat** and breast, white-spotted flanks",
+      "nl": "Mannetje met zwarte **keel** en borst, witgevlekte flanken"
+    },
+    {
+      "en": "Red **eye comb** on the male",
+      "nl": "Rode **oogwrat** bij het mannetje"
+    },
+    {
+      "en": "Tame, walks quietly on **forest** tracks",
+      "nl": "Tam, loopt rustig over **bospaden**"
+    }
+  ]
+}

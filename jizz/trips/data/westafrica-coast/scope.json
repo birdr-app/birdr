@@ -1,0 +1,82 @@
+{
+  "country": "WESTAFRICA-COAST",
+  "notes": "Coastal wetlands and waders: Banc d'Arguin, Nouakchott and Diawling (Mauritania), Djoudj and the Langue de Barbarie, the Saloum delta (Senegal), Tanji (Gambia), Cacheu and the Bijagos (Guinea-Bissau), Sakumo, Songor and Keta (Ghana), the Lome, Lagos and Cotonou lagoons. West Africa is where the East Atlantic flyway ends: the waders, terns, gulls and ducks of the Dutch Wadden Sea winter here, with the pelicans and flamingos of the Sahel coast. Hand-picked; many are Palearctic visitors present from August to April. PHOTOS: 3 species had fewer than 4 approved photos on production and got unreviewed picks from the candidate pool (chosen from contact sheets, not approved): lecter2, royter2, whfplo1. Doubtful picks (few usable photos, flight shots, look-alike risk): lecter2, royter2, whfplo1.",
+  "manual": true,
+  "add": [
+    "grwpel1",
+    "pibpel1",
+    "grefla3",
+    "lesfla1",
+    "eurspo1",
+    "gloibi",
+    "euroys1",
+    "pieavo1",
+    "kenplo1",
+    "whfplo1",
+    "bkbplo",
+    "corplo",
+    "whimbr5",
+    "eurcur",
+    "batgod",
+    "bktgod",
+    "rudtur",
+    "redkno",
+    "sander",
+    "litsti",
+    "cursan",
+    "dunlin",
+    "ruff",
+    "marsan",
+    "comred1",
+    "spored",
+    "tersan",
+    "colpra",
+    "slbgul1",
+    "grhgul",
+    "bkhgul",
+    "lbbgul",
+    "audgul1",
+    "yelgul1",
+    "santer1",
+    "royter2",
+    "caster1",
+    "gubter2",
+    "lecter2",
+    "litter1",
+    "comter",
+    "whiter2",
+    "whwter",
+    "blkter",
+    "parjae",
+    "pomjae",
+    "norgan",
+    "grecor",
+    "norpin",
+    "gargan",
+    "norsho"
+  ],
+  "drop": [],
+  "first_day": [],
+  "lookalikes": [
+    {
+      "here": "royter2",
+      "home": "santer1"
+    },
+    {
+      "here": "grhgul",
+      "home": "bkhgul"
+    },
+    {
+      "here": "slbgul1",
+      "home": "bkhgul"
+    },
+    {
+      "here": "yelgul1",
+      "home": "euhgul1"
+    },
+    {
+      "here": "whfplo1",
+      "home": "kenplo1"
+    }
+  ]
+}

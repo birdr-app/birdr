@@ -1,0 +1,22 @@
+{
+  "code": "bbfgle1",
+  "name": {
+    "en": "Buff-browed Foliage-gleaner",
+    "nl": "Geelbrauwbladspeurder"
+  },
+  "latin": "Syndactyla rufosuperciliata",
+  "look_for": [
+    {
+      "en": "Long buff **eyebrow**",
+      "nl": "Lange beige **wenkbrauwstreep**"
+    },
+    {
+      "en": "Boldly streaked **underparts**",
+      "nl": "Duidelijk gestreepte **onderdelen**"
+    },
+    {
+      "en": "Olive-brown back, forages low in thickets",
+      "nl": "Olijfbruine rug, zoekt laag in dichte struiken"
+    }
+  ]
+}

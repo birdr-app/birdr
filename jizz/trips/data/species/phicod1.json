@@ -1,0 +1,22 @@
+{
+  "code": "phicod1",
+  "name": {
+    "en": "Philippine Collared Dove",
+    "nl": "Filipijnse tortel"
+  },
+  "latin": "Streptopelia dusumieri",
+  "look_for": [
+    {
+      "en": "Black scaly **half-collar** on hindneck",
+      "nl": "Zwarte geschubde **halve halsband** in de nek"
+    },
+    {
+      "en": "Greyish-white head, pinkish **breast**",
+      "nl": "Grijswitte kop, rozige **borst**"
+    },
+    {
+      "en": "Long **tail** with strong black-and-white pattern",
+      "nl": "Lange **staart** met sterk zwart-wit patroon"
+    }
+  ]
+}

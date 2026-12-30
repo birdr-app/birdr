@@ -1,0 +1,22 @@
+{
+  "code": "shtstr1",
+  "name": {
+    "en": "Sharp-tailed Streamcreeper",
+    "nl": "Beekstekelstaart"
+  },
+  "latin": "Lochmias nematura",
+  "look_for": [
+    {
+      "en": "Dark brown with white-spotted **underparts**",
+      "nl": "Donkerbruin met wit gevlekte **onderdelen**"
+    },
+    {
+      "en": "Long white **eyebrow**",
+      "nl": "Lange witte **wenkbrauwstreep**"
+    },
+    {
+      "en": "Walks along rocky streams, flicking its tail",
+      "nl": "Loopt langs rotsige beken en wipt met de staart"
+    }
+  ]
+}

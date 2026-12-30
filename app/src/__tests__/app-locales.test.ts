@@ -22,6 +22,8 @@ describe('app locale matching', () => {
     expect(resolveAppLocale({ profileAppLanguage: 'fr', stored: 'nl', deviceTag: 'de' })).toBe('fr');
     expect(resolveAppLocale({ profileAppLanguage: '', stored: 'nl', deviceTag: 'de' })).toBe('nl');
     expect(resolveAppLocale({ profileAppLanguage: '', stored: '', deviceTag: 'ja-JP' })).toBe('ja');
+    expect(matchAppLocale('lt-LT')).toBe('lt');
+    expect(speciesLanguageFromAppLocale('lt')).toBe('lt');
     expect(resolveAppLocale({ profileAppLanguage: '', stored: '', deviceTag: 'it-IT' })).toBe('it');
   });
 

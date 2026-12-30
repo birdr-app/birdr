@@ -1,7 +1,9 @@
 """The beginners bird courses on the website: an overview and one page per lesson.
 
 Each course is written in one language and has its own pages (Dutch: /site/vogelcursus/,
-British English: /site/bird-course/). The texts around the lessons are in ``SITES``.
+British English: /site/bird-course/, Lithuanian: /site/pauksciu-kursas/ and its English edition
+/site/lithuania-bird-course/, advanced: /site/advanced-bird-course/ and its Dutch edition
+/site/gevorderde-vogelcursus/, French edition /site/cours-ornithologie-avance/). The texts around the lessons are in ``SITES``.
 """
 
 from __future__ import annotations
@@ -18,13 +20,17 @@ from django.utils.text import slugify
 from django.views.decorators.http import require_GET
 
 from jizz.courses.content import LessonNotFound, course_lessons, course_payload, lesson_payload, text
-from jizz.marketing.i18n import locale_from_request, localize_path
+from jizz.marketing.i18n import INDEXED_LOCALES, locale_from_request, localize_path
 from jizz.marketing.pages import SITE_HOME, base_context, canonical_origin, dumps_json_ld
 
 COURSE = 'nl-beginners'
 LOCALE = 'nl'
 UK_COURSE = 'uk-beginners'
+LT_COURSE = 'lt-beginners'
+LT_COURSE_EN = 'lt-beginners-en'
 ADVANCED_COURSE = 'nw-europe-advanced'
+ADVANCED_COURSE_NL = 'nw-europe-advanced-nl'
+ADVANCED_COURSE_FR = 'nw-europe-advanced-fr'
 
 # The "Early beta" banner and its feedback form, shown on every course: the courses are all still
 # being finished (the photos have to be selected and checked). `topic` goes in front of the feedback.
@@ -66,6 +72,44 @@ BETA_TEXTS = {
         'name': 'Naam',
         'email': 'E-mail',
         'optional': 'optioneel',
+    },
+    'lt': {
+        'badge': 'Early Beta Preview',
+        'title': 'Šis kursas dar kuriamas',
+        'body': (
+            'Matai ankstyvą peržiūrą. Pamokos ir viktorinos veikia, bet kursas dar nebaigtas: '
+            'nuotraukas dar reikia atrinkti ir patikrinti, todėl kai kurios gali būti prastos arba rodyti ne tą apdarą. '
+            'Tekstai ir pamokos dar keisis.'
+        ),
+        'cta': 'Ką manai?',
+        'intro': 'Džiaugiamės, kad išbandai! Papasakok, kas patinka, ko trūksta ar kas neveikia.',
+        'placeholder': 'Tavo atsiliepimas…',
+        'send': 'Siųsti atsiliepimą',
+        'thanks': 'Ačiū. Perskaitome kiekvieną žinutę.',
+        'missing': 'Parašyk trumpą žinutę.',
+        'email_error': 'Šis el. pašto adresas atrodo neteisingas.',
+        'name': 'Vardas',
+        'email': 'El. paštas',
+        'optional': 'neprivaloma',
+    },
+    'fr': {
+        'badge': 'Early Beta Preview',
+        'title': 'Ce cours est encore en développement',
+        'body': (
+            'Tu consultes une préversion. Les leçons et les quiz fonctionnent, mais le cours n’est pas terminé : '
+            'les photos doivent encore être sélectionnées et vérifiées, donc certaines images peuvent être faibles '
+            'ou ne pas montrer le bon plumage. Les textes et les leçons vont encore changer.'
+        ),
+        'cta': 'Qu’en penses-tu ?',
+        'intro': 'Merci d’essayer ce cours ! Dis-nous ce qui te plaît, ce qui manque ou ce qui ne va pas.',
+        'placeholder': 'Ton avis…',
+        'send': 'Envoyer mon avis',
+        'thanks': 'Merci. Nous lisons chaque message.',
+        'missing': 'Écris un court message.',
+        'email_error': 'Cette adresse e-mail ne semble pas valide.',
+        'name': 'Nom',
+        'email': 'E-mail',
+        'optional': 'facultatif',
     },
 }
 
@@ -234,6 +278,92 @@ SITES = {
             'no_questions': 'There are no quiz questions for this lesson yet.',
         },
     },
+    LT_COURSE: {
+        'locale': 'lt',
+        'index_name': 'marketing-course-lt',
+        'lesson_name': 'marketing-course-lt-lesson',
+        'ui': {
+            'beta': _beta_ui('lt', 'Beginners course, Lithuania, Lithuanian (early beta preview)'),
+            'index_title': 'Paukščių kursas pradedantiesiems: pažink Lietuvos paukščius | Motmot',
+            'index_description': (
+                'Nemokamas internetinis paukščių pažinimo kursas pradedantiesiems: per dvidešimt trumpų pamokų išmoksi '
+                'atpažinti Lietuvos paukščius, nuo zylės kieme iki gervės pelkėje. Su nuotraukomis, garsais ir viktorina.'
+            ),
+            'crumb_course': 'Paukščių kursas',
+            'crumb_lesson': '{week} pamoka',
+            'syllabus_name': '{week} pamoka: {title}',
+            'lesson_title': '{week} pamoka: {title} | Paukščių kursas | Motmot',
+            'lesson_description': '{subtitle}. {week} pamoka iš nemokamo Motmot paukščių kurso pradedantiesiems, su nuotraukomis, garsais ir viktorina.',
+            'h1': 'Lietuvos paukščiai: kursas pradedantiesiems',
+            'lead': (
+                'Per dvidešimt trumpų pamokų išmok atpažinti Lietuvos paukščius. Pradėsi nuo zylės ir strazdo savo kieme, '
+                'o baigsi gervėmis ir gandrais šlapžemėse. Kiekviena pamoka trunka apie dešimt minučių, su nuotraukomis, '
+                'garsais ir viktorina. Nemokamai ir be paskyros.'
+            ),
+            'start': 'Pradėti 1 pamoką',
+            'how_title': 'Kaip vyksta pamoka',
+            'steps': [
+                ('Įžanga', 'Kur esame ir ką sužinosi: kiemas, tvenkinys, pieva.'),
+                ('Paukštis po paukščio', 'Trys dalykai, į kuriuos verta žiūrėti, nuotrauka ir balsas.'),
+                ('Viktorina', 'Tik pabaigoje: ar atskirsi paukščius, net panašius?'),
+                ('Į lauką', 'Maža užduotis ateinančiai savaitei.'),
+            ],
+            'all_title': 'Visos pamokos',
+            'all_lead': 'Po vieną pamoką per savaitę, savo tempu. Tavo pažanga išsaugoma šioje naršyklėje.',
+            'parts': [(1, '1 dalis: pagrindai'), (11, '2 dalis: buveinės')],
+            'birds_count': 'Paukščių: {n}',
+            'minutes_short': '{n} min.',
+            'kicker': 'Paukščių kursas · {week} pamoka · {minutes} min.',
+            'today': 'Šiandien paukščių: {n}',
+            'anchor': 'paukstis',
+            'to_quiz': 'Į viktoriną',
+            'photo_by': 'Nuotrauka:',
+            'unknown': 'nežinomas',
+            'bird_word': 'Paukštis',
+            'of_word': 'iš',
+            'look_for': 'Kaip atpažinti',
+            'where_when': 'Kur ir kada',
+            'recording': 'Įrašas:',
+            'dont_confuse': 'Nesupainiok:',
+            'quiz': 'Viktorina',
+            'quiz_questions': 'Klausimų: {n}',
+            'quiz_sound_only': ', tik garsai',
+            'quiz_with_review': ', su keliais paukščiais iš ankstesnių pamokų',
+            'quiz_tail': '. Tavo atsakymai lieka šioje naršyklėje.',
+            'quiz_start': 'Pradėti viktoriną',
+            'outside': 'Šią savaitę lauke',
+            'lessons_nav': 'Pamokos',
+            'prev': '← {week} pamoka',
+            'all_lessons': 'Visos pamokos',
+            'next': '{week} pamoka →',
+            'sound_label': {'song': 'Giesmė', 'call': 'Šūksnis', 'other': 'Garsas'},
+        },
+        'js': {
+            'done_line': 'Baigta · teisingų atsakymų: {score} iš {total}',
+            'continue': 'Tęsti: {week} pamoka',
+            'progress': 'Baigta pamokų: {done} iš {total}',
+            'question_n_of': '{n} klausimas iš {total}',
+            'review': ' · kartojimas',
+            'which_see': 'Koks čia paukštis?',
+            'which_hear': 'Kokį paukštį girdi?',
+            'right': 'Taip, tai {name}.',
+            'wrong': 'Tai buvo {name}.',
+            'next_question': 'Kitas klausimas',
+            'see_score': 'Pamatyti rezultatą',
+            'good': 'Puiku! {week} pamoka baigta.',
+            'try_again': '{week} pamoka baigta. Dar kartą peržiūrėk paukščius, kuriuos suklydai, ir pabandyk iš naujo.',
+            'again': 'Viktorina dar kartą',
+            'next_lesson': 'Į kitą pamoką',
+            'no_questions': 'Šiai pamokai dar nėra viktorinos klausimų.',
+        },
+    },
+    LT_COURSE_EN: {
+        'locale': 'en',
+        'index_name': 'marketing-course-lt-en',
+        'lesson_name': 'marketing-course-lt-en-lesson',
+        'ui': None,
+        'js': None,
+    },
     ADVANCED_COURSE: {
         'locale': 'en',
         'index_name': 'marketing-course-advanced',
@@ -337,6 +467,246 @@ SITES = {
             'next_lesson': 'Back to the course',
         },
     },
+    ADVANCED_COURSE_NL: {
+        'locale': 'nl',
+        'index_name': 'marketing-course-advanced-nl',
+        'lesson_name': 'marketing-course-advanced-nl-lesson',
+        'practice_name': 'marketing-course-advanced-nl-practice',
+        'srs': True,
+        'ui': {
+            'level': 'Gevorderd',
+            'beta': _beta_ui('nl', 'Advanced birding course, Dutch (early beta preview)'),
+            'index_title': 'Gevorderde vogelcursus voor Noordwest-Europa: meeuwen, zangers, steltlopers en dwaalgasten | Motmot',
+            'index_description': (
+                'Gratis gevorderde vogelcursus voor Nederland, België, het Verenigd Koninkrijk, Duitsland, Frankrijk en Scandinavië: '
+                'grote meeuwen, Siberische boszangers, strandlopers, zeevogels vanaf de kust, vrouwtjeseenden en zeldzaamheden, '
+                'met foto’s, geluiden en gespreide herhaling.'
+            ),
+            'crumb_course': 'Gevorderde vogelcursus',
+            'crumb_lesson': 'Les {week}',
+            'syllabus_name': 'Les {week}: {title}',
+            'lesson_title': 'Les {week}: {title} | Gevorderde vogelcursus | Motmot',
+            'lesson_description': '{subtitle}. Les {week} van Motmots gevorderde vogelcursus voor Noordwest-Europa, met foto’s, geluiden en gespreide herhaling.',
+            'h1': 'Gevorderd vogels kijken: Noordwest-Europa',
+            'lead': (
+                'Je kent een Tjiftjaf van een Fitis en een Bonte strandloper van een Kleine strandloper. Nu ga je groep voor groep: '
+                'grote meeuwen, Siberische boszangers, strandlopers en ruiters, zeevogels vanaf de kust bij een najaarsstorm, '
+                'vrouwtjeseenden en de dwaalgasten die opduiken als de wind goed staat. Veertig lessen met foto’s, geluiden en '
+                'veel herhaling, zodat de vogels die je gezien hebt terugkomen vlak voordat je ze vergeet. Gratis, en zonder account.'
+            ),
+            'start': 'Begin met les 1',
+            'practice': 'Oefenen',
+            'how_title': 'Zo werkt een les',
+            'steps': [
+                ('Groep voor groep', 'Eén familie tegelijk: wat de vogels die op elkaar lijken uit elkaar houdt, en de woorden om dat te beschrijven.'),
+                ('Seizoenen en trek', 'Wanneer elke vogel er is, en waar in Noordwest-Europa hij gewoon is of een dwaalgast.'),
+                ('Foto’s en geluiden', 'Vragen met een foto, een opname of allebei, ook van vrouwtjes, jonge vogels en winterkleden.'),
+                ('Herhaling', 'Vogels die je fout hebt komen snel terug, vogels die je kent later. Bij Oefenen vind je de vogels die aan de beurt zijn.'),
+            ],
+            'all_title': 'Alle lessen',
+            'all_lead': 'Elke vijfde les is een herhaling. Je voortgang en de vogels die je moet herhalen worden bewaard in deze browser, en in je account als je bent ingelogd.',
+            'parts': [
+                (1, 'Blok 1: meeuwen'), (6, 'Blok 2: zangers'), (11, 'Blok 3: steltlopers'), (16, 'Blok 4: zeevogels vanaf de kust'),
+                (21, 'Blok 5: eenden en ganzen'), (26, 'Blok 6: vogels van het open veld'), (31, 'Blok 7: dwaalgasten'), (36, 'Blok 8: voor de echte kenner'),
+            ],
+            'birds_count': '{n} vogels',
+            'minutes_short': '{n} min',
+            'kicker': 'Gevorderd vogels kijken · Les {week} · {minutes} minuten',
+            'today': 'Vandaag: {n} vogels',
+            'anchor': 'vogel',
+            'to_quiz': 'Naar de quiz',
+            'photo_by': 'Foto:',
+            'unknown': 'onbekend',
+            'bird_word': 'Vogel',
+            'of_word': 'van',
+            'look_for': 'Zo herken je hem',
+            'where_when': 'Waar en wanneer',
+            'recording': 'Opname:',
+            'dont_confuse': 'Niet verwarren met:',
+            'quiz': 'Quiz',
+            'quiz_questions': '{n} vragen',
+            'quiz_sound_only': ', alleen geluid',
+            'quiz_with_review': ', met vogels die je moet herhalen erdoorheen',
+            'quiz_tail': '. Je antwoorden bepalen wanneer elke vogel terugkomt.',
+            'quiz_start': 'Start de quiz',
+            'outside': 'Deze week buiten',
+            'lessons_nav': 'Lessen',
+            'prev': '← Les {week}',
+            'all_lessons': 'Alle lessen',
+            'next': 'Les {week} →',
+            'sound_label': {'song': 'Zang', 'call': 'Roep', 'other': 'Geluid'},
+            'practice_title': 'Oefenen',
+            'practice_lead': 'Tien vragen over de vogels die aan de beurt zijn om terug te komen. Goede antwoorden schuiven een vogel verder weg, foute antwoorden brengen hem morgen terug.',
+            'practice_start': 'Begin met oefenen',
+            'practice_back': 'Terug naar de cursus',
+        },
+        'js': {
+            'done_line': 'Klaar · {score} van {total} goed',
+            'continue': 'Verder met les {week}',
+            'progress': '{done} van {total} lessen gedaan',
+            'question_n_of': 'Vraag {n} van {total}',
+            'review': ' · herhaling',
+            'which_see': 'Welke vogel is dit?',
+            'which_hear': 'Welke vogel hoor je?',
+            'which_both': 'Welke vogel is dit? Kijk en luister.',
+            'right': 'Goed, {name}.',
+            'wrong': 'Dat was {name}.',
+            'next_question': 'Volgende vraag',
+            'see_score': 'Bekijk je score',
+            'good': 'Goed gedaan! Les {week} is klaar.',
+            'try_again': 'Les {week} is klaar. Kijk nog eens naar de vogels die je fout had en probeer het opnieuw.',
+            'again': 'Quiz opnieuw',
+            'next_lesson': 'Door naar de volgende les',
+            'no_questions': 'Er zijn nog geen quizvragen voor deze les.',
+            'show_plumage': True,
+            'photo_shows': 'Deze foto toont: {label}.',
+            'loading': 'Laden…',
+            'due_count': '{n} vogels om te herhalen',
+            'none_due': 'Er is nu niets aan de beurt. Kom later terug, of bekijk een les nog eens.',
+            'plumage_words': {
+                'male': 'mannetje', 'female': 'vrouwtje',
+                'adult': 'adult', 'immature': 'onvolwassen', 'juvenile': 'juveniel', 'chick': 'kuiken',
+                'breeding': 'zomerkleed', 'non-breeding': 'winterkleed', 'eclipse': 'eclipskleed',
+            },
+        },
+        'practice_js': {
+            'good': 'Goed gedaan! Het oefenen is klaar.',
+            'try_again': 'Het oefenen is klaar. De vogels die je fout had komen snel terug.',
+            'again': 'Nog eens oefenen',
+            'next_lesson': 'Terug naar de cursus',
+        },
+    },
+    ADVANCED_COURSE_FR: {
+        'locale': 'fr',
+        'index_name': 'marketing-course-advanced-fr',
+        'lesson_name': 'marketing-course-advanced-fr-lesson',
+        'practice_name': 'marketing-course-advanced-fr-practice',
+        'srs': True,
+        'ui': {
+            'level': 'Avancé',
+            'beta': _beta_ui('fr', 'Advanced birding course, French (early beta preview)'),
+            'index_title': 'Cours d’ornithologie avancé pour l’Europe du Nord-Ouest : goélands, fauvettes, limicoles et oiseaux égarés | Motmot',
+            'index_description': (
+                'Cours d’ornithologie avancé gratuit pour la France, la Belgique, les Pays-Bas, le Royaume-Uni, l’Allemagne et la Scandinavie : '
+                'grands goélands, pouillots sibériens, bécasseaux, oiseaux de mer vus de la côte, femelles de canards et raretés, '
+                'avec photos, sons et révisions espacées.'
+            ),
+            'crumb_course': 'Cours d’ornithologie avancé',
+            'crumb_lesson': 'Leçon {week}',
+            'syllabus_name': 'Leçon {week} : {title}',
+            'lesson_title': 'Leçon {week} : {title} | Cours d’ornithologie avancé | Motmot',
+            'lesson_description': '{subtitle}. Leçon {week} du cours d’ornithologie avancé de Motmot pour l’Europe du Nord-Ouest, avec photos, sons et révisions espacées.',
+            'h1': 'Ornithologie avancée : Europe du Nord-Ouest',
+            'lead': (
+                'Tu sais distinguer un Pouillot véloce d’un Pouillot fitis et un Bécasseau variable d’un Bécasseau minute. Maintenant, on avance groupe par groupe : '
+                'grands goélands, pouillots sibériens, bécasseaux et chevaliers, oiseaux de mer observés depuis la côte par tempête d’automne, '
+                'femelles de canards et oiseaux égarés qui apparaissent quand le vent tourne. Quarante leçons avec photos, sons et '
+                'beaucoup de révisions, pour que les oiseaux déjà vus reviennent juste avant que tu ne les oublies. Gratuit, et sans compte.'
+            ),
+            'start': 'Commencer la leçon 1',
+            'practice': 'S’entraîner',
+            'how_title': 'Comment se déroule une leçon',
+            'steps': [
+                ('Groupe par groupe', 'Une famille à la fois : ce qui distingue des oiseaux qui se ressemblent, et les mots pour le décrire.'),
+                ('Saisons et migration', 'Quand chaque oiseau est présent, et où en Europe du Nord-Ouest il est commun ou égaré.'),
+                ('Photos et sons', 'Des questions avec une photo, un enregistrement ou les deux, y compris sur les femelles, les jeunes et les plumages d’hiver.'),
+                ('Révision', 'Les oiseaux que tu rates reviennent vite, ceux que tu connais plus tard. Dans « S’entraîner », tu trouves les oiseaux à réviser.'),
+            ],
+            'all_title': 'Toutes les leçons',
+            'all_lead': 'Une leçon sur cinq est une révision. Ta progression et les oiseaux à réviser sont enregistrés dans ce navigateur, et dans ton compte si tu es connecté.',
+            'parts': [
+                (1, 'Bloc 1 : goélands et sternes'), (6, 'Bloc 2 : fauvettes et pouillots'), (11, 'Bloc 3 : limicoles'), (16, 'Bloc 4 : oiseaux de mer vus de la côte'),
+                (21, 'Bloc 5 : canards et oies'), (26, 'Bloc 6 : oiseaux des milieux ouverts'), (31, 'Bloc 7 : oiseaux égarés'), (36, 'Bloc 8 : pour les vrais connaisseurs'),
+            ],
+            'birds_count': '{n} oiseaux',
+            'minutes_short': '{n} min',
+            'kicker': 'Ornithologie avancée · Leçon {week} · {minutes} minutes',
+            'today': 'Aujourd’hui : {n} oiseaux',
+            'anchor': 'oiseau',
+            'to_quiz': 'Aller au quiz',
+            'photo_by': 'Photo :',
+            'unknown': 'inconnu',
+            'bird_word': 'Oiseau',
+            'of_word': 'sur',
+            'look_for': 'Comment le reconnaître',
+            'where_when': 'Où et quand',
+            'recording': 'Enregistrement :',
+            'dont_confuse': 'À ne pas confondre avec :',
+            'quiz': 'Quiz',
+            'quiz_questions': '{n} questions',
+            'quiz_sound_only': ', son uniquement',
+            'quiz_with_review': ', avec des oiseaux à réviser mêlés aux autres',
+            'quiz_tail': '. Tes réponses déterminent quand chaque oiseau reviendra.',
+            'quiz_start': 'Commencer le quiz',
+            'outside': 'Cette semaine, dehors',
+            'lessons_nav': 'Leçons',
+            'prev': '← Leçon {week}',
+            'all_lessons': 'Toutes les leçons',
+            'next': 'Leçon {week} →',
+            'sound_label': {'song': 'Chant', 'call': 'Cri', 'other': 'Son'},
+            'practice_title': 'S’entraîner',
+            'practice_lead': 'Dix questions sur les oiseaux dont c’est le tour de revenir. Une bonne réponse éloigne l’oiseau, une mauvaise le ramène demain.',
+            'practice_start': 'Commencer l’entraînement',
+            'practice_back': 'Retour au cours',
+        },
+        'js': {
+            'done_line': 'Terminé · {score} bonnes réponses sur {total}',
+            'continue': 'Continuer avec la leçon {week}',
+            'progress': '{done} leçons sur {total} terminées',
+            'question_n_of': 'Question {n} sur {total}',
+            'review': ' · révision',
+            'which_see': 'Quel est cet oiseau ?',
+            'which_hear': 'Quel oiseau entends-tu ?',
+            'which_both': 'Quel est cet oiseau ? Regarde et écoute.',
+            'right': 'Bravo, c’est {name}.',
+            'wrong': 'C’était {name}.',
+            'next_question': 'Question suivante',
+            'see_score': 'Voir mon score',
+            'good': 'Bien joué ! La leçon {week} est terminée.',
+            'try_again': 'La leçon {week} est terminée. Regarde encore les oiseaux que tu as ratés et réessaie.',
+            'again': 'Refaire le quiz',
+            'next_lesson': 'Passer à la leçon suivante',
+            'no_questions': 'Il n’y a pas encore de questions de quiz pour cette leçon.',
+            'show_plumage': True,
+            'photo_shows': 'Cette photo montre : {label}.',
+            'loading': 'Chargement…',
+            'due_count': '{n} oiseaux à réviser',
+            'none_due': 'Rien à réviser pour le moment. Reviens plus tard, ou relis une leçon.',
+            'plumage_words': {
+                'male': 'mâle', 'female': 'femelle',
+                'adult': 'adulte', 'immature': 'immature', 'juvenile': 'juvénile', 'chick': 'poussin',
+                'breeding': 'plumage nuptial', 'non-breeding': 'plumage internuptial', 'eclipse': 'plumage d’éclipse',
+            },
+        },
+        'practice_js': {
+            'good': 'Bien joué ! L’entraînement est terminé.',
+            'try_again': 'L’entraînement est terminé. Les oiseaux que tu as ratés reviendront bientôt.',
+            'again': 'S’entraîner encore',
+            'next_lesson': 'Retour au cours',
+        },
+    },
+}
+
+# The English edition of the Lithuanian course says what the British course says, about Lithuania.
+SITES[LT_COURSE_EN]['js'] = SITES[UK_COURSE]['js']
+SITES[LT_COURSE_EN]['ui'] = {
+    **SITES[UK_COURSE]['ui'],
+    'beta': _beta_ui('en', 'Beginners course, Lithuania, English (early beta preview)'),
+    'index_title': 'Bird course for beginners: learn the birds of Lithuania | Motmot',
+    'index_description': (
+        'Free online bird course for beginners: learn to recognise the birds of Lithuania in twenty short '
+        'lessons, from the Great Tit in your garden to the cranes on the bogs. With photos, sounds and a quiz.'
+    ),
+    'h1': 'Birds of Lithuania: a bird course for beginners',
+    'lead': (
+        'Learn to recognise the birds of Lithuania in twenty short lessons. You start with the tits and the '
+        'Blackbird near your home and finish with cranes and storks in the wetlands. Each lesson takes about ten '
+        'minutes, with photos, sounds and a quiz. Free, and no account needed.'
+    ),
+    'steps': [
+        ('Introduction', 'Where we are and what you will learn: the garden, the pond, the meadow.'),
+        *SITES[UK_COURSE]['ui']['steps'][1:],
+    ],
 }
 
 
@@ -368,13 +738,18 @@ def course_paths(course: str = COURSE) -> list[str]:
     return [reverse(SITES[course]['index_name'])] + [lesson_path(l['week'], course) for l in course_lessons(course)]
 
 
+def _indexed_courses() -> list[str]:
+    """Courses in a language Google may index; the others (French for now) stay out of the sitemaps."""
+    return [course for course, site in SITES.items() if site['locale'] in INDEXED_LOCALES]
+
+
 def all_course_paths() -> list[str]:
-    return [path for course in SITES for path in course_paths(course)]
+    return [path for course in _indexed_courses() for path in course_paths(course)]
 
 
 def course_path_locales() -> dict[str, tuple[str, ...]]:
     """The one language each course page exists in."""
-    return {path: (SITES[course]['locale'],) for course in SITES for path in course_paths(course)}
+    return {path: (SITES[course]['locale'],) for course in _indexed_courses() for path in course_paths(course)}
 
 
 def _bold(value: str) -> str:
@@ -485,11 +860,8 @@ def _course_lesson(request, course: str, week: int, slug: str):
 
     birds = []
     for bird in payload['birds']:
-        compare = payload['compare'] if payload['compare'] and payload['compare']['after_species_id'] == bird['species_id'] else None
-        pair = []
-        if compare:
-            by_id = {b['species_id']: b for b in payload['birds']}
-            pair = [by_id[i] for i in compare['species_ids'] if i in by_id]
+        # Comparison blocks shown after this bird's card, each with the photos of the two birds compared.
+        compares = [c for c in payload['compares'] if c['after_species_id'] == bird['species_id'] and len(c['pair']) == 2]
         bold = {m.lower() for line in bird['look_for'] for m in re.findall(r'\*\*(.+?)\*\*', line)}
         words = [
             w for w in payload['words']
@@ -500,8 +872,7 @@ def _course_lesson(request, course: str, week: int, slug: str):
             **bird,
             'look_for_html': [_bold(line) for line in bird['look_for']],
             'words': words,
-            'compare': compare,
-            'pair': pair,
+            'compares': compares,
             'photo': bird['images'][0] if bird['images'] else None,
             'sound_label': labels.get(bird['sound']['type'], labels['other']),
         })
@@ -593,6 +964,26 @@ def course_lesson_uk(request, week: int, slug: str):
 
 
 @require_GET
+def course_index_lt(request):
+    return _course_index(request, LT_COURSE)
+
+
+@require_GET
+def course_lesson_lt(request, week: int, slug: str):
+    return _course_lesson(request, LT_COURSE, week, slug)
+
+
+@require_GET
+def course_index_lt_en(request):
+    return _course_index(request, LT_COURSE_EN)
+
+
+@require_GET
+def course_lesson_lt_en(request, week: int, slug: str):
+    return _course_lesson(request, LT_COURSE_EN, week, slug)
+
+
+@require_GET
 def course_index_advanced(request):
     return _course_index(request, ADVANCED_COURSE)
 
@@ -607,11 +998,45 @@ def course_practice_advanced(request):
     return _course_practice(request, ADVANCED_COURSE)
 
 
+@require_GET
+def course_index_advanced_nl(request):
+    return _course_index(request, ADVANCED_COURSE_NL)
+
+
+@require_GET
+def course_lesson_advanced_nl(request, week: int, slug: str):
+    return _course_lesson(request, ADVANCED_COURSE_NL, week, slug)
+
+
+@require_GET
+def course_practice_advanced_nl(request):
+    return _course_practice(request, ADVANCED_COURSE_NL)
+
+
+@require_GET
+def course_index_advanced_fr(request):
+    return _course_index(request, ADVANCED_COURSE_FR)
+
+
+@require_GET
+def course_lesson_advanced_fr(request, week: int, slug: str):
+    return _course_lesson(request, ADVANCED_COURSE_FR, week, slug)
+
+
+@require_GET
+def course_practice_advanced_fr(request):
+    return _course_practice(request, ADVANCED_COURSE_FR)
+
+
 # The courses on offer, for the overview page: (course, level, region, language).
 COURSE_OVERVIEW = [
     (COURSE, 'Beginners', 'Netherlands', 'Dutch'),
     (UK_COURSE, 'Beginners', 'United Kingdom', 'English'),
+    (LT_COURSE, 'Beginners', 'Lithuania', 'Lithuanian'),
+    (LT_COURSE_EN, 'Beginners', 'Lithuania', 'English'),
     (ADVANCED_COURSE, 'Advanced', 'North-West Europe', 'English'),
+    (ADVANCED_COURSE_NL, 'Advanced', 'North-West Europe', 'Dutch'),
+    (ADVANCED_COURSE_FR, 'Advanced', 'North-West Europe', 'French'),
 ]
 COURSES_PATH = '/site/courses/'
 
@@ -640,122 +1065,24 @@ def courses_overview_api(request):
     return JsonResponse({'courses': course_overview()})
 
 
-# What the overview page says, per website language (the overview exists in the two languages the courses are in).
-OVERVIEW_TEXTS = {
-    'en': {
-        'title': 'Bird courses by country and language | Motmot',
-        'description': (
-            'Free bird identification courses from Motmot: beginners and advanced courses for the Netherlands, '
-            'the United Kingdom and North-West Europe, in English and Dutch. Ask for a course in your country or language.'
-        ),
-        'crumb': 'Courses',
-        'home': 'Home',
-        'h1': 'Bird courses',
-        'lead': (
-            'Free courses that teach you to recognise birds, with photos, sounds and quizzes. Each course is written in one '
-            'language for the birds of one region. Pick yours below, or ask for a course in another country or language.'
-        ),
-        'levels': {'Beginners': 'Beginners courses', 'Advanced': 'Advanced courses'},
-        'lessons': '{n} lessons',
-        'open': 'Open the course →',
-        'tag': 'Early beta',
-        'request_h2': 'Not your country or language?',
-        'request_intro': (
-            'Tell us which country or region, and which language, you would like a course for. The ones asked for most '
-            'come first. Leave your email if you want to hear when it is ready.'
-        ),
-        'request_thanks': 'Thank you, we have noted it. The countries and languages asked for most come first.',
-        'request_missing': 'Please fill in a country or region.',
-        'country': 'Country or region',
-        'country_ph': 'For example Spain, or Scandinavia',
-        'language': 'Language',
-        'language_ph': 'For example Spanish',
-        'level': 'Level',
-        'level_options': (('beginners', 'Beginners'), ('advanced', 'Advanced'), ('any', 'Either')),
-        'comment': 'Anything else?',
-        'send_request': 'Send request',
-        'labels': {},
-        'beta_title': 'These courses are still in development',
-        'beta_body': (
-            'You are looking at early previews. The lessons and quizzes work, but the courses are not finished: '
-            'the photos still have to be selected and checked, so some pictures may be weak or not show the right plumage. '
-            'Texts and lessons will change.'
-        ),
-        'beta_topic': 'Bird courses overview (early beta preview)',
-    },
-    'nl': {
-        'title': 'Vogelcursussen per land en taal | Motmot',
-        'description': (
-            'Gratis cursussen vogels herkennen van Motmot: cursussen voor beginners en gevorderden voor Nederland, '
-            'het Verenigd Koninkrijk en Noordwest-Europa, in het Nederlands en Engels. Vraag een cursus voor jouw land of taal.'
-        ),
-        'crumb': 'Cursussen',
-        'home': 'Home',
-        'h1': 'Vogelcursussen',
-        'lead': (
-            'Gratis cursussen waarmee je vogels leert herkennen, met foto’s, geluiden en quizzen. Elke cursus is in één taal '
-            'geschreven voor de vogels van één regio. Kies hieronder jouw cursus, of vraag een cursus voor een ander land of een andere taal.'
-        ),
-        'levels': {'Beginners': 'Cursussen voor beginners', 'Advanced': 'Cursussen voor gevorderden'},
-        'lessons': '{n} lessen',
-        'open': 'Open de cursus →',
-        'tag': 'Early beta',
-        'request_h2': 'Niet jouw land of taal?',
-        'request_intro': (
-            'Laat weten voor welk land of welke regio, en in welke taal, je een cursus wilt. Wat het vaakst wordt gevraagd '
-            'komt eerst. Laat je e-mailadres achter als je wilt horen wanneer de cursus klaar is.'
-        ),
-        'request_thanks': 'Dank je wel, we hebben het genoteerd. Wat het vaakst wordt gevraagd komt eerst.',
-        'request_missing': 'Vul een land of regio in.',
-        'country': 'Land of regio',
-        'country_ph': 'Bijvoorbeeld Spanje, of Scandinavië',
-        'language': 'Taal',
-        'language_ph': 'Bijvoorbeeld Spaans',
-        'level': 'Niveau',
-        'level_options': (('beginners', 'Beginners'), ('advanced', 'Gevorderden'), ('any', 'Maakt niet uit')),
-        'comment': 'Nog iets?',
-        'send_request': 'Stuur verzoek',
-        'labels': {
-            'Netherlands': 'Nederland', 'United Kingdom': 'Verenigd Koninkrijk', 'North-West Europe': 'Noordwest-Europa',
-            'Dutch': 'Nederlands', 'English': 'Engels',
-        },
-        'beta_title': 'Deze cursussen zijn nog in ontwikkeling',
-        'beta_body': (
-            'Je bekijkt vroege previews. De lessen en quizzen werken, maar de cursussen zijn nog niet af: '
-            'de foto’s moeten nog worden uitgezocht en gecontroleerd, dus sommige plaatjes zijn misschien zwak '
-            'of laten niet het juiste kleed zien. Teksten en lessen veranderen nog.'
-        ),
-        'beta_topic': 'Vogelcursussen overzicht (early beta preview)',
-    },
-}
-
-
 @require_GET
 def courses_overview(request):
-    """Every course on offer, with the early-beta notice and a form to ask for another country or language."""
-    locale = locale_from_request(request)
-    if locale not in OVERVIEW_TEXTS:
-        return redirect(localize_path(COURSES_PATH, 'en'))
-    t = OVERVIEW_TEXTS[locale]
-    labels = t['labels']
+    """Which countries and languages have a beginners or advanced course, and a form to ask for another."""
+    if response := _own_language_only(request, COURSES_PATH, 'en'):
+        return response
     groups: dict[str, list[dict]] = {}
     for row in course_overview():
-        row = {**row, 'lessons_label': _fmt(t['lessons'], n=row['lessons']), 'region': labels.get(row['region'], row['region']), 'language': labels.get(row['language'], row['language'])}
-        groups.setdefault(t['levels'][row['level']], []).append(row)
-    beta = {
-        **_beta_ui(locale, t['beta_topic']),
-        'title': t['beta_title'],
-        'body': t['beta_body'],
-    }
+        groups.setdefault(row['level'], []).append(row)
     context = _context(
         request,
-        title=t['title'],
-        description=t['description'],
+        title='Bird courses by country and language | Motmot',
+        description=(
+            'Free bird identification courses from Motmot: beginners and advanced courses for the Netherlands, '
+            'the United Kingdom, Lithuania and North-West Europe, in English, Dutch, French and Lithuanian. Ask for a course in your country or language.'
+        ),
         path=COURSES_PATH,
-        breadcrumbs=[(t['home'], SITE_HOME), (t['crumb'], COURSES_PATH)],
+        breadcrumbs=[('Home', SITE_HOME), ('Courses', COURSES_PATH)],
         groups=groups,
-        t=t,
-        ui={'beta': beta},
         sent=request.GET.get('sent', ''),
     )
     return render(request, 'marketing/courses_overview.html', context)
@@ -819,6 +1146,62 @@ APP_COURSE_TEXTS = {
         'opens_after': 'Opens after lesson {n}',
         'step_n_of': 'Step {n} of {total}',
         'unlock_hint': 'A lesson opens when you have done the one before.',
+    },
+    'lt': {
+        'bird_n_of': '{n} paukštis iš {total}',
+        'start_birds': 'Pradėti nuo 1 paukščio',
+        'back': 'Atgal',
+        'next_bird': 'Kitas paukštis',
+        'listen': 'Klausyti',
+        'listen_to': 'Klausyti: {name}',
+        'lesson_done': '{week} pamoka baigta',
+        'back_to_course': 'Atgal į kursą',
+        'finish_lesson': 'Baigti pamoką',
+        'lesson_load_error': 'Nepavyko įkelti pamokos.',
+        'course_load_error': 'Nepavyko įkelti kurso.',
+        'retry': 'Bandyti dar kartą',
+        'lessons_done': 'Baigta pamokų: {done} iš {total}',
+        'practice_button': 'Treniruotis',
+        'loading': 'Įkeliama…',
+        'none_due': 'Šiuo metu nėra ką kartoti. Sugrįžk vėliau arba peržiūrėk pamoką.',
+        'due_count': 'Paukščių pakartoti: {n}',
+        'which_both': 'Koks čia paukštis?',
+        'next_lesson_button': 'Kita pamoka',
+        'here_start': 'Pradėk čia',
+        'start_lesson': 'Pradėti pamoką',
+        'course_complete': 'Baigei visą kursą!',
+        'repeat_hint': 'Pamokas gali kartoti kada tik nori.',
+        'opens_after': 'Atsirakins po {n} pamokos',
+        'step_n_of': '{n} žingsnis iš {total}',
+        'unlock_hint': 'Pamoka atsirakina, kai baigi ankstesnę.',
+    },
+    'fr': {
+        'bird_n_of': 'Oiseau {n} sur {total}',
+        'start_birds': 'Commencer par l’oiseau 1',
+        'back': 'Retour',
+        'next_bird': 'Oiseau suivant',
+        'listen': 'Écouter',
+        'listen_to': 'Écouter : {name}',
+        'lesson_done': 'Leçon {week} terminée',
+        'back_to_course': 'Retour au cours',
+        'finish_lesson': 'Terminer la leçon',
+        'lesson_load_error': 'Impossible de charger la leçon.',
+        'course_load_error': 'Impossible de charger le cours.',
+        'retry': 'Réessayer',
+        'lessons_done': '{done} leçons sur {total} terminées',
+        'practice_button': 'S’entraîner',
+        'loading': 'Chargement…',
+        'none_due': 'Rien à réviser pour le moment. Reviens plus tard, ou relis une leçon.',
+        'due_count': '{n} oiseaux à réviser',
+        'which_both': 'Quel est cet oiseau ?',
+        'next_lesson_button': 'Leçon suivante',
+        'here_start': 'Commence ici',
+        'start_lesson': 'Commencer la leçon',
+        'course_complete': 'Tu as terminé tout le cours !',
+        'repeat_hint': 'Refais une leçon quand tu veux.',
+        'opens_after': 'S’ouvre après la leçon {n}',
+        'step_n_of': 'Étape {n} sur {total}',
+        'unlock_hint': 'Une leçon s’ouvre quand tu as terminé la précédente.',
     },
 }
 # What the apps take from a course's website texts (``ui`` entries; the quiz texts in ``js`` come whole).

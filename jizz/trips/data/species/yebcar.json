@@ -1,0 +1,22 @@
+{
+  "code": "yebcar",
+  "name": {
+    "en": "Yellow-billed Cardinal",
+    "nl": "Geelsnavelkardinaal"
+  },
+  "latin": "Paroaria capitata",
+  "look_for": [
+    {
+      "en": "Red **head** and crest, grey back",
+      "nl": "Rode **kop** en kuif, grijze rug"
+    },
+    {
+      "en": "White **breast** and belly",
+      "nl": "Witte **borst** en buik"
+    },
+    {
+      "en": "Yellow **bill**",
+      "nl": "Gele **snavel**"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "code": "moasun1",
+  "name": {
+    "en": "Apo Sunbird",
+    "nl": "Apohoningzuiger"
+  },
+  "latin": "Aethopyga boltoni",
+  "look_for": [
+    {
+      "en": "Grey **head**, yellow **underparts**, olive **back**",
+      "nl": "Grijze **kop**, gele **onderdelen**, olijfgroene **rug**"
+    },
+    {
+      "en": "Male: pale yellow stripe down the **throat**",
+      "nl": "Man: lichtgele streep over de **keel**"
+    },
+    {
+      "en": "Male: orange smudge on **chest**; white-tipped **tail**",
+      "nl": "Man: oranje veeg op **borst**; witte **staartpunt**"
+    }
+  ]
+}

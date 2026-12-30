@@ -1,0 +1,22 @@
+{
+  "code": "bicthr",
+  "name": {
+    "en": "Bicknell's Thrush",
+    "nl": "Bicknelldwerglijster"
+  },
+  "latin": "Catharus bicknelli",
+  "look_for": [
+    {
+      "en": "Plain brown thrush, spotted **breast**, grey cheeks",
+      "nl": "Effen bruine lijster, gevlekte **borst**, grijze wangen"
+    },
+    {
+      "en": "Reddish tinge to the **tail**",
+      "nl": "Roodachtige tint aan de **staart**"
+    },
+    {
+      "en": "Only in stunted **fir** forest on mountaintops",
+      "nl": "Alleen in laag **sparren**bos op bergtoppen"
+    }
+  ]
+}

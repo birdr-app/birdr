@@ -1,0 +1,22 @@
+{
+  "code": "oretho1",
+  "name": {
+    "en": "Orange-eyed Thornbird",
+    "nl": "Roodoogstekelkruin"
+  },
+  "latin": "Phacellodomus erythrophthalmus",
+  "look_for": [
+    {
+      "en": "Staring orange-red **eye**",
+      "nl": "Fel oranjerood **oog**"
+    },
+    {
+      "en": "Rufous **breast** fading to brown belly",
+      "nl": "Rosse **borst** overgaand in een bruine buik"
+    },
+    {
+      "en": "Brown back, rufous tail, noisy pairs",
+      "nl": "Bruine rug, rosse staart, luidruchtige paren"
+    }
+  ]
+}

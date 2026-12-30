@@ -1,0 +1,22 @@
+{
+  "code": "grylon1",
+  "name": {
+    "en": "Grey Longbill",
+    "nl": "Grijze langsnavelzanger"
+  },
+  "latin": "Macrosphenus concolor",
+  "look_for": [
+    {
+      "en": "Plain, dull bird without any bold marks",
+      "nl": "Effen, doffe vogel zonder opvallende tekening"
+    },
+    {
+      "en": "Rather long **bill** for a small warbler",
+      "nl": "Vrij lange **snavel** voor een kleine zanger"
+    },
+    {
+      "en": "Skulks in foliage and is easily overlooked",
+      "nl": "Zit verscholen in het gebladerte, makkelijk te missen"
+    }
+  ]
+}

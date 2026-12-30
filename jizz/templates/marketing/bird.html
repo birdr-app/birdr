@@ -71,7 +71,10 @@
   </aside>
 </section>
 {% elif needs_ai_description %}
-{# Hidden until the script runs, so crawlers never index the status text. #}
+{# Only logged-in visitors can start a text, so the generator, its "log in" prompt and the
+   out-of-credits notice live in a <template> that the script unpacks for them. Logged-out
+   visitors and crawlers get no text-less "How to identify" heading on a page that has none. #}
+<template id="ai-describe-tpl">
 <section class="ai-credits" id="ai-credits-empty" hidden>
   <img src="/images/birdr-stressed.png?v=2" width="320" height="243" alt="">
   <p>
@@ -100,11 +103,16 @@
     <p><button class="btn js-describe-login-btn" type="button">{% mt "Log in" %}</button></p>
   </div>
 </section>
+</template>
+<div id="ai-describe-mount"></div>
 <script>
 (function () {
-  var root = document.getElementById('ai-describe');
-  if (!root || !window.fetch) return;
   var auth = window.birdrAuth;
+  var tpl = document.getElementById('ai-describe-tpl');
+  var mount = document.getElementById('ai-describe-mount');
+  if (!tpl || !mount || !window.fetch || !auth || !auth.isLoggedIn()) return;
+  mount.appendChild(tpl.content.cloneNode(true));
+  var root = document.getElementById('ai-describe');
   var url = root.getAttribute('data-url');
   var started = Date.now();
   root.hidden = false;
@@ -152,17 +160,12 @@
     setTimeout(function () { call('GET').then(handle, function () { fail('failed'); }); }, 4000);
   }
 
-  // Generating costs AI credits, so only logged-in users may start one.
-  if (!auth || !auth.isLoggedIn()) {
-    show('.js-describe-progress', false);
-    show('.js-describe-login', true);
-  } else {
-    call('POST').then(handle, function () { fail('failed'); });
-  }
-  var loginBtn = root.querySelector('.js-describe-login-btn');
-  loginBtn.addEventListener('click', function () {
-    if (auth && typeof auth.open === 'function') auth.open();
+  // A session that expired since the page loaded gets the login prompt from the server.
+  root.querySelector('.js-describe-login-btn').addEventListener('click', function () {
+    if (typeof auth.open === 'function') auth.open();
   });
+  // Generating costs AI credits, so only logged-in users get here.
+  call('POST').then(handle, function () { fail('failed'); });
 })();
 </script>
 {% endif %}

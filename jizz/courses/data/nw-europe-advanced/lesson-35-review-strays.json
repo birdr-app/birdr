@@ -7,35 +7,35 @@
   "season": "any",
   "minutes": 24,
   "title": {
-    "en": "Review: strays"
+    "en": "Review: waders and strays"
   },
   "subtitle": {
-    "en": "Pratincoles, Siberian and American vagrants and southern overshoots in one quiz"
+    "en": "Common waders, eastern and American vagrants, and the strays of block 7 in one quiz"
   },
   "intro": {
-    "en": "Rarities are exciting, but you can't just look for them: you must learn what is common first. This quiz shows the strays and, as wrong answers, the commoner birds they are mistaken for. Twenty questions, with birds from all four lessons of block 7, and waders and field birds from earlier blocks.\n\nRarities are found by people who look at every bird. When you think you have something unusual, take photographs and record the call. Many rarities are identified from a recording or a photograph, long after the bird has gone.\n\nA score of fifteen is good. If you got the American waders wrong, don't worry: these are the hardest birds in the course, and even good birders need a closer look."
+    "en": "This is the end test for the waders. It asks about the common waders of weeks 11 to 14, the rare and eastern waders of week 31 and the American vagrants of week 33, and it mixes them on purpose: a Semipalmated Sandpiper beside Little and Temminck’s Stint, an American Golden Plover beside a European one. The eastern and southern strays of weeks 32 and 34 are in the quiz as well.\n\nRarities are found by people who look at every bird. When you think you have something unusual, take photographs and record the call. Many rarities are identified from a recording or a photograph, long after the bird has gone.\n\nA score of eighteen out of twenty-four is good. If you got the American waders wrong, don’t worry: these are the hardest birds in the course, and even good birders need a closer look."
   },
   "words": [],
   "birds": [],
   "compare": null,
   "quiz": {
-    "questions": 20,
+    "questions": 24,
     "photos_from": "quiz",
     "answers_from": "review",
     "review_from": [
+      11,
+      12,
+      13,
+      14,
       31,
       32,
       33,
-      34,
-      26,
-      27,
-      28,
-      29
+      34
     ],
-    "review_questions": 20,
+    "review_questions": 24,
     "modes": {
-      "photo": 10,
-      "photo_sound": 6,
+      "photo": 16,
+      "photo_sound": 4,
       "sound": 4
     },
     "position": "last step of the lesson"
@@ -44,7 +44,7 @@
     "en": "Choose the best wader, bush or coastal site near you, and visit it five times this autumn. Write down every species, and one thing that you did not expect."
   },
   "next": {
-    "en": "Next block: pro skills. Calls and night migration, bad photos, a mixed-plumage gauntlet and a round of everything else."
+    "en": "Next block: pro skills. Calls and night migration, the calls of autumn migrants, a mixed-plumage gauntlet and a round of everything else."
   },
   "flow": [
     "intro",

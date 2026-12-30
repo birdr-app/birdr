@@ -77,23 +77,34 @@
             "type": "song",
             "country": "Germany",
             "quality": "A",
-            "seconds": 78.5,
+            "seconds": 78.0,
             "background_species": 0,
             "recordist": "Beatrix Saadi-Varchmin"
           },
           {
-            "media_id": 1295424,
-            "xeno_canto": "XC1029397",
-            "type": "call, song",
+            "media_id": 1295428,
+            "xeno_canto": "XC1026106",
+            "type": "song",
+            "country": "United Kingdom",
+            "quality": "A",
+            "seconds": 237.0,
+            "background_species": 2,
+            "recordist": "David Boyle"
+          },
+          {
+            "media_id": 1295432,
+            "xeno_canto": "XC994586",
+            "type": "song",
             "country": "Spain",
             "quality": "A",
-            "seconds": 80.5,
-            "background_species": 0,
-            "recordist": "João Tomás"
+            "seconds": 182.0,
+            "background_species": 2,
+            "recordist": "João Ferreira Tomás"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 19
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 19,
+        "pick": "xeno-canto song, United Kingdom, Ireland, France first, quality A, no other birds"
       },
       "media": {
         "card": [
@@ -140,34 +151,45 @@
         "en": "Villages and towns, nesting in mud cups under the eaves of houses. Flies higher than a Swallow, in groups."
       },
       "sound": {
-        "type": "call",
+        "type": "song",
         "describe": {
           "en": "A dry, short \"prrt\" or \"chirrp\", given in flight."
         },
         "chosen": [
           {
-            "media_id": 1345444,
-            "xeno_canto": "XC1022103",
-            "type": "call",
-            "country": "Sweden",
+            "media_id": 1345454,
+            "xeno_canto": "XC854550",
+            "type": "song",
+            "country": "United Kingdom",
             "quality": "A",
-            "seconds": 46.8,
+            "seconds": 60.0,
             "background_species": 0,
-            "recordist": "Lars Edenius"
+            "recordist": "David Pennington"
           },
           {
-            "media_id": 1345458,
-            "xeno_canto": "XC727373",
-            "type": "call",
-            "country": "Switzerland",
+            "media_id": 1345460,
+            "xeno_canto": "XC722482",
+            "type": "song",
+            "country": "Spain",
             "quality": "A",
-            "seconds": 53.5,
+            "seconds": 78.0,
             "background_species": 0,
-            "recordist": "Nicolas Martinez"
+            "recordist": "SonoNatura"
+          },
+          {
+            "media_id": 1345462,
+            "xeno_canto": "XC722476",
+            "type": "song",
+            "country": "Spain",
+            "quality": "A",
+            "seconds": 79.0,
+            "background_species": 0,
+            "recordist": "SonoNatura"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 18
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 18,
+        "pick": "xeno-canto song, United Kingdom, Ireland, France first, quality A, no other birds"
       },
       "media": {
         "card": [
@@ -214,34 +236,45 @@
         "en": "Rivers, lakes and gravel pits, the first of the three to arrive in March. Nests in holes in a sandy bank, in colonies."
       },
       "sound": {
-        "type": "call",
+        "type": "song",
         "describe": {
           "en": "A dry, buzzing \"brrrt\", given in flight."
         },
         "chosen": [
           {
-            "media_id": 1345265,
-            "xeno_canto": "XC281322",
-            "type": "call",
-            "country": "Belgium",
-            "quality": "A",
-            "seconds": 44.1,
-            "background_species": 0,
-            "recordist": "Peter Boesman"
-          },
-          {
-            "media_id": 1345262,
-            "xeno_canto": "XC426148",
-            "type": "alarm call",
+            "media_id": 1345263,
+            "xeno_canto": "XC426147",
+            "type": "song",
             "country": "Netherlands",
             "quality": "A",
-            "seconds": 74.2,
-            "background_species": 0,
+            "seconds": 145.0,
+            "background_species": 1,
             "recordist": "Joost van Bruggen"
+          },
+          {
+            "media_id": 1345268,
+            "xeno_canto": "XC184471",
+            "type": "song",
+            "country": "Poland",
+            "quality": "A",
+            "seconds": 51.0,
+            "background_species": 4,
+            "recordist": "Jarek Matusiak"
+          },
+          {
+            "media_id": 1345253,
+            "xeno_canto": "XC826721",
+            "type": "song",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 116.0,
+            "background_species": 0,
+            "recordist": "Esperanza Poveda"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 19
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto song, United Kingdom, Ireland, France first, quality A, no other birds"
       },
       "media": {
         "card": [
@@ -284,34 +317,12 @@
         "en": "Over towns and villages, from May to August, in screaming groups around the rooftops at dusk. It hardly ever lands: it eats, drinks, mates and even sleeps in the air."
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A high, screaming \"sree-ee-ee\", from a whole group racing round the roofs."
         },
-        "chosen": [
-          {
-            "media_id": 1209950,
-            "xeno_canto": "XC935410",
-            "type": "call, flight call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 60.6,
-            "background_species": 0,
-            "recordist": "Arjun Dutta"
-          },
-          {
-            "media_id": 1209964,
-            "xeno_canto": "XC493899",
-            "type": "call",
-            "country": "Italy",
-            "quality": "A",
-            "seconds": 34.2,
-            "background_species": 0,
-            "recordist": "Gianluca Congi"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 19
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "Not related to swallows at all. A Swift spends almost all of its life in the air, and only lands to nest."

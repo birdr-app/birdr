@@ -1,0 +1,22 @@
+{
+  "code": "calcon",
+  "name": {
+    "en": "California Condor",
+    "nl": "Californische condor"
+  },
+  "latin": "Gymnogyps californianus",
+  "look_for": [
+    {
+      "en": "Huge: **wingspan** near three metres",
+      "nl": "Enorm: **spanwijdte** bijna drie meter"
+    },
+    {
+      "en": "White **wing linings** under black wings",
+      "nl": "Witte **vleugelvoeringen** onder zwarte vleugels"
+    },
+    {
+      "en": "Bare orange-pink **head**, often wing tags",
+      "nl": "Kale oranjeroze **kop**, vaak met vleugelmerken"
+    }
+  ]
+}

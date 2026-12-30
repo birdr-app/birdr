@@ -1,0 +1,54 @@
+{
+  "course": "lt-beginners",
+  "week": 10,
+  "slug": "review-1",
+  "part": 1,
+  "kind": "review",
+  "season": "any",
+  "minutes": 10,
+  "title": {
+    "lt": "Peržiūra 1",
+    "en": "Review 1"
+  },
+  "subtitle": {
+    "lt": "Viskas, ką jau moki",
+    "en": "Everything you know so far"
+  },
+  "intro": {
+    "lt": "Devynios pamokos, apie keturiasdešimt paukščių. Šiandien naujų nėra: tik viktorina. Paukščiai, kuriuos supainiosi, sugrįš. Neskubėk ir žiūrėk į formą, snapą ir galvą.",
+    "en": "Nine lessons, about forty birds. No new ones today: just a quiz. Birds you mix up will come back. Take your time and look at shape, bill and head."
+  },
+  "words": [],
+  "birds": [],
+  "quiz": {
+    "questions": 15,
+    "photos_from": "quiz",
+    "answers_from": "review",
+    "review_from": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "review_questions": 15,
+    "position": "last step of the lesson"
+  },
+  "outside": {
+    "lt": "Išrašyk paukščius, kuriuos tikrai atpažįsti lauke. Ar jų daugiau nei dešimt?",
+    "en": "Write down the birds you can really recognise outdoors. Is it more than ten?"
+  },
+  "next": {
+    "lt": "Kitą savaitę: laukų paukščiai.",
+    "en": "Next week: farmland birds."
+  },
+  "flow": [
+    "intro",
+    "quiz",
+    "done"
+  ]
+}

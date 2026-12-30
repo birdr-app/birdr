@@ -1,6 +1,6 @@
 /** App UI locales — distinct from bird-name / species language. */
 
-export const APP_LOCALES = ['en', 'nl', 'es', 'fr', 'de', 'it', 'pt-BR', 'ja'] as const;
+export const APP_LOCALES = ['en', 'nl', 'es', 'fr', 'de', 'it', 'pt-BR', 'ja', 'lt'] as const;
 
 export type AppLocale = (typeof APP_LOCALES)[number];
 
@@ -13,6 +13,7 @@ export const APP_LOCALE_LABELS: Record<AppLocale, string> = {
   it: 'Italiano',
   'pt-BR': 'Português (Brasil)',
   ja: '日本語',
+  lt: 'Lietuvių',
 };
 
 export const APP_LOCALE_STORAGE_KEY = 'birdr-app-language';

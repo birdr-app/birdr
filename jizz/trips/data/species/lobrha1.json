@@ -1,0 +1,22 @@
+{
+  "code": "lobrha1",
+  "name": {
+    "en": "Long-billed Rhabdornis",
+    "nl": "Grote kruiper"
+  },
+  "latin": "Rhabdornis grandis",
+  "look_for": [
+    {
+      "en": "Very long, slightly curved **bill**",
+      "nl": "Zeer lange, licht gebogen **snavel**"
+    },
+    {
+      "en": "Black **mask**, thin white **eyebrow**, grey **crown**",
+      "nl": "Zwart **masker**, dunne witte **wenkbrauwstreep**, grijze **kruin**"
+    },
+    {
+      "en": "White **throat**, brown **sides** streaked white",
+      "nl": "Witte **keel**, bruine **zijden** met witte strepen"
+    }
+  ]
+}

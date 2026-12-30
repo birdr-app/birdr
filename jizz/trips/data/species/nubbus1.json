@@ -1,0 +1,22 @@
+{
+  "code": "nubbus1",
+  "name": {
+    "en": "Nubian Bustard",
+    "nl": "Nubische trap"
+  },
+  "latin": "Neotis nuba",
+  "look_for": [
+    {
+      "en": "Large sandy-rufous bustard, rounded body",
+      "nl": "Grote zandroodbruine trap met een rond lijf"
+    },
+    {
+      "en": "Broad sandy stripe down the **crown**",
+      "nl": "Brede zandkleurige streep over de **kruin**"
+    },
+    {
+      "en": "Rare and solitary, on the desert fringe",
+      "nl": "Zeldzaam en solitair, aan de rand van de woestijn"
+    }
+  ]
+}

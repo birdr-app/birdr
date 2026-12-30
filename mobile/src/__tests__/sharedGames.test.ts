@@ -68,7 +68,7 @@ describe('shared game i18n', () => {
     expect(keys.length).toBeGreaterThan(45);
   });
 
-  it.each(['nl', 'es', 'fr', 'de', 'it', 'pt-BR', 'ja'])('has every string in %s', (locale) => {
+  it.each(['nl', 'es', 'fr', 'de', 'it', 'pt-BR', 'ja', 'lt'])('has every string in %s', (locale) => {
     for (const key of keys) {
       expect(translations[locale][key]).toBeTruthy();
     }

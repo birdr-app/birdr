@@ -6,6 +6,7 @@ from django.shortcuts import redirect, render
 from django.urls import reverse
 
 from jizz.country_challenge_leaderboard import country_challenge_leaderboard
+from jizz.course_stats import course_stats_payload
 from jizz.data_review_stats import media_review_stats_payload
 from jizz.data_user_stats import MOST_GAMES_PAGE_SIZE, games_per_user_rows
 from jizz.games_played_stats import (
@@ -256,6 +257,23 @@ def data_games_played_view(request):
 def data_games_played_api_view(request):
     start, end, granularity = _games_played_query_params(request)
     return JsonResponse(games_played_payload(start, end, granularity=granularity))
+
+
+def data_courses_view(request):
+    start, end, granularity = _games_played_query_params(request)
+    payload = course_stats_payload(start, end, granularity=granularity)
+    return render(
+        request,
+        "jizz/data_courses.html",
+        {
+            "active_section": "courses",
+            "start": payload["start"],
+            "end": payload["end"],
+            "granularity": payload["granularity"],
+            "stats": payload,
+            "chart_json": {"labels": payload["labels"], "series": payload["series"], "granularity": payload["granularity"]},
+        },
+    )
 
 
 def data_country_challenge_leaderboard_view(request):

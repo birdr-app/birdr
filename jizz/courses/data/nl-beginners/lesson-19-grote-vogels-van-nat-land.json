@@ -66,34 +66,12 @@
         "nl": "Van maart tot oktober in ondiep water, op het wad en langs plassen. Zwaait zijn snavel zoekend heen en weer door het water. Slaapt veel, met de snavel onder de vleugel."
       },
       "sound": {
-        "type": "other",
+        "type": "",
         "describe": {
           "nl": "Bijna altijd stil. Je herkent hem aan het zwaaien met de snavel, niet aan zijn geluid."
         },
-        "chosen": [
-          {
-            "media_id": 1225521,
-            "xeno_canto": "XC380956",
-            "type": "call (calls while feeding)",
-            "country": "France",
-            "quality": "A",
-            "seconds": 41.6,
-            "background_species": 0,
-            "recordist": "Stanislas Wroza"
-          },
-          {
-            "media_id": 1225523,
-            "xeno_canto": "XC333845",
-            "type": "call",
-            "country": "Spain",
-            "quality": "A",
-            "seconds": 44.2,
-            "background_species": 0,
-            "recordist": "José Carlos Sires"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "nl": "Een slapende lepelaar lijkt op een zilverreiger. Wacht tot hij zijn snavel laat zien."
@@ -140,34 +118,12 @@
         "nl": "Het hele jaar, het meest van september tot maart. In weilanden, langs sloten en in rietvelden. Dertig jaar geleden was hij nog zeldzaam; nu zie je hem in het hele land."
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "nl": "Meestal stil. Opgeschrikt een laag, rauw \"krrraa\"."
         },
-        "chosen": [
-          {
-            "media_id": 1224942,
-            "xeno_canto": "XC1045560",
-            "type": "call",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 15.2,
-            "background_species": 0,
-            "recordist": "Erik Hansson"
-          },
-          {
-            "media_id": 1224944,
-            "xeno_canto": "XC1039212",
-            "type": "call, flight call",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 11.8,
-            "background_species": 0,
-            "recordist": "Kasper Wieck"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "nl": "In de broedtijd wordt de snavel zwart. De veel kleinere kleine zilverreiger, met een zwarte snavel en gele tenen, komt in een vervolgcursus."
@@ -214,34 +170,12 @@
         "nl": "Vooral van februari tot augustus, bij nesten op palen, daken en schoorstenen. Zoekt kikkers, muizen en wormen in weilanden. Steeds meer ooievaars blijven ook in de winter."
       },
       "sound": {
-        "type": "other",
+        "type": "",
         "describe": {
           "nl": "Geen roep: ooievaars klepperen met hun snavel, de kop ver achterover."
         },
-        "chosen": [
-          {
-            "media_id": 1223728,
-            "xeno_canto": "XC957783",
-            "type": "not specified (bill clapping)",
-            "country": "Spain",
-            "quality": "A",
-            "seconds": 39.2,
-            "background_species": 0,
-            "recordist": "Esperanza Poveda"
-          },
-          {
-            "media_id": 1223742,
-            "xeno_canto": "XC707157",
-            "type": "not specified (bill clapping)",
-            "country": "Spain",
-            "quality": "A",
-            "seconds": 33.6,
-            "background_species": 0,
-            "recordist": "SonoNatura"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 19
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "nl": "In de jaren 80 was de ooievaar bijna verdwenen uit Nederland. Nu broedt hij weer in het hele land."
@@ -288,34 +222,12 @@
         "nl": "Het hele jaar op meren, rivieren, havens en langs de kust. Duikt naar vis en ligt diep in het water, met de snavel schuin omhoog. Vliegt in V's of lange lijnen, met gestrekte hals."
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "nl": "Bij het nest diep, rauw gegrom; verder meestal stil."
         },
-        "chosen": [
-          {
-            "media_id": 1224134,
-            "xeno_canto": "XC1059525",
-            "type": "call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 33.6,
-            "background_species": 0,
-            "recordist": "Sonothèque ADVL"
-          },
-          {
-            "media_id": 1224151,
-            "xeno_canto": "XC771643",
-            "type": "call",
-            "country": "Spain",
-            "quality": "A",
-            "seconds": 42.1,
-            "background_species": 0,
-            "recordist": "SonoNatura"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 19
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "nl": "Broedt in kolonies in bomen. Die worden na een paar jaar wit van de poep en sterven af."

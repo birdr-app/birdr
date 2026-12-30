@@ -1,0 +1,22 @@
+{
+  "code": "fibflo4",
+  "name": {
+    "en": "Fire-throated Flowerpecker",
+    "nl": "Vlamkeelhoningvogel"
+  },
+  "latin": "Dicaeum luzoniense",
+  "look_for": [
+    {
+      "en": "Male: blood-red patch on **throat** and **breast**",
+      "nl": "Man: bloedrode vlek op **keel** en **borst**"
+    },
+    {
+      "en": "Black stripe down the creamy **belly**",
+      "nl": "Zwarte streep over de roomwitte **buik**"
+    },
+    {
+      "en": "Male dark blue above; female plain olive-brown",
+      "nl": "Man donkerblauw van boven; vrouw egaal olijfbruin"
+    }
+  ]
+}

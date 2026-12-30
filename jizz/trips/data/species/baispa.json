@@ -1,0 +1,22 @@
+{
+  "code": "baispa",
+  "name": {
+    "en": "Baird's Sparrow",
+    "nl": "Bairdgors"
+  },
+  "latin": "Centronyx bairdii",
+  "look_for": [
+    {
+      "en": "Ochre **crown stripe**, streaked necklace",
+      "nl": "Okergele **kruinstreep**, gestreept ketting"
+    },
+    {
+      "en": "Buff **face**, dark moustache stripe",
+      "nl": "Gelig **gezicht**, donkere baardstreep"
+    },
+    {
+      "en": "Hides in tall **grass**, rarely flies",
+      "nl": "Verstopt zich in hoog **gras**, vliegt zelden"
+    }
+  ]
+}

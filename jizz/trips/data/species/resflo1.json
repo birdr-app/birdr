@@ -1,0 +1,22 @@
+{
+  "code": "resflo1",
+  "name": {
+    "en": "Red-keeled Flowerpecker",
+    "nl": "Filipijnse honingvogel"
+  },
+  "latin": "Dicaeum australe",
+  "look_for": [
+    {
+      "en": "Narrow red **stripe** down grey underparts",
+      "nl": "Smalle rode **streep** over grijze onderzijde"
+    },
+    {
+      "en": "Glossy blue-black **upperparts**, white throat sides",
+      "nl": "Glanzend blauwzwarte **bovendelen**, witte keelzijden"
+    },
+    {
+      "en": "Fairly long, curved **bill** for a flowerpecker",
+      "nl": "Vrij lange, gebogen **snavel** voor een honingvogel"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "code": "rentan1",
+  "name": {
+    "en": "Red-necked Tanager",
+    "nl": "Roodnektangare"
+  },
+  "latin": "Tangara cyanocephala",
+  "look_for": [
+    {
+      "en": "Red **cheeks** and nape",
+      "nl": "Rode **wangen** en nek"
+    },
+    {
+      "en": "Blue crown and throat, green body",
+      "nl": "Blauwe kruin en keel, groen lijf"
+    },
+    {
+      "en": "Black back and yellow **wing bar**",
+      "nl": "Zwarte rug en gele **vleugelstreep**"
+    }
+  ]
+}

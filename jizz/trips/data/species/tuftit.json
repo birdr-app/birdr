@@ -1,0 +1,22 @@
+{
+  "code": "tuftit",
+  "name": {
+    "en": "Tufted Titmouse",
+    "nl": "Tweekleurige mees"
+  },
+  "latin": "Baeolophus bicolor",
+  "look_for": [
+    {
+      "en": "Grey above, pale below, pointed **crest**",
+      "nl": "Grijs boven, bleek onder, spitse **kuif**"
+    },
+    {
+      "en": "Black **forehead**, big dark eye, rusty flanks",
+      "nl": "Zwart **voorhoofd**, groot donker oog, roestbruine flanken"
+    },
+    {
+      "en": "Loud whistled song, **peter peter peter**",
+      "nl": "Luide fluitzang, **peter peter peter**"
+    }
+  ]
+}

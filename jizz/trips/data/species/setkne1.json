@@ -1,0 +1,22 @@
+{
+  "code": "setkne1",
+  "name": {
+    "en": "Senegal Thick-knee",
+    "nl": "Senegalese griel"
+  },
+  "latin": "Burhinus senegalensis",
+  "look_for": [
+    {
+      "en": "Streaked sandy plumage, big yellow **eye**",
+      "nl": "Gestreept zandkleurig verenkleed, groot geel **oog**"
+    },
+    {
+      "en": "Yellow **bill** with black tip, long yellow **legs**",
+      "nl": "Gele **snavel** met zwarte punt, lange gele **poten**"
+    },
+    {
+      "en": "Black-and-white pattern on the folded **wing**",
+      "nl": "Zwart-wit patroon op de gevouwen **vleugel**"
+    }
+  ]
+}

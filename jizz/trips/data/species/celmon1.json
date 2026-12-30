@@ -1,0 +1,22 @@
+{
+  "code": "celmon1",
+  "name": {
+    "en": "Celestial Monarch",
+    "nl": "Hemelsblauwe monarch"
+  },
+  "latin": "Hypothymis coelestis",
+  "look_for": [
+    {
+      "en": "Long blue **crest**, raised when excited",
+      "nl": "Lange blauwe **kuif**, opgezet bij opwinding"
+    },
+    {
+      "en": "Turquoise **wings** and tail, white belly",
+      "nl": "Turkooizen **vleugels** en staart, witte buik"
+    },
+    {
+      "en": "Greenish-yellow **wattle** around the eye",
+      "nl": "Groengele **lel** rond het oog"
+    }
+  ]
+}

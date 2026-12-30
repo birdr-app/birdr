@@ -1,0 +1,22 @@
+{
+  "code": "egyplo1",
+  "name": {
+    "en": "Egyptian Plover",
+    "nl": "Krokodilwachter"
+  },
+  "latin": "Pluvianus aegyptius",
+  "look_for": [
+    {
+      "en": "Black **crown**, eye-mask and breast band",
+      "nl": "Zwarte **kruin**, oogstreep en borstband"
+    },
+    {
+      "en": "Pale blue-grey **back**, buff belly, white face",
+      "nl": "Lichtblauwgrijze **rug**, roomkleurige buik, wit gezicht"
+    },
+    {
+      "en": "Runs over sandbars, probing damp sand",
+      "nl": "Rent over zandbanken en prikt in vochtig zand"
+    }
+  ]
+}

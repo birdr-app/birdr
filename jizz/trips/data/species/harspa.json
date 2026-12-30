@@ -1,0 +1,22 @@
+{
+  "code": "harspa",
+  "name": {
+    "en": "Harris's Sparrow",
+    "nl": "Zwartkruingors"
+  },
+  "latin": "Zonotrichia querula",
+  "look_for": [
+    {
+      "en": "Black **crown**, face and bib, pink **bill**",
+      "nl": "Zwarte **kruin**, zwart gezicht en zwarte bef, roze **snavel**"
+    },
+    {
+      "en": "Large, long-tailed sparrow, grey-brown **back**",
+      "nl": "Grote gors met lange staart en grijsbruine **rug**"
+    },
+    {
+      "en": "Flanks streaked; winters in hedges and brush",
+      "nl": "Gestreepte flanken; overwintert in heggen en struikgewas"
+    }
+  ]
+}

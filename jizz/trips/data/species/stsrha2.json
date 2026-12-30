@@ -1,0 +1,22 @@
+{
+  "code": "stsrha2",
+  "name": {
+    "en": "Stripe-sided Rhabdornis",
+    "nl": "Streepkopkruiper"
+  },
+  "latin": "Rhabdornis mystacalis",
+  "look_for": [
+    {
+      "en": "Bold white **eyebrow** above a black mask",
+      "nl": "Opvallende witte **wenkbrauwstreep** boven zwart masker"
+    },
+    {
+      "en": "White **flanks** with dark streaks",
+      "nl": "Witte **flanken** met donkere strepen"
+    },
+    {
+      "en": "Slender curved **bill**, forages along branches",
+      "nl": "Slanke gebogen **snavel**, zoekt voedsel langs takken"
+    }
+  ]
+}

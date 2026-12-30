@@ -1,0 +1,81 @@
+{
+  "country": "CAUCASUS-WETLANDS",
+  "intro": {
+    "en": "Lakes, fishponds and two seas bring ducks, herons, waders and terns. In autumn hundreds of thousands of raptors pass Batumi on the Black Sea.",
+    "nl": "Meren, visvijvers en twee zeeën trekken eenden, reigers, steltlopers en sterns aan. In het najaar passeren honderdduizenden roofvogels Batoemi aan de Zwarte Zee."
+  },
+  "groups": {},
+  "units": {
+    "waterfowl": {
+      "title": {
+        "en": "Ducks and a swamphen",
+        "nl": "Eenden en een purperkoet"
+      },
+      "intro": {
+        "en": "Several of these ducks are scarce. Check bill shape and colour; the swamphen walks along reed edges.",
+        "nl": "Een aantal van deze eenden is schaars. Let op snavelvorm en kleur; de purperkoet loopt langs de rietkraag."
+      }
+    },
+    "shorebirds": {
+      "title": {
+        "en": "Long-legged and ringed waders",
+        "nl": "Steltlopers met lange poten en ringen"
+      },
+      "intro": {
+        "en": "Stilt, Avocet and pratincole are unmistakable. For the lapwings look at legs, belly and head.",
+        "nl": "Steltkluut, kluut en vorkstaartplevier zijn onmiskenbaar. Kijk bij de kieviten naar poten, buik en kop."
+      }
+    },
+    "gulls-terns-and-skimmers": {
+      "title": {
+        "en": "Gulls and terns",
+        "nl": "Meeuwen en sterns"
+      },
+      "intro": {
+        "en": "Compare bill, eye and leg colour among the gulls. Marsh terns dip to the water; they don’t plunge.",
+        "nl": "Vergelijk snavel, oog en pootkleur bij de meeuwen. Moerassterns pikken van het water; ze stootduiken niet."
+      }
+    },
+    "flamingos": {
+      "title": {
+        "en": "Flamingo, shearwater and cormorant",
+        "nl": "Flamingo, pijlstormvogel en dwergaalscholver"
+      },
+      "intro": {
+        "en": "Three very different waterbirds: a pink wader, a seabird of the Black Sea and a small cormorant.",
+        "nl": "Drie heel verschillende watervogels: een roze waadvogel, een zeevogel van de Zwarte Zee en een kleine aalscholver."
+      }
+    },
+    "herons-ibis-and-allies": {
+      "title": {
+        "en": "Herons, ibis and spoonbill",
+        "nl": "Reigers, ibis en lepelaar"
+      },
+      "intro": {
+        "en": "Work along reed edges. The Little Bittern often freezes among the stems.",
+        "nl": "Loop de rietranden af. Het woudaapje blijft vaak roerloos tussen de stengels staan."
+      }
+    },
+    "pelicans": {
+      "title": {
+        "en": "Pelicans and raptors",
+        "nl": "Pelikanen en roofvogels"
+      },
+      "intro": {
+        "en": "Large birds in the sky. Watch the migration from the hills above Batumi in late summer and autumn.",
+        "nl": "Grote vogels in de lucht. Volg de trek in de nazomer en herfst vanaf de heuvels boven Batoemi."
+      }
+    },
+    "bearded-reedling": {
+      "title": {
+        "en": "Reedbed specials",
+        "nl": "Rietvogels"
+      },
+      "intro": {
+        "en": "Still mornings are best. Listen first, then wait for a bird to climb a stem.",
+        "nl": "Windstille ochtenden zijn het beste. Luister eerst en wacht tot een vogel langs een stengel omhoog klimt."
+      }
+    }
+  },
+  "species": {}
+}

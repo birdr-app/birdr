@@ -1,0 +1,22 @@
+{
+  "code": "mitbab1",
+  "name": {
+    "en": "Leyte Plumed-Warbler",
+    "nl": "Leyteboszangertimalia"
+  },
+  "latin": "Micromacronus leytensis",
+  "look_for": [
+    {
+      "en": "Tiny, yellow below, olive **upperparts**",
+      "nl": "Piepklein, geel van onderen, olijfkleurige **bovendelen**"
+    },
+    {
+      "en": "Broad yellow **eyebrow** and reddish **eye**",
+      "nl": "Brede gele **wenkbrauwstreep** en roodachtig **oog**"
+    },
+    {
+      "en": "Long white **plumes** from **flanks** and **rump**",
+      "nl": "Lange witte **sierveren** aan **flanken** en **stuit**"
+    }
+  ]
+}

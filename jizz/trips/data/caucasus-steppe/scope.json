@@ -1,0 +1,48 @@
+{
+  "country": "CAUCASUS-STEPPE",
+  "notes": "Semi-desert, steppe and dry gorges. Hand-picked. Photos picked from unreviewed candidates, approve on /trip-photos: Black Francolin, See-see Partridge, Lesser Kestrel, Sombre Tit, Bimaculated Lark, Eastern Orphean Warbler, Menetries's Warbler, Eastern Rock Nuthatch, Western Rock Nuthatch, White-throated Robin, Finsch's Wheatear, Rock Sparrow, Pale Rockfinch, Mongolian Finch, Grey-necked Bunting. Doubts: See-see Partridge: Fewer close shots; 166077/166078 are females; Lesser Kestrel: Very close to Common Kestrel; some female/1st-year quiz shots; Bimaculated Lark: Calandra/short-toed look-alikes; check IDs; Eastern Orphean Warbler: Cannot separate from Western Orphean on photo alone; source had ringing and wrong-species shots; Menetries's Warbler: Possible Eastern Subalpine/Sardinian confusion, esp. Mikhail hawthorn series 876080/83/84/86 and 876140; Eastern Rock Nuthatch: Western/Eastern Rock Nuthatch look-alikes; expert check advised; Western Rock Nuthatch: Western/Eastern Rock Nuthatch look-alikes; expert check advised; White-throated Robin: Source polluted with cuckoo photos (972707-972712), excluded; Rock Sparrow: Banner-text photos excluded; several are same-bird series; Pale Rockfinch: Excluded odd yellowish series 1041497-1041507 (likely wrong species or aberrant); Grey-necked Bunting: Ortolan look-alike; banner-text photos excluded.",
+  "manual": true,
+  "add": [
+    "blkfra",
+    "sespar1",
+    "chukar",
+    "grypar",
+    "litbus1",
+    "blbsan1",
+    "egyvul1",
+    "impeag1",
+    "steeag1",
+    "leskes1",
+    "finwhe1",
+    "isawhe1",
+    "bkewhe2",
+    "piewhe1",
+    "whtrob3",
+    "rutscr1",
+    "menwar1",
+    "upcwar1",
+    "eaowar2",
+    "somtit3",
+    "rocnut1",
+    "pernut1",
+    "palroc1",
+    "rocpet1",
+    "gyhbun1",
+    "bimlar1",
+    "callar1",
+    "gstlar1",
+    "bcbeat1",
+    "rossta2",
+    "monfin2",
+    "burthr",
+    "wooshr1",
+    "masshr1"
+  ],
+  "drop": [],
+  "lookalikes": [
+    {
+      "here": "finwhe1",
+      "home": "norwhe"
+    }
+  ]
+}

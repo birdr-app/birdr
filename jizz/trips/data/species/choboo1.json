@@ -1,0 +1,22 @@
+{
+  "code": "choboo1",
+  "name": {
+    "en": "Chocolate Boobook",
+    "nl": "Chocolavalkuil"
+  },
+  "latin": "Ninox randi",
+  "look_for": [
+    {
+      "en": "Medium-sized dark brown owl, no ear tufts",
+      "nl": "Middelgrote donkerbruine uil zonder oorpluimen"
+    },
+    {
+      "en": "Bold streaks down the pale **breast**",
+      "nl": "Duidelijke strepen over de lichte **borst**"
+    },
+    {
+      "en": "Plain brown **wings**, yellow eyes",
+      "nl": "Effen bruine **vleugels**, gele ogen"
+    }
+  ]
+}

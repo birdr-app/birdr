@@ -1,0 +1,22 @@
+{
+  "code": "rempar",
+  "name": {
+    "en": "Red-masked Parakeet",
+    "nl": "Ecuadoraanse aratinga"
+  },
+  "latin": "Psittacara erythrogenys",
+  "look_for": [
+    {
+      "en": "Green parakeet with a red **head**",
+      "nl": "Groene parkiet met een rode **kop**"
+    },
+    {
+      "en": "Red marks on the **wing** bend and thighs",
+      "nl": "Rode vlekken op de **vleugelboeg** en dijen"
+    },
+    {
+      "en": "Loud, fast flocks over town",
+      "nl": "Luide, snelle groepen boven de stad"
+    }
+  ]
+}

@@ -1,0 +1,610 @@
+{
+  "country": "WESTAFRICA",
+  "intro": {
+    "en": "From the Sahel edge of Mauritania and Senegal to the savannas and forest patches of Nigeria, West Africa is at its best in the dry season, roughly November to March. Gardens, rice fields, lagoons and open woodland hold bee-eaters, kingfishers, weavers and sunbirds, and winter visitors from Europe such as Barn Swallow and Willow Warbler join them. This trip covers 155 species across 15 countries; five regions add 275 more.",
+    "nl": "Van de Sahelrand van Mauritanië en Senegal tot de savannes en bosrestanten van Nigeria is West-Afrika op zijn best in het droge seizoen, ruwweg van november tot maart. Tuinen, rijstvelden, lagunes en open bos zitten vol bijeneters, ijsvogels, wevers en honingzuigers, en wintergasten uit Europa zoals boerenzwaluw en fitis komen erbij. Deze reis omvat 155 soorten in 15 landen; vijf regio's voegen er nog 275 toe."
+  },
+  "groups": {
+    "waterfowl": {
+      "here": {
+        "en": "One duck, the White-faced Whistling-Duck. Look for flocks on ponds, rice fields and lagoon edges, often standing in rows on the bank.",
+        "nl": "Eén eend: de witwangfluiteend. Zoek groepen op vijvers, in rijstvelden en langs lagunes, vaak rij aan rij op de oever."
+      }
+    },
+    "grouse-quail-and-allies": {
+      "here": {
+        "en": "Two ground birds, Helmeted Guineafowl and Double-spurred Spurfowl. The guineafowl walk bush tracks in noisy flocks; the spurfowl calls from roadsides and field edges at dawn.",
+        "nl": "Twee hoenderachtigen: helmparelhoen en Barbarijse frankolijn. De parelhoenders lopen in luidruchtige groepen over de paden; de frankolijn roept bij zonsopgang langs wegen en akkerranden."
+      }
+    },
+    "pigeons-and-doves": {
+      "here": {
+        "en": "Nine doves and pigeons. Laughing, Red-eyed and Vinaceous Dove are the ones you meet first in villages and gardens; the wood-doves feed on the ground under bushes, and African Green-Pigeon sits high in fruiting trees.",
+        "nl": "Negen duiven. Palmtortel, roodoogtortel en wijntortel zie je het eerst in dorpen en tuinen; de boomduiven zoeken hun voedsel op de grond onder struiken, en de Afrikaanse papegaaiduif zit hoog in vruchtdragende bomen."
+      }
+    },
+    "turacos": {
+      "here": {
+        "en": "One turaco, the Western Plantain-eater. A big, crested grey bird of savanna woodland and gardens, heard before it is seen.",
+        "nl": "Eén toerako: de grijze bananeneter. Een grote grijze vogel met kuif in savannebos en tuinen, die je eerder hoort dan ziet."
+      }
+    },
+    "cuckoos": {
+      "here": {
+        "en": "Four cuckoos. Senegal Coucal is the one you will meet first, creeping through tall grass; Dideric, Klaas's and Levaillant's Cuckoo are easiest to find when they call from treetops in the rainy season.",
+        "nl": "Vier koekoeken. De Senegalese spoorkoekoek zie je het eerst, kruipend door hoog gras; diederikkoekoek, klaaskoekoek en Levaillants koekoek vind je het makkelijkst als ze in het regenseizoen vanuit boomtoppen roepen."
+      }
+    },
+    "swifts": {
+      "here": {
+        "en": "Four swifts. African Palm Swift and Little Swift fly over every town; Common Swift passes high overhead in the dry season, and Mottled Spinetail is a stocky swift of the savanna, often around baobabs.",
+        "nl": "Vier gierzwaluwen. Afrikaanse palmgierzwaluw en huisgierzwaluw vliegen boven elke stad; de gierzwaluw trekt in het droge seizoen hoog over, en de baobabgierzwaluw is een gedrongen soort van de savanne, vaak rond baobabs."
+      }
+    },
+    "rails-gallinules-and-allies": {
+      "here": {
+        "en": "Two birds of reeds and pond edges, Black Crake and Common Moorhen. The crake steps out of cover at dawn and dusk.",
+        "nl": "Twee vogels van riet en vijverranden: zwart porseleinhoen en waterhoen. Het porseleinhoen komt in de ochtend en avond uit de dekking."
+      }
+    },
+    "shorebirds": {
+      "here": {
+        "en": "Ten waders, residents and winter visitors. African Jacana and Spur-winged Lapwing are the first you meet on any marsh; Common, Green and Wood Sandpiper and Greenshank are winter visitors, roughly October to April.",
+        "nl": "Tien steltlopers, residenten en wintergasten. Lelieloper en sporenkievit zie je het eerst op elk moeras; oeverloper, witgat, bosruiter en groenpootruiter zijn wintergasten, ongeveer van oktober tot april."
+      }
+    },
+    "grebes": {
+      "here": {
+        "en": "One grebe, the Little Grebe. A small, round diver of ponds, reservoirs and quiet lagoons.",
+        "nl": "Eén fuutachtige: de dodaars. Een klein, rond duikertje op vijvers, stuwmeren en rustige lagunes."
+      }
+    },
+    "cormorants-and-anhingas": {
+      "here": {
+        "en": "One cormorant, the Reed Cormorant. A small, long-tailed fish-eater that dries its open wings on posts and branches at any pond, river or lagoon.",
+        "nl": "Eén aalscholver: de Afrikaanse dwergaalscholver. Een kleine visser met lange staart die op palen en takken met uitgespreide vleugels zit te drogen, aan elke vijver, rivier of lagune."
+      }
+    },
+    "herons-ibis-and-allies": {
+      "here": {
+        "en": "Eleven birds: ten herons and egrets plus the Hadada Ibis. Western Cattle-Egret, Little Egret and Grey Heron turn up at almost any wet field; Squacco and Purple Heron prefer reeds, and the ibis announces itself with a loud call at dawn and dusk.",
+        "nl": "Elf soorten: tien reigers en zilverreigers plus de hadadaibis. Westelijke koereiger, kleine zilverreiger en blauwe reiger zie je bij bijna elk nat veld; ralreiger en purperreiger houden van riet, en de ibis laat zich bij zonsopgang en zonsondergang horen met een luide roep."
+      }
+    },
+    "shoebill-and-hammerkop": {
+      "here": {
+        "en": "One bird, the Hamerkop. A brown, crested bird of ponds and streams that builds a huge domed nest in a tree fork.",
+        "nl": "Eén soort: de hamerkop. Een bruine vogel met kuif bij vijvers en beken, die een enorm koepelnest in een boomvork bouwt."
+      }
+    },
+    "vultures-hawks-and-allies": {
+      "here": {
+        "en": "Twelve raptors. Black Kite and Hooded Vulture are in every town and market; the hawks and buzzards sit on posts and dead branches in the savanna, and Osprey and Western Marsh Harrier visit wetlands in the dry season.",
+        "nl": "Twaalf roofvogels. Zwarte wouw en kapgier zie je in elke stad en op elke markt; de haviken en buizerds zitten op palen en dode takken in de savanne, en visarend en bruine kiekendief bezoeken in het droge seizoen de wetlands."
+      }
+    },
+    "hoopoes": {
+      "here": {
+        "en": "One hoopoe, the Common Hoopoe. It walks over lawns and bare ground with its crest closed and fans it open when it lands.",
+        "nl": "Eén hop: de hop. Hij loopt over gazons en kale grond met gesloten kuif en zet die open zodra hij landt."
+      }
+    },
+    "woodhoopoes-and-scimitarbills": {
+      "here": {
+        "en": "One woodhoopoe, the Green Woodhoopoe. Noisy groups cackle through savanna trees and climb trunks; you hear them first.",
+        "nl": "Eén boomhop: de groene kakelaar. Luidruchtige groepen kakelen door savannebomen en klimmen langs stammen; je hoort ze eerst."
+      }
+    },
+    "hornbills": {
+      "here": {
+        "en": "Three hornbills. African Grey Hornbill is the one of savanna and gardens, Western Red-billed Hornbill of dry woodland, and West African Pied Hornbill of forest and its edges.",
+        "nl": "Drie tokken. De grijze tok is de soort van savanne en tuinen, de westelijke roodsnaveltok van droog bos, en de West-Afrikaanse bonte tok van bos en bosranden."
+      }
+    },
+    "bee-eaters": {
+      "here": {
+        "en": "Two bee-eaters. Little Bee-eater sits on low perches in gardens and grassland; White-throated Bee-eater has long tail streamers and hawks insects in flocks above the trees.",
+        "nl": "Twee bijeneters. De dwergbijeneter zit op lage uitkijkposten in tuinen en grasland; de witkeelbijeneter heeft lange staartpennen en jaagt in groepen op insecten boven de bomen."
+      }
+    },
+    "kingfishers": {
+      "here": {
+        "en": "Seven kingfishers, only some of them fish-eaters. Pied Kingfisher hovers over open water, Malachite sits in reeds, and Woodland and Grey-headed Kingfisher hunt insects from perches in woodland.",
+        "nl": "Zeven ijsvogels, waarvan maar een deel vis eet. De bonte ijsvogel bidt boven open water, de malachietijsvogel zit in het riet, en senegalijsvogel en grijskopijsvogel jagen op insecten vanaf een zitplek in bos."
+      }
+    },
+    "rollers-and-allies": {
+      "here": {
+        "en": "Four rollers. They sit upright on wires and bare branches and drop to the ground for insects; Abyssinian Roller is the one of the dry north, Broad-billed Roller the one with an orange bill.",
+        "nl": "Vier scharrelaars. Ze zitten rechtop op draden en kale takken en storten zich op insecten op de grond; de Sahelscharrelaar hoort bij het droge noorden, de breedbekscharrelaar is die met een oranje snavel."
+      }
+    },
+    "barbets-and-toucans": {
+      "here": {
+        "en": "Three barbets. You usually hear them first: the tinkerbird gives a steady, metallic tink-tink, and the larger barbets call loudly from the treetops.",
+        "nl": "Drie baardvogels. Meestal hoor je ze eerst: de ketellapper geeft een gestage, metalen tink-tink, en de grotere baardvogels roepen luid vanuit de boomtoppen."
+      }
+    },
+    "woodpeckers": {
+      "here": {
+        "en": "One woodpecker, the African Grey Woodpecker. A greenish-grey woodpecker that works trunks and thick branches, often in pairs.",
+        "nl": "Eén specht: de grijsgroene specht. Een grijsgroene specht die stammen en dikke takken afwerkt, vaak in paartjes."
+      }
+    },
+    "falcons-and-caracaras": {
+      "here": {
+        "en": "Three falcons. Grey Kestrel sits on poles and palms in the savanna all year; Common Kestrel is a winter visitor, and Lanner Falcon the big, fast one of open country.",
+        "nl": "Drie valken. De grijze torenvalk zit het hele jaar op palen en palmen in de savanne; de torenvalk is een wintergast, en de lannervalk is de grote, snelle soort van open land."
+      }
+    },
+    "parrots-parakeets-and-allies": {
+      "here": {
+        "en": "Two parrots. Senegal Parrot flies in small noisy groups over savanna; Ring-necked Parakeet screeches in flocks around towns and big trees.",
+        "nl": "Twee papegaaien. Het bonte boertje vliegt in kleine luidruchtige groepen over de savanne; de halsbandparkiet krijst in groepen rond steden en grote bomen."
+      }
+    },
+    "old-world-orioles": {
+      "here": {
+        "en": "One oriole, the African Golden Oriole. Bright yellow but hard to spot in the canopy; listen for its liquid, fluting song.",
+        "nl": "Eén wielewaal: de Afrikaanse wielewaal. Felgeel, maar moeilijk te zien in het bladerdak; luister naar de vloeiende, fluitende zang."
+      }
+    },
+    "wattle-eyes-and-batises": {
+      "here": {
+        "en": "One wattle-eye, the Brown-throated Wattle-eye. A small black-and-white bird with a red wattle over the eye, common in gardens and thickets.",
+        "nl": "Eén lelvliegenvanger: de bruinkeellelvliegenvanger. Een klein zwart-wit vogeltje met een rode lel boven het oog, algemeen in tuinen en struikgewas."
+      }
+    },
+    "bushshrikes-and-allies": {
+      "here": {
+        "en": "Three bushshrikes, Yellow-crowned Gonolek, Black-crowned Tchagra and Northern Puffback. They skulk in thickets and give themselves away by their calls.",
+        "nl": "Drie bosklauwieren: goudkruinfiskaal, zwartkruintsjagra en savannepoederdonsklauwier. Ze zitten verscholen in struikgewas en verraden zich door hun roep."
+      }
+    },
+    "drongos": {
+      "here": {
+        "en": "One drongo, the Fork-tailed Drongo. A black bird with a forked tail that sits on low perches and flies out after insects.",
+        "nl": "Eén drongo: de treurdrongo. Een zwarte vogel met gevorkte staart die op lage zitplekken wacht en uitvliegt naar insecten."
+      }
+    },
+    "monarch-flycatchers": {
+      "here": {
+        "en": "Two paradise-flycatchers. African Paradise-Flycatcher is the one of savanna and gardens; Black-headed Paradise-Flycatcher lives in forest edge and wetter woodland.",
+        "nl": "Twee paradijsmonarchen. De Afrikaanse paradijsmonarch is de soort van savanne en tuinen; de roodbuikparadijsmonarch leeft aan bosranden en in vochtiger bos."
+      }
+    },
+    "shrikes": {
+      "here": {
+        "en": "Three shrikes. Woodchat Shrike arrives for the dry season; Northern Fiscal and Yellow-billed Shrike are residents, the second always in noisy groups.",
+        "nl": "Drie klauwieren. De roodkopklauwier komt voor het droge seizoen; de noordelijke gekraagde klauwier en de geelsnavelklauwier zijn standvogels, de laatste altijd in luidruchtige groepen."
+      }
+    },
+    "jays-magpies-crows-and-ravens": {
+      "here": {
+        "en": "Two crows. Pied Crow is in every town; Piapiac is the slim black one that feeds in groups around cattle and village fires.",
+        "nl": "Twee kraaiachtigen. De schildraaf zit in elke stad; de piapiac is de slanke zwarte soort die in groepen rond vee en dorpsvuren foerageert."
+      }
+    },
+    "crombecs-longbills-and-allies": {
+      "here": {
+        "en": "One crombec, the Northern Crombec. A tiny, almost tail-less bird that creeps through tree foliage in pairs.",
+        "nl": "Eén krombek: de Senegalese krombek. Een piepklein, bijna staartloos vogeltje dat in paartjes door boomloof kruipt."
+      }
+    },
+    "cisticolas-and-allies": {
+      "here": {
+        "en": "Four small warblers. Green-backed Camaroptera and Tawny-flanked Prinia are in almost every garden, Zitting Cisticola prefers grass, and Senegal Eremomela works through the tree canopy.",
+        "nl": "Vier kleine zangers. Mekkercamaroptera en roestflankprinia zitten in bijna elke tuin, de graszanger houdt van gras, en de groenrugeremomela werkt zich door het bladerdak."
+      }
+    },
+    "martins-and-swallows": {
+      "here": {
+        "en": "Six swallows and martins. Barn Swallow, Sand Martin and House Martin are winter visitors from Europe, roughly October to April; Red-chested, Ethiopian and Mosque Swallow are residents.",
+        "nl": "Zes zwaluwen. Boerenzwaluw, oeverzwaluw en huiszwaluw zijn wintergasten uit Europa, ruwweg van oktober tot april; roodkeelzwaluw, Ethiopische zwaluw en moskeezwaluw zijn standvogels."
+      }
+    },
+    "bulbuls": {
+      "here": {
+        "en": "Two bulbuls. Common Bulbul is in every garden and village; Little Greenbul prefers thick gardens and the edge of forest.",
+        "nl": "Twee buulbuuls. De grauwe buulbuul zit in elke tuin en elk dorp; de groene buulbuul geeft de voorkeur aan dichte tuinen en bosranden."
+      }
+    },
+    "leaf-warblers": {
+      "here": {
+        "en": "Two leaf warblers, Willow Warbler and Common Chiffchaff. Both are winter visitors from Europe, roughly October to April, and Willow Warbler is by far the commoner.",
+        "nl": "Twee boszangers: fitis en tjiftjaf. Beide zijn wintergasten uit Europa, ruwweg van oktober tot april, en de fitis is veruit de algemeenste."
+      }
+    },
+    "white-eyes-yuhinas-and-allies": {
+      "here": {
+        "en": "One white-eye, the Northern Yellow White-eye. Small yellow flocks work through gardens and acacias.",
+        "nl": "Eén brilvogel: de noordelijke gele brilvogel. Kleine gele groepjes werken zich door tuinen en acacia's."
+      }
+    },
+    "laughingthrushes-and-allies": {
+      "here": {
+        "en": "One babbler, the Brown Babbler. It lives in noisy groups that hop over the ground and through low bushes.",
+        "nl": "Eén babbelaar: de Sahelbabbelaar. Hij leeft in luidruchtige groepen die over de grond en door lage struiken huppelen."
+      }
+    },
+    "oxpeckers": {
+      "here": {
+        "en": "One oxpecker, the Yellow-billed Oxpecker. Look for it on cattle and big game, where it picks off ticks.",
+        "nl": "Eén ossenpikker: de geelsnavelossenpikker. Zoek hem op vee en grof wild, waar hij teken van de huid pikt."
+      }
+    },
+    "starlings-and-mynas": {
+      "here": {
+        "en": "Four glossy starlings. Splendid, Greater Blue-eared, Purple and Long-tailed Glossy Starling gleam on bare branches and around villages, often in small flocks.",
+        "nl": "Vier glansspreeuwen. Prachtglansspreeuw, groenstaartglansspreeuw, purperglansspreeuw en groene langstaartglansspreeuw glanzen op kale takken en rond dorpen, vaak in kleine groepen."
+      }
+    },
+    "thrushes": {
+      "here": {
+        "en": "One thrush, the African Thrush. A plain brown thrush that hops on lawns and sings from treetops.",
+        "nl": "Eén lijster: de pelioslijster. Een eenvoudige bruine lijster die over gazons huppelt en vanuit boomtoppen zingt."
+      }
+    },
+    "old-world-flycatchers": {
+      "here": {
+        "en": "Six small songbirds. Snowy-crowned Robin-Chat is a resident of thickets; the other five, Northern Wheatear, European Pied Flycatcher, Common Redstart, Spotted Flycatcher and Whinchat, are winter visitors from Europe.",
+        "nl": "Zes kleine zangvogels. De witkruinlawaaimaker is een standvogel van struikgewas; de andere vijf, tapuit, bonte vliegenvanger, gekraagde roodstaart, grauwe vliegenvanger en paapje, zijn wintergasten uit Europa."
+      }
+    },
+    "sunbirds-and-spiderhunters": {
+      "here": {
+        "en": "Eight sunbirds. Scarlet-chested and Collared Sunbird are the ones you meet first in gardens; the males shine in the sun, the females are dull olive and harder to name.",
+        "nl": "Acht honingzuigers. Roodborsthoningzuiger en halsbandhoningzuiger zie je het eerst in tuinen; de mannetjes schitteren in de zon, de vrouwtjes zijn dof olijf en moeilijker te benoemen."
+      }
+    },
+    "weavers-and-allies": {
+      "here": {
+        "en": "Seven weavers and relatives. Village Weaver is the first you meet, in noisy nesting colonies; bishops are bright red only in the rains, and Red-billed Quelea arrives in huge flocks.",
+        "nl": "Zeven wevers en verwanten. De grote textorwever zie je het eerst, in luidruchtige kolonies; de bisschopswevers zijn alleen in het regenseizoen felrood, en de roodbekwever komt in enorme zwermen."
+      }
+    },
+    "estrildids": {
+      "here": {
+        "en": "Six tiny seed-eaters. Bronze Mannikin and Red-cheeked Cordonbleu visit gardens, and the waxbills and Red-billed Firefinch feed in tall grass and scrub in small flocks.",
+        "nl": "Zes piepkleine zaadeters. Gewoon ekstertje en blauwfazantje bezoeken tuinen, en de astrilden en het vuurvinkje foerageren in kleine groepjes in hoog gras en struikgewas."
+      }
+    },
+    "whydahs-and-indigobirds": {
+      "here": {
+        "en": "Two parasitic finches, Pin-tailed Whydah and Village Indigobird. The males are long-tailed or glossy in the rains and plain brown in the dry season.",
+        "nl": "Twee broedparasieten: dominicanerwida en staalvink. De mannetjes hebben in het regenseizoen een lange staart of glanzend verenkleed en zijn in het droge seizoen kaal bruin."
+      }
+    },
+    "old-world-sparrows": {
+      "here": {
+        "en": "One sparrow, the Northern Grey-headed Sparrow. The village sparrow of West Africa, nesting in roofs and holes in trees.",
+        "nl": "Eén mus: de grijskopmus. De dorpsmus van West-Afrika, die broedt in daken en boomholtes."
+      }
+    },
+    "wagtails-and-pipits": {
+      "here": {
+        "en": "Two wagtails. Western Yellow Wagtail is a winter visitor in flocks on wet grass and around cattle; African Pied Wagtail is a resident black-and-white wagtail by water and in villages.",
+        "nl": "Twee kwikstaarten. De gele kwikstaart is een wintergast in groepen op nat gras en rond vee; de Afrikaanse bonte kwikstaart is een zwart-witte standvogel bij water en in dorpen."
+      }
+    },
+    "finches-euphonias-and-allies": {
+      "here": {
+        "en": "One finch, the Yellow-fronted Canary. A yellow seed-eater with a dark face stripe, found in pairs and small flocks in gardens and scrub.",
+        "nl": "Eén vink: de Mozambiquesijs. Een gele zaadeter met een donkere gezichtsstreep, in paartjes en kleine groepjes in tuinen en struikgewas."
+      }
+    }
+  },
+  "units": {
+    "ducks-gamebirds-and-rails": {
+      "title": {
+        "en": "Duck, grebe, gamebirds and rails",
+        "nl": "Eend, dodaars, hoenders en rallen"
+      },
+      "intro": {
+        "en": "Six birds of ponds, reeds and bush tracks. The moorhen has a red face shield, the crake a yellow bill and red legs; the guineafowl and spurfowl walk on the ground, and the whistling-duck and grebe sit on open water.",
+        "nl": "Zes vogels van vijvers, riet en paden door het struikgewas. Het waterhoen heeft een rood voorhoofdsschild, het porseleinhoen een gele snavel en rode poten; parelhoen en frankolijn lopen over de grond, en fluiteend en dodaars zitten op open water."
+      }
+    },
+    "doves-and-pigeons": {
+      "title": {
+        "en": "Doves and pigeons",
+        "nl": "Duiven en tortels"
+      },
+      "intro": {
+        "en": "Six birds of villages and open country. Laughing Dove has a patch of dark spots on the neck, Namaqua Dove a long pointed tail and Speckled Pigeon is large with white-spotted wings. The collared doves differ in size and tone: Red-eyed Dove is the larger and darker.",
+        "nl": "Zes vogels van dorpen en open land. De palmtortel heeft een vlek van donkere stippen op de hals, de maskerduif een lange puntstaart en de gespikkelde duif is groot met wit gestippelde vleugels. De halsbandtortels verschillen in grootte en kleur: de roodoogtortel is groter en donkerder."
+      }
+    },
+    "wood-doves-parrots-and-plantain-eater": {
+      "title": {
+        "en": "Wood-doves, parrots, plantain-eater",
+        "nl": "Boomduiven, papegaaien, bananeneter"
+      },
+      "intro": {
+        "en": "Birds of woodland edges and gardens. The two wood-doves feed on the ground and fly off low and fast; Black-billed has a black bill, Blue-spotted a red one. The green-pigeon sits high in fruiting trees, and the plantain-eater and parrots are easier to hear than to see.",
+        "nl": "Vogels van bosranden en tuinen. De twee boomduiven zoeken op de grond naar voedsel en vliegen laag en snel weg; de zwartsnavelduif heeft een zwarte snavel, de staalvlekduif een rode. De papegaaiduif zit hoog in vruchtdragende bomen, en bananeneter en papegaaien hoor je makkelijker dan je ze ziet."
+      }
+    },
+    "cuckoos-and-coucal": {
+      "title": {
+        "en": "Cuckoos and the Senegal Coucal",
+        "nl": "Koekoeken en de Senegalese spoorkoekoek"
+      },
+      "intro": {
+        "en": "Senegal Coucal is a heavy-tailed ground cuckoo that clambers through grass. The other three are slim parasitic cuckoos: Dideric and Klaas's are glossy green above, Dideric with barred flanks, and Levaillant's is black and white with a crest.",
+        "nl": "De Senegalese spoorkoekoek is een zwaarstaartige grondkoekoek die door het gras klautert. De andere drie zijn slanke broedparasieten: diederik- en klaaskoekoek zijn glanzend groen boven, de diederik met gebandeerde flanken, en Levaillants koekoek is zwart-wit met een kuif."
+      }
+    },
+    "swifts": {
+      "title": {
+        "en": "Swifts",
+        "nl": "Gierzwaluwen"
+      },
+      "intro": {
+        "en": "Look at tail and rump. African Palm Swift is slender with a long forked tail, Little Swift has a square white rump, Common Swift is larger and dark with a pale chin, and Mottled Spinetail is short-tailed and stocky.",
+        "nl": "Kijk naar staart en stuit. De Afrikaanse palmgierzwaluw is slank met een lange gevorkte staart, de huisgierzwaluw heeft een vierkante witte stuit, de gierzwaluw is groter en donker met een lichte kin, en de baobabgierzwaluw is kortstaartig en gedrongen."
+      }
+    },
+    "lapwings-and-waterside-waders": {
+      "title": {
+        "en": "Lapwings, thick-knee and jacana",
+        "nl": "Kieviten, griel en lelieloper"
+      },
+      "intro": {
+        "en": "Birds of wet ground and dry fields. The jacana walks on lily pads on its long toes and the stilt has long pink legs. Sort the lapwings by head: Wattled has yellow wattles and a white crown, Black-headed a black cap, Spur-winged a black cap and chest. Senegal Thick-knee is big-eyed and hides in shade by day.",
+        "nl": "Vogels van nat en droog land. De lelieloper loopt op lange tenen over waterlelies en de steltkluut heeft lange roze poten. Onderscheid de kieviten op de kop: de lelkievit heeft gele lellen en een witte kruin, de zwartkopkievit een zwarte kap, de sporenkievit een zwarte kap en borst. De Senegalese griel heeft grote ogen en schuilt overdag in de schaduw."
+      }
+    },
+    "sandpipers-from-home": {
+      "title": {
+        "en": "Wintering sandpipers",
+        "nl": "Overwinterende ruiters"
+      },
+      "intro": {
+        "en": "Four sandpipers that spend the dry season at ponds, rice fields and river banks, roughly October to April. Common Sandpiper bobs its tail and flies low on stiff wings; Green and Wood Sandpiper show a white rump, the Wood slimmer and paler; Greenshank is large and pale with long green legs.",
+        "nl": "Vier ruiters die het droge seizoen doorbrengen bij vijvers, rijstvelden en rivieroevers, ruwweg van oktober tot april. De oeverloper wipt met de staart en vliegt laag op stijve vleugels; witgat en bosruiter hebben een witte stuit, de bosruiter slanker en bleker; de groenpootruiter is groot en licht met lange groene poten."
+      }
+    },
+    "egrets-and-herons": {
+      "title": {
+        "en": "Egrets and herons",
+        "nl": "Zilverreigers en reigers"
+      },
+      "intro": {
+        "en": "Seven white and grey herons. Western Cattle-Egret follows livestock; Little Egret has a black bill and yellow feet; Great White and Yellow-billed Egret have yellow bills, the Great White tall with a long kinked neck. Grey and Black-headed Heron are big and grey, the second with a black cap. Western Reef-Heron works the coast.",
+        "nl": "Zeven witte en grijze reigers. De westelijke koereiger volgt vee; de kleine zilverreiger heeft een zwarte snavel en gele voeten; grote zilverreiger en geelsnavelzilverreiger hebben gele snavels, de grote hoog met een lange geknikte hals. Blauwe reiger en zwartkopreiger zijn groot en grijs, de laatste met een zwarte kap. De westelijke rifreiger werkt langs de kust."
+      }
+    },
+    "herons-ibis-and-hamerkop": {
+      "title": {
+        "en": "Herons, ibis, Hamerkop, cormorant",
+        "nl": "Reigers, ibis, hamerkop, aalscholver"
+      },
+      "intro": {
+        "en": "Six waterside birds. Squacco Heron looks plain buff until it flies and shows white wings; Black-crowned Night Heron sits hunched by day; Purple Heron is slim and dark-striped. Hadada Ibis calls loudly, the Hamerkop has its hammer-shaped head, and the Reed Cormorant dries its wings on a post.",
+        "nl": "Zes vogels langs het water. De ralreiger lijkt egaal bruingeel tot hij opvliegt en witte vleugels laat zien; de kwak zit overdag in elkaar gedoken; de purperreiger is slank met donkere strepen. De hadadaibis roept luid, de hamerkop heeft zijn hamervormige kop en de Afrikaanse dwergaalscholver droogt zijn vleugels op een paal."
+      }
+    },
+    "kites-and-vultures": {
+      "title": {
+        "en": "Kites and vultures",
+        "nl": "Wouwen en gieren"
+      },
+      "intro": {
+        "en": "Birds that soar over towns, markets and dry plains. Black Kite has a forked tail; Black-winged Kite is a small white-and-grey hoverer with black shoulders. Hooded Vulture is small with a thin bill, White-backed Vulture large with a white lower back, Palm-nut Vulture white with black wings and tail.",
+        "nl": "Vogels die boven steden, markten en droge vlakten zweven. De zwarte wouw heeft een gevorkte staart; de grijze wouw is een kleine wit-grijze bidder met zwarte schouders. De kapgier is klein met een dunne snavel, de witruggier groot met een witte onderrug, de palmgier wit met zwarte vleugels en staart."
+      }
+    },
+    "hawks-and-buzzards": {
+      "title": {
+        "en": "Hawks, buzzards and harriers",
+        "nl": "Haviken, buizerds en kiekendieven"
+      },
+      "intro": {
+        "en": "Six raptors of savanna and marshes. Lizard Buzzard is grey with a white throat, Dark Chanting-Goshawk grey with red legs, Shikra a small grey hawk, Grasshopper Buzzard slim with rufous in the wing. African Harrier-Hawk shows a bare yellow face; Western Marsh Harrier quarters reedbeds in winter.",
+        "nl": "Zes roofvogels van savanne en moeras. De hagedisbuizerd is grijs met een witte keel, de donkere zanghavik grijs met rode poten, de shikra een kleine grijze havik, de sprinkhaanbuizerd slank met roodbruin in de vleugel. De kaalkopkiekendief heeft een kaal geel gezicht; de bruine kiekendief doorzoekt in de winter rietvelden."
+      }
+    },
+    "falcons-and-osprey": {
+      "title": {
+        "en": "Falcons and Osprey",
+        "nl": "Valken en visarend"
+      },
+      "intro": {
+        "en": "Four fast birds. Osprey patrols water and plunges for fish; Common Kestrel hovers over open ground; Grey Kestrel is plain slate-grey with yellow legs and sits on poles; Lanner Falcon is big and powerful with a rufous crown.",
+        "nl": "Vier snelle vogels. De visarend patrouilleert boven water en duikt op vis; de torenvalk bidt boven open terrein; de grijze torenvalk is effen leigrijs met gele poten en zit op palen; de lannervalk is groot en krachtig met een roestrode kruin."
+      }
+    },
+    "hornbills-and-hoopoes": {
+      "title": {
+        "en": "Hornbills, hoopoe and woodhoopoe",
+        "nl": "Tokken, hop en kakelaar"
+      },
+      "intro": {
+        "en": "Hornbills have huge curved bills and a bouncing flight. Red-billed is slim and pale, African Grey is dull grey-brown, West African Pied is black with a white belly. Hoopoe walks on bare ground with a fanned crest; Green Woodhoopoe is glossy dark and long-tailed, in noisy groups.",
+        "nl": "Tokken hebben enorme gebogen snavels en een dansende vlucht. De roodsnaveltok is slank en licht, de grijze tok doffer grijsbruin, de West-Afrikaanse bonte tok zwart met een witte buik. De hop loopt over kale grond met waaierende kuif; de groene kakelaar is glanzend donker met een lange staart, in luidruchtige groepen."
+      }
+    },
+    "bee-eaters-and-rollers": {
+      "title": {
+        "en": "Bee-eaters and rollers",
+        "nl": "Bijeneters en scharrelaars"
+      },
+      "intro": {
+        "en": "Colourful insect hunters on open perches. Bee-eaters are slim with a long pointed bill; rollers are heavier and big-headed, with bright blue that flashes in the wing in flight. Abyssinian has long tail streamers, Purple is dark and streaky, Blue-bellied has a pale head and a blue belly.",
+        "nl": "Kleurrijke insectenjagers op open zitplekken. Bijeneters zijn slank met een lange spitse snavel; scharrelaars zijn zwaarder met een grote kop en felblauw dat in de vlucht in de vleugel oplicht. De Sahelscharrelaar heeft lange staartpennen, de roodkruinscharrelaar is donker en gestreept, de blauwbuikscharrelaar heeft een lichte kop en een blauwe buik."
+      }
+    },
+    "kingfishers": {
+      "title": {
+        "en": "Kingfishers",
+        "nl": "IJsvogels"
+      },
+      "intro": {
+        "en": "Fish-eaters at the water and insect-eaters in woodland. Pied is black and white, Malachite tiny and blue with orange cheeks, Giant large with a chestnut chest. Woodland has a turquoise back and a red-and-black bill, Blue-breasted a blue breast band, African Pygmy is tiny and orange below.",
+        "nl": "Viseters aan het water en insecteneters in bos. De bonte ijsvogel is zwart-wit, de malachietijsvogel klein en blauw met oranje wangen, de reuzenijsvogel groot met een kastanjebruine borst. De senegalijsvogel heeft een turquoise rug en een rood-zwarte snavel, de teugelijsvogel een blauwe borstband, de Afrikaanse dwergijsvogel is piepklein en oranje onderaan."
+      }
+    },
+    "barbets-and-woodpecker": {
+      "title": {
+        "en": "Barbets, tinkerbird and woodpecker",
+        "nl": "Baardvogels, ketellapper en specht"
+      },
+      "intro": {
+        "en": "Barbets are plump with thick bills; the tinkerbird is tiny with a yellow forehead. Vieillot's Barbet has a red head, Bearded Barbet is black with a red belly and a huge yellow bill. The woodpecker works trunks, greenish-grey with a red rump.",
+        "nl": "Baardvogels zijn gedrongen met dikke snavels; de ketellapper is klein met een geel voorhoofd. De rood-gele baardvogel heeft een rode kop, de zwartbandbaardvogel is zwart met een rode buik en een enorme gele snavel. De specht werkt langs stammen, grijsgroen met een rode stuit."
+      }
+    },
+    "shrikes-drongo-and-oriole": {
+      "title": {
+        "en": "Shrikes, drongo and oriole",
+        "nl": "Klauwieren, drongo en wielewaal"
+      },
+      "intro": {
+        "en": "Hunters that watch from perches. Woodchat Shrike has a chestnut crown and white shoulders, Northern Fiscal is black and white, Yellow-billed Shrike brown with a long tail and yellow bill. Fork-tailed Drongo is black with a forked tail, and the golden oriole is yellow in the canopy.",
+        "nl": "Jagers die vanaf een zitplek op de loer liggen. De roodkopklauwier heeft een kastanjebruine kruin en witte schouders, de noordelijke gekraagde klauwier is zwart-wit, de geelsnavelklauwier bruin met een lange staart en gele snavel. De treurdrongo is zwart met een gevorkte staart, en de wielewaal is geel in het bladerdak."
+      }
+    },
+    "bushshrikes-and-wattle-eye": {
+      "title": {
+        "en": "Bushshrikes and the wattle-eye",
+        "nl": "Bosklauwieren en lelvliegenvanger"
+      },
+      "intro": {
+        "en": "Thicket birds you hear before you see them. Gonolek is scarlet below with a yellow crown, Black-crowned Tchagra has a black cap and chestnut wings, Northern Puffback is glossy black above and white below. The wattle-eye is small and black and white with a red wattle over the eye.",
+        "nl": "Vogels van struikgewas die je eerder hoort dan ziet. De goudkruinfiskaal is scharlakenrood onderaan met een gele kruin, de zwartkruintsjagra heeft een zwarte kap en kastanjebruine vleugels, de poederdonsklauwier is glanzend zwart boven en wit onder. De lelvliegenvanger is klein en zwart-wit met een rode lel boven het oog."
+      }
+    },
+    "crows-and-paradise-flycatchers": {
+      "title": {
+        "en": "Crows and paradise-flycatchers",
+        "nl": "Kraaien en paradijsmonarchen"
+      },
+      "intro": {
+        "en": "Pied Crow is black with a white breast and collar, Piapiac slim, black and long-tailed. The paradise-flycatchers are small and active, the males with long streaming tails: look for African Paradise-Flycatcher in savanna and Black-headed Paradise-Flycatcher with its black head and chestnut body.",
+        "nl": "De schildraaf is zwart met een witte borst en halsband, de piapiac slank, zwart en langstaartig. De paradijsmonarchen zijn klein en beweeglijk, de mannetjes met lange wapperende staarten: zoek de Afrikaanse paradijsmonarch in de savanne en de roodbuikparadijsmonarch met zijn zwarte kop en kastanjebruine lijf."
+      }
+    },
+    "small-warblers": {
+      "title": {
+        "en": "Small warblers of scrub and grass",
+        "nl": "Kleine zangers van struik en gras"
+      },
+      "intro": {
+        "en": "Five small birds of thickets and grass. Green-backed Camaroptera is grey and green with a raised tail and bleating call, Tawny-flanked Prinia brown with a long cocked tail, Zitting Cisticola streaky with a short tail. Senegal Eremomela is green and yellow, and Northern Crombec almost tail-less.",
+        "nl": "Vijf kleine vogels van struikgewas en gras. De mekkercamaroptera is grijs en groen met een opgerichte staart en een mekkerende roep, de roestflankprinia bruin met een lange opgerichte staart, de graszanger gestreept met een korte staart. De groenrugeremomela is groen en geel, en de Senegalese krombek bijna staartloos."
+      }
+    },
+    "bulbuls-and-leaf-warblers": {
+      "title": {
+        "en": "Bulbuls and leaf warblers",
+        "nl": "Buulbuuls en boszangers"
+      },
+      "intro": {
+        "en": "Common Bulbul is brown with a dark head, a pale belly and yellow under the tail; Little Greenbul is plain olive with a pale throat. Willow Warbler and Common Chiffchaff are winter visitors, small greenish-brown birds with a pale eyebrow; the Chiffchaff has darker legs.",
+        "nl": "De grauwe buulbuul is bruin met een donkere kop, een lichte buik en geel onder de staart; de groene buulbuul is egaal olijf met een lichte keel. Fitis en tjiftjaf zijn wintergasten, kleine groenbruine vogels met een lichte wenkbrauwstreep; de tjiftjaf heeft donkerdere poten."
+      }
+    },
+    "swallows-and-martins": {
+      "title": {
+        "en": "Swallows and martins",
+        "nl": "Zwaluwen"
+      },
+      "intro": {
+        "en": "Six birds you see over water and open ground. Barn Swallow has long streamers and a dark breast band; House Martin is white below with a white rump; Sand Martin is brown with a breast band. Red-chested and Ethiopian Swallow have a red patch above the bill, and Mosque Swallow is big with rufous underparts.",
+        "nl": "Zes vogels boven water en open grond. De boerenzwaluw heeft lange staartpennen en een donkere borstband; de huiszwaluw is wit onderaan met een witte stuit; de oeverzwaluw is bruin met een borstband. Roodkeel- en Ethiopische zwaluw hebben een rode vlek boven de snavel, en de moskeezwaluw is groot met roestkleurige onderkant."
+      }
+    },
+    "starlings-and-oxpecker": {
+      "title": {
+        "en": "Glossy starlings and oxpecker",
+        "nl": "Glansspreeuwen en ossenpikker"
+      },
+      "intro": {
+        "en": "Glossy starlings gleam in sun and look black in shade, so check eye colour and tail length. Long-tailed Glossy Starling has a very long thin tail, Purple Starling a short one and a pale eye, Greater Blue-eared Starling a blue ear patch. The oxpecker is brown with a yellow-and-red bill and sits on cattle.",
+        "nl": "Glansspreeuwen glanzen in de zon en lijken in de schaduw zwart, dus let op oogkleur en staartlengte. De groene langstaartglansspreeuw heeft een zeer lange dunne staart, de purperglansspreeuw een korte staart en een lichte iris, de groenstaartglansspreeuw een blauwe oorvlek. De ossenpikker is bruin met een geel-rode snavel en zit op vee."
+      }
+    },
+    "babbler-white-eye-thrush-and-robin-chat": {
+      "title": {
+        "en": "Babbler, white-eye, thrush, robin-chat",
+        "nl": "Babbelaar, brilvogel en lijsterachtigen"
+      },
+      "intro": {
+        "en": "Four birds of gardens and thickets. Brown Babbler goes about in noisy groups, Northern Yellow White-eye is small and yellow with a white eye-ring, African Thrush is a plain brown thrush on lawns, and Snowy-crowned Robin-Chat has a white cap and orange underparts.",
+        "nl": "Vier vogels van tuinen en struikgewas. De Sahelbabbelaar trekt rond in luidruchtige groepen, de noordelijke gele brilvogel is klein en geel met een witte oogring, de pelioslijster is een eenvoudige bruine lijster op gazons, en de witkruinlawaaimaker heeft een witte kap en oranje onderkant."
+      }
+    },
+    "chats-and-flycatchers-from-home": {
+      "title": {
+        "en": "Winter chats and flycatchers",
+        "nl": "Tapuiten en vliegenvangers in de winter"
+      },
+      "intro": {
+        "en": "Five songbirds from Europe that spend the dry season here, roughly October to April. Northern Wheatear flashes a white rump on bare ground, Whinchat perches on grass stems, Common Redstart shivers its orange tail. Spotted Flycatcher sits upright and sallies; Pied Flycatcher shows a white wing patch.",
+        "nl": "Vijf zangvogels uit Europa die het droge seizoen hier doorbrengen, ruwweg van oktober tot april. De tapuit laat op kale grond een witte stuit zien, het paapje zit op grasstengels, de gekraagde roodstaart trilt met zijn oranje staart. De grauwe vliegenvanger zit rechtop en jaagt vanaf zijn uitkijkpost; de bonte vliegenvanger toont een witte vleugelvlek."
+      }
+    },
+    "sunbirds-1": {
+      "title": {
+        "en": "Sunbirds of garden and savanna",
+        "nl": "Honingzuigers van tuin en savanne"
+      },
+      "intro": {
+        "en": "Small birds with a thin, curved bill that feed on nectar. Males are metallic and often easy to name: Scarlet-chested is black with a red chest, Collared green with a purple band, Pygmy Sunbird has a very long tail. Females are dull olive and much harder to name.",
+        "nl": "Kleine vogels met een dunne, gebogen snavel die nectar drinken. De mannetjes zijn metaalkleurig en vaak makkelijk te benoemen: de roodborsthoningzuiger is zwart met een rode borst, de halsbandhoningzuiger groen met een paarse band, de kleine honingzuiger heeft een zeer lange staart. Vrouwtjes zijn dof olijf en veel moeilijker te benoemen."
+      }
+    },
+    "sunbirds-2": {
+      "title": {
+        "en": "More sunbirds of bush and woodland",
+        "nl": "Meer honingzuigers van bos en struweel"
+      },
+      "intro": {
+        "en": "Four more sunbirds, again best told by the male. Splendid is glossy purple with a crimson chest, Variable has a yellow belly, Copper looks bronze, and Beautiful has a scarlet breast band and long central tail feathers.",
+        "nl": "Nog vier honingzuigers, weer het best te herkennen aan het mannetje. De roodbuikhoningzuiger is glanzend paars met een karmozijnrode borst, de ornaathoningzuiger heeft een gele buik, de koperhoningzuiger oogt bronskleurig, en de groenbuikfeeënhoningzuiger heeft een scharlakenrode borstband en lange middelste staartpennen."
+      }
+    },
+    "weavers-bishops-and-quelea": {
+      "title": {
+        "en": "Weavers, bishops and quelea",
+        "nl": "Wevers en quelea"
+      },
+      "intro": {
+        "en": "Seven seed-eaters that weave nests. Village Weaver nests in noisy colonies; males of the other weavers have black masks. Bishops are red and black in the rains and brown and streaky in the dry season, and Red-billed Quelea is a small brown bird in huge flocks.",
+        "nl": "Zeven zaadeters die nesten weven. De grote textorwever nestelt in luidruchtige kolonies; de mannetjes van de andere wevers hebben zwarte maskers. De bisschopswevers zijn in het regenseizoen rood en zwart en in het droge seizoen bruin en gestreept, en de roodbekwever is een klein bruin vogeltje in enorme zwermen."
+      }
+    },
+    "waxbills-and-firefinches": {
+      "title": {
+        "en": "Waxbills, firefinch and mannikin",
+        "nl": "Astrilden, vuurvinkje en ekstertje"
+      },
+      "intro": {
+        "en": "Tiny, social seed-eaters. Bronze Mannikin is dark-headed and white-bellied, Red-cheeked Cordonbleu blue with a red cheek, Red-billed Firefinch red with spots. Orange-cheeked and Black-rumped Waxbill are brown and grey with red bills; African Silverbill has a pale silvery bill.",
+        "nl": "Piepkleine, sociale zaadeters. Het gewone ekstertje heeft een donkere kop en een witte buik, het blauwfazantje is blauw met een rode wang, het vuurvinkje is rood met stippen. Oranjekaakje en napoleonnetje zijn bruin en grijs met rode snavels; het zilverbekje heeft een lichte zilverkleurige snavel."
+      }
+    },
+    "whydahs-finches-sparrows-and-wagtails": {
+      "title": {
+        "en": "Whydahs, canary, sparrow, wagtails",
+        "nl": "Wida's, sijs, mus en kwikstaarten"
+      },
+      "intro": {
+        "en": "A mixed unit of open-country birds. Pin-tailed Whydah and Village Indigobird are brown and streaky outside the rains, Yellow-fronted Canary is yellow with a dark face stripe, and the sparrow has a grey head. Western Yellow Wagtail arrives for the dry season; African Pied Wagtail stays all year.",
+        "nl": "Een gemengde groep vogels van open land. Dominicanerwida en staalvink zijn buiten het regenseizoen bruin en gestreept, de Mozambiquesijs is geel met een donkere gezichtsstreep, en de mus heeft een grijze kop. De gele kwikstaart komt voor het droge seizoen; de Afrikaanse bonte kwikstaart blijft het hele jaar."
+      }
+    }
+  },
+  "species": {},
+  "first_day": {
+    "title": {
+      "en": "Your first day in West Africa",
+      "nl": "Je eerste dag in West-Afrika"
+    },
+    "intro": {
+      "en": "Twenty birds you will very likely meet in the first days. Start around the house with Common Bulbul, Laughing Dove and Village Weaver, then look for Pied Crow and Black Kite over the town. At the water watch for African Jacana, Pied Kingfisher and Reed Cormorant, and look up for African Palm Swift.",
+      "nl": "Twintig vogels die je de eerste dagen heel waarschijnlijk tegenkomt. Begin rond het huis met grauwe buulbuul, palmtortel en grote textorwever, en kijk dan naar schildraaf en zwarte wouw boven de stad. Let aan het water op lelieloper, bonte ijsvogel en Afrikaanse dwergaalscholver, en kijk omhoog voor de Afrikaanse palmgierzwaluw."
+    }
+  }
+}

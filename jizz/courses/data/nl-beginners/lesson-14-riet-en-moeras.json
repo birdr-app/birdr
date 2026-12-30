@@ -77,7 +77,7 @@
             "type": "song",
             "country": "Belgium",
             "quality": "A",
-            "seconds": 36.0,
+            "seconds": 35.0,
             "background_species": 0,
             "recordist": "Dries Van de Loock"
           },
@@ -87,13 +87,24 @@
             "type": "song",
             "country": "France",
             "quality": "A",
-            "seconds": 87.1,
+            "seconds": 87.0,
             "background_species": 0,
             "recordist": "Stanislas Wroza"
+          },
+          {
+            "media_id": 1330078,
+            "xeno_canto": "XC803321",
+            "type": "song",
+            "country": "Sweden",
+            "quality": "A",
+            "seconds": 114.0,
+            "background_species": 0,
+            "recordist": "Lars Edenius"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto song, Netherlands, Belgium, Germany first, quality A, no other birds"
       },
       "note": {
         "nl": "In de winter is de zwarte kop van het mannetje grotendeels bruin. Het vrouwtje heeft een bruin gestreepte kop."
@@ -144,28 +155,39 @@
         },
         "chosen": [
           {
+            "media_id": 1293067,
+            "xeno_canto": "XC987078",
+            "type": "song",
+            "country": "United Kingdom",
+            "quality": "A",
+            "seconds": 35.0,
+            "background_species": 0,
+            "recordist": "David Darrell-Lambert"
+          },
+          {
+            "media_id": 1293052,
+            "xeno_canto": "XC1075351",
+            "type": "song",
+            "country": "Poland",
+            "quality": "A",
+            "seconds": 95.0,
+            "background_species": 0,
+            "recordist": "Romuald Mikusek"
+          },
+          {
             "media_id": 1293055,
             "xeno_canto": "XC1009419",
             "type": "song",
             "country": "Sweden",
             "quality": "A",
-            "seconds": 31.4,
+            "seconds": 31.0,
             "background_species": 0,
             "recordist": "Lars Edenius"
-          },
-          {
-            "media_id": 1293068,
-            "xeno_canto": "XC987076",
-            "type": "song",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 53.7,
-            "background_species": 0,
-            "recordist": "David Darrell-Lambert"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto song, Netherlands, Belgium, Germany first, quality A, no other birds"
       },
       "note": {
         "nl": "In een vervolgcursus leer je hem onderscheiden van zijn familie: de rietzanger, de bosrietzanger en de grote karekiet."
@@ -216,12 +238,22 @@
         },
         "chosen": [
           {
+            "media_id": 1316238,
+            "xeno_canto": "XC1002549",
+            "type": "song",
+            "country": "Spain",
+            "quality": "A",
+            "seconds": 47.0,
+            "background_species": 0,
+            "recordist": "SonoNatura"
+          },
+          {
             "media_id": 1316233,
             "xeno_canto": "XC1005155",
             "type": "song",
             "country": "Sweden",
             "quality": "A",
-            "seconds": 35.6,
+            "seconds": 35.0,
             "background_species": 0,
             "recordist": "Lars Edenius"
           },
@@ -231,13 +263,14 @@
             "type": "song",
             "country": "Sweden",
             "quality": "A",
-            "seconds": 77.7,
+            "seconds": 77.0,
             "background_species": 0,
             "recordist": "Dag Österlund"
           }
         ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "status": "chosen on stored xeno-canto details; listen before use",
+        "available": 20,
+        "pick": "xeno-canto song, Netherlands, Belgium, Germany first, quality A, no other birds"
       },
       "note": {
         "nl": "Het vrouwtje heeft meestal weinig of geen blauw."
@@ -282,34 +315,12 @@
         "nl": "Het hele jaar op plassen, meren en brede kanalen. In het voorjaar baltsen paren met kopschudden en een 'pinguïndans' met waterplanten in de snavel. De jongen rijden mee op de rug."
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "nl": "Luide, rauwe en knorrende roepen over het water, vooral in het voorjaar."
         },
-        "chosen": [
-          {
-            "media_id": 1200468,
-            "xeno_canto": "XC280993",
-            "type": "call (call pulli)",
-            "country": "Belgium",
-            "quality": "A",
-            "seconds": 38.2,
-            "background_species": 0,
-            "recordist": "Peter Boesman"
-          },
-          {
-            "media_id": 1200477,
-            "xeno_canto": "XC473226",
-            "type": "call",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 10.6,
-            "background_species": 0,
-            "recordist": "Lars Edenius"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 18
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "nl": "In de winter zijn kraag en kuifjes weg en is de fuut grijs en wit: dat komt in een vervolgcursus."
@@ -356,34 +367,12 @@
         "nl": "Het hele jaar op sloten, vijvers en kleine plassen met veel planten. Duikt bij onraad en komt een eind verderop weer boven, vaak vlak onder de oever."
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "nl": "Een hinnikend, lang trillertje, \"bibibibibi...\", als een klein paardje."
         },
-        "chosen": [
-          {
-            "media_id": 1200294,
-            "xeno_canto": "XC727068",
-            "type": "call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 45.0,
-            "background_species": 0,
-            "recordist": "Olivier SWIFT"
-          },
-          {
-            "media_id": 1200303,
-            "xeno_canto": "XC572376",
-            "type": "call (copulation)",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 69.1,
-            "background_species": 0,
-            "recordist": "Simon Elliott"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "media": {
         "card": [

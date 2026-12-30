@@ -1,0 +1,22 @@
+{
+  "code": "kinrai4",
+  "name": {
+    "en": "King Rail",
+    "nl": "Koningsral"
+  },
+  "latin": "Rallus elegans",
+  "look_for": [
+    {
+      "en": "Large rail, **chestnut** breast, barred flanks",
+      "nl": "Grote ral, **roestbruine** borst, gestreepte flanken"
+    },
+    {
+      "en": "Long, slightly curved orange-brown **bill**",
+      "nl": "Lange, licht gebogen oranjebruine **snavel**"
+    },
+    {
+      "en": "Deep grunting **call** from the marsh",
+      "nl": "Diepe knorrende **roep** uit het moeras"
+    }
+  ]
+}

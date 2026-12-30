@@ -1,0 +1,22 @@
+{
+  "code": "moublu",
+  "name": {
+    "en": "Mountain Bluebird",
+    "nl": "Bergsialia"
+  },
+  "latin": "Sialia currucoides",
+  "look_for": [
+    {
+      "en": "Male **sky blue** all over",
+      "nl": "Mannetje **hemelsblauw**"
+    },
+    {
+      "en": "Female grey with **blue** tail and wings",
+      "nl": "Vrouwtje grijs met **blauwe** staart en vleugels"
+    },
+    {
+      "en": "Hovers over **grass**, sits on fence posts",
+      "nl": "Biddt boven **gras**, zit op hekpalen"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "code": "grapri1",
+  "name": {
+    "en": "Graceful Prinia",
+    "nl": "Gestreepte prinia"
+  },
+  "latin": "Prinia gracilis",
+  "look_for": [
+    {
+      "en": "Tiny, with a long **tail** often cocked",
+      "nl": "Piepklein, met een lange, vaak opgewipte **staart**"
+    },
+    {
+      "en": "Fine dark streaks on crown and **back**",
+      "nl": "Fijne donkere strepen op kruin en **rug**"
+    },
+    {
+      "en": "Plain whitish **underparts** and a thin bill",
+      "nl": "Effen witachtige **onderzijde** en een dun snaveltje"
+    }
+  ]
+}

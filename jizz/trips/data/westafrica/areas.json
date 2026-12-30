@@ -1,0 +1,143 @@
+{
+  "note": "Where a visitor on a normal trip through West Africa goes (one or two lowland places per country: Mauritania, Senegal, The Gambia, Guinea-Bissau, Guinea, Sierra Leone, Liberia, Cote d'Ivoire, Ghana, Togo, Benin, Nigeria, Mali, Burkina Faso, Niger), for GeoModel scores (trip_prep_geoscore). `packs` is the route mix of the region packs: each pack's areas share the weight given, so the first day stays a mixed lowland day. Cabo Verde is a pack but has no weight in the mix (a separate island trip). The country cut uses these own areas only. South-east Nigeria (Cross River) and Cameroon are not sampled. Coordinates typed by hand; edit by hand.",
+  "packs": {
+    "WESTAFRICA-GAMBIA": 3,
+    "WESTAFRICA-FOREST": 3,
+    "WESTAFRICA-SAHEL": 2,
+    "WESTAFRICA-COAST": 2
+  },
+  "areas": [
+    {
+      "name": "Dakar and the Somone lagoon (SN)",
+      "lat": 14.45,
+      "lon": -17.08,
+      "weight": 1
+    },
+    {
+      "name": "Saloum Delta, Toubacouta (SN)",
+      "lat": 13.78,
+      "lon": -16.5,
+      "weight": 1
+    },
+    {
+      "name": "Kotu and Bijilo (GM)",
+      "lat": 13.43,
+      "lon": -16.73,
+      "weight": 1
+    },
+    {
+      "name": "Tendaba and Kiang West (GM)",
+      "lat": 13.48,
+      "lon": -15.9,
+      "weight": 1
+    },
+    {
+      "name": "Bissau and Cacheu (GW)",
+      "lat": 12.0,
+      "lon": -15.85,
+      "weight": 1
+    },
+    {
+      "name": "Kindia (GN)",
+      "lat": 10.06,
+      "lon": -12.86,
+      "weight": 1
+    },
+    {
+      "name": "Freetown, Western Area (SL)",
+      "lat": 8.42,
+      "lon": -13.2,
+      "weight": 1
+    },
+    {
+      "name": "Monrovia, Marshall wetlands (LR)",
+      "lat": 6.27,
+      "lon": -10.4,
+      "weight": 1
+    },
+    {
+      "name": "Abidjan, Banco (CI)",
+      "lat": 5.4,
+      "lon": -4.05,
+      "weight": 1
+    },
+    {
+      "name": "Lamto and Yamoussoukro (CI)",
+      "lat": 6.2,
+      "lon": -5.0,
+      "weight": 1
+    },
+    {
+      "name": "Accra, Sakumo lagoon (GH)",
+      "lat": 5.6,
+      "lon": -0.1,
+      "weight": 1
+    },
+    {
+      "name": "Kakum and Cape Coast (GH)",
+      "lat": 5.35,
+      "lon": -1.38,
+      "weight": 1
+    },
+    {
+      "name": "Mole National Park (GH)",
+      "lat": 9.27,
+      "lon": -1.85,
+      "weight": 1
+    },
+    {
+      "name": "Lome (TG)",
+      "lat": 6.15,
+      "lon": 1.25,
+      "weight": 1
+    },
+    {
+      "name": "Cotonou and Lac Nokoue (BJ)",
+      "lat": 6.45,
+      "lon": 2.45,
+      "weight": 1
+    },
+    {
+      "name": "Lagos and Lekki (NG)",
+      "lat": 6.45,
+      "lon": 3.55,
+      "weight": 1
+    },
+    {
+      "name": "Ibadan (NG)",
+      "lat": 7.4,
+      "lon": 3.9,
+      "weight": 1
+    },
+    {
+      "name": "Yankari (NG)",
+      "lat": 9.75,
+      "lon": 10.5,
+      "weight": 1
+    },
+    {
+      "name": "Bamako (ML)",
+      "lat": 12.65,
+      "lon": -8.0,
+      "weight": 1
+    },
+    {
+      "name": "Ouagadougou (BF)",
+      "lat": 12.4,
+      "lon": -1.5,
+      "weight": 1
+    },
+    {
+      "name": "Niamey (NE)",
+      "lat": 13.5,
+      "lon": 2.1,
+      "weight": 1
+    },
+    {
+      "name": "Nouakchott (MR)",
+      "lat": 18.1,
+      "lon": -16.0,
+      "weight": 1
+    }
+  ]
+}

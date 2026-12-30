@@ -1,0 +1,22 @@
+{
+  "code": "pacwre1",
+  "name": {
+    "en": "Pacific Wren",
+    "nl": "Pacifische winterkoning"
+  },
+  "latin": "Nannus pacificus",
+  "look_for": [
+    {
+      "en": "Tiny, dark brown, **tail** cocked up",
+      "nl": "Klein, donkerbruin, **staart** omhoog"
+    },
+    {
+      "en": "Faint pale **eyebrow**, barred flanks",
+      "nl": "Vage lichte **wenkbrauwstreep**, gebande flanken"
+    },
+    {
+      "en": "Creeps through damp forest undergrowth",
+      "nl": "Kruipt door vochtig kreupelhout in bos"
+    }
+  ]
+}

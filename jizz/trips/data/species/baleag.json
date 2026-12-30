@@ -1,0 +1,22 @@
+{
+  "code": "baleag",
+  "name": {
+    "en": "Bald Eagle",
+    "nl": "Amerikaanse zeearend"
+  },
+  "latin": "Haliaeetus leucocephalus",
+  "look_for": [
+    {
+      "en": "Adult: **white head** and tail, dark brown body",
+      "nl": "Adult: **witte kop** en staart, donkerbruin lijf"
+    },
+    {
+      "en": "Huge yellow **bill**, flat plank-like wings",
+      "nl": "Enorme gele **snavel**, vlakke plankvleugels"
+    },
+    {
+      "en": "Young birds **mottled** brown and white",
+      "nl": "Jonge vogels **gevlekt** bruin en wit"
+    }
+  ]
+}

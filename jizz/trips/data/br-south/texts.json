@@ -1,0 +1,119 @@
+{
+  "country": "BR-SOUTH",
+  "intro": {
+    "en": "Southern Brazil has araucaria pine forest in the highlands, open grasslands, large coastal lagoons and the falls of Iguaçu. Winters are cool, and the wetlands of the far south are rich in waterbirds. This pack covers 51 species, on top of the Brazil trip.",
+    "nl": "Zuid-Brazilië heeft araucariabos in de hooglanden, open graslanden, grote kustlagunes en de watervallen van de Iguaçu. De winters zijn koel en de moerassen in het uiterste zuiden zitten vol watervogels. Dit pakket omvat 51 soorten, bovenop de reis naar Brazilië."
+  },
+  "units": {
+    "waterfowl": {
+      "title": {
+        "en": "Swans and teals",
+        "nl": "Zwanen en talingen"
+      },
+      "intro": {
+        "en": "Scan the lagoons, marshes and flooded fields of the far south. Bill colour is the quickest clue.",
+        "nl": "Speur de lagunes, moerassen en ondergelopen velden in het uiterste zuiden af. De snavelkleur helpt het snelst."
+      }
+    },
+    "pigeons-and-doves": {
+      "title": {
+        "en": "Pigeon, swift and hummingbirds",
+        "nl": "Duif, gierzwaluw en kolibries"
+      },
+      "intro": {
+        "en": "A pigeon of open country, a swift that lives around waterfalls and two hummingbirds. At Iguaçu, watch the spray for swifts.",
+        "nl": "Een duif van open land, een gierzwaluw die bij watervallen leeft en twee kolibries. Kijk bij Iguaçu in de nevel naar gierzwaluwen."
+      }
+    },
+    "rails-gallinules-and-allies": {
+      "title": {
+        "en": "Rails and a snipe",
+        "nl": "Rallen en een snip"
+      },
+      "intro": {
+        "en": "Marsh birds that hide in wet grass and reeds. Wait quietly at the edge of the water early or late in the day.",
+        "nl": "Moerasvogels die zich in nat gras en riet verstoppen. Wacht vroeg of laat op de dag rustig aan de waterkant."
+      }
+    },
+    "gulls-terns-and-skimmers": {
+      "title": {
+        "en": "Marsh birds: gull, ibis, stork, harrier",
+        "nl": "Moeras: meeuw, ibis, ooievaar, kiek"
+      },
+      "intro": {
+        "en": "Large birds you can pick out from the road across open wetlands. Look at shape first, then bill and head.",
+        "nl": "Grote vogels die je vanaf de weg in open moerasgebied kunt zien. Kijk eerst naar de vorm, dan naar snavel en kop."
+      }
+    },
+    "falcons-and-caracaras": {
+      "title": {
+        "en": "Caracara, parrots and forest birds",
+        "nl": "Caracara, papegaaien en bosvogels"
+      },
+      "intro": {
+        "en": "A scavenger of open ground, two threatened parrots of the pine country, an antshrike and a woodcreeper. Look for the parrots as they fly to roost.",
+        "nl": "Een aaseter van open land, twee bedreigde papegaaien van het araucariagebied, een mierklauwier en een muisspecht. Zoek de papegaaien als ze naar hun slaapplaats vliegen."
+      }
+    },
+    "ovenbirds": {
+      "title": {
+        "en": "Spinetails and allies",
+        "nl": "Stekelstaarten en verwanten"
+      },
+      "intro": {
+        "en": "Brown birds with long tails, some tied to araucaria trees, others to thickets or open country. Check crest, eyebrow and tail.",
+        "nl": "Bruine vogels met lange staarten, sommige gebonden aan araucaria's, andere aan struweel of open land. Kijk naar kuif, wenkbrauwstreep en staart."
+      }
+    },
+    "tyrant-flycatchers-elaenias-tyrannulets-and-allies": {
+      "title": {
+        "en": "Elaenias and tyrannulets",
+        "nl": "Elenia's en kleine tirannen"
+      },
+      "intro": {
+        "en": "Small, plain flycatchers that look much alike. Use crest, eye-ring, wingbars and voice.",
+        "nl": "Kleine, onopvallende tirannen die erg op elkaar lijken. Let op kuif, oogring, vleugelstrepen en geluid."
+      }
+    },
+    "tyrant-flycatchers-pewees-kingbirds-and-allies": {
+      "title": {
+        "en": "Tyrants, swallow and jay",
+        "nl": "Tirannen, zwaluw en gaai"
+      },
+      "intro": {
+        "en": "Easy birds to see: perched on fences, flying over water or moving noisily through pine forest.",
+        "nl": "Makkelijk te zien vogels: op hekken, boven water of luidruchtig door het araucariabos."
+      }
+    },
+    "finches-euphonias-and-allies": {
+      "title": {
+        "en": "Blackbirds, siskin, warbler and cacique",
+        "nl": "Troepialen, sijs, zanger, buidelspreeuw"
+      },
+      "intro": {
+        "en": "Flocks in marshes and fields, and two birds of the forest edge. Look for patches of red, chestnut or yellow.",
+        "nl": "Groepen in moerassen en velden, en twee vogels van de bosrand. Let op vlekken rood, kastanjebruin of geel."
+      }
+    },
+    "tanagers-and-allies-1": {
+      "title": {
+        "en": "Cardinal, tanagers and saltators",
+        "nl": "Kardinaal, tangaren en saltators"
+      },
+      "intro": {
+        "en": "Visitors to fruiting bushes, gardens and forest edges. Head pattern and bill colour settle most of them.",
+        "nl": "Bezoekers van besdragende struiken, tuinen en bosranden. Koptekening en snavelkleur beslissen meestal."
+      }
+    },
+    "tanagers-and-allies-2": {
+      "title": {
+        "en": "Finches and more tanagers",
+        "nl": "Gorzen en meer tangaren"
+      },
+      "intro": {
+        "en": "Grassland finches and colourful tanagers. Search open fields for the finches and fruiting trees for the tanagers.",
+        "nl": "Gorzen van het grasland en kleurige tangaren. Zoek de gorzen in open velden en de tangaren in vruchtbomen."
+      }
+    }
+  }
+}

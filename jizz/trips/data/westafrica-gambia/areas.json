@@ -1,0 +1,83 @@
+{
+  "note": "The Gambia and the Senegal coast: Kotu, Bijilo, Brufut and Tanji, Abuko, Marakissa, Kartong, Tendaba and Kiang West, Georgetown and the Baboon Islands, Basse, the Saloum delta and Niokolo-Koba. Coordinates typed by hand; edit by hand.",
+  "areas": [
+    {
+      "name": "Kotu stream (GM)",
+      "lat": 13.4,
+      "lon": -16.75,
+      "weight": 1
+    },
+    {
+      "name": "Bijilo Forest Park (GM)",
+      "lat": 13.43,
+      "lon": -16.73,
+      "weight": 1
+    },
+    {
+      "name": "Brufut woods (GM)",
+      "lat": 13.38,
+      "lon": -16.78,
+      "weight": 1
+    },
+    {
+      "name": "Tanji (GM)",
+      "lat": 13.34,
+      "lon": -16.79,
+      "weight": 1
+    },
+    {
+      "name": "Abuko (GM)",
+      "lat": 13.39,
+      "lon": -16.65,
+      "weight": 1
+    },
+    {
+      "name": "Marakissa (GM)",
+      "lat": 13.35,
+      "lon": -16.65,
+      "weight": 1
+    },
+    {
+      "name": "Kartong (GM)",
+      "lat": 13.08,
+      "lon": -16.77,
+      "weight": 1
+    },
+    {
+      "name": "Tendaba (GM)",
+      "lat": 13.48,
+      "lon": -15.82,
+      "weight": 1
+    },
+    {
+      "name": "Kiang West (GM)",
+      "lat": 13.45,
+      "lon": -15.88,
+      "weight": 1
+    },
+    {
+      "name": "Georgetown and Baboon Islands (GM)",
+      "lat": 13.55,
+      "lon": -14.77,
+      "weight": 1
+    },
+    {
+      "name": "Basse (GM)",
+      "lat": 13.3,
+      "lon": -14.2,
+      "weight": 1
+    },
+    {
+      "name": "Toubacouta and the Saloum delta (SN)",
+      "lat": 13.78,
+      "lon": -16.48,
+      "weight": 1
+    },
+    {
+      "name": "Niokolo-Koba (SN)",
+      "lat": 13.05,
+      "lon": -12.9,
+      "weight": 1
+    }
+  ]
+}

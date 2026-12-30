@@ -1,0 +1,22 @@
+{
+  "code": "gobsal1",
+  "name": {
+    "en": "Golden-billed Saltator",
+    "nl": "Goudsnavelsaltator"
+  },
+  "latin": "Saltator aurantiirostris",
+  "look_for": [
+    {
+      "en": "Thick golden-orange **bill**",
+      "nl": "Dikke goudoranje **snavel**"
+    },
+    {
+      "en": "Black mask and breast band, white **throat**",
+      "nl": "Zwart masker en zwarte borstband, witte **keel**"
+    },
+    {
+      "en": "White stripe behind the **eye**",
+      "nl": "Witte streep achter het **oog**"
+    }
+  ]
+}

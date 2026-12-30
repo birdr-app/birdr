@@ -1,0 +1,22 @@
+{
+  "code": "minlor1",
+  "name": {
+    "en": "Mindanao Lorikeet",
+    "nl": "Johnstonelori"
+  },
+  "latin": "Trichoglossus johnstoniae",
+  "look_for": [
+    {
+      "en": "Small green parrot with red **face**, orange bill",
+      "nl": "Kleine groene papegaai met rood **gezicht**, oranje snavel"
+    },
+    {
+      "en": "Dark purple band from **eye** to nape",
+      "nl": "Donkerpaarse band van **oog** tot nek"
+    },
+    {
+      "en": "Yellow scaling on the **breast**; high mountains",
+      "nl": "Gele schubtekening op de **borst**; hooggebergte"
+    }
+  ]
+}

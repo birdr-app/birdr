@@ -1,0 +1,22 @@
+{
+  "code": "comgon1",
+  "name": {
+    "en": "Yellow-crowned Gonolek",
+    "nl": "Goudkruinfiskaal"
+  },
+  "latin": "Laniarius barbarus",
+  "look_for": [
+    {
+      "en": "Scarlet underparts, black upperparts",
+      "nl": "Scharlakenrode onderkant, zwarte bovenkant"
+    },
+    {
+      "en": "Bright yellow **crown**",
+      "nl": "Felgele **kruin**"
+    },
+    {
+      "en": "Skulks in thickets, loud whistled duets",
+      "nl": "Zit verborgen in struiken, luide gefluite duetten"
+    }
+  ]
+}

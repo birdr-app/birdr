@@ -85,6 +85,9 @@ class AnswerChecklistAddedTestCase(TestCase):
         from rest_framework.test import APIRequestFactory
 
         guest = Player.objects.create(name='GuestJwt')
+        self.game.multiplayer = True
+        self.game.save(update_fields=['multiplayer'])
+        PlayerScore.objects.create(player=guest, game=self.game)
         factory = APIRequestFactory()
         request = factory.post('/api/answer/')
         request.user = self.user
@@ -136,6 +139,10 @@ class AnswerChecklistAddedTestCase(TestCase):
 
     def test_answer_api_jwt_first_identification_returns_checklist_added(self):
         guest = Player.objects.create(name='GuestApi')
+        self.game.host = guest
+        self.game.save(update_fields=['host'])
+        self.question.done = True
+        self.question.save(update_fields=['done'])
         q2 = Question.objects.create(
             game=self.game, species=self.species, sequence=2, number=0,
         )
@@ -186,6 +193,8 @@ class AnswerChecklistAddedTestCase(TestCase):
 
     def test_answer_api_jwt_first_wrong_returns_checklist_missed(self):
         guest = Player.objects.create(name='GuestMissed')
+        self.game.host = guest
+        self.game.save(update_fields=['host'])
         wrong_species = Species.objects.create(
             name='Wrong', name_latin='Wrongus api', code='wrong3',
         )

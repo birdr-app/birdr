@@ -1,0 +1,22 @@
+{
+  "code": "spwowl1",
+  "name": {
+    "en": "Spotted Wood-Owl",
+    "nl": "Maleise bosuil"
+  },
+  "latin": "Strix seloputo",
+  "look_for": [
+    {
+      "en": "Large owl with round **head**, no ear tufts",
+      "nl": "Grote uil met ronde **kop**, zonder oorpluimen"
+    },
+    {
+      "en": "Dark **eyes** in an orange-buff face",
+      "nl": "Donkere **ogen** in een oranjebeige gezicht"
+    },
+    {
+      "en": "White-spotted brown **back**, barred pale underparts",
+      "nl": "Witgevlekte bruine **rug**, lichte gebandeerde onderdelen"
+    }
+  ]
+}

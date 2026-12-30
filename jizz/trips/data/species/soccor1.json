@@ -1,0 +1,22 @@
+{
+  "code": "soccor1",
+  "name": {
+    "en": "Socotra Cormorant",
+    "nl": "Arabische aalscholver"
+  },
+  "latin": "Phalacrocorax nigrogularis",
+  "look_for": [
+    {
+      "en": "All blackish seabird with a slim **bill**",
+      "nl": "Geheel zwartige zeevogel met slanke **snavel**"
+    },
+    {
+      "en": "Long neck and body; dives from the surface",
+      "nl": "Lange hals en lijf; duikt vanaf het water"
+    },
+    {
+      "en": "Flies and fishes in huge, dense flocks",
+      "nl": "Vliegt en vist in enorme, dichte groepen"
+    }
+  ]
+}

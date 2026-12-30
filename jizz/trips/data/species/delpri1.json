@@ -1,0 +1,22 @@
+{
+  "code": "delpri1",
+  "name": {
+    "en": "Delicate Prinia",
+    "nl": "Oostelijke gestreepte prinia"
+  },
+  "latin": "Prinia lepida",
+  "look_for": [
+    {
+      "en": "Tiny grey-brown bird with a long thin **tail**",
+      "nl": "Piepklein grijsbruin vogeltje met een lange dunne **staart**"
+    },
+    {
+      "en": "Heavy dark streaks on the **back**, pale below",
+      "nl": "Zware donkere strepen op de **rug**, onder licht"
+    },
+    {
+      "en": "Tail feathers have dark and pale **tips**",
+      "nl": "Staartpennen met donkere en lichte **toppen**"
+    }
+  ]
+}

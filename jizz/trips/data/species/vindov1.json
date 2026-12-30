@@ -1,0 +1,22 @@
+{
+  "code": "vindov1",
+  "name": {
+    "en": "Vinaceous Dove",
+    "nl": "Wijntortel"
+  },
+  "latin": "Streptopelia vinacea",
+  "look_for": [
+    {
+      "en": "Small, pinkish-brown dove with a grey **head**",
+      "nl": "Klein roze-bruin duifje met een grijze **kop**"
+    },
+    {
+      "en": "Narrow black half-**collar** on the nape",
+      "nl": "Smalle zwarte halve **halsband** in de nek"
+    },
+    {
+      "en": "Blue-grey **wing** patch, red **legs**",
+      "nl": "Blauwgrijs **vleugelvlak**, rode **poten**"
+    }
+  ]
+}

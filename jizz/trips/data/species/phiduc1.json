@@ -1,0 +1,22 @@
+{
+  "code": "phiduc1",
+  "name": {
+    "en": "Philippine Duck",
+    "nl": "Filipijnse eend"
+  },
+  "latin": "Anas luzonica",
+  "look_for": [
+    {
+      "en": "Black **crown** and eye stripe on cinnamon head",
+      "nl": "Zwarte **kruin** en oogstreep op kaneelkleurige kop"
+    },
+    {
+      "en": "Grey-brown body, blue-grey **bill**",
+      "nl": "Grijsbruin lijf, blauwgrijze **snavel**"
+    },
+    {
+      "en": "Green **wing patch**, shows best in flight",
+      "nl": "Groene **vleugelvlek**, vooral in vlucht zichtbaar"
+    }
+  ]
+}

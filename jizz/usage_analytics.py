@@ -7,9 +7,9 @@ from typing import Any
 from urllib.parse import parse_qs, unquote, urlparse
 
 from django.conf import settings
-from django.core.cache import cache
+from django.core.cache import caches
+from django.db import connection, transaction
 from django.db.models import Count
-from django.db.models.functions import TruncDay
 from django.utils import timezone
 
 from jizz.api_event_labels import resolve_websocket_event_label
@@ -588,6 +588,8 @@ def _filtered_queryset(
 IP_COUNTRY_LIMIT_WITHOUT_MMDB = 5000
 IP_COUNTRY_LIVE_LOOKUPS = 10
 TOP_IPS_LIMIT = 15
+# Finished days summarised during a page load, at most.
+LAZY_ROLLUP_DAYS = 2
 
 
 def _ip_event_rows(qs, *, limit: int | None = None) -> list[dict[str, Any]]:
@@ -633,17 +635,15 @@ def usage_by_ip_country(qs, *, limit: int = 50) -> list[dict[str, Any]]:
     ]
 
 
-def _traffic_rollups(qs) -> dict[str, list[dict[str, Any]]]:
-    """Referer and UTM tables from a single scan instead of one scan per table."""
+def _traffic_rollups(rows: list[dict[str, Any]]) -> dict[str, list[dict[str, Any]]]:
+    """Referer and UTM tables from one set of grouped rows."""
     from collections import Counter
 
     referers: Counter[str] = Counter()
     sources: Counter[str] = Counter()
     mediums: Counter[str] = Counter()
     campaigns: Counter[str] = Counter()
-    for row in qs.values('referer_host', 'utm_source', 'utm_medium', 'utm_campaign').annotate(
-        events=Count('id')
-    ):
+    for row in rows:
         referers[row['referer_host']] += row['events']
         if row['utm_source']:
             sources[row['utm_source']] += row['events']
@@ -682,6 +682,10 @@ def _ranked(counter, label: str) -> list[dict[str, Any]]:
     ]
 
 
+def _top_ip_rows(totals, limit: int) -> list[dict[str, Any]]:
+    return [{'ip_address': ip, 'events': n} for ip, n in totals.top('ip', 'ip_address', limit)]
+
+
 def _build_usage_dashboard(
     start: date,
     end: date,
@@ -692,12 +696,11 @@ def _build_usage_dashboard(
     event_type: str | None,
     ip_address: str | None,
 ) -> tuple[dict[str, Any], list[dict[str, Any]]]:
-    from collections import Counter
-
     from jizz.games_played_stats import games_played_map_style
     from jizz.ip_geo import enrich_ip_rows, mmdb_available
+    from jizz.usage_rollups import UsageTotals, build_day, missing_days
 
-    qs = _filtered_queryset(
+    events = _filtered_queryset(
         start,
         end,
         platform=platform,
@@ -706,45 +709,51 @@ def _build_usage_dashboard(
         event_type=event_type,
         ip_address=ip_address,
     )
+    filters: dict[str, str] = {}
+    if platform in _PLATFORM_CHOICES:
+        filters['platform'] = platform
+    if device_type in _DEVICE_CHOICES:
+        filters['device_type'] = device_type
+    if country_code and _COUNTRY_RE.match(country_code.upper()):
+        filters['country_code'] = country_code.upper()
+    if event_type in _EVENT_TYPE_CHOICES:
+        filters['event_type'] = event_type
 
-    daily = (
-        qs.annotate(day=TruncDay('created_at'))
-        .values('day')
-        .annotate(events=Count('id'))
-        .order_by('day')
-    )
-    series = [
-        {'period': row['day'].date().isoformat(), 'events': row['events']}
-        for row in daily
-    ]
-    total_events = sum(row['events'] for row in series)
+    # Stored totals are not broken down per IP; that filter is served by the (ip, date) index.
+    use_stored = not ip_address
+    if use_stored:
+        # Keeps the totals current without a cron job; a long backlog is for
+        # ``manage.py build_usage_rollups``.
+        for day in missing_days(start, end)[-LAZY_ROLLUP_DAYS:]:
+            build_day(day)
 
-    top_paths = list(
-        qs.values('path')
-        .annotate(events=Count('id'))
-        .order_by('-events', 'path')[:20]
-    )
+    with transaction.atomic():
+        if connection.vendor == 'postgresql':
+            with connection.cursor() as cursor:
+                cursor.execute("SET LOCAL work_mem = '64MB'")
+        totals = UsageTotals(start, end, events, filters, use_stored=use_stored)
 
-    # One scan for the three small breakdowns.
-    by_platform_counts: Counter[str] = Counter()
-    by_device_counts: Counter[str] = Counter()
-    by_event_type_counts: Counter[str] = Counter()
-    for row in qs.values('platform', 'device_type', 'event_type').annotate(events=Count('id')):
-        by_platform_counts[row['platform']] += row['events']
-        by_device_counts[row['device_type']] += row['events']
-        by_event_type_counts[row['event_type']] += row['events']
+        series = totals.series()
+        top_paths = [{'path': path, 'events': n} for path, n in totals.top('path', 'path', 20)]
+        by_platform_counts, by_device_counts, by_event_type_counts = totals.breakdowns()
 
-    # One scan for both the country breakdown and the Top IP addresses table.
-    ip_rows = _ip_event_rows(qs, limit=None if mmdb_available() else IP_COUNTRY_LIMIT_WITHOUT_MMDB)
-    by_country = [
-        {'country_code': code, 'events': count}
-        for code, count in _country_events_from_ip_rows(ip_rows)[:50]
-    ]
-    top_ips = enrich_ip_rows(
-        [{'ip_address': row['ip_address'], 'events': row['events']} for row in ip_rows[:TOP_IPS_LIMIT]]
-    )
+        if mmdb_available():
+            # Stored days already hold their countries; only the live IPs need a lookup.
+            countries = totals.stored_countries()
+            countries.update(dict(_country_events_from_ip_rows(totals.live_ips())))
+            country_events = sorted(countries.items(), key=lambda item: (-item[1], item[0]))
+            ip_rows = _top_ip_rows(totals, TOP_IPS_LIMIT)
+        else:
+            # Without GeoIP each IP costs a cache or web lookup: only the busiest count.
+            ip_rows = _top_ip_rows(totals, IP_COUNTRY_LIMIT_WITHOUT_MMDB)
+            country_events = None
+        unique_sessions = totals.unique_sessions()
+        traffic = totals.traffic()
 
-    unique_sessions = qs.exclude(session_key='').values('session_key').distinct().count()
+    if country_events is None:
+        country_events = _country_events_from_ip_rows(ip_rows)
+    by_country = [{'country_code': code, 'events': count} for code, count in country_events[:50]]
+    top_ips = enrich_ip_rows(ip_rows[:TOP_IPS_LIMIT])
 
     payload = {
         'start': start.isoformat(),
@@ -753,7 +762,7 @@ def _build_usage_dashboard(
         'device_type': device_type or '',
         'country_code': (country_code or '').upper(),
         'event_type': event_type or '',
-        'total_events': total_events,
+        'total_events': sum(row['events'] for row in series),
         'unique_sessions': unique_sessions,
         'series': series,
         'top_paths': top_paths,
@@ -762,7 +771,7 @@ def _build_usage_dashboard(
         'by_event_type': _ranked(by_event_type_counts, 'event_type'),
         'by_country': by_country,
         'country_map': {row['country_code']: row['events'] for row in by_country},
-        **_traffic_rollups(qs),
+        **_traffic_rollups(traffic),
         'map_style': games_played_map_style(),
     }
     return payload, top_ips
@@ -789,6 +798,8 @@ def usage_dashboard(
 ) -> tuple[dict[str, Any], list[dict[str, Any]]]:
     """Stats payload plus Top IPs, cached for ``USAGE_STATS_CACHE_SECONDS`` (0 disables)."""
     start, end = normalize_range(start, end)
+    # Shared between the gunicorn workers; the default cache is per process.
+    cache = caches['shared']
     ttl = getattr(settings, 'USAGE_STATS_CACHE_SECONDS', 0)
     key = _dashboard_cache_key(start, end, platform, device_type, country_code, event_type, ip_address)
     if ttl and not refresh:

@@ -81,6 +81,13 @@ const REGION_NAMES: Record<string, Record<string, string>> = {
     'US-EAST': 'アメリカ合衆国 – 東部',
     'US-WEST': 'アメリカ合衆国 – 西部',
   },
+  lt: {
+    'NL-NH': 'Texel Bird Week',
+    'US-AK': 'Jungtinės Valstijos – Aliaska',
+    'US-HI': 'Jungtinės Valstijos – Havajai',
+    'US-EAST': 'Jungtinės Valstijos – Rytai',
+    'US-WEST': 'Jungtinės Valstijos – Vakarai',
+  },
 };
 
 export const countryNamesNl: Record<string, string> = COUNTRY_NAMES.nl || {};

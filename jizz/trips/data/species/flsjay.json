@@ -1,0 +1,22 @@
+{
+  "code": "flsjay",
+  "name": {
+    "en": "Florida Scrub-Jay",
+    "nl": "Floridastruikgaai"
+  },
+  "latin": "Aphelocoma coerulescens",
+  "look_for": [
+    {
+      "en": "Blue **head** and wings, grey back",
+      "nl": "Blauwe **kop** en vleugels, grijze rug"
+    },
+    {
+      "en": "No **crest**, blue necklace on grey chest",
+      "nl": "Geen **kuif**, blauwe halsband op grijze borst"
+    },
+    {
+      "en": "Tame, hops on low scrub **oaks**",
+      "nl": "Mak, huppelt door lage **eiken**struiken"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "code": "ligsun2",
+  "name": {
+    "en": "Little Green Sunbird",
+    "nl": "Kortstaarthoningzuiger"
+  },
+  "latin": "Anthreptes seimundi",
+  "look_for": [
+    {
+      "en": "Tiny, drab, warbler-like sunbird",
+      "nl": "Piepkleine, matte honingzuiger die op een zanger lijkt"
+    },
+    {
+      "en": "Pale ring round the **eye**, pinkish **bill** base",
+      "nl": "Lichte **oog**ring, roze basis van de **snavel**"
+    },
+    {
+      "en": "Green rather than blackish **tail**",
+      "nl": "Groene in plaats van zwartachtige **staart**"
+    }
+  ]
+}

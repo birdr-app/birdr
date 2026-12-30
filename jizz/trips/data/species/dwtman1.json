@@ -1,0 +1,22 @@
+{
+  "code": "dwtman1",
+  "name": {
+    "en": "Dwarf Tyrant-Manakin",
+    "nl": "Dwergtiranmanakin"
+  },
+  "latin": "Tyranneutes stolzmanni",
+  "look_for": [
+    {
+      "en": "Tiny, dull olive bird with few **marks**",
+      "nl": "Piepklein, dof olijfkleurig vogeltje zonder veel **tekening**"
+    },
+    {
+      "en": "Pale **eye** and a yellowish belly",
+      "nl": "Licht **oog** en een gelige buik"
+    },
+    {
+      "en": "Male repeats a rough call from one **perch**",
+      "nl": "Man herhaalt een ruwe roep vanaf één **zitplek**"
+    }
+  ]
+}

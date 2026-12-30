@@ -1,0 +1,22 @@
+{
+  "code": "pllwar2",
+  "name": {
+    "en": "Plain Leaf Warbler",
+    "nl": "Dwergtjiftjaf"
+  },
+  "latin": "Phylloscopus neglectus",
+  "look_for": [
+    {
+      "en": "Very small, short-tailed warbler",
+      "nl": "Heel klein, kortstaartig zangertje"
+    },
+    {
+      "en": "Plain grey-brown above, pale below, no green",
+      "nl": "Egaal grijsbruin boven, licht onder, geen groen"
+    },
+    {
+      "en": "Faint **eyebrow**, dark legs, no wing bars",
+      "nl": "Vage **wenkbrauw**, donkere poten, geen vleugelstrepen"
+    }
+  ]
+}

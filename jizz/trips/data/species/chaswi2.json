@@ -1,0 +1,22 @@
+{
+  "code": "chaswi2",
+  "name": {
+    "en": "Chapman's Swift",
+    "nl": "Chapmangierzwaluw"
+  },
+  "latin": "Chaetura chapmani",
+  "look_for": [
+    {
+      "en": "Dark all over, **throat** barely paler",
+      "nl": "Geheel donker, **keel** nauwelijks lichter"
+    },
+    {
+      "en": "Slightly paler grey-brown **rump** and tail base",
+      "nl": "Iets lichtere grijsbruine **stuit** en staartbasis"
+    },
+    {
+      "en": "Glossy black back; compare wing and **rump** carefully",
+      "nl": "Glanzend zwarte rug; vergelijk vleugel en **stuit** goed"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "code": "socbuz1",
+  "name": {
+    "en": "Socotra Buzzard",
+    "nl": "Socotrabuizerd"
+  },
+  "latin": "Buteo socotraensis",
+  "look_for": [
+    {
+      "en": "Small, compact buzzard with short **wings**",
+      "nl": "Kleine, gedrongen buizerd met korte **vleugels**"
+    },
+    {
+      "en": "Pale **underparts** with fine brown streaks",
+      "nl": "Lichte **onderdelen** met fijne bruine strepen"
+    },
+    {
+      "en": "Soars high above hills and plains",
+      "nl": "Zweeft hoog boven heuvels en vlaktes"
+    }
+  ]
+}

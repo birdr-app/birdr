@@ -1,0 +1,22 @@
+{
+  "code": "socspa1",
+  "name": {
+    "en": "Socotra Sparrow",
+    "nl": "Socotramus"
+  },
+  "latin": "Passer insularis",
+  "look_for": [
+    {
+      "en": "Male: grey **crown**, chestnut stripe behind eye",
+      "nl": "Man: grijze **kruin**, kastanjebruine streep achter oog"
+    },
+    {
+      "en": "Black **bib**, white cheek, dark-streaked grey back",
+      "nl": "Zwarte **bef**, witte wang, donker gestreepte grijze rug"
+    },
+    {
+      "en": "Female duller, with a shadowy dark **bib**",
+      "nl": "Vrouw fletser, met een vage donkere **bef**"
+    }
+  ]
+}

@@ -104,6 +104,8 @@ export interface MediaService {
   reviewMediaFirstAssertion(mediaId: number, playerToken: string | undefined, reviewType: 'approved' | 'rejected', description?: string): Promise<unknown>;
   getSpeciesReviewStats(countryCode?: string, mediaType?: string, language?: string, source?: string): Promise<SpeciesReviewStatsResponse>;
   getMediaSources(): Promise<MediaSourceOption[]>;
+  /** Staff: search the sources for more photos of a species; returns how many were added. */
+  collectPhotos(speciesId: number): Promise<number>;
 }
 
 export class MediaServiceImpl implements MediaService {
@@ -131,6 +133,11 @@ export class MediaServiceImpl implements MediaService {
     if (language) params.set('language', language);
     if (speciesId != null) params.set('species', String(speciesId));
     return this.client.get<PaginatedSpeciesWithMediaResponse>(`/api/media-review-species/?${params.toString()}`);
+  }
+
+  async collectPhotos(speciesId: number): Promise<number> {
+    const res = await this.client.post<{ added: number }>(`/api/media-review-species/${speciesId}/collect/`, {});
+    return res.added;
   }
 
   async reviewMedia(mediaId: number, playerToken: string | undefined, reviewType: ReviewType, description?: string): Promise<unknown> {

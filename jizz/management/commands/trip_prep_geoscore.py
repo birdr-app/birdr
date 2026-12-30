@@ -86,10 +86,12 @@ class Command(BaseCommand):
             # (Northern House Wren in Colombia). Keep only birds eBird lists for the trip's countries.
             if not settings.EBIRD_API_TOKEN:
                 raise CommandError('EBIRD_API_TOKEN is not set (or pass --no-ebird-filter)')
-            listed = ebird_species_codes(trip_countries(country), settings.EBIRD_API_TOKEN)
+            # A pack may sit outside the country trip's countries (Cabo Verde in West Africa): list those too.
+            filter_countries = sorted({cc for t in trips for cc in trip_countries(t)})
+            listed = ebird_species_codes(filter_countries, settings.EBIRD_API_TOKEN)
             before = len(label_to_species)
             label_to_species = {i: sp for i, sp in label_to_species.items() if sp.code in listed}
-            self.stdout.write(f'eBird lists {len(listed)} birds for {", ".join(trip_countries(country))}: kept {len(label_to_species)} of {before}')
+            self.stdout.write(f'eBird lists {len(listed)} birds for {", ".join(filter_countries)}: kept {len(label_to_species)} of {before}')
         idx = np.array(sorted(label_to_species))
 
         # Each distinct point is scored once; packs may share places.

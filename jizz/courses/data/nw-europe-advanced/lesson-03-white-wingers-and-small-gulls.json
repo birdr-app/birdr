@@ -103,34 +103,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A mewing “kyow” and a high, thin begging call."
         },
-        "chosen": [
-          {
-            "media_id": 1221543,
-            "xeno_canto": "XC523094",
-            "type": "call",
-            "country": "Netherlands",
-            "quality": "B",
-            "seconds": 16,
-            "background_species": 0,
-            "recordist": "Frank Roos"
-          },
-          {
-            "media_id": 1221545,
-            "xeno_canto": "XC402260",
-            "type": "call",
-            "country": "Belgium",
-            "quality": "B",
-            "seconds": 14,
-            "background_species": 0,
-            "recordist": "Hans Matheve"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "The Glaucous Gull's smaller cousin: about the size of a Herring Gull, but with a rounder head and a thinner bill, and wing tips that stick out past the tail like a Herring Gull's."
@@ -230,44 +208,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A deep “kow-kow” like a Great Black-backed Gull, and a hoarse begging call."
         },
-        "chosen": [
-          {
-            "media_id": 1221440,
-            "xeno_canto": "XC514048",
-            "type": "alarm call, call, flight call",
-            "country": "Denmark",
-            "quality": "A",
-            "seconds": 40,
-            "background_species": 0,
-            "recordist": "Timo Janhonen"
-          },
-          {
-            "media_id": 1221441,
-            "xeno_canto": "XC432754",
-            "type": "alarm call, call, flight call",
-            "country": "Iceland",
-            "quality": "A",
-            "seconds": 36,
-            "background_species": 0,
-            "recordist": "Stanislas Wroza"
-          },
-          {
-            "media_id": 1221457,
-            "xeno_canto": "XC1045651",
-            "type": "call",
-            "country": "United States",
-            "quality": "A",
-            "seconds": 17,
-            "background_species": 0,
-            "recordist": "AUDEVARD Aurélien"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "A bulky bird, as big as a Great Black-backed Gull when it stands by one. The bill is the clincher: thick, pink and with a neat black tip."
@@ -367,44 +313,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "Its own name: a high, nasal “kitti-wa-aake”."
         },
-        "chosen": [
-          {
-            "media_id": 1220758,
-            "xeno_canto": "XC929958",
-            "type": "call, flight call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 44,
-            "background_species": 0,
-            "recordist": "Arjun Dutta"
-          },
-          {
-            "media_id": 1220763,
-            "xeno_canto": "XC928148",
-            "type": "call, flight call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 38,
-            "background_species": 0,
-            "recordist": "FREDERIC Lionel"
-          },
-          {
-            "media_id": 1220755,
-            "xeno_canto": "XC930790",
-            "type": "song",
-            "country": "Ireland",
-            "quality": "A",
-            "seconds": 67,
-            "background_species": 0,
-            "recordist": "Paul Lynch"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "A true seabird. In winter it is usually far offshore, and only comes to land in storms. It is the gull to pick out when you seawatch in autumn."
@@ -504,44 +418,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A short, soft “kek-kek-kek” and a quiet, high “keea”."
         },
-        "chosen": [
-          {
-            "media_id": 1220710,
-            "xeno_canto": "XC1001546",
-            "type": "call",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 35,
-            "background_species": 0,
-            "recordist": "Ulf Elman"
-          },
-          {
-            "media_id": 1220722,
-            "xeno_canto": "XC415952",
-            "type": "call, flight call",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 53,
-            "background_species": 0,
-            "recordist": "Lars Edenius"
-          },
-          {
-            "media_id": 1220725,
-            "xeno_canto": "XC243996",
-            "type": "call, song",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 31,
-            "background_species": 0,
-            "recordist": "Terje Kolaas"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "It feeds like a tern, dipping to the water surface. Adults are even easier to spot: they have a black underwing with a thin white edge, visible from far away."
@@ -605,44 +487,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A shrill, high “kree-ow”, like a Common Gull but with a harsher edge."
         },
-        "chosen": [
-          {
-            "media_id": 1221271,
-            "xeno_canto": "XC169250",
-            "type": "call",
-            "country": "United States",
-            "quality": "A",
-            "seconds": 9,
-            "background_species": 0,
-            "recordist": "Paul Marvin"
-          },
-          {
-            "media_id": 1221267,
-            "xeno_canto": "XC771232",
-            "type": "call",
-            "country": "United States",
-            "quality": "A",
-            "seconds": 10,
-            "background_species": 0,
-            "recordist": "Richard E. Webster"
-          },
-          {
-            "media_id": 1221276,
-            "xeno_canto": "XC53947",
-            "type": "call",
-            "country": "United States",
-            "quality": "A",
-            "seconds": 16,
-            "background_species": 0,
-            "recordist": "Todd Wilson"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "A visitor from North America that turns up with Common Gulls in the west. The ring on the bill is the sign, but check the pale eye and the clean mantle too."
@@ -701,44 +551,12 @@
       },
       "where_data": {},
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A low, nasal “krrr” and a croaking call."
         },
-        "chosen": [
-          {
-            "media_id": 1220805,
-            "xeno_canto": "XC839679",
-            "type": "call, flight call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 31,
-            "background_species": 0,
-            "recordist": "Corentin Rivière"
-          },
-          {
-            "media_id": 1220809,
-            "xeno_canto": "XC793025",
-            "type": "call, short calls",
-            "country": "France",
-            "quality": "A",
-            "seconds": 32,
-            "background_species": 0,
-            "recordist": "Stanislas Wroza"
-          },
-          {
-            "media_id": 1220821,
-            "xeno_canto": "XC413266",
-            "type": "call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 35,
-            "background_species": 0,
-            "recordist": "AUDEVARD Aurélien"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "A Mediterranean bird that sometimes overshoots in spring. In shape it is the opposite of a Black-headed Gull: a long neck and a sloping head."
@@ -822,44 +640,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A grating, tern-like “krrr” and a short high call."
         },
-        "chosen": [
-          {
-            "media_id": 1220794,
-            "xeno_canto": "XC135855",
-            "type": "flight call",
-            "country": "Norway",
-            "quality": "A",
-            "seconds": 25,
-            "background_species": 0,
-            "recordist": "Fernand DEROUSSEN"
-          },
-          {
-            "media_id": 1220791,
-            "xeno_canto": "XC185601",
-            "type": "call",
-            "country": "United States",
-            "quality": "A",
-            "seconds": 10,
-            "background_species": 0,
-            "recordist": "Andrew Spencer"
-          },
-          {
-            "media_id": 1220786,
-            "xeno_canto": "XC406448",
-            "type": "call",
-            "country": "United States",
-            "quality": "A",
-            "seconds": 39,
-            "background_species": 0,
-            "recordist": "Patrik Åberg"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "The only gull with a forked tail and a three-colour wing. It is a juvenile that you see in autumn, and a seawatcher's autumn dream."
@@ -915,9 +701,7 @@
     ],
     "review_questions": 3,
     "modes": {
-      "photo": 7,
-      "photo_sound": 4,
-      "sound": 1
+      "photo": 12
     },
     "position": "last step of the lesson"
   },

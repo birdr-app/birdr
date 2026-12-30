@@ -1,0 +1,22 @@
+{
+  "code": "batnig1",
+  "name": {
+    "en": "Band-tailed Nighthawk",
+    "nl": "Staartbandnachtzwaluw"
+  },
+  "latin": "Nyctiprogne leucopyga",
+  "look_for": [
+    {
+      "en": "Small, dark, barred **underparts**",
+      "nl": "Klein en donker, gebandeerde **onderzijde**"
+    },
+    {
+      "en": "White band across the **tail**",
+      "nl": "Witte band over de **staart**"
+    },
+    {
+      "en": "Flutters low over rivers; no white **wing** band",
+      "nl": "Fladdert laag over rivieren; geen witte **vleugelband**"
+    }
+  ]
+}

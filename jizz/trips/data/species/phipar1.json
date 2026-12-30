@@ -1,0 +1,22 @@
+{
+  "code": "phipar1",
+  "name": {
+    "en": "Philby's Partridge",
+    "nl": "Philbysteenpatrijs"
+  },
+  "latin": "Alectoris philbyi",
+  "look_for": [
+    {
+      "en": "Black **cheeks** and throat, edged by a white line",
+      "nl": "Zwarte **wangen** en keel, omzoomd door witte lijn"
+    },
+    {
+      "en": "Blue-grey **crown**, pink bill and legs",
+      "nl": "Blauwgrijze **kruin**, roze snavel en poten"
+    },
+    {
+      "en": "Black and buff bars on the **flanks**",
+      "nl": "Zwarte en beige banden op de **flanken**"
+    }
+  ]
+}

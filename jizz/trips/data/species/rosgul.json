@@ -1,0 +1,22 @@
+{
+  "code": "rosgul",
+  "name": {
+    "en": "Ross's Gull",
+    "nl": "Ross' meeuw"
+  },
+  "latin": "Rhodostethia rosea",
+  "look_for": [
+    {
+      "en": "Small pale gull with a **pink** flush",
+      "nl": "Kleine bleke meeuw met een **roze** waas"
+    },
+    {
+      "en": "**Wedge-shaped** tail, unique among gulls",
+      "nl": "**Wigvormige** staart, uniek onder meeuwen"
+    },
+    {
+      "en": "Thin black **collar**, tiny black bill",
+      "nl": "Dunne zwarte **halsband**, kleine zwarte snavel"
+    }
+  ]
+}

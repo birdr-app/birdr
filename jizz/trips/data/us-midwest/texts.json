@@ -1,0 +1,49 @@
+{
+  "country": "US-MIDWEST",
+  "intro": {
+    "en": "The Great Lakes and the Plains, from Ohio and Michigan across to Nebraska, the Dakotas and Oklahoma. Go in May and June for the north-woods warblers and the prairie birds on their display grounds, or in winter for sparrows from the far north. The birds here are not all widespread across the country, which makes them worth learning. This pack adds 13 species.",
+    "nl": "Het gebied rond de Grote Meren en de Great Plains, van Ohio en Michigan tot Nebraska, de Dakota's en Oklahoma. Ga in mei en juni voor de zangers van de noordelijke bossen en de prairievogels op hun baltsplaats, of in de winter voor gorzen uit het hoge noorden. Deze vogels komen niet overal in het land voor, en daarom loont het om ze te leren. Dit pakket voegt 13 soorten toe."
+  },
+  "units": {
+    "prairie-and-sedge": {
+      "title": {
+        "en": "Prairie and sedge birds",
+        "nl": "Vogels van prairie en zeggeveld"
+      },
+      "intro": {
+        "en": "Greater Prairie-Chicken, Henslow's Sparrow, Sedge Wren and Clay-coloured Sparrow live in grass, sedge and low brush. The prairie-chicken booms on display grounds at dawn in spring, and many places run viewing blinds. The sparrows and the wren sing from hidden perches, so learn their songs before you go.",
+        "nl": "Prairiehoen, henslowgors, zeggewinterkoning en bleke gors leven in gras, zegge en laag struikgewas. De prairiehoen roffelt in het voorjaar bij zonsopgang op de baltsplaats, en op veel plekken staan schuilhutten. De gorzen en de winterkoning zingen vanaf verborgen plekken, dus leer hun lied voor je gaat."
+      }
+    },
+    "winter-sparrows": {
+      "title": {
+        "en": "Winter sparrows and a town sparrow",
+        "nl": "Wintergorzen en een stadsmus"
+      },
+      "intro": {
+        "en": "American Tree Sparrow and Harris's Sparrow breed far to the north and winter here in hedgerows, weedy fields and under feeders. Look for the rusty cap of the first and the black face of the second. Eurasian Tree Sparrow is a different story: introduced to St. Louis long ago, it still lives in the area, mostly around farms and towns.",
+        "nl": "Toendragors en zwartkruingors broeden ver in het noorden en overwinteren hier in heggen, onkruidvelden en onder voederplanken. Let op de roestbruine kap van de eerste en het zwarte gezicht van de tweede. De ringmus is een ander verhaal: lang geleden uitgezet bij St. Louis en nog steeds in de omgeving te vinden, vooral bij boerderijen en dorpen."
+      }
+    },
+    "north-woods-warblers": {
+      "title": {
+        "en": "Warblers of the north woods",
+        "nl": "Zangers van de noordelijke bossen"
+      },
+      "intro": {
+        "en": "Kirtland's Warbler nests in young jack pine in Michigan and is the star of the trip; guided walks run in May and June. Golden-winged, Mourning and Connecticut Warbler sing in young woods, thickets and bogs further north. Go in late May and June and listen first, because these warblers stay low and hidden.",
+        "nl": "Kirtlandzanger broedt in jong grenenbos in Michigan en is de ster van de reis; in mei en juni zijn er begeleide wandelingen. Geelvleugelzanger, grijskopzanger en connecticutzanger zingen in jong bos, struweel en veen verder naar het noorden. Ga eind mei of in juni en luister eerst, want deze zangers blijven laag en verborgen."
+      }
+    },
+    "north-woods-cuckoo-flycatcher": {
+      "title": {
+        "en": "A cuckoo and a flycatcher",
+        "nl": "Een koekoek en een vliegenvanger"
+      },
+      "intro": {
+        "en": "Black-billed Cuckoo and Yellow-bellied Flycatcher both breed in northern woods and are far easier to hear than to see. The cuckoo is slim and brown with a dark bill and likes thick cover. The flycatcher sits low in spruce bogs and cool forest; its yellow underparts and white eye-ring help.",
+        "nl": "Zwartsnavelkoekoek en berkenfeetiran broeden allebei in noordelijke bossen en zijn veel makkelijker te horen dan te zien. De koekoek is slank en bruin met een donkere snavel en zit graag in dichte begroeiing. De vliegenvanger zit laag in sparrenveen en koel bos; de gele onderkant en de witte oogring helpen."
+      }
+    }
+  }
+}

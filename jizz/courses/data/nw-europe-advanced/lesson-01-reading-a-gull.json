@@ -143,44 +143,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A harsh, grating “kree-ar” and a lot of chattering from a flock."
         },
-        "chosen": [
-          {
-            "media_id": 1220929,
-            "xeno_canto": "XC792490",
-            "type": "call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 39,
-            "background_species": 0,
-            "recordist": "Simon Elliott"
-          },
-          {
-            "media_id": 1220916,
-            "xeno_canto": "XC1033327",
-            "type": "call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 113,
-            "background_species": 0,
-            "recordist": "David Darrell-Lambert"
-          },
-          {
-            "media_id": 1220925,
-            "xeno_canto": "XC880517",
-            "type": "flight call",
-            "country": "Ireland",
-            "quality": "A",
-            "seconds": 33,
-            "background_species": 0,
-            "recordist": "Paul Kelly"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "A first-winter Black-headed already shows the adult wing pattern with the white leading edge. By its first spring it has a brown hood but keeps the brown wing band."
@@ -280,44 +248,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A high, laughing “kee-ya, kee-ya”, thinner and higher than a Herring Gull."
         },
-        "chosen": [
-          {
-            "media_id": 1221237,
-            "xeno_canto": "XC813832",
-            "type": "call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 70,
-            "background_species": 0,
-            "recordist": "Alex Lin-Moore"
-          },
-          {
-            "media_id": 1221241,
-            "xeno_canto": "XC801975",
-            "type": "call",
-            "country": "Netherlands",
-            "quality": "A",
-            "seconds": 42,
-            "background_species": 0,
-            "recordist": "guus van duin"
-          },
-          {
-            "media_id": 1221226,
-            "xeno_canto": "XC1080436",
-            "type": "call",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 32,
-            "background_species": 0,
-            "recordist": "Marc Anderson"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "Not so common as its name in the south. It is the gull of Scottish and Scandinavian lakes, and in winter it is the bird on the football pitch with a Black-headed Gull's size but a Herring Gull's shape."
@@ -376,44 +312,12 @@
       },
       "where_data": {},
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "The classic seaside “kee-ow, kee-ow” and a laughing “ha-ha-ha-ha”."
         },
-        "chosen": [
-          {
-            "media_id": 1343834,
-            "xeno_canto": "XC1025218",
-            "type": "flight call",
-            "country": "Ireland",
-            "quality": "A",
-            "seconds": 38,
-            "background_species": 0,
-            "recordist": "Colm Philpott"
-          },
-          {
-            "media_id": 1343849,
-            "xeno_canto": "XC717834",
-            "type": "flight call",
-            "country": "Ireland",
-            "quality": "A",
-            "seconds": 69,
-            "background_species": 0,
-            "recordist": "Irish Wildlife Sounds"
-          },
-          {
-            "media_id": 1343839,
-            "xeno_canto": "XC928132",
-            "type": "call, duet, song",
-            "country": "France",
-            "quality": "A",
-            "seconds": 44,
-            "background_species": 0,
-            "recordist": "FREDERIC Lionel"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "Numbers are falling in several countries, and many of the gulls on rubbish tips and rooftops are Herring Gulls. Beware: the pink legs apply to the north-west European birds, and not all the Herring-like gulls you meet will have them."
@@ -513,44 +417,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A deep, barking “kow-kow-kow” and a lower laugh than a Herring Gull."
         },
-        "chosen": [
-          {
-            "media_id": 1221469,
-            "xeno_canto": "XC326256",
-            "type": "call, flight call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 43,
-            "background_species": 0,
-            "recordist": "david m"
-          },
-          {
-            "media_id": 1221458,
-            "xeno_canto": "XC1023979",
-            "type": "call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 73,
-            "background_species": 0,
-            "recordist": "Anthony McGeehan "
-          },
-          {
-            "media_id": 1221471,
-            "xeno_canto": "XC281182",
-            "type": "call",
-            "country": "Belgium",
-            "quality": "A",
-            "seconds": 76,
-            "background_species": 0,
-            "recordist": "Peter Boesman"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "The shade of the back changes with the origin: British and Irish birds are slate-grey, Scandinavian birds are almost black. Both have yellow legs, and that is the first thing to check."
@@ -650,44 +522,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A deep, throaty “owk-owk-owk”, slower and lower than any other gull."
         },
-        "chosen": [
-          {
-            "media_id": 1221429,
-            "xeno_canto": "XC875426",
-            "type": "alarm call, call",
-            "country": "Norway",
-            "quality": "A",
-            "seconds": 105,
-            "background_species": 0,
-            "recordist": "Stein Ø. Nilsen"
-          },
-          {
-            "media_id": 1221434,
-            "xeno_canto": "XC749451",
-            "type": "call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 82,
-            "background_species": 2,
-            "recordist": "Jack Berteau"
-          },
-          {
-            "media_id": 1221423,
-            "xeno_canto": "XC994659",
-            "type": "call, song",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 56,
-            "background_species": 5,
-            "recordist": "Johan Södercrantz"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "It eats other seabirds, including Puffins and Manx Shearwaters, and chases other gulls off their food. If a gull makes the others scatter, look for this one."
@@ -783,44 +623,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A nasal, mewing “yeaow” and a deeper “kow-kow”."
         },
-        "chosen": [
-          {
-            "media_id": 1221109,
-            "xeno_canto": "XC1034217",
-            "type": "call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 33,
-            "background_species": 0,
-            "recordist": "David Darrell-Lambert"
-          },
-          {
-            "media_id": 1221124,
-            "xeno_canto": "XC657690",
-            "type": "flight call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 33,
-            "background_species": 0,
-            "recordist": "Frank Lambert"
-          },
-          {
-            "media_id": 1221123,
-            "xeno_canto": "XC708410",
-            "type": "flight call, nocturnal flight call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 34,
-            "background_species": 0,
-            "recordist": "Joseph Stockwell"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "A species on the move: a century ago it was a Black Sea bird. Look for the heavy bill and the bulky look first, the white wing tips second."
@@ -873,9 +681,7 @@
     "review_from": [],
     "review_questions": 0,
     "modes": {
-      "photo": 6,
-      "photo_sound": 3,
-      "sound": 1
+      "photo": 10
     },
     "position": "last step of the lesson"
   },

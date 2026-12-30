@@ -1,0 +1,22 @@
+{
+  "code": "simgre1",
+  "name": {
+    "en": "Simple Greenbul",
+    "nl": "Hartlaubbuulbuul"
+  },
+  "latin": "Chlorocichla simplex",
+  "look_for": [
+    {
+      "en": "Dark brown above, white **throat** and belly",
+      "nl": "Donkerbruin boven, witte **keel** en buik"
+    },
+    {
+      "en": "Broken white ring round the red **eye**",
+      "nl": "Onderbroken witte ring rond het rode **oog**"
+    },
+    {
+      "en": "Cawing, chattering calls from thick bush",
+      "nl": "Krassende, snaterende roep uit dicht struikgewas"
+    }
+  ]
+}

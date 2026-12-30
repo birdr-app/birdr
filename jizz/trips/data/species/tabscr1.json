@@ -1,0 +1,22 @@
+{
+  "code": "tabscr1",
+  "name": {
+    "en": "Philippine Megapode",
+    "nl": "Filipijns boshoen"
+  },
+  "latin": "Megapodius cumingii",
+  "look_for": [
+    {
+      "en": "Plump brown-grey ground bird, chicken-like",
+      "nl": "Mollig bruingrijs grondhoen, zo groot als een kip"
+    },
+    {
+      "en": "Bare red skin around the **face**",
+      "nl": "Kale rode huid rond het **gezicht**"
+    },
+    {
+      "en": "Very big **feet**, scratches in leaf litter",
+      "nl": "Zeer grote **poten**, scharrelt in dood blad"
+    }
+  ]
+}

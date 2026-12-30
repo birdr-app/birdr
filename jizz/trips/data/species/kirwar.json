@@ -1,0 +1,22 @@
+{
+  "code": "kirwar",
+  "name": {
+    "en": "Kirtland's Warbler",
+    "nl": "Kirtlandzanger"
+  },
+  "latin": "Setophaga kirtlandii",
+  "look_for": [
+    {
+      "en": "Blue-grey **back** streaked black, yellow underparts",
+      "nl": "Blauwgrijze **rug** met zwarte strepen, gele onderkant"
+    },
+    {
+      "en": "Black streaks on the **flanks**, broken eye-ring",
+      "nl": "Zwarte strepen op de **flanken**, onderbroken oogring"
+    },
+    {
+      "en": "Bobs its **tail** constantly in young jack pine",
+      "nl": "Wipt voortdurend met de **staart** in jong grenenbos"
+    }
+  ]
+}

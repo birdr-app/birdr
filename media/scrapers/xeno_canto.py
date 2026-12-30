@@ -8,6 +8,7 @@ import os
 import logging
 from typing import List, Dict, Optional
 from .base import BaseMediaScraper
+from media.xeno_canto_details import details_from_recording
 from media.xeno_canto_urls import xeno_canto_playback_url_from_recording
 
 logger = logging.getLogger(__name__)
@@ -158,7 +159,9 @@ class XenoCantoScraper(BaseMediaScraper):
                         'copyright_text': copyright_text,
                         'title': title,
                         'source': 'xeno_canto',
-                        'quality_score': quality_score
+                        'quality_score': quality_score,
+                        # Type, quality, length, background species...: stored as MediaSound by scrape_media.
+                        'sound_details': details_from_recording(recording),
                     })
                 except Exception as e:
                     logger.error(f"Error processing Xeno-Canto recording: {e}")

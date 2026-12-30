@@ -1,0 +1,349 @@
+{
+  "country": "BR-AMAZON",
+  "intro": {
+    "en": "This pack is for trips to the Brazilian Amazon, around Manaus, Alta Floresta, Santarém or Belém. Many birds live on only one side of a big river, and you meet them in terra firme forest, flooded várzea, on river islands and from canopy towers. The pack covers 179 species on top of the Brazil trip.",
+    "nl": "Dit pakket is voor reizen naar het Braziliaanse Amazonegebied, rond Manaus, Alta Floresta, Santarém of Belém. Veel vogels leven maar aan één kant van een grote rivier, en je vindt ze in terra firme-bos, overstroomd várzea-bos, op rivier-eilanden en vanaf uitkijktorens in de kronen. Het pakket bevat 179 soorten, bovenop de reis door Brazilië."
+  },
+  "units": {
+    "tinamous": {
+      "title": {
+        "en": "Tinamous and a screamer",
+        "nl": "Tinamoes en een hoenderkoet"
+      },
+      "intro": {
+        "en": "The tinamous walk on the forest floor and you mostly know them by their whistles. The Horned Screamer is the opposite: a huge bird that stands in the open on lake shores and river banks.",
+        "nl": "De tinamoes lopen over de bosbodem en je kent ze vooral van hun fluitjes. De hoenderkoet is het tegendeel: een enorme vogel die open en bloot langs meren en rivieren staat."
+      }
+    },
+    "chachalacas-guans-and-curassows": {
+      "title": {
+        "en": "Guans, pigeons and cuckoos",
+        "nl": "Hokko's, duiven en koekoeken"
+      },
+      "intro": {
+        "en": "Guans and the chachalaca climb through fruiting trees, the curassow walks on the forest floor. The pigeons are easiest to separate by voice; the anis and the small cuckoo keep to open scrub and waterside growth.",
+        "nl": "Sjakohoenders en de chachalaca klauteren door vruchtbomen, de hokko loopt over de bosbodem. De duiven herken je het makkelijkst aan hun roep; de ani en de kleine koekoek houden van open struweel en oevers."
+      }
+    },
+    "swifts": {
+      "title": {
+        "en": "Swifts over the forest",
+        "nl": "Gierzwaluwen boven het bos"
+      },
+      "intro": {
+        "en": "Swifts are easiest from a canopy tower or a river bank. Look at the tail shape first, then at where the pale patches are: rump, throat or nowhere.",
+        "nl": "Gierzwaluwen zie je het best vanaf een uitkijktoren of een rivieroever. Kijk eerst naar de vorm van de staart, dan waar de lichte vlekken zitten: stuit, keel of nergens."
+      }
+    },
+    "hummingbirds": {
+      "title": {
+        "en": "Hummingbirds",
+        "nl": "Kolibries"
+      },
+      "intro": {
+        "en": "The hermit visits flowers low inside the forest. The others come to flowering trees and shrubs at clearings, river edges and lodge gardens. Check bill shape and tail colour.",
+        "nl": "De heremietkolibrie bezoekt bloemen laag in het bos. De andere komen op bloeiende bomen en struiken bij open plekken, rivieren en lodgetuinen. Let op de snavelvorm en de staartkleur."
+      }
+    },
+    "trumpeters": {
+      "title": {
+        "en": "Trumpeters, Hoatzin and a tern",
+        "nl": "Trompetvogel, hoatzin en stern"
+      },
+      "intro": {
+        "en": "Trumpeters walk in groups through undisturbed forest. The Hoatzin clambers in bushes over oxbow lakes, and the Large-billed Tern patrols the big rivers.",
+        "nl": "Trompetvogels lopen in groepjes door ongestoord bos. De hoatzin klautert door struiken boven oude rivierarmen en de grootsnavelstern vliegt langs de grote rivieren."
+      }
+    },
+    "vultures-hawks-and-allies": {
+      "title": {
+        "en": "Kites, hawks and Harpy Eagle",
+        "nl": "Wouwen, buizerds en harpij"
+      },
+      "intro": {
+        "en": "Scan the sky from a tower or a boat once the morning warms up. The Harpy Eagle is the prize, and your best chance is a known nest with a local guide.",
+        "nl": "Zoek de lucht af vanaf een toren of boot zodra de ochtend opwarmt. De harpij is de hoofdprijs, en de beste kans heb je bij een bekend nest met een lokale gids."
+      }
+    },
+    "owls": {
+      "title": {
+        "en": "Forest owls",
+        "nl": "Bosuilen"
+      },
+      "intro": {
+        "en": "Both owls live high in the forest and you find them by voice. Learn the two songs before you go out at dusk or dawn.",
+        "nl": "Beide uilen leven hoog in het bos en je vindt ze op geluid. Leer de twee roepen voordat je in de schemering op pad gaat."
+      }
+    },
+    "trogons-and-quetzals": {
+      "title": {
+        "en": "Trogons and a motmot",
+        "nl": "Trogons en een motmot"
+      },
+      "intro": {
+        "en": "These birds sit still for long minutes in the shade, so follow the calls. In trogons check the eye-ring, the belly colour and the pattern under the tail.",
+        "nl": "Deze vogels zitten lange tijd stil in de schaduw, dus volg de roep. Let bij trogons op de oogring, de buikkleur en de tekening onder de staart."
+      }
+    },
+    "puffbirds-and-jacamars-1": {
+      "title": {
+        "en": "Nunbirds and a puffbird",
+        "nl": "Trappisten en een baardkoekoek"
+      },
+      "intro": {
+        "en": "Puffbirds and nunbirds have big heads and sit upright, waiting for insects. In the nunbirds the bill colour and the white patches settle it.",
+        "nl": "Baardkoekoeken en trappisten hebben een grote kop en zitten rechtop op insecten te wachten. Bij de trappisten geven snavelkleur en witte vlekken de doorslag."
+      }
+    },
+    "puffbirds-and-jacamars-2": {
+      "title": {
+        "en": "Jacamars and Swallow-wing",
+        "nl": "Glansvogels en zwaluwbaardkoekoek"
+      },
+      "intro": {
+        "en": "Jacamars perch with their long bill tilted up and dart out after insects, often along streams. The Swallow-winged Puffbird sits on bare treetops by rivers.",
+        "nl": "Glansvogels zitten met de lange snavel schuin omhoog en schieten uit naar insecten, vaak langs beken. De zwaluwbaardkoekoek zit op kale boomtoppen bij rivieren."
+      }
+    },
+    "barbets-and-toucans": {
+      "title": {
+        "en": "Barbet and toucans",
+        "nl": "Baardvogel en toekans"
+      },
+      "intro": {
+        "en": "Toucans and aracaris show well from canopy towers and at fruiting trees. Look at the bill pattern and the bands across the belly. The barbet joins mixed flocks.",
+        "nl": "Toekans en arassari's zie je goed vanaf uitkijktorens en bij vruchtbomen. Let op de snaveltekening en de banden over de buik. De baardvogel trekt met gemengde groepen mee."
+      }
+    },
+    "woodpeckers-1": {
+      "title": {
+        "en": "Piculet and crested-up woodpeckers",
+        "nl": "Dwergspecht en kuifspechten"
+      },
+      "intro": {
+        "en": "From the tiny piculet on thin twigs to large red-headed woodpeckers on trunks. Listen for tapping and note where the red and yellow sit on the head.",
+        "nl": "Van de piepkleine dwergspecht op dunne takjes tot grote spechten met rode kop op stammen. Luister naar het getik en kijk waar het rood en geel op de kop zitten."
+      }
+    },
+    "woodpeckers-2": {
+      "title": {
+        "en": "More forest woodpeckers",
+        "nl": "Nog meer bosspechten"
+      },
+      "intro": {
+        "en": "These are mostly forest birds with crests. Body colour is the quickest clue: black and white, barred, cream or dark with a yellow throat.",
+        "nl": "Dit zijn vooral bosspechten met een kuif. De lichaamskleur helpt het snelst: zwart-wit, gebandeerd, roomkleurig of donker met een gele keel."
+      }
+    },
+    "falcons-and-caracaras": {
+      "title": {
+        "en": "Caracaras and Bat Falcon",
+        "nl": "Caracara's en vleermuisvalk"
+      },
+      "intro": {
+        "en": "The caracaras travel noisily through the forest canopy or along rivers. The small Bat Falcon sits on a dead branch and hunts at dawn and dusk.",
+        "nl": "De caracara's trekken luidruchtig door de boomkronen of langs rivieren. De kleine vleermuisvalk zit op een dode tak en jaagt in de ochtend- en avondschemering."
+      }
+    },
+    "parrots-parakeets-and-allies-1": {
+      "title": {
+        "en": "Parrots and small parakeets",
+        "nl": "Papegaaien en kleine parkieten"
+      },
+      "intro": {
+        "en": "Most parrots fly past calling, so learn shapes and voices. Perched birds at fruit trees or clay licks show the head pattern that names them.",
+        "nl": "De meeste papegaaien vliegen roepend voorbij, dus leer vormen en geluiden. Bij vruchtbomen of kleilikken zie je de koptekening waaraan je ze herkent."
+      }
+    },
+    "parrots-parakeets-and-allies-2": {
+      "title": {
+        "en": "Amazons, caiques and parrotlet",
+        "nl": "Amazones, caique en dwergpapegaai"
+      },
+      "intro": {
+        "en": "Amazons fly with stiff, shallow wingbeats, parakeets fast in tight flocks. Check head and belly colours when they land.",
+        "nl": "Amazones vliegen met stijve, ondiepe vleugelslagen, parkieten snel in dichte groepen. Kijk naar de kleur van kop en buik als ze landen."
+      }
+    },
+    "parrots-parakeets-and-allies-3": {
+      "title": {
+        "en": "Macaws and yellow parakeets",
+        "nl": "Ara's en gele parkieten"
+      },
+      "intro": {
+        "en": "Long tails set this set apart. Macaws cross high in pairs, morning and evening; the Golden Parakeet and Sun Parakeet occur only in limited areas.",
+        "nl": "De lange staart valt hier op. Ara's vliegen 's ochtends en 's avonds in paren hoog over; de goudparkiet en de zonparkiet komen maar in beperkte gebieden voor."
+      }
+    },
+    "antbirds-1": {
+      "title": {
+        "en": "Antshrikes of edge and tangle",
+        "nl": "Mierklauwieren van rand en kluwen"
+      },
+      "intro": {
+        "en": "Antshrikes are sturdy birds with hooked bills that move slowly through foliage. Males are mostly black or grey; the white marks in wing and tail decide.",
+        "nl": "Mierklauwieren zijn stevige vogels met een haaksnavel die rustig door het blad bewegen. Mannetjes zijn meestal zwart of grijs; de witte tekening in vleugel en staart beslist."
+      }
+    },
+    "antbirds-2": {
+      "title": {
+        "en": "Antwrens and antshrikes",
+        "nl": "Miersluipers en mierklauwieren"
+      },
+      "intro": {
+        "en": "The small antwrens flit through mixed flocks. Note whether they stay low or high, and look for streaks, wing bars and throat colour.",
+        "nl": "De kleine miersluipers fladderen mee in gemengde groepen. Let op of ze laag of hoog blijven, en kijk naar strepen, vleugelstrepen en keelkleur."
+      }
+    },
+    "antbirds-3": {
+      "title": {
+        "en": "Antbirds of the understorey",
+        "nl": "Miervogels van de ondergroei"
+      },
+      "intro": {
+        "en": "Many of these keep low in dense forest, and some follow army ants. Play it patient: find the song first, then wait at eye level.",
+        "nl": "Veel van deze soorten blijven laag in dicht bos, en sommige volgen trekmieren. Heb geduld: zoek eerst de zang en wacht dan op ooghoogte."
+      }
+    },
+    "woodcreepers-1": {
+      "title": {
+        "en": "Small and barred woodcreepers",
+        "nl": "Kleine en gebandeerde muisspechten"
+      },
+      "intro": {
+        "en": "Woodcreepers climb trunks like treecreepers, propped on a stiff rufous tail. Compare size, bill shape and whether they are spotted, barred or plain.",
+        "nl": "Muisspechten klimmen als boomkruipers tegen stammen, steunend op een stijve rosse staart. Vergelijk grootte, snavelvorm en of ze gevlekt, gebandeerd of effen zijn."
+      }
+    },
+    "woodcreepers-2": {
+      "title": {
+        "en": "Woodcreepers by their bills",
+        "nl": "Muisspechten en hun snavels"
+      },
+      "intro": {
+        "en": "Here the bill does most of the work: straight, heavy, thin and curved, or very long. Then check the throat and the streaks below.",
+        "nl": "Hier zegt de snavel het meest: recht, zwaar, dun en gebogen, of heel lang. Kijk daarna naar de keel en de strepen op de onderzijde."
+      }
+    },
+    "ovenbirds": {
+      "title": {
+        "en": "A spinetail and manakins",
+        "nl": "Stekelstaart en manakins"
+      },
+      "intro": {
+        "en": "The spinetail hides in wet scrub and gives itself away by voice. Manakins are tiny fruit eaters; males show off at fixed display spots in the forest.",
+        "nl": "De stekelstaart zit verstopt in nat struweel en verraadt zich door zijn roep. Manakins zijn kleine vruchteneters; de mannetjes baltsen op vaste plekken in het bos."
+      }
+    },
+    "cotingas": {
+      "title": {
+        "en": "Cotingas",
+        "nl": "Cotinga's"
+      },
+      "intro": {
+        "en": "Cotingas are fruit eaters, many of them spectacular. Look from towers for bright males on bare treetops and check fruiting trees. The piha you will hear everywhere.",
+        "nl": "Cotinga's eten fruit en veel zijn spectaculair. Zoek vanaf torens naar kleurige mannetjes op kale boomtoppen en controleer vruchtbomen. De piha hoor je overal."
+      }
+    },
+    "becards-tityras-and-allies": {
+      "title": {
+        "en": "Tityras, becard and schiffornis",
+        "nl": "Tityra's, bekarde en schiffornis"
+      },
+      "intro": {
+        "en": "Tityras are pale, chunky birds that sit on exposed branches. The becard likes open growth by water, and the brown schiffornis hides low inside forest.",
+        "nl": "Tityra's zijn lichte, gedrongen vogels die op open takken zitten. De bekarde houdt van open begroeiing bij water en de bruine schiffornis verstopt zich laag in het bos."
+      }
+    },
+    "tyrant-flycatchers-elaenias-tyrannulets-and-allies-1": {
+      "title": {
+        "en": "Tody-flycatchers and tiny tyrants",
+        "nl": "Schoffelsnavels en dwergtirannen"
+      },
+      "intro": {
+        "en": "Very small birds, often heard long before you see them. Look for head markings, eye colour, streaks and wing bars.",
+        "nl": "Heel kleine vogels, die je vaak lang hoort voordat je ze ziet. Let op de koptekening, oogkleur, strepen en vleugelstrepen."
+      }
+    },
+    "tyrant-flycatchers-elaenias-tyrannulets-and-allies-2": {
+      "title": {
+        "en": "Canopy tyrannulets and flatbills",
+        "nl": "Tirannetjes van de kronen"
+      },
+      "intro": {
+        "en": "These small flycatchers live high up and look much alike. A canopy tower and their calls help most; then check eyebrow, wing edges and bill.",
+        "nl": "Deze kleine tirannen leven hoog en lijken sterk op elkaar. Een uitkijktoren en hun roep helpen het meest; kijk dan naar wenkbrauw, vleugelranden en snavel."
+      }
+    },
+    "tyrant-flycatchers-pewees-kingbirds-and-allies": {
+      "title": {
+        "en": "Larger flycatchers",
+        "nl": "Grotere tirannen"
+      },
+      "intro": {
+        "en": "These flycatchers sit upright and sally after insects. Several are dull or look-alike, so combine habitat and voice with head pattern and belly colour.",
+        "nl": "Deze tirannen zitten rechtop en jagen vanaf een zitplek op insecten. Sommige zijn vaal of lijken op elkaar, dus combineer biotoop en roep met koptekening en buikkleur."
+      }
+    },
+    "vireos": {
+      "title": {
+        "en": "Greenlets and a shrike-vireo",
+        "nl": "Kleine vireo's en klauwiervireo"
+      },
+      "intro": {
+        "en": "Small greenish birds that search leaves, mostly high up with mixed flocks. Head and breast colour separate them, and each has a simple repeated song.",
+        "nl": "Kleine groenige vogels die bladeren afzoeken, meestal hoog in gemengde groepen. De kleur van kop en borst scheidt ze, en elk heeft een eenvoudige, herhaalde zang."
+      }
+    },
+    "martins-and-swallows": {
+      "title": {
+        "en": "Swallows, wrens and a gnatwren",
+        "nl": "Zwaluwen, winterkoningen en muggenvanger"
+      },
+      "intro": {
+        "en": "The swallows hunt low over rivers and rest on snags. The wrens and the gnatwren keep to thickets and vine tangles, where their loud songs give them away.",
+        "nl": "De zwaluwen jagen laag boven rivieren en rusten op dode takken. De winterkoningen en de muggenvanger zitten in kluwens, waar hun luide zang ze verraadt."
+      }
+    },
+    "catbirds-mockingbirds-and-thrashers": {
+      "title": {
+        "en": "Thrushes, euphonias and friends",
+        "nl": "Lijsters, organisten en meer"
+      },
+      "intro": {
+        "en": "A mix from clearings and edges: a mockingbird, thrushes, small plump euphonias and a grassland sparrow. Check gardens and fruiting shrubs.",
+        "nl": "Een mix van open plekken en bosranden: een spotlijster, lijsters, kleine mollige organisten en een grasgors. Kijk in tuinen en bij struiken met bessen."
+      }
+    },
+    "blackbirds": {
+      "title": {
+        "en": "Oropendolas, orioles and allies",
+        "nl": "Oropendola's, troepialen en meer"
+      },
+      "intro": {
+        "en": "Oropendolas and caciques nest in colonies with long hanging nests and are very noisy. Check bill colour and where the yellow or red sits.",
+        "nl": "Oropendola's en buidelspreeuwen broeden in kolonies met lange hangnesten en zijn erg luidruchtig. Let op de snavelkleur en waar het geel of rood zit."
+      }
+    },
+    "tanagers-and-allies-1": {
+      "title": {
+        "en": "Tanagers and saltators",
+        "nl": "Tangaren en saltators"
+      },
+      "intro": {
+        "en": "Easy colourful birds in gardens and at the forest edge, with a few that join flocks higher up. The Red-capped Cardinal sits low by the water.",
+        "nl": "Makkelijke, kleurige vogels in tuinen en langs bosranden, enkele ook hoger in gemengde groepen. De mantelkardinaal zit laag bij het water."
+      }
+    },
+    "tanagers-and-allies-2": {
+      "title": {
+        "en": "Bright tanagers and seedeaters",
+        "nl": "Kleurige tangaren en zaadeters"
+      },
+      "intro": {
+        "en": "Look in fruiting trees for the brilliant tanagers and the honeycreeper. The yellow-finch and seedeaters feed on grass seeds in open places.",
+        "nl": "Zoek in vruchtbomen naar de felgekleurde tangaren en de suikervogel. De saffraangors en de dikbekjes eten graszaden op open plekken."
+      }
+    }
+  }
+}

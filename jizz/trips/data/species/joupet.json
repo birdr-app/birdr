@@ -1,0 +1,22 @@
+{
+  "code": "joupet",
+  "name": {
+    "en": "Jouanin's Petrel",
+    "nl": "Jouanins stormvogel"
+  },
+  "latin": "Bulweria fallax",
+  "look_for": [
+    {
+      "en": "All dark seabird with long, pointed **tail**",
+      "nl": "Geheel donkere zeevogel met lange, puntige **staart**"
+    },
+    {
+      "en": "Thick dark **bill**, long broad wings",
+      "nl": "Dikke donkere **snavel**, lange brede vleugels"
+    },
+    {
+      "en": "Buoyant flight, arcing higher in stronger wind",
+      "nl": "Luchtige vlucht, hogere bogen bij meer wind"
+    }
+  ]
+}

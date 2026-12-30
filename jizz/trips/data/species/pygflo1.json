@@ -1,0 +1,22 @@
+{
+  "code": "pygflo1",
+  "name": {
+    "en": "Pygmy Flowerpecker",
+    "nl": "Dwerghoningvogel"
+  },
+  "latin": "Dicaeum pygmaeum",
+  "look_for": [
+    {
+      "en": "Extremely small, with short **tail**",
+      "nl": "Extreem klein, met korte **staart**"
+    },
+    {
+      "en": "Male blue-black above, pale greyish below",
+      "nl": "Man blauwzwart van boven, lichtgrijs van onder"
+    },
+    {
+      "en": "Female olive-brown above, plain and drab",
+      "nl": "Vrouw olijfbruin van boven, effen en onopvallend"
+    }
+  ]
+}

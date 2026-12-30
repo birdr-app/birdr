@@ -1,0 +1,60 @@
+{
+  "country": "ARABIA-DHOFAR",
+  "intro": {
+    "en": "Dhofar in southern Oman and neighbouring Al Mahrah in Yemen catch the summer monsoon, which leaves green wooded valleys and freshwater creeks in a dry land. This pack adds 19 birds, many with African links. November to April is good for most of them, while some cuckoos and the swift are easier in the warmer months.",
+    "nl": "Dhofar in het zuiden van Oman en het aangrenzende Al Mahrah in Jemen vangen de zomermoesson, die groene beboste dalen en zoete kreken in een droog land achterlaat. Dit pakket voegt 19 vogels toe, veel met een Afrikaanse band. November tot april is goed voor de meeste, maar sommige koekoeken en de gierzwaluw zijn in de warmere maanden makkelijker."
+  },
+  "units": {
+    "waterfowl": {
+      "title": {
+        "en": "Cuckoos, pigeon and pygmy-goose",
+        "nl": "Koekoeken, duif en dwerggans"
+      },
+      "intro": {
+        "en": "Three birds of the monsoon woodland and a tiny duck of the creeks. All four can be hard: the cuckoos come mainly in summer and the pygmy-goose is scarce.",
+        "nl": "Drie vogels van het moessonbos en een piepkleine eend van de kreken. Alle vier kunnen lastig zijn: de koekoeken komen vooral in de zomer en de coromandeleend is schaars."
+      }
+    },
+    "swifts": {
+      "title": {
+        "en": "Swift and big creek birds",
+        "nl": "Gierzwaluw en grote kreekvogels"
+      },
+      "intro": {
+        "en": "Forbes-Watson's Swift flies along the sea cliffs, mainly outside midwinter. The coastal creeks may hold a pelican, a jacana or, with much luck, a Goliath Heron.",
+        "nl": "De Socotragierzwaluw vliegt langs de zeekliffen, vooral buiten hartje winter. In de kustkreken kun je een pelikaan of jacana zien, en met veel geluk een reuzenreiger."
+      }
+    },
+    "owls": {
+      "title": {
+        "en": "Owls, kingfisher and tchagra",
+        "nl": "Uilen, ijsvogel en tsjagra"
+      },
+      "intro": {
+        "en": "Birds of wooded valleys and wadis. The owls are best found by their calls after dusk; the tchagra creeps through bushes and the kingfisher, mainly a summer visitor, sits still on a branch.",
+        "nl": "Vogels van beboste dalen en wadi's. De uilen vind je het best op geluid na zonsondergang; de tsjagra sluipt door struiken en de ijsvogel, vooral een zomergast, zit stil op een tak."
+      }
+    },
+    "monarch-flycatchers": {
+      "title": {
+        "en": "Woodland and grassland birds",
+        "nl": "Vogels van bos en grasland"
+      },
+      "intro": {
+        "en": "A flycatcher with a long tail, a lark of grassy plains, a white-eye and a dark starling with orange wing patches. Watch fruiting trees and springs.",
+        "nl": "Een vliegenvanger met een lange staart, een leeuwerik van grasvlakten, een brilvogel en een donkere spreeuw met oranje vleugelvlekken. Let op vruchtdragende bomen en bronnen."
+      }
+    },
+    "sunbirds-and-spiderhunters": {
+      "title": {
+        "en": "Sunbird, pipit and bunting",
+        "nl": "Honingzuiger, pieper en gors"
+      },
+      "intro": {
+        "en": "Three small birds of rocky slopes and flowering bushes. The sunbird is at the blossom, the pipit and bunting on stony ground.",
+        "nl": "Drie kleine vogels van rotshellingen en bloeiende struiken. De honingzuiger zit bij de bloemen, de pieper en de gors op stenige grond."
+      }
+    }
+  },
+  "species": {}
+}

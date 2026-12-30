@@ -1,0 +1,22 @@
+{
+  "code": "razsky1",
+  "name": {
+    "en": "Raso Skylark",
+    "nl": "Razoleeuwerik"
+  },
+  "latin": "Alauda razae",
+  "look_for": [
+    {
+      "en": "Small streaked lark with a short **crest**",
+      "nl": "Kleine gestreepte leeuwerik met een korte **kuif**"
+    },
+    {
+      "en": "Pale **chest**, brown-streaked **back**",
+      "nl": "Lichte **borst**, bruin gestreepte **rug**"
+    },
+    {
+      "en": "White **tail** edges show in flight",
+      "nl": "Witte **staartranden** in vlucht"
+    }
+  ]
+}

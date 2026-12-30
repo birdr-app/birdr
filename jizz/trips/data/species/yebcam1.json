@@ -1,0 +1,22 @@
+{
+  "code": "yebcam1",
+  "name": {
+    "en": "Yellow-browed Camaroptera",
+    "nl": "Geelbrauwcamaroptera"
+  },
+  "latin": "Camaroptera superciliaris",
+  "look_for": [
+    {
+      "en": "Yellow **eyebrow** over a grey head",
+      "nl": "Gele **wenkbrauwstreep** boven grijze kop"
+    },
+    {
+      "en": "Short **tail**, often held cocked",
+      "nl": "Korte **staart**, vaak omhooggehouden"
+    },
+    {
+      "en": "Low in tangles at forest edges and gaps",
+      "nl": "Laag in wirwar langs bosranden en open plekken"
+    }
+  ]
+}

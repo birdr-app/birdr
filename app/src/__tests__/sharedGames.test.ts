@@ -4,6 +4,7 @@ import es from '../locales/es.json';
 import fr from '../locales/fr.json';
 import itMessages from '../locales/it.json';
 import ja from '../locales/ja.json';
+import lt from '../locales/lt.json';
 import nl from '../locales/nl.json';
 import ptBR from '../locales/pt-BR.json';
 import {
@@ -48,7 +49,7 @@ describe('shared games', () => {
         key === 'flocks_weekly_challenge',
     );
     expect(keys.length).toBeGreaterThan(40);
-    for (const messages of [nl, es, fr, de, itMessages, ptBR, ja]) {
+    for (const messages of [nl, es, fr, de, itMessages, ptBR, ja, lt]) {
       for (const key of keys) {
         expect((messages as Record<string, string>)[key]).toBeTruthy();
       }

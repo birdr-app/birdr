@@ -115,44 +115,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A short, hard “twit” or “krit”, low and often repeated."
         },
-        "chosen": [
-          {
-            "media_id": 1219267,
-            "xeno_canto": "XC260177",
-            "type": "call, flight call",
-            "country": "Norway",
-            "quality": "A",
-            "seconds": 50,
-            "background_species": 0,
-            "recordist": "Tomek Tumiel"
-          },
-          {
-            "media_id": 1219254,
-            "xeno_canto": "XC487870",
-            "type": "alarm call",
-            "country": "Iceland",
-            "quality": "A",
-            "seconds": 34,
-            "background_species": 0,
-            "recordist": "Stanislas Wroza"
-          },
-          {
-            "media_id": 1219265,
-            "xeno_canto": "XC354726",
-            "type": "call",
-            "country": "United States",
-            "quality": "A",
-            "seconds": 48,
-            "background_species": 0,
-            "recordist": "Frank Lambert"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "A phalarope is a small wader that swims. In breeding plumage the female is brighter than the male, and it is the male that incubates."
@@ -236,44 +204,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A short, sharp “twit”, a bit like a Sanderling."
         },
-        "chosen": [
-          {
-            "media_id": 1219234,
-            "xeno_canto": "XC947744",
-            "type": "nocturnal flight call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 35,
-            "background_species": 0,
-            "recordist": "Paul Coiffard"
-          },
-          {
-            "media_id": 1219241,
-            "xeno_canto": "XC420151",
-            "type": "call, song, mating calls",
-            "country": "Norway",
-            "quality": "A",
-            "seconds": 45,
-            "background_species": 0,
-            "recordist": "Stein Ø. Nilsen"
-          },
-          {
-            "media_id": 1219235,
-            "xeno_canto": "XC942505",
-            "type": "nocturnal flight call",
-            "country": "Spain",
-            "quality": "A",
-            "seconds": 37,
-            "background_species": 0,
-            "recordist": "Ricardo Hevia"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "A true seabird that is blown ashore in storms. In winter plumage it looks like a tiny, pale gull sitting on the water."
@@ -373,44 +309,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "Normally silent. A low “tu-wit” when flushed."
         },
-        "chosen": [
-          {
-            "media_id": 1219680,
-            "xeno_canto": "XC263046",
-            "type": "call, call of pullus",
-            "country": "Norway",
-            "quality": "A",
-            "seconds": 5,
-            "background_species": 0,
-            "recordist": "Tomek Tumiel"
-          },
-          {
-            "media_id": 1219678,
-            "xeno_canto": "XC647848",
-            "type": "call, wing flutter",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 11,
-            "background_species": 0,
-            "recordist": "Lars Edenius"
-          },
-          {
-            "media_id": 1219672,
-            "xeno_canto": "XC436967",
-            "type": "call, flight call, wings",
-            "country": "Poland",
-            "quality": "A",
-            "seconds": 40,
-            "background_species": 0,
-            "recordist": "Jarek Matusiak"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "The juvenile has a buff scaly back and long legs, quite unlike the male in spring, with a ruff of feathers that can be orange, black or white."
@@ -510,44 +414,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A low, soft, nasal “knut”, a rough, growling sound in a flock."
         },
-        "chosen": [
-          {
-            "media_id": 1219638,
-            "xeno_canto": "XC687493",
-            "type": "flight call",
-            "country": "Ireland",
-            "quality": "A",
-            "seconds": 48,
-            "background_species": 0,
-            "recordist": "Irish Wildlife Sounds"
-          },
-          {
-            "media_id": 1219632,
-            "xeno_canto": "XC932172",
-            "type": "nocturnal flight call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 99,
-            "background_species": 0,
-            "recordist": "Stanislas Wroza"
-          },
-          {
-            "media_id": 1219637,
-            "xeno_canto": "XC745711",
-            "type": "flight call, nocturnal flight call",
-            "country": "Denmark",
-            "quality": "A",
-            "seconds": 45,
-            "background_species": 0,
-            "recordist": "Lars Mogensen"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "A bird of enormous flocks. Individually it is a plain, round grey wader, far less interesting than its group behaviour."
@@ -647,44 +519,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A short, quiet “weet” or “twit”, higher than a Turnstone."
         },
-        "chosen": [
-          {
-            "media_id": 1219903,
-            "xeno_canto": "XC588531",
-            "type": "flight call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 9,
-            "background_species": 0,
-            "recordist": "Stanislas Wroza"
-          },
-          {
-            "media_id": 1219893,
-            "xeno_canto": "XC623303",
-            "type": "call, short calls",
-            "country": "Norway",
-            "quality": "A",
-            "seconds": 77,
-            "background_species": 0,
-            "recordist": "Stein Ø. Nilsen"
-          },
-          {
-            "media_id": 1219902,
-            "xeno_canto": "XC1000324",
-            "type": "song",
-            "country": "Norway",
-            "quality": "A",
-            "seconds": 10,
-            "background_species": 0,
-            "recordist": "Aku Kalliomäki"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "The wader that walks into the surf and runs back. It is easily overlooked on dark rocks, until a wave makes it fly."
@@ -784,44 +624,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "Usually silent in winter; a low, weak “gah” when flushed. On the breeding grounds, a galloping, hollow “kloppa-kloppa”."
         },
-        "chosen": [
-          {
-            "media_id": 1218784,
-            "xeno_canto": "XC130281",
-            "type": "flight call",
-            "country": "Poland",
-            "quality": "A",
-            "seconds": 10,
-            "background_species": 0,
-            "recordist": "Jarek Matusiak"
-          },
-          {
-            "media_id": 1218782,
-            "xeno_canto": "XC342362",
-            "type": "song",
-            "country": "Finland",
-            "quality": "A",
-            "seconds": 12,
-            "background_species": 0,
-            "recordist": "Tero Linjama"
-          },
-          {
-            "media_id": 1218768,
-            "xeno_canto": "XC166406",
-            "type": "song",
-            "country": "Sweden",
-            "quality": "A",
-            "seconds": 69,
-            "background_species": 2,
-            "recordist": "Patrik Åberg"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "A tiny, secretive, bobbing snipe. Look for the dark crown, the short bill and the lack of a stripe on the crown."
@@ -921,44 +729,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A harsh, rasping “scaap” when it flies up, and a loud “chip-per, chip-per” in display."
         },
-        "chosen": [
-          {
-            "media_id": 1219075,
-            "xeno_canto": "XC595647",
-            "type": "call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 97,
-            "background_species": 0,
-            "recordist": "Simon Elliott"
-          },
-          {
-            "media_id": 1219063,
-            "xeno_canto": "XC836175",
-            "type": "flight call",
-            "country": "Ireland",
-            "quality": "A",
-            "seconds": 35,
-            "background_species": 0,
-            "recordist": "Paul Kelly"
-          },
-          {
-            "media_id": 1219077,
-            "xeno_canto": "XC571514",
-            "type": "call",
-            "country": "Norway",
-            "quality": "A",
-            "seconds": 232,
-            "background_species": 0,
-            "recordist": "Stein Ø. Nilsen"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "In spring the male flies in circles and dives, with the tail feathers producing a drumming or bleating sound."
@@ -1050,44 +826,12 @@
         }
       },
       "sound": {
-        "type": "call",
+        "type": "",
         "describe": {
           "en": "A clear, ringing “kluit-kluit”, quite loud."
         },
-        "chosen": [
-          {
-            "media_id": 1217340,
-            "xeno_canto": "XC806850",
-            "type": "alarm call, call, flight call",
-            "country": "United Kingdom",
-            "quality": "A",
-            "seconds": 35,
-            "background_species": 0,
-            "recordist": "David Bissett"
-          },
-          {
-            "media_id": 1217342,
-            "xeno_canto": "XC784492",
-            "type": "alarm call",
-            "country": "France",
-            "quality": "A",
-            "seconds": 72,
-            "background_species": 0,
-            "recordist": "Olivier SWIFT"
-          },
-          {
-            "media_id": 1217345,
-            "xeno_canto": "XC766581",
-            "type": "call",
-            "country": "China",
-            "quality": "A",
-            "seconds": 95,
-            "background_species": 0,
-            "recordist": "Geoff Carey"
-          }
-        ],
-        "status": "chosen on xeno-canto details; listen before use",
-        "available": 20
+        "chosen": [],
+        "status": "no recordings: not a bird you tell apart by voice"
       },
       "note": {
         "en": "A comeback story: it disappeared from Britain in the 1840s and returned in the 1940s on the Suffolk coast. Today large numbers breed in the Netherlands, Germany and Denmark."

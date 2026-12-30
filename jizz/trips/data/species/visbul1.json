@@ -1,0 +1,22 @@
+{
+  "code": "visbul1",
+  "name": {
+    "en": "Visayan Bulbul",
+    "nl": "Visayabuulbuul"
+  },
+  "latin": "Hypsipetes guimarasensis",
+  "look_for": [
+    {
+      "en": "Greyish top of the **head**",
+      "nl": "Grijzige bovenkant van de **kop**"
+    },
+    {
+      "en": "Streaked **breast**, whitish belly",
+      "nl": "Gestreepte **borst**, witachtige buik"
+    },
+    {
+      "en": "Fairly large, long-tailed forest bulbul",
+      "nl": "Vrij grote bosbuulbuul met lange staart"
+    }
+  ]
+}

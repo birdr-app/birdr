@@ -1,0 +1,22 @@
+{
+  "code": "ficale3",
+  "name": {
+    "en": "White-tailed Alethe",
+    "nl": "Diadeemalethe"
+  },
+  "latin": "Alethe diademata",
+  "look_for": [
+    {
+      "en": "Large, thrush-like bird of the forest floor",
+      "nl": "Grote, lijsterachtige vogel van de bosbodem"
+    },
+    {
+      "en": "Follows army ants, darting at their swarms",
+      "nl": "Volgt legermieren en schiet op hun zwermen af"
+    },
+    {
+      "en": "Shows white in the **tail**",
+      "nl": "Toont wit in de **staart**"
+    }
+  ]
+}

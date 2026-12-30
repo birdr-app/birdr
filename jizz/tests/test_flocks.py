@@ -1,6 +1,7 @@
 """Tests for Motmot Flocks Phase 1."""
 
 from datetime import timedelta
+from io import BytesIO
 from unittest.mock import patch
 
 from django.contrib.auth.models import User
@@ -8,6 +9,7 @@ from django.core.files.uploadedfile import SimpleUploadedFile
 from django.test import TestCase, Client
 from django.urls import reverse
 from django.utils import timezone
+from PIL import Image
 from rest_framework import status
 from rest_framework.test import APIClient
 from rest_framework_simplejwt.tokens import RefreshToken
@@ -39,11 +41,13 @@ from jizz.models import (
 )
 from media.models import Media
 
-PNG_1X1 = (
-    b'\x89PNG\r\n\x1a\n\x00\x00\x00\rIHDR\x00\x00\x00\x01'
-    b'\x00\x00\x00\x01\x08\x02\x00\x00\x00\x90wS\xde\x00\x00\x00\x0cIDATx'
-    b'\x9cc\xf8\x0f\x00\x00\x01\x01\x00\x05\x18\xd8N\x00\x00\x00\x00IEND\xaeB`\x82'
-)
+def _png_1x1() -> bytes:
+    buf = BytesIO()
+    Image.new('RGB', (1, 1), 'green').save(buf, format='PNG')
+    return buf.getvalue()
+
+
+PNG_1X1 = _png_1x1()
 
 
 def _auth(client, user):
@@ -234,6 +238,32 @@ class FlockApiTests(TestCase):
         self.assertIsNone(cleared.data['logo_url'])
         db_flock.refresh_from_db()
         self.assertFalse(bool(db_flock.logo))
+
+    def test_logo_is_re_encoded_and_must_be_an_image(self):
+        slug = self._create_flock()['slug']
+        _auth(self.client, self.admin)
+
+        def patch_logo(value):
+            return self.client.patch(f'/api/flocks/{slug}/', {'logo': value}, format='multipart')
+
+        page = SimpleUploadedFile('x.html', b'<script>alert(1)</script>', content_type='image/png')
+        self.assertEqual(patch_logo(page).status_code, status.HTTP_400_BAD_REQUEST)
+        self.assertEqual(patch_logo('avatars/someone.jpg').status_code, status.HTTP_400_BAD_REQUEST)
+        self.assertFalse(Flock.objects.get(slug=slug).logo)
+
+        # A real image keeps neither the client's name nor its extension.
+        polyglot = SimpleUploadedFile('x.html', PNG_1X1 + b'<script>alert(1)</script>')
+        uploaded = patch_logo(polyglot)
+        self.assertEqual(uploaded.status_code, status.HTTP_200_OK, uploaded.data)
+        logo = Flock.objects.get(slug=slug).logo
+        self.assertRegex(logo.name, r'\.(png|jpg)$')
+        with logo.open() as stored:
+            self.assertNotIn(b'<script>', stored.read())
+
+        # A rejected upload leaves the current logo in place.
+        self.assertEqual(patch_logo('nope').status_code, status.HTTP_400_BAD_REQUEST)
+        self.assertTrue(logo.storage.exists(logo.name))
+        patch_logo('')
 
     def test_only_admin_can_create_challenge(self):
         flock = self._create_flock()

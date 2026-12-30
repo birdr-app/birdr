@@ -1,0 +1,22 @@
+{
+  "code": "colwar",
+  "name": {
+    "en": "Colima Warbler",
+    "nl": "Colimazanger"
+  },
+  "latin": "Leiothlypis crissalis",
+  "look_for": [
+    {
+      "en": "Plain **grey-brown** back, no wing bars",
+      "nl": "Egale **grijsbruine** rug, geen vleugelstrepen"
+    },
+    {
+      "en": "Yellow-orange **rump**, yellow under the tail",
+      "nl": "Geeloranje **stuit**, geel onder de staart"
+    },
+    {
+      "en": "Whitish **eye-ring**, buff-white underparts",
+      "nl": "Witachtige **oogring**, bruinwitte onderkant"
+    }
+  ]
+}

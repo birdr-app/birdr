@@ -1,6 +1,5 @@
 {% extends "marketing/base.html" %}
 {% block extra_head %}
-{% include "marketing/_course_beta_css.html" %}
 <style>
   .courses-list { list-style: none; padding: 0; margin: 14px 0 0; display: grid; gap: 10px; }
   .course-card { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-md); padding: 14px 16px; text-decoration: none; color: var(--ink); }
@@ -15,24 +14,26 @@
 </style>
 {% endblock %}
 {% block content %}
-{% include "marketing/_course_beta.html" %}
 <section class="hero">
-  <h1>{{ t.h1 }}</h1>
-  <p class="lead">{{ t.lead }}</p>
+  <h1>Bird courses</h1>
+  <p class="lead">
+    Free courses that teach you to recognise birds, with photos, sounds and quizzes. Each course is written in one
+    language for the birds of one region. Pick yours below, or ask for a course in another country or language.
+  </p>
 </section>
 
 {% for level, courses in groups.items %}
 <section>
-  <h2>{{ level }}</h2>
+  <h2>{{ level }} courses</h2>
   <ul class="courses-list">
     {% for course in courses %}
     <li>
       <a class="course-card" href="{{ course.href }}">
         <span>
-          <strong>{{ course.title }}{% if course.beta %}<span class="course-tag">{{ t.tag }}</span>{% endif %}</strong>
-          <span class="course-meta">{{ course.region }} · {{ course.language }} · {{ course.lessons_label }}</span>
+          <strong>{{ course.title }}{% if course.beta %}<span class="course-tag">Early beta</span>{% endif %}</strong>
+          <span class="course-meta">{{ course.region }} · {{ course.language }} · {{ course.lessons }} lessons</span>
         </span>
-        <span class="course-go">{{ t.open }}</span>
+        <span class="course-go">Open the course →</span>
       </a>
     </li>
     {% endfor %}
@@ -41,47 +42,51 @@
 {% endfor %}
 
 <section id="request-course">
-  <h2>{{ t.request_h2 }}</h2>
+  <h2>Not your country or language?</h2>
   <div class="request-card">
-    {% if sent == 'request-1' %}
-    <p class="form-note">{{ t.request_thanks }}</p>
+    {% if sent == '1' %}
+    <p class="form-note">Thank you, we have noted it. The countries and languages asked for most come first.</p>
     {% else %}
-    <p>{{ t.request_intro }}</p>
-    {% if sent == 'request-missing' %}<p class="form-error">{{ t.request_missing }}</p>
-    {% elif sent == 'request-email' %}<p class="form-error">{{ ui.beta.email_error }}</p>{% endif %}
+    <p>
+      Tell us which country or region, and which language, you would like a course for. The ones asked for most
+      come first. Leave your email if you want to hear when it is ready.
+    </p>
+    {% if sent == 'missing' %}<p class="form-error">Please fill in a country or region.</p>
+    {% elif sent == 'email' %}<p class="form-error">That email address does not look valid.</p>{% endif %}
     <form class="feedback-form" method="post" action="{{ '/site/feedback/'|mpath }}">
       {% csrf_token %}
       <input type="hidden" name="next" value="{{ request.path }}">
       <input type="hidden" name="anchor" value="request-course">
-      <input type="hidden" name="kind" value="course-request">
       <input type="hidden" name="started" value="{{ feedback_started }}">
       <p class="hp-field">
         <label for="course-website">Website</label>
         <input id="course-website" type="text" name="website" tabindex="-1" autocomplete="off">
       </p>
       <p>
-        <label for="request-country">{{ t.country }}</label>
-        <input id="request-country" type="text" name="request_country" required maxlength="100" placeholder="{{ t.country_ph }}">
+        <label for="request-country">Country or region</label>
+        <input id="request-country" type="text" name="request_country" required maxlength="100" placeholder="For example Spain, or Scandinavia">
       </p>
       <p>
-        <label for="request-language">{{ t.language }} <span>({{ ui.beta.optional }})</span></label>
-        <input id="request-language" type="text" name="request_language" maxlength="100" placeholder="{{ t.language_ph }}">
+        <label for="request-language">Language <span>(optional)</span></label>
+        <input id="request-language" type="text" name="request_language" maxlength="100" placeholder="For example Spanish">
       </p>
       <p>
-        <label for="request-level">{{ t.level }}</label>
+        <label for="request-level">Level</label>
         <select id="request-level" name="request_level">
-          {% for value, label in t.level_options %}<option value="{{ value }}">{{ label }}</option>{% endfor %}
+          <option value="beginners">Beginners</option>
+          <option value="advanced">Advanced</option>
+          <option value="any">Either</option>
         </select>
       </p>
       <p>
-        <label for="request-comment">{{ t.comment }} <span>({{ ui.beta.optional }})</span></label>
+        <label for="request-comment">Anything else? <span>(optional)</span></label>
         <textarea id="request-comment" name="comment" rows="3" maxlength="2000"></textarea>
       </p>
       <p>
-        <label for="request-email">{{ ui.beta.email }} <span>({{ ui.beta.optional }})</span></label>
+        <label for="request-email">Email <span>(optional)</span></label>
         <input id="request-email" type="email" name="email" maxlength="254" autocomplete="email">
       </p>
-      <p><button class="btn" type="submit">{{ t.send_request }}</button></p>
+      <p><button class="btn" type="submit">Send request</button></p>
     </form>
     {% endif %}
   </div>

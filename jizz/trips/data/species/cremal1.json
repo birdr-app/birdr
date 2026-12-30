@@ -1,0 +1,22 @@
+{
+  "code": "cremal1",
+  "name": {
+    "en": "Crested Malimbe",
+    "nl": "Kuifprachtwever"
+  },
+  "latin": "Malimbus malimbicus",
+  "look_for": [
+    {
+      "en": "Only malimbe with a **crest**",
+      "nl": "Enige prachtwever met een **kuif**"
+    },
+    {
+      "en": "Red **head** with a small black eye-mask",
+      "nl": "Rode **kop** met een klein zwart oogmasker"
+    },
+    {
+      "en": "Red **chin** and throat only, black vent",
+      "nl": "Alleen rode **kin** en keel, zwarte onderstaart"
+    }
+  ]
+}

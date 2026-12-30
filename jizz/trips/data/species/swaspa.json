@@ -1,0 +1,22 @@
+{
+  "code": "swaspa",
+  "name": {
+    "en": "Swamp Sparrow",
+    "nl": "Moerasgors"
+  },
+  "latin": "Melospiza georgiana",
+  "look_for": [
+    {
+      "en": "Rusty **cap**, grey face",
+      "nl": "Roestbruine **kruin**, grijs gezicht"
+    },
+    {
+      "en": "Plain grey breast, white throat, rusty **wings**",
+      "nl": "Effen grijze borst, witte keel, roestbruine **vleugels**"
+    },
+    {
+      "en": "Skulks in **marshes** and cattails",
+      "nl": "Sluipt door **moeras** en lisdodde"
+    }
+  ]
+}

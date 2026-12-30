@@ -520,10 +520,10 @@ UI_ENTRIES: list[tuple[str, tuple[str, ...]]] = [
         'Motmot is free, open source, and built in spare time. There is no funding behind it right now. A donation via Stripe helps cover hosting and AI credits so the quiz can stay free.',
         (
             'Motmot is gratis, open source, en gemaakt in vrije tijd. Er is nu geen financiering. Een donatie via Stripe helpt hosting en AI-credits te betalen, zodat de quiz gratis kan blijven.',
-            'Motmot es gratis, de código abierto, y se construye en tiempo libre. Ahora mismo no hay financiación. Una donación en Stripe ayuda a cubrir hosting y créditos de IA para que el quiz siga siendo gratis.',
+            'Motmot es gratis, de código abierto, y se construye en tiempo libre. Ahora mismo no hay financiación. Una donación con Stripe ayuda a cubrir hosting y créditos de IA para que el quiz siga siendo gratis.',
             'Motmot est gratuit, open source, et développé sur le temps libre. Il n’y a pas de financement pour l’instant. Un don via Stripe aide à couvrir l’hébergement et les crédits IA pour que le quiz reste gratuit.',
             'Motmot ist kostenlos, Open Source, und entsteht in der Freizeit. Es gibt gerade keine Finanzierung. Eine Spende über Stripe hilft bei Hosting und KI-Credits, damit das Quiz kostenlos bleiben kann.',
-            'Motmot è gratis, open source, e sviluppato nel tempo libero. Al momento non c’è finanziamento. Una donazione su Stripe aiuta a coprire hosting e crediti IA così il quiz può restare gratis.',
+            'Motmot è gratis, open source, e sviluppato nel tempo libero. Al momento non c’è finanziamento. Una donazione con Stripe aiuta a coprire hosting e crediti IA così il quiz può restare gratis.',
             'O Motmot é grátis, open source, e feito no tempo livre. Agora não há financiamento. Uma doação pelo Stripe ajuda a cobrir hospedagem e créditos de IA para o quiz continuar grátis.',
             'Motmotは無料のオープンソースで、余暇に作っています。今は資金がありません。Stripeでの寄付はホスティングとAIクレジットの足しになり、クイズを無料のままにできます。',
         ),

@@ -1,0 +1,22 @@
+{
+  "code": "yelbul1",
+  "name": {
+    "en": "Yellowish Bulbul",
+    "nl": "Everettbuulbuul"
+  },
+  "latin": "Hypsipetes everetti",
+  "look_for": [
+    {
+      "en": "Yellow **belly** below an orange-brown **chest**",
+      "nl": "Gele **buik** onder een oranjebruine **borst**"
+    },
+    {
+      "en": "Orange-brown **throat** and **cheeks**",
+      "nl": "Oranjebruine **keel** en **wangen**"
+    },
+    {
+      "en": "Large bulbul, olive-brown above, no **crest**",
+      "nl": "Grote buulbuul, olijfbruin van boven, zonder **kuif**"
+    }
+  ]
+}

@@ -170,6 +170,12 @@ android {
     compileSdk rootProject.ext.compileSdkVersion
 
     namespace 'pro.birdr.app'
+    // Instrumented tests in CI run against release: a debug build opens expo-dev-client's
+    // launcher instead of the app.
+    if (System.getenv("CI") == "true") {
+        testBuildType "release"
+    }
+
     defaultConfig {
         applicationId 'pro.birdr.app'
         minSdkVersion rootProject.ext.minSdkVersion
@@ -207,6 +213,10 @@ android {
             proguardFiles getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro"
             def enablePngCrunchInRelease = findProperty('android.enablePngCrunchInReleaseBuilds') ?: 'true'
             crunchPngs enablePngCrunchInRelease.toBoolean()
+            // Puts native symbols in the AAB, so Play can read native crashes and ANRs.
+            ndk {
+                debugSymbolLevel 'SYMBOL_TABLE'
+            }
         }
     }
     packagingOptions {

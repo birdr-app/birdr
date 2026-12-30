@@ -1,0 +1,22 @@
+{
+  "code": "mitpar",
+  "name": {
+    "en": "Mitred Parakeet",
+    "nl": "Roodmaskeraratinga"
+  },
+  "latin": "Psittacara mitratus",
+  "look_for": [
+    {
+      "en": "Green with red patches on the **face**",
+      "nl": "Groen met rode vlekken op het **gezicht**"
+    },
+    {
+      "en": "Large, long pointed **tail**",
+      "nl": "Groot, lange puntige **staart**"
+    },
+    {
+      "en": "Noisy flocks in city trees",
+      "nl": "Luidruchtige groepen in stadsbomen"
+    }
+  ]
+}

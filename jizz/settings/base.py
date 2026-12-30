@@ -34,6 +34,14 @@ MEDIA_WIKIMEDIA_THUMB_WIDTH_PX = int(os.environ.get('MEDIA_WIKIMEDIA_THUMB_WIDTH
 # Width served to clients for Wikimedia images in game/API serializers (standard step).
 MEDIA_WIKIMEDIA_DISPLAY_WIDTH_PX = int(os.environ.get('MEDIA_WIKIMEDIA_DISPLAY_WIDTH_PX', '960'))
 # Object storage (Linode, S3-compatible). Set S3_HOST / S3_ACCESS_KEY / S3_SECRET_KEY in local.py.
+# Restricted read-only key used by `manage.py sync_funding` for the donation bar
+STRIPE_API_KEY = os.environ.get('STRIPE_API_KEY', '')
+STRIPE_DONATION_LINK = 'https://buy.stripe.com/9B63cxbog6bzgWJ1gv7Vm00'
+# Donations from this date on count towards the 2027 goal
+STRIPE_DONATIONS_SINCE = '2026-12-25'
+# Signing secret (whsec_...) of the webhook endpoint /api/stripe/webhook/
+STRIPE_WEBHOOK_SECRET = os.environ.get('STRIPE_WEBHOOK_SECRET', '')
+
 S3_HOST = os.environ.get('S3_HOST', '')  # de-fra-1.linodeobjects.com
 S3_ACCESS_KEY = os.environ.get('S3_ACCESS_KEY', '')
 S3_SECRET_KEY = os.environ.get('S3_SECRET_KEY', '')
@@ -204,6 +212,16 @@ else:
         },
     }
 
+# For things that are slow to build and the same for everyone: unlike the default cache without
+# Redis (in-process memory), every web process sees it. The table comes from a migration.
+if REDIS_URL:
+    CACHES['shared'] = CACHES['default']
+else:
+    CACHES = {
+        'default': {'BACKEND': 'django.core.cache.backends.locmem.LocMemCache'},
+        'shared': {'BACKEND': 'django.core.cache.backends.db.DatabaseCache', 'LOCATION': 'django_shared_cache'},
+    }
+
 
 DATABASES = {
     'default': {
@@ -269,11 +287,10 @@ SERVER_EMAIL = os.environ.get('SERVER_EMAIL', 'Motmot <info@birdr.pro>')
 # Domain in Message-ID headers. Django would take the server's FQDN, which
 # resolves to localhost on the server.
 EMAIL_MESSAGE_ID_DOMAIN = os.environ.get('EMAIL_MESSAGE_ID_DOMAIN', 'mail.birdr.pro')
-# motmot.club is on the Spamhaus DBL (Nov 2026) and GMX rejects mail that mentions it.
-# birdr.pro serves the same site, so outgoing mail links there instead. Drop this (and
-# the backend) once motmot.club is delisted.
+# Mail links to motmot.club again since it left the Spamhaus DBL (checked Dec 2026).
+# If it gets listed again, set EMAIL_DOMAIN_REWRITES to {'motmot.club': 'birdr.pro'}.
 EMAIL_BACKEND = 'jizz.mail_backend.DomainRewritingEmailBackend'
-EMAIL_DOMAIN_REWRITES = {'motmot.club': 'birdr.pro'}
+EMAIL_DOMAIN_REWRITES = {}
 # Date header with a real offset (+0000). Without it Django writes -0000, which RFC 5322
 # reads as "time zone unknown" and spam filters count against the message.
 EMAIL_USE_LOCALTIME = True
@@ -505,6 +522,15 @@ SITE_URL = os.environ.get('SITE_URL', 'https://motmot.club')
 # their consoles, which is birdr.pro until motmot.club is added there. Set it to
 # https://motmot.club once both accept https://motmot.club/auth/complete/<backend>/.
 OAUTH_URL = os.environ.get('OAUTH_URL', 'https://birdr.pro')
+# Per-provider override of OAUTH_URL, so Google can move to motmot.club while Apple stays
+# on birdr.pro until its Services ID accepts https://motmot.club/auth/complete/apple-id/.
+# Register https://motmot.club/auth/complete/google-oauth2/ in Google Cloud Console first,
+# then set OAUTH_URL_GOOGLE=https://motmot.club in production and restart.
+OAUTH_URLS = {
+    backend: url
+    for backend, url in (('google-oauth2', os.environ.get('OAUTH_URL_GOOGLE', '')),)
+    if url
+}
 # Origin of the marketing website, for canonical URLs, sitemaps and Open Graph.
 MARKETING_URL = os.environ.get('MARKETING_URL', 'https://motmot.club')
 # Where `manage.py build_sitemaps` writes the finished sitemap files. nginx serves
@@ -523,8 +549,12 @@ YANDEX_VERIFICATION = os.environ.get('YANDEX_VERIFICATION', '')
 INDEXNOW_KEY = os.environ.get('INDEXNOW_KEY', '8e743f8dc9801973f11d858d59a58d74')
 
 # Optional MaxMind GeoLite2-Country.mmdb for offline IP geolocation (staff usage dashboard).
-# When unset, staff IP lookup falls back to ip-api.com for public addresses.
-GEOIP_COUNTRY_DB = os.environ.get('GEOIP_COUNTRY_DB', '')
+# Defaults to the file geoipupdate keeps on the server. Without one, staff IP lookup falls back
+# to ip-api.com for public addresses.
+_SYSTEM_GEOIP_DB = '/var/lib/GeoIP/GeoLite2-Country.mmdb'
+GEOIP_COUNTRY_DB = os.environ.get('GEOIP_COUNTRY_DB') or (
+    _SYSTEM_GEOIP_DB if os.path.isfile(_SYSTEM_GEOIP_DB) else ''
+)
 # MaxMind account id + licence key for `manage.py update_geoip_db` (free GeoLite2 account).
 MAXMIND_ACCOUNT_ID = os.environ.get('MAXMIND_ACCOUNT_ID', '')
 MAXMIND_LICENSE_KEY = os.environ.get('MAXMIND_LICENSE_KEY', '')

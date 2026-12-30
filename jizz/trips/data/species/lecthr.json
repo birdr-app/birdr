@@ -1,0 +1,22 @@
+{
+  "code": "lecthr",
+  "name": {
+    "en": "LeConte's Thrasher",
+    "nl": "Woestijnspotlijster"
+  },
+  "latin": "Toxostoma lecontei",
+  "look_for": [
+    {
+      "en": "Pale sandy body, long curved **bill**",
+      "nl": "Bleek zandkleurig lijf, lange gebogen **snavel**"
+    },
+    {
+      "en": "Dark **tail**, runs across bare ground",
+      "nl": "Donkere **staart**, rent over kale grond"
+    },
+    {
+      "en": "Desert flats, shy and hard to see",
+      "nl": "Woestijnvlakten, schuw en moeilijk te zien"
+    }
+  ]
+}

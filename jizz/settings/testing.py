@@ -15,7 +15,11 @@ CACHES = {
     "default": {
         "BACKEND": "django.core.cache.backends.locmem.LocMemCache",
         "LOCATION": "jizz-tests",
-    }
+    },
+    "shared": {
+        "BACKEND": "django.core.cache.backends.locmem.LocMemCache",
+        "LOCATION": "jizz-tests-shared",
+    },
 }
 
 EBIRD_API_TOKEN = 'ebird'
@@ -65,3 +69,5 @@ XENO_CANTO_API_KEY = 'key'
 
 # Keep dashboard queries live in tests.
 USAGE_STATS_CACHE_SECONDS = 0
+# Tests never read the machine's own GeoIP file.
+GEOIP_COUNTRY_DB = ''

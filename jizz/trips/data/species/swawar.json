@@ -1,0 +1,22 @@
+{
+  "code": "swawar",
+  "name": {
+    "en": "Swainson's Warbler",
+    "nl": "Swainsonzanger"
+  },
+  "latin": "Limnothlypis swainsonii",
+  "look_for": [
+    {
+      "en": "Plain brown **back**, no wing bars",
+      "nl": "Effen bruine **rug**, geen vleugelbanden"
+    },
+    {
+      "en": "Rusty **cap**, pale eyebrow, dark eye-stripe",
+      "nl": "Roestbruine **kruin**, lichte wenkbrauw, donkere oogstreep"
+    },
+    {
+      "en": "Walks slowly on leaf litter in thickets",
+      "nl": "Loopt langzaam over **bladstrooisel** in struikgewas"
+    }
+  ]
+}

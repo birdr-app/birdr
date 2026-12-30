@@ -1,0 +1,22 @@
+{
+  "code": "grabuz1",
+  "name": {
+    "en": "Grasshopper Buzzard",
+    "nl": "Sprinkhaanbuizerd"
+  },
+  "latin": "Butastur rufipennis",
+  "look_for": [
+    {
+      "en": "Slim, grey-brown hawk with a yellow **eye**",
+      "nl": "Slanke grijsbruine roofvogel met een gele **iris**"
+    },
+    {
+      "en": "Rufous patch in the **wing** shows in flight",
+      "nl": "Roodbruine vlek in de **vleugel** zichtbaar in de vlucht"
+    },
+    {
+      "en": "Rufous **breast**, yellow **cere**",
+      "nl": "Roodbruine **borst**, gele **waslies**"
+    }
+  ]
+}

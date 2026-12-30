@@ -1,0 +1,22 @@
+{
+  "code": "gamfly1",
+  "name": {
+    "en": "Gambaga Flycatcher",
+    "nl": "Gambagavliegenvanger"
+  },
+  "latin": "Muscicapa gambagae",
+  "look_for": [
+    {
+      "en": "Small plain brown flycatcher, sits upright",
+      "nl": "Kleine effen bruine vliegenvanger, zit rechtop"
+    },
+    {
+      "en": "Faint soft streaks on the **breast**",
+      "nl": "Vage zachte strepen op de **borst**"
+    },
+    {
+      "en": "Smaller and more faintly streaked than Spotted Flycatcher",
+      "nl": "Kleiner en vager gestreept dan grauwe vliegenvanger"
+    }
+  ]
+}

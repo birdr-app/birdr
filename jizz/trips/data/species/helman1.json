@@ -1,0 +1,22 @@
+{
+  "code": "helman1",
+  "name": {
+    "en": "Helmeted Manakin",
+    "nl": "Helmmanakin"
+  },
+  "latin": "Chiroxiphia galeata",
+  "look_for": [
+    {
+      "en": "Male black with red **crest** and back",
+      "nl": "Man zwart met rode **kuif** en rug"
+    },
+    {
+      "en": "Female olive with a small forehead tuft",
+      "nl": "Vrouw olijfgroen met kleine voorhoofdspluk"
+    },
+    {
+      "en": "Lives in forest along streams",
+      "nl": "Leeft in bos langs beekjes"
+    }
+  ]
+}

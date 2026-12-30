@@ -1,0 +1,22 @@
+{
+  "code": "blabab2",
+  "name": {
+    "en": "Blackcap Babbler",
+    "nl": "Zwartkapbabbelaar"
+  },
+  "latin": "Turdoides reinwardtii",
+  "look_for": [
+    {
+      "en": "Dark brownish-black **head**, white **throat**",
+      "nl": "Donkerbruinzwarte **kop**, witte **keel**"
+    },
+    {
+      "en": "Dark brown body, mottled white breast",
+      "nl": "Donkerbruin lijf, wit gevlekte borst"
+    },
+    {
+      "en": "Chattering flocks of four to twelve",
+      "nl": "Kwebbelende groepen van vier tot twaalf"
+    }
+  ]
+}

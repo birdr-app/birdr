@@ -1,0 +1,22 @@
+{
+  "code": "magant1",
+  "name": {
+    "en": "Mato Grosso Antbird",
+    "nl": "Mato-Grossomiervogel"
+  },
+  "latin": "Cercomacra melanaria",
+  "look_for": [
+    {
+      "en": "Male all black with white **wing bars**",
+      "nl": "Man geheel zwart met witte **vleugelstrepen**"
+    },
+    {
+      "en": "White tips to the long **tail**",
+      "nl": "Witte punten aan de lange **staart**"
+    },
+    {
+      "en": "Female grey with a streaked **throat**",
+      "nl": "Vrouw grijs met gestreepte **keel**"
+    }
+  ]
+}

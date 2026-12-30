@@ -1,0 +1,249 @@
+{
+  "country": "BR-ATLANTIC",
+  "intro": {
+    "en": "The Atlantic Forest climbs the coastal mountains behind São Paulo and Rio and holds many birds found nowhere else. Places like Itatiaia, Intervales, Ubatuba and the Serra dos Órgãos are within a few hours of both cities. This pack covers 114 species, on top of the Brazil trip.",
+    "nl": "Het Atlantisch Regenwoud bedekt de kustbergen achter São Paulo en Rio en herbergt veel vogels die nergens anders voorkomen. Plekken als Itatiaia, Intervales, Ubatuba en de Serra dos Órgãos liggen op een paar uur van beide steden. Dit pakket omvat 114 soorten, bovenop de reis naar Brazilië."
+  },
+  "units": {
+    "tinamous": {
+      "title": {
+        "en": "Tinamous, quail, pigeon and swifts",
+        "nl": "Tinamoes, kwartel, duif, gierzwaluwen"
+      },
+      "intro": {
+        "en": "Shy ground birds that you usually hear first, a dark forest pigeon and fast swifts overhead. Walk quietly along trails at dawn and check the sky above the ridges.",
+        "nl": "Schuwe grondvogels die je meestal eerst hoort, een donkere bosduif en snelle gierzwaluwen in de lucht. Loop rustig over de paden bij zonsopgang en kijk boven de bergkammen."
+      }
+    },
+    "hummingbirds-1": {
+      "title": {
+        "en": "Hermits, coquettes and a ruby",
+        "nl": "Heremieten, koketten en een robijn"
+      },
+      "intro": {
+        "en": "Feeders and flowering shrubs at lodges give the best views. Note the bill shape, the tail and any crest or throat patch.",
+        "nl": "Voerflesjes en bloeiende struiken bij lodges geven het beste zicht. Let op de snavelvorm, de staart en een eventuele kuif of keelvlek."
+      }
+    },
+    "hummingbirds-2": {
+      "title": {
+        "en": "More forest hummingbirds",
+        "nl": "Nog meer boskolibries"
+      },
+      "intro": {
+        "en": "Several of these are plainer or smaller. Look at the underparts, the spot behind the eye and the shape of the tail.",
+        "nl": "Een aantal hiervan is onopvallender of kleiner. Kijk naar de onderkant, de vlek achter het oog en de vorm van de staart."
+      }
+    },
+    "vultures-hawks-and-allies": {
+      "title": {
+        "en": "Hawk-eagle, owl and trogons",
+        "nl": "Kuifarend, uil en trogons"
+      },
+      "intro": {
+        "en": "Look up for the soaring hawk-eagle on warm mornings. The trogons sit upright and still in the forest, and the owl calls after dark.",
+        "nl": "Kijk op warme ochtenden omhoog naar de cirkelende kuifarend. De trogons zitten rechtop en stil in het bos, en de uil roept na donker."
+      }
+    },
+    "motmots": {
+      "title": {
+        "en": "A motmot and two toucanets",
+        "nl": "Een motmot en twee kleine toekans"
+      },
+      "intro": {
+        "en": "Fruit and patience help here. The motmot sits quietly in the understorey, while the toucanets visit fruiting palms and trees.",
+        "nl": "Vruchten en geduld helpen hier. De motmot zit stil in de ondergroei, de toekans bezoeken vruchtdragende palmen en bomen."
+      }
+    },
+    "woodpeckers": {
+      "title": {
+        "en": "Woodpeckers",
+        "nl": "Spechten"
+      },
+      "intro": {
+        "en": "Listen for tapping and calls from trunks and dead branches. The head pattern and the colour of the back separate them.",
+        "nl": "Luister naar geroffel en roepjes van stammen en dode takken. De koptekening en de kleur van de rug onderscheiden ze."
+      }
+    },
+    "parrots-parakeets-and-allies": {
+      "title": {
+        "en": "Parrots and a small macaw",
+        "nl": "Papegaaien en een kleine ara"
+      },
+      "intro": {
+        "en": "Most views are of fast, noisy birds flying over the forest. Early morning and late afternoon are best; look for red on the head and the shape of the tail.",
+        "nl": "Meestal zie je ze snel en luidruchtig over het bos vliegen. De vroege ochtend en late middag zijn het beste; let op rood op de kop en de vorm van de staart."
+      }
+    },
+    "antbirds-1": {
+      "title": {
+        "en": "Antshrikes, antwrens and antvireos",
+        "nl": "Mierklauwieren en miersluipers"
+      },
+      "intro": {
+        "en": "Small to large insect-eaters of bamboo, vine tangles and the understorey. Learn their calls, then check crest, spots and barring.",
+        "nl": "Kleine tot grote insecteneters van bamboe, lianen en ondergroei. Leer hun geluiden en kijk dan naar kuif, vlekken en bandering."
+      }
+    },
+    "antbirds-2": {
+      "title": {
+        "en": "Antbirds",
+        "nl": "Miervogels"
+      },
+      "intro": {
+        "en": "These stay low in dense forest and bamboo and often move in pairs. Males and females differ, so note the head pattern and the underparts.",
+        "nl": "Deze blijven laag in dicht bos en bamboe en trekken vaak in paren op. Man en vrouw verschillen, dus let op de koptekening en de onderkant."
+      }
+    },
+    "gnateaters-and-antpittas": {
+      "title": {
+        "en": "Gnateaters, antpitta and tapaculos",
+        "nl": "Muggeneters, mierpitta en tapaculo's"
+      },
+      "intro": {
+        "en": "Secretive birds of the forest floor and thickets. Follow the call, stay still and watch low for a round shape or a cocked tail.",
+        "nl": "Verborgen vogels van de bosbodem en het struikgewas. Volg de roep, blijf stil staan en kijk laag naar een rond vogeltje of een opgewipte staart."
+      }
+    },
+    "antthrushes": {
+      "title": {
+        "en": "Antthrushes and a leaftosser",
+        "nl": "Mierlijsters en een bladkrabber"
+      },
+      "intro": {
+        "en": "Brown birds that walk or rummage on the forest floor. Their loud songs give them away; then check the crown, breast and underparts.",
+        "nl": "Bruine vogels die over de bosbodem lopen of erin rommelen. Hun luide zang verraadt ze; kijk dan naar kruin, borst en onderdelen."
+      }
+    },
+    "woodcreepers": {
+      "title": {
+        "en": "Woodcreepers",
+        "nl": "Muisspechten"
+      },
+      "intro": {
+        "en": "Brown birds that climb trunks like woodpeckers or treecreepers. Size, bill colour and the streaking are what count.",
+        "nl": "Bruine vogels die als spechten tegen stammen klimmen. Het gaat om formaat, snavelkleur en streping."
+      }
+    },
+    "ovenbirds-1": {
+      "title": {
+        "en": "Foliage-gleaners and treehunters",
+        "nl": "Bladspeurders en boomjagers"
+      },
+      "intro": {
+        "en": "Mostly brown insect-hunters that search leaves, moss and bark, often in mixed flocks. Look at the eyebrow, throat and bill.",
+        "nl": "Vooral bruine insectenjagers die blad, mos en schors afzoeken, vaak in gemengde groepen. Kijk naar wenkbrauwstreep, keel en snavel."
+      }
+    },
+    "ovenbirds-2": {
+      "title": {
+        "en": "More foliage-gleaners and spinetails",
+        "nl": "Meer bladspeurders en stekelstaarten"
+      },
+      "intro": {
+        "en": "More brown birds with rufous tails. The colour of the eye, the eyebrow and the crown help most.",
+        "nl": "Nog meer bruine vogels met rosse staarten. De kleur van het oog, de wenkbrauwstreep en de kruin helpen het meest."
+      }
+    },
+    "manakins": {
+      "title": {
+        "en": "Manakins",
+        "nl": "Manakins"
+      },
+      "intro": {
+        "en": "Small, short-tailed fruit-eaters. Males gather to display and make snapping sounds; females are greenish and quiet.",
+        "nl": "Kleine fruiteters met korte staarten. Mannen baltsen bij elkaar en maken knallende geluiden; vrouwen zijn groenig en stil."
+      }
+    },
+    "cotingas": {
+      "title": {
+        "en": "Cotingas and a bellbird",
+        "nl": "Cotinga's en een klokvogel"
+      },
+      "intro": {
+        "en": "Fruit-eaters of the canopy with far-carrying voices. Scan treetops and fruiting trees once you hear them.",
+        "nl": "Fruiteters van de boomkruinen met ver dragende stemmen. Zoek de boomtoppen en vruchtbomen af zodra je ze hoort."
+      }
+    },
+    "becards-tityras-and-allies": {
+      "title": {
+        "en": "Becards, Sharpbill and allies",
+        "nl": "Bekardes, Scherpsnavel en verwanten"
+      },
+      "intro": {
+        "en": "Quiet, compact birds of the forest middle and upper levels. Check mixed flocks and note cap, wing edges and rump.",
+        "nl": "Stille, compacte vogels van de middelste en hogere boomlagen. Controleer gemengde groepen en let op kruin, vleugelranden en stuit."
+      }
+    },
+    "tyrant-flycatchers-elaenias-tyrannulets-and-allies-1": {
+      "title": {
+        "en": "Small flycatchers of the forest",
+        "nl": "Kleine tirannen van het bos"
+      },
+      "intro": {
+        "en": "Tiny birds that are easy to miss. Watch for wing flicks and a raised tail, and look at the face pattern.",
+        "nl": "Piepkleine vogels die je makkelijk mist. Let op vleugelklapjes en een opgewipte staart, en kijk naar de gezichtstekening."
+      }
+    },
+    "tyrant-flycatchers-elaenias-tyrannulets-and-allies-2": {
+      "title": {
+        "en": "Tyrannulets and tody-flycatchers",
+        "nl": "Vliegenpikkers en kleine tirannen"
+      },
+      "intro": {
+        "en": "The face holds the clues here: an eyebrow, a lore spot or a dark ear mark. Wingbars help too.",
+        "nl": "Hier zit het verschil in het gezicht: een wenkbrauwstreep, een vlek voor het oog of een donkere oorvlek. Vleugelstrepen helpen ook."
+      }
+    },
+    "tyrant-flycatchers-pewees-kingbirds-and-allies": {
+      "title": {
+        "en": "Larger tyrant flycatchers",
+        "nl": "Grotere tirannen"
+      },
+      "intro": {
+        "en": "These perch more openly and fly out after insects. Check forest edges, snags and streamsides.",
+        "nl": "Deze zitten opener en vliegen uit naar insecten. Kijk langs bosranden, op dode takken en bij beken."
+      }
+    },
+    "vireos": {
+      "title": {
+        "en": "Thrush, greenlet and warbler",
+        "nl": "Lijster, greenlet en boszanger"
+      },
+      "intro": {
+        "en": "A mix of forest songbirds: a shy thrush, small birds of the leaves and a warbler along streams.",
+        "nl": "Een mix van zangvogels van het bos: een schuwe lijster, kleine vogels in het blad en een boszanger langs beken."
+      }
+    },
+    "mitrospingid-tanagers": {
+      "title": {
+        "en": "Olive Tanager, ant-tanager, grosbeak",
+        "nl": "Olijftangare, miertangare, kardinaal"
+      },
+      "intro": {
+        "en": "Three sociable birds that move in noisy groups. Follow the chatter through the middle and upper levels of the forest.",
+        "nl": "Drie sociale vogels die in luidruchtige groepjes rondtrekken. Volg het gekwetter door de middelste en hogere boomlagen."
+      }
+    },
+    "tanagers-and-allies-1": {
+      "title": {
+        "en": "Tanagers: blues and patterns",
+        "nl": "Tangaren: blauw en patronen"
+      },
+      "intro": {
+        "en": "Fruit feeders and mixed flocks give close views. Look at the shoulder, mask and tail.",
+        "nl": "Voerplanken met fruit en gemengde groepen geven goed zicht. Kijk naar schouder, masker en staart."
+      }
+    },
+    "tanagers-and-allies-2": {
+      "title": {
+        "en": "Green and yellow tanagers",
+        "nl": "Groene en gele tangaren"
+      },
+      "intro": {
+        "en": "Colourful small birds of the canopy and forest edge, plus a plain finch of bamboo. Throat, breast and rump colours separate them.",
+        "nl": "Kleurige vogeltjes van boomkruinen en bosranden, plus een eenvoudige gors van bamboe. Keel, borst en stuit onderscheiden ze."
+      }
+    }
+  }
+}

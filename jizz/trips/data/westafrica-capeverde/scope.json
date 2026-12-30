@@ -1,0 +1,49 @@
+{
+  "country": "WESTAFRICA-CAPEVERDE",
+  "notes": "Cabo Verde: Sal, Boa Vista, Maio, Santiago, Fogo, Sao Nicolau, Sao Vicente, Santo Antao and the islet Raso. Five land endemics (Cape Verde Sparrow, Cape Verde Swift, Raso Skylark, Cape Verde Swamp Warbler, and Cape Verde Buzzard-like forms are not separate species in the database), the Cape Verde Storm-Petrel, Cape Verde Petrel and Cape Verde Shearwater, other seabirds that breed on the cliffs and islets, and the desert birds of the flat islands (Cream-coloured Courser, Greater Hoopoe-Lark, sparrow-larks). The model scores the endemics near zero, so the list is hand-picked from eBird's Cabo Verde list. Not a row in the trip list: the islands have their own birds, take this pack on top of the mainland trip. PHOTOS: 12 species had fewer than 4 approved photos on production and got unreviewed picks from the candidate pool (chosen from contact sheets, not approved): aleswi1, batlar1, bcslar1, brnrav1, cavspa1, cavstp1, cvswar1, grhlar1, litshe2, razsky1, scoshe1, spewar2. Doubtful picks (few usable photos, flight shots, look-alike risk): aleswi1, batlar1, brnrav1, cavspa1, cavstp1, cvswar1, litshe2, razsky1, scoshe1, spewar2.",
+  "manual": true,
+  "add": [
+    "cavspa1",
+    "aleswi1",
+    "razsky1",
+    "cvswar1",
+    "cavstp1",
+    "feapet3",
+    "cavshe1",
+    "litshe2",
+    "bulpet",
+    "wfspet",
+    "rebtro",
+    "brnboo",
+    "scoshe1",
+    "crccou1",
+    "grhlar1",
+    "batlar1",
+    "bcslar1",
+    "brnrav1",
+    "spaspa1",
+    "spewar2",
+    "blackc1",
+    "eucdov"
+  ],
+  "drop": [],
+  "first_day": [],
+  "lookalikes": [
+    {
+      "here": "spaspa1",
+      "home": "houspa"
+    },
+    {
+      "here": "brnrav1",
+      "home": "comrav"
+    },
+    {
+      "here": "aleswi1",
+      "home": "comswi"
+    },
+    {
+      "here": "cvswar1",
+      "home": "eurwar1"
+    }
+  ]
+}

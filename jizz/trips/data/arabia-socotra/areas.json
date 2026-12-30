@@ -1,0 +1,35 @@
+{
+  "note": "Socotra: coast, plateau and the Hagher mountains.",
+  "areas": [
+    {
+      "name": "Hadibu",
+      "lat": 12.65,
+      "lon": 54.02,
+      "weight": 1.0
+    },
+    {
+      "name": "Homhil plateau",
+      "lat": 12.57,
+      "lon": 54.31,
+      "weight": 0.8
+    },
+    {
+      "name": "Dixam plateau",
+      "lat": 12.49,
+      "lon": 54.01,
+      "weight": 0.8
+    },
+    {
+      "name": "Qalansiyah lagoon",
+      "lat": 12.69,
+      "lon": 53.49,
+      "weight": 0.6
+    },
+    {
+      "name": "Hagher mountains",
+      "lat": 12.58,
+      "lon": 54.07,
+      "weight": 0.6
+    }
+  ]
+}

@@ -31,10 +31,41 @@ COURSES = {
         'subtitle': {'en': 'A course for beginners: one short lesson a week'},
         'languages': ('en',),
     },
+    'lt-beginners': {
+        'title': {'lt': 'Lietuvos paukščiai', 'en': 'Birds of Lithuania'},
+        'subtitle': {
+            'lt': 'Kursas pradedantiesiems: kas savaitę po trumpą pamoką',
+            'en': 'A course for beginners: one short lesson a week',
+        },
+        'languages': ('lt', 'en'),
+    },
+    # The English edition of the Lithuanian course. Every text of the lt-beginners files has an English
+    # version already, so it needs no overlay folder: it shows the same lessons in English.
+    'lt-beginners-en': {
+        'title': {'en': 'Birds of Lithuania'},
+        'subtitle': {'en': 'A course for beginners: one short lesson a week'},
+        'languages': ('en',),
+        'translation_of': 'lt-beginners',
+    },
     'nw-europe-advanced': {
         'title': {'en': 'Advanced birding: North-West Europe'},
         'subtitle': {'en': 'Gulls, warblers, waders, seabirds, female ducks and strays, with lots of repetition'},
         'languages': ('en',),
+    },
+    # The Dutch edition of the advanced course: the same lessons, birds, photos and recordings, with the
+    # texts translated (data/nw-europe-advanced-nl/lesson-NN.json holds only the translated strings).
+    'nw-europe-advanced-nl': {
+        'title': {'nl': 'Gevorderde vogelcursus: Noordwest-Europa'},
+        'subtitle': {'nl': 'Meeuwen, zangers, steltlopers, zeevogels, vrouwtjeseenden en dwaalgasten, met veel herhaling'},
+        'languages': ('nl',),
+        'translation_of': 'nw-europe-advanced',
+    },
+    # The French edition: same overlay mechanism (data/nw-europe-advanced-fr/lesson-NN.json).
+    'nw-europe-advanced-fr': {
+        'title': {'fr': 'Cours d’ornithologie avancé : Europe du Nord-Ouest'},
+        'subtitle': {'fr': 'Goélands, fauvettes, limicoles, oiseaux de mer, canes et égarés, avec beaucoup de révisions'},
+        'languages': ('fr',),
+        'translation_of': 'nw-europe-advanced',
     },
 }
 
@@ -43,20 +74,62 @@ class LessonNotFound(Exception):
     pass
 
 
+def source_course(slug: str) -> str:
+    """The course whose birds, photos and recordings a course uses: itself, or the one it translates."""
+    return COURSES[slug].get('translation_of', slug)
+
+
+def translated_slugs(slug: str) -> list[str]:
+    """Courses that are translations of this one."""
+    return [other for other, meta in COURSES.items() if meta.get('translation_of') == slug]
+
+
+def _set_translation(lesson: dict, path: str, value: str, lang: str) -> None:
+    """Put a translated string at a path such as ``birds/3/look_for/0`` of a lesson."""
+    parts = path.split('/')
+    node = lesson
+    for part in parts[:-1]:
+        node = node[int(part)] if isinstance(node, list) else node[part]
+    last = parts[-1]
+    node[int(last) if isinstance(node, list) else last] = {lang: value}
+
+
+def _translated_lessons(slug: str) -> list[dict]:
+    """The lessons of the source course with the translated strings of ``slug`` in place of the English ones.
+
+    A string without a translation stays English, so a half-translated lesson still works. Each string is
+    stored under the course's own language (``{"nl": ...}``, ``{"fr": ...}``).
+    """
+    lang = COURSES[slug]['languages'][0]
+    lessons = [copy.deepcopy(lesson) for lesson in course_lessons(source_course(slug))]
+    by_week = {lesson['week']: lesson for lesson in lessons}
+    for path in sorted((DATA_DIR / slug).glob('lesson-*.json')):
+        strings = json.loads(path.read_text(encoding='utf-8'))
+        lesson = by_week[int(path.stem.split('-')[1])]
+        for key, value in strings.items():
+            _set_translation(lesson, key, value, lang)
+    for lesson in lessons:
+        lesson['course'] = slug
+    return lessons
+
+
 @lru_cache(maxsize=None)
 def course_lessons(slug: str) -> tuple[dict, ...]:
     """All lessons of a course, ordered by week."""
     if slug not in COURSES:
         raise LessonNotFound(slug)
-    folder = DATA_DIR / slug
-    lessons = [json.loads(p.read_text(encoding='utf-8')) for p in sorted(folder.glob('lesson-*.json'))]
+    if 'translation_of' in COURSES[slug]:
+        lessons = _translated_lessons(slug)
+    else:
+        folder = DATA_DIR / slug
+        lessons = [json.loads(p.read_text(encoding='utf-8')) for p in sorted(folder.glob('lesson-*.json'))]
     return tuple(sorted(lessons, key=lambda lesson: lesson['week']))
 
 
 @lru_cache(maxsize=None)
 def lookalike_groups(slug: str) -> tuple[tuple[int, ...], ...]:
     """Groups of species that beginners mix up (data/<course>/lookalikes.json)."""
-    path = DATA_DIR / slug / 'lookalikes.json'
+    path = DATA_DIR / source_course(slug) / 'lookalikes.json'
     if not path.exists():
         return ()
     groups = json.loads(path.read_text(encoding='utf-8')).get('groups', [])
@@ -71,8 +144,10 @@ def lesson_by_week(slug: str, week: int) -> dict:
 
 
 def photo_picks(slug: str) -> dict[tuple[int, int], dict]:
-    """Photos chosen by admins, keyed by (week, species_id)."""
+    """Photos chosen by admins, keyed by (week, species_id). A translation uses its source course's picks."""
     from jizz.models import CoursePhotoPick
+
+    slug = source_course(slug)
 
     return {
         (p.week, p.species_id): {'card': p.card, 'quiz': p.quiz, 'reject': p.reject, 'done': p.done}
@@ -112,9 +187,10 @@ def clear_cache(slug: str) -> None:
     from django.core.cache import cache
 
     keys = []
-    for lang in COURSES[slug]['languages']:
-        keys.append(f'course:{slug}:{lang}')
-        keys.extend(f'course:{slug}:{lesson["week"]}:{lang}' for lesson in course_lessons(slug))
+    for course in [slug, *translated_slugs(slug)]:
+        for lang in COURSES[course]['languages']:
+            keys.append(f'course:{course}:{lang}')
+            keys.extend(f'course:{course}:{lesson["week"]}:{lang}' for lesson in course_lessons(course))
     cache.delete_many(keys)
 
 
@@ -232,13 +308,34 @@ def srs_pool(slug: str, keys: list[str], lang: str) -> dict:
     }
 
 
+def _lesson_compares(lesson: dict) -> list[dict]:
+    """The comparison blocks of a lesson: ``compare`` first, then any ``more_compares`` (one or more per bird)."""
+    first = [lesson['compare']] if lesson.get('compare') else []
+    return [*first, *lesson.get('more_compares', [])]
+
+
+def _compare_birds(lesson: dict, lessons: list[dict]) -> dict[int, dict]:
+    """The card of every bird a comparison shows: from this lesson, else from the latest earlier lesson that
+    teaches it (a vagrant is compared with the European bird it is mistaken for, taught weeks before)."""
+    wanted = {sid for compare in _lesson_compares(lesson) for sid in compare.get('species_ids', [])}
+    found = {}
+    for sid in wanted:
+        for other in [lesson, *sorted((l for l in lessons if l['week'] < lesson['week']), key=lambda l: -l['week'])]:
+            bird = next((b for b in other.get('birds', []) if b['species_id'] == sid), None)
+            if bird:
+                found[sid] = bird
+                break
+    return found
+
+
 def lesson_payload(slug: str, week: int, lang: str = 'nl') -> dict:
     lesson_by_week(slug, week)  # raises LessonNotFound
     lessons = effective_lessons(slug)
     lesson = next(l for l in lessons if l['week'] == week)
     weeks = set(lesson.get('quiz', {}).get('review_from') or [])
     review_lessons = [other for other in lessons if other['week'] in weeks]
-    rows = _media_rows(_media_ids([lesson, *review_lessons]))
+    compare_birds = _compare_birds(lesson, lessons)
+    rows = _media_rows(_media_ids([lesson, *review_lessons, {'birds': list(compare_birds.values())}]))
 
     review_birds = []
     seen = {(b['species_id'], text(b.get('plumage'), lang)) for b in lesson.get('birds', [])}
@@ -262,7 +359,21 @@ def lesson_payload(slug: str, week: int, lang: str = 'nl') -> dict:
         for group in lookalike_groups(slug)
     ]
 
-    compare = lesson.get('compare')
+    compares = []
+    for item in _lesson_compares(lesson):
+        pair = []
+        for sid in item.get('species_ids', []):
+            if sid in compare_birds:
+                card = _bird(compare_birds[sid], rows, lang)
+                pair.append({'species_id': sid, 'name': card['name'], 'images': card['images'][:1]})
+        compares.append({
+            'after_species_id': item.get('after_species_id'),
+            'species_ids': item.get('species_ids', []),
+            'title': text(item.get('title'), lang),
+            'text': text(item.get('text'), lang),
+            'pair': pair,
+        })
+    compare = compares[0] if compares else None
     quiz = lesson.get('quiz', {})
     return {
         'course': slug,
@@ -279,12 +390,10 @@ def lesson_payload(slug: str, week: int, lang: str = 'nl') -> dict:
             for w in lesson.get('words', [])
         ],
         'birds': [_bird(b, rows, lang) for b in lesson.get('birds', [])],
-        'compare': {
-            'after_species_id': compare.get('after_species_id'),
-            'species_ids': compare.get('species_ids', []),
-            'title': text(compare.get('title'), lang),
-            'text': text(compare.get('text'), lang),
-        } if compare else None,
+        # `compare` is the first block, as older apps know it; `compares` has every block, with the
+        # photos of the birds shown (also those taught in an earlier lesson).
+        'compare': compare,
+        'compares': compares,
         'quiz': {
             'questions': quiz.get('questions', 8),
             'kind': quiz.get('kind', 'photo'),

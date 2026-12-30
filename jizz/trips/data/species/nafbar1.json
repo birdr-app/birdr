@@ -1,0 +1,22 @@
+{
+  "code": "nafbar1",
+  "name": {
+    "en": "Naked-faced Barbet",
+    "nl": "Kaalkopbaardvogel"
+  },
+  "latin": "Gymnobucco calvus",
+  "look_for": [
+    {
+      "en": "Bare grey-blue **face** and crown",
+      "nl": "Kaal grijsblauw **gezicht** en kruin"
+    },
+    {
+      "en": "Dull grey-brown body with pale streaks",
+      "nl": "Doffe grijsbruine veren met lichte streepjes"
+    },
+    {
+      "en": "Pale yellow **bill**; nests in colonies in dead trees",
+      "nl": "Lichtgele **snavel**; broedt in kolonies in dode bomen"
+    }
+  ]
+}

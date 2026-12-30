@@ -1,0 +1,22 @@
+{
+  "code": "sncman1",
+  "name": {
+    "en": "Snow-capped Manakin",
+    "nl": "Sneeuwkruinmanakin"
+  },
+  "latin": "Lepidothrix nattereri",
+  "look_for": [
+    {
+      "en": "Male green with a snow-white **crown**",
+      "nl": "Man groen met een sneeuwwitte **kruin**"
+    },
+    {
+      "en": "Pale whitish **rump**, yellow belly",
+      "nl": "Witachtige **stuit**, gele buik"
+    },
+    {
+      "en": "Female plain green; small, stays **low**",
+      "nl": "Vrouw effen groen; klein, blijft **laag**"
+    }
+  ]
+}

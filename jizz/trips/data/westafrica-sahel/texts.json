@@ -1,0 +1,121 @@
+{
+  "country": "WESTAFRICA-SAHEL",
+  "intro": {
+    "en": "This pack follows the dry belt north of the forest, from the savanna parks of Mole in Ghana, Pendjari in Benin, W National Park and Nazinga, through Mali to Yankari and Hadejia-Nguru in Nigeria, and on to the edge of the Sahara. It is the land of the ground-hornbill and the Black Crowned-Crane, of storks, vultures and eagles, and of bustards, sandgrouse, Sahel finches, whydahs and desert-edge larks. The dry season from November to March is the easiest time, and whydahs wear their long tails in the rains. Several birds here are scarce or need a long trip north. This pack adds 55 species.",
+    "nl": "Dit pakket volgt de droge gordel ten noorden van het regenwoud, van de savanneparken Mole in Ghana, Pendjari in Benin, het W-park en Nazinga, via Mali naar Yankari en Hadejia-Nguru in Nigeria en verder tot de rand van de Sahara. Het is het land van de hoornraaf en de zwarte kroonkraanvogel, van ooievaars, gieren en arenden, en van trappen, zandhoenders, Sahelvinken, paradijsweduwen en leeuweriken van de woestijnrand. Het droge seizoen van november tot maart is de makkelijkste tijd, en de weduwen dragen hun lange staarten in de regentijd. Verschillende vogels hier zijn schaars of vragen een lange reis naar het noorden. Dit pakket voegt 55 soorten toe."
+  },
+  "units": {
+    "big-birds-of-the-savanna": {
+      "title": {
+        "en": "Ground-hornbill, crane and storks",
+        "nl": "Hoornraaf, kroonkraanvogel en ooievaars"
+      },
+      "intro": {
+        "en": "The biggest birds of the savanna parks. Abyssinian Ground-Hornbill walks in family groups across open ground, Black Crowned-Crane has a golden bristle crown and favours wet grassland, and Saddle-billed Stork wades at river pools with a red, black and yellow bill. Abdim's Stork is a visitor in the rains, from about April to October, and Marabou Stork and African Openbill are common near water and villages.",
+        "nl": "De grootste vogels van de savanneparken. De noordelijke hoornraaf loopt in familiegroepen over open terrein, de zwarte kroonkraanvogel heeft een gouden borstelkuif en houdt van nat grasland, en de zadelbekooievaar waadt met een rode, zwarte en gele snavel bij rivierpoelen. Abdims ooievaar is een gast in de regentijd, van ongeveer april tot oktober, en de Afrikaanse maraboe en de Afrikaanse gaper zijn algemeen bij water en dorpen."
+      }
+    },
+    "vultures": {
+      "title": {
+        "en": "Vultures",
+        "nl": "Gieren"
+      },
+      "intro": {
+        "en": "Vultures have declined badly across West Africa, so numbers vary and the big parks and fresh carcasses give the best chance. Lappet-faced Vulture is huge and dark with a bare pink head, White-headed Vulture has a white head and a pale belly, and Rüppell's Griffon is dark brown with pale-edged feathers that look scaly. Egyptian Vulture is small and white with a yellow face and a wedge-shaped tail.",
+        "nl": "Gieren zijn in heel West-Afrika sterk achteruitgegaan, dus de aantallen verschillen en de grote parken en verse kadavers geven de beste kans. De oorgier is enorm en donker met een kale roze kop, de witkopgier heeft een witte kop en een lichte buik, en Rüppells gier is donkerbruin met lichtgerande veren die geschubd lijken. De aasgier is klein en wit met een geel gezicht en een wigvormige staart."
+      }
+    },
+    "eagles": {
+      "title": {
+        "en": "Eagles and Secretarybird",
+        "nl": "Arenden en secretarisvogel"
+      },
+      "intro": {
+        "en": "Big raptors of open savanna and light woodland. Bateleur is black with a chestnut back and a very short tail and rocks from side to side in flight, and Brown Snake-Eagle is a dark brown eagle with a big round head. Tawny Eagle is variable brown, Martial Eagle is the largest and scarce with a dark hood and a spotted white belly, and Secretarybird strides through the grass on long legs.",
+        "nl": "Grote roofvogels van open savanne en licht bos. De bateleur is zwart met een kastanjebruine rug en een heel korte staart en wiegt in de vlucht van links naar rechts, en de bruine slangenarend is een donkerbruine arend met een grote ronde kop. De savannearend is wisselend bruin, de vechtarend is de grootste en schaars met een donkere kap en een gevlekte witte buik, en de secretarisvogel stapt op lange poten door het gras."
+      }
+    },
+    "falcons-hornbill-bee-eaters": {
+      "title": {
+        "en": "Falcons, hornbill, bee-eaters, mousebird",
+        "nl": "Valken, tok, bijeneters en muisvogel"
+      },
+      "intro": {
+        "en": "Fox Kestrel is a deep rufous falcon of rocky hills and cliffs, and African Hobby hunts flying insects at dawn and dusk over woodland. Northern Red-billed Hornbill is common on the ground in dry savanna and has a long red bill. Swallow-tailed Bee-eater has a deeply forked tail, Blue-cheeked Bee-eater is a dry-season visitor, and Blue-naped Mousebird clings to twigs in tight groups.",
+        "nl": "De vosvalk is een diep roodbruine valk van rotsheuvels en kliffen, en de Afrikaanse boomvalk jaagt bij zonsopgang en in de schemering op vliegende insecten boven bos. De noordelijke roodsnaveltok is algemeen op de grond in droge savanne en heeft een lange rode snavel. De zwaluwstaartbijeneter heeft een diep gevorkte staart, de groene bijeneter is een gast in het droge seizoen, en de blauwnekmuisvogel hangt in strakke groepjes aan takjes."
+      }
+    },
+    "bustards": {
+      "title": {
+        "en": "Bustards",
+        "nl": "Trappen"
+      },
+      "intro": {
+        "en": "Four bustards, all shy and hard to find, and the Sahel ones are the hardest. Black-bellied Bustard is the easiest, in tall grass of the southern parks. Savile's Bustard is small, secretive and freezes when it sees you, Arabian Bustard is very large and lives in the Sahel, and Nubian Bustard is rare and patchy on the desert fringe, so a sighting needs luck and a long trip north.",
+        "nl": "Vier trappen, allemaal schuw en moeilijk te vinden, en die van de Sahel het moeilijkst. De zwartbuiktrap is de makkelijkste, in hoog gras van de zuidelijke parken. De Sahelkuiftrap is klein en schuw en verstart als hij je ziet, de Arabische trap is erg groot en leeft in de Sahel, en de Nubische trap is zeldzaam en verspreid aan de woestijnrand, dus een waarneming vraagt geluk en een lange reis naar het noorden."
+      }
+    },
+    "sandgrouse-and-gamebirds": {
+      "title": {
+        "en": "Sandgrouse, partridge and spurfowl",
+        "nl": "Zandhoenders, patrijs en frankolijn"
+      },
+      "intro": {
+        "en": "Sandgrouse spend the day on bare ground and come to water in flocks. Chestnut-bellied and Spotted Sandgrouse drink in the morning, and Four-banded Sandgrouse comes to water at dusk. Stone Partridge runs among rocks on scrubby hills with its tail cocked, and Scaly Spurfowl skulks in thickets.",
+        "nl": "Zandhoenders brengen de dag door op kale grond en komen in groepen naar water. Het roodbuikzandhoen en het Sahelzandhoen drinken in de ochtend, en het vierbandzandhoen komt in de schemering naar het water. De rotspatrijs rent met opgerichte staart tussen rotsen op struikrijke heuvels, en de geschubde frankolijn sluipt door struikgewas."
+      }
+    },
+    "dry-ground-waders": {
+      "title": {
+        "en": "Thick-knee, courser and pratincole",
+        "nl": "Griel, renvogel en vorkstaartplevier"
+      },
+      "intro": {
+        "en": "Waders of dry ground and river rocks. Spotted Thick-knee is stone-coloured and active at night, Temminck's Courser is small and runs over bare or burnt ground, and Rock Pratincole perches on rocks in river rapids and flies off showing a white rump.",
+        "nl": "Steltlopers van droge grond en rivierrotsen. De Kaapse griel heeft de kleur van steen en is 's nachts actief, Temmincks renvogel is klein en rent over kale of verbrande grond, en de rotsvorkstaartplevier zit op rotsen in stroomversnellingen en vliegt op met een witte stuit."
+      }
+    },
+    "larks-swallows-and-longtail": {
+      "title": {
+        "en": "Larks, swallows and Cricket Longtail",
+        "nl": "Leeuweriken, zwaluwen en krekelprinia"
+      },
+      "intro": {
+        "en": "Small birds of dry open ground and villages. Chestnut-backed Sparrow-Lark is a stubby-billed lark that feeds on bare ground, and Crested Lark is the plain crested one. Cricket Longtail is tiny with a long, jerked tail and a cricket-like call, and Pied-winged and Rufous-chested Swallows hawk insects over grass and villages.",
+        "nl": "Kleine vogels van droog open terrein en dorpen. De bruinrugvinkleeuwerik is een kleine leeuwerik met een dikke snavel die op kale grond foerageert, en de kuifleeuwerik is de effen leeuwerik met een kuif. De krekelprinia is klein met een lange, schokkende staart en een krekelachtige roep, en de bontvleugelzwaluw en de roodborstzwaluw jagen op insecten boven gras en dorpen."
+      }
+    },
+    "scrub-robins-and-shrikes": {
+      "title": {
+        "en": "Scrub robins, chat, shrikes, honeyguide",
+        "nl": "Waaierstaarten, klauwieren en een chat"
+      },
+      "intro": {
+        "en": "Birds of thorn scrub and open woodland. Rufous-tailed and Black Scrub Robins hop on the ground and raise and fan their tails, Northern Anteater-Chat perches upright on termite mounds, and the two bushshrikes call loudly from cover. Lesser Honeyguide is a plain olive bird that calls from a tree-top perch.",
+        "nl": "Vogels van doornstruweel en open bos. De rosse en de zwarte waaierstaart hupt over de grond en heft en waaiert zijn staart, de bruine miertapuit zit rechtop op termietenheuvels, en de twee boskaplijsters roepen luid vanuit dekking. De kleine honingspeurder is een effen olijfkleurige vogel die vanaf een boomtop roept."
+      }
+    },
+    "sparrow-weavers-and-whydahs": {
+      "title": {
+        "en": "Sparrow-weavers, sparrow and whydahs",
+        "nl": "Muswevers, mus en paradijsweduwen"
+      },
+      "intro": {
+        "en": "Flocks of dry savanna. Chestnut-crowned Sparrow-Weaver and Speckle-fronted Weaver nest in groups, and Sudan Golden Sparrow gathers in big flocks at water in the drier north. The two paradise-whydahs are plain streaky birds most of the year, and in the rains from about July to October the males grow very long tails; Exclamatory has the longer tail, and its female has a pink bill while the female Sahel has a dark grey one.",
+        "nl": "Groepen vogels van droge savanne. De roestwangwever en de schubkopwever nestelen in groepjes, en het bruinruggoudmus verzamelt zich in grote groepen bij water in het drogere noorden. De twee paradijsweduwen zijn het grootste deel van het jaar effen gestreepte vogels, en in de regentijd van ongeveer juli tot oktober krijgen de mannetjes erg lange staarten; de langstaartparadijswida heeft de langste staart, en bij zijn vrouwtje is de snavel roze terwijl het vrouwtje van de Sahelparadijswida een donkergrijze snavel heeft."
+      }
+    },
+    "sahel-finches": {
+      "title": {
+        "en": "Pytilias, firefinches and Cut-throat",
+        "nl": "Pytilia's, vuurvinken en bandvink"
+      },
+      "intro": {
+        "en": "Small seed-eaters that feed on the ground in dry grass and scrub. Red-winged Pytilia shows bright red wings and tail, Bar-breasted and Black-faced Firefinch are small and red, and Quailfinch is tiny and barred and bursts from the grass underfoot. Cut-throat is a stocky finch with a red band across the throat in males. The paradise-whydahs lay their eggs in pytilia nests, so look for both together.",
+        "nl": "Kleine zaadeters die op de grond foerageren in droog gras en struikgewas. De aurora-astrild heeft felrode vleugels en staart, de stippelamarant en de larvenamarant zijn klein en rood, en de kwartelastrild is minuscuul en gebandeerd en schiet uit het gras vlak voor je voeten op. De bandvink is een gedrongen vink met een rode band over de keel bij het mannetje. De paradijsweduwen leggen hun eieren in nesten van pytilia's, dus let op beide samen."
+      }
+    }
+  },
+  "groups": {},
+  "species": {}
+}

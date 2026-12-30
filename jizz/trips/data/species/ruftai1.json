@@ -1,0 +1,22 @@
+{
+  "code": "ruftai1",
+  "name": {
+    "en": "Rufous-fronted Tailorbird",
+    "nl": "Roodvoorhoofdsnijdervogel"
+  },
+  "latin": "Orthotomus frontalis",
+  "look_for": [
+    {
+      "en": "Rufous **forehead** and face, grey **head**",
+      "nl": "Ros **voorhoofd** en gezicht, grijze **kop**"
+    },
+    {
+      "en": "Grey streaked **chest**, olive **wings** and **tail**",
+      "nl": "Grijze gestreepte **borst**, olijfkleurige **vleugels** en **staart**"
+    },
+    {
+      "en": "Long **bill**, cocked **tail**, orange **legs**",
+      "nl": "Lange **snavel**, opgewipte **staart**, oranje **poten**"
+    }
+  ]
+}

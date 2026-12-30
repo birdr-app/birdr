@@ -1,0 +1,22 @@
+{
+  "code": "stopar1",
+  "name": {
+    "en": "Stone Partridge",
+    "nl": "Rotspatrijs"
+  },
+  "latin": "Ptilopachus petrosus",
+  "look_for": [
+    {
+      "en": "Small rock-brown gamebird, scaly-looking **head**",
+      "nl": "Klein steenbruin hoen met een geschubd ogende **kop**"
+    },
+    {
+      "en": "Often holds its **tail** raised",
+      "nl": "Houdt zijn **staart** vaak omhoog"
+    },
+    {
+      "en": "Runs among rocks on scrubby hills",
+      "nl": "Rent tussen rotsen op struikrijke heuvels"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "code": "surtro1",
+  "name": {
+    "en": "Surucua Trogon",
+    "nl": "Surucuatrogon"
+  },
+  "latin": "Trogon surrucura",
+  "look_for": [
+    {
+      "en": "Male blue-green hood and back, red **belly**",
+      "nl": "Man blauwgroene kop en rug, rode **buik**"
+    },
+    {
+      "en": "No white band between breast and belly",
+      "nl": "Geen witte band tussen borst en buik"
+    },
+    {
+      "en": "Underside of the **tail** mostly white",
+      "nl": "Onderkant van de **staart** grotendeels wit"
+    }
+  ]
+}

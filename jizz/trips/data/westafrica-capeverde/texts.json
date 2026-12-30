@@ -1,0 +1,61 @@
+{
+  "country": "WESTAFRICA-CAPEVERDE",
+  "intro": {
+    "en": "Cabo Verde is a group of volcanic islands about 570 km off Senegal, with few land birds and several found nowhere else: Cape Verde Sparrow, Cape Verde Swift, Raso Skylark and Cape Verde Swamp Warbler. The cliffs and islets hold nesting seabirds such as Cape Verde Petrel, Cape Verde and Boyd's Shearwater and Cape Verde Storm-Petrel, and the flat islands of Sal, Boa Vista and Maio have desert birds. Seabirds are mostly seen from boats, or at night at the colonies. This pack adds 22 species.",
+    "nl": "Kaapverdië is een groep vulkanische eilanden op ongeveer 570 km van Senegal, met weinig landvogels en een aantal die nergens anders voorkomen: de Kaapverdische mus, de Kaapverdische gierzwaluw, de Razoleeuwerik en de Kaapverdische rietzanger. De kliffen en eilandjes herbergen broedende zeevogels zoals de Kaapverdische stormvogel, de Kaapverdische pijlstormvogel, de Kaapverdische kleine pijlstormvogel en het Kaapverdisch stormvogeltje, en de vlakke eilanden Sal, Boa Vista en Maio hebben woestijnvogels. Zeevogels zie je vooral vanaf boten of 's nachts bij de kolonies. Dit pakket voegt 22 soorten toe."
+  },
+  "units": {
+    "island-endemics": {
+      "title": {
+        "en": "Island endemics and a sparrow cousin",
+        "nl": "Eilandendemieten en een verwante mus"
+      },
+      "intro": {
+        "en": "Cape Verde Sparrow is common around villages, farmland and gorges on most islands, but absent from Fogo and scarce on Sal; check the head pattern against Spanish Sparrow. Cape Verde Swift is smaller than other swifts, with a big pale throat, and flies over gullies and cliffs. Cape Verde Swamp Warbler lives in green valleys on Santiago and Fogo, and Raso Skylark lives on the islet of Raso, which needs a permit and a boat trip.",
+        "nl": "De Kaapverdische mus is algemeen rond dorpen, akkers en ravijnen op de meeste eilanden, maar ontbreekt op Fogo en is schaars op Sal; let op de kopstekening ten opzichte van de Spaanse mus. De Kaapverdische gierzwaluw is kleiner dan andere gierzwaluwen, met een grote lichte keel, en vliegt boven ravijnen en kliffen. De Kaapverdische rietzanger leeft in groene valleien op Santiago en Fogo, en de Razoleeuwerik leeft op het eilandje Raso, waarvoor je een vergunning en een boottocht nodig hebt."
+      }
+    },
+    "petrels-and-shearwaters": {
+      "title": {
+        "en": "Petrels and shearwaters",
+        "nl": "Stormvogels en pijlstormvogels"
+      },
+      "intro": {
+        "en": "These nest in burrows and cliff holes and visit their colonies at night, so go on a boat trip or a night visit. Cape Verde Petrel nests on Fogo, Santo Antão, São Nicolau and Santiago, and Cape Verde Shearwater has big colonies on Brava, Branco and Raso. Scopoli's Shearwater is the larger one with a yellow bill, Boyd's Shearwater is small and black and white, and Bulwer's Petrel is all dark with a long wedge-shaped tail.",
+        "nl": "Deze vogels broeden in holen en klifspleten en bezoeken hun kolonies 's nachts, dus ga mee op een boottocht of een nachtelijk bezoek. De Kaapverdische stormvogel broedt op Fogo, Santo Antão, São Nicolau en Santiago, en de Kaapverdische pijlstormvogel heeft grote kolonies op Brava, Branco en Raso. De Scopolipijlstormvogel is de grotere met een gele snavel, de Kaapverdische kleine pijlstormvogel is klein en zwart-wit, en Bulwers stormvogel is helemaal donker met een lange wigvormige staart."
+      }
+    },
+    "storm-petrels-tropicbird-booby": {
+      "title": {
+        "en": "Storm-petrels, tropicbird and booby",
+        "nl": "Stormvogeltjes, keerkringvogel en gent"
+      },
+      "intro": {
+        "en": "The two storm-petrels nest in crevices on islets and come ashore at night, so you mostly see them from a boat. White-faced Storm-Petrel is white below with a white face and dances over the sea surface, and Cape Verde Storm-Petrel is dark with a white band on the rump. Red-billed Tropicbird is white with long tail streamers and a red bill, and Brown Booby is brown with a white belly and dives from the air.",
+        "nl": "De twee stormvogeltjes broeden in spleten op eilandjes en komen 's nachts aan land, dus je ziet ze vooral vanaf een boot. Het bont stormvogeltje is wit van onder met een wit gezicht en danst over het zeeoppervlak, en het Kaapverdisch stormvogeltje is donker met een witte band op de stuit. De roodsnavelkeerkringvogel is wit met lange staartpennen en een rode snavel, en de bruine gent is bruin met een witte buik en duikt vanuit de lucht."
+      }
+    },
+    "desert-birds": {
+      "title": {
+        "en": "Desert birds of the flat islands",
+        "nl": "Woestijnvogels van de vlakke eilanden"
+      },
+      "intro": {
+        "en": "The flat, stony plains of Sal, Boa Vista and Maio hold the desert birds. Cream-coloured Courser runs over stony ground, Greater Hoopoe-Lark is tall with a long curved bill and shows white in the wing, and Bar-tailed Lark is plain sandy. Black-crowned Sparrow-Lark is a small seed-eater, and Brown-necked Raven is big and black with a brown nape.",
+        "nl": "De vlakke, stenige vlakten van Sal, Boa Vista en Maio herbergen de woestijnvogels. De renvogel rent over stenige grond, de witbandleeuwerik is hoog op de poten met een lange gebogen snavel en laat wit in de vleugel zien, en de rosse woestijnleeuwerik is effen zandkleurig. De zwartkruinvinkleeuwerik is een kleine zaadeter, en de bruinnekraaf is groot en zwart met een bruine nek."
+      }
+    },
+    "migrants-and-doves": {
+      "title": {
+        "en": "Warblers and doves",
+        "nl": "Zangers en duiven"
+      },
+      "intro": {
+        "en": "Eurasian Blackcap and Spectacled Warbler live in gardens, scrub and green valleys. Collared Dove is an introduced bird that lives close to villages.",
+        "nl": "De zwartkop en de brilgrasmus leven in tuinen, struikgewas en groene valleien. De Turkse tortel is een ingevoerde vogel die dicht bij dorpen leeft."
+      }
+    }
+  },
+  "groups": {},
+  "species": {}
+}

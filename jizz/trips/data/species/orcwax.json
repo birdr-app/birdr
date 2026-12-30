@@ -1,0 +1,22 @@
+{
+  "code": "orcwax",
+  "name": {
+    "en": "Orange-cheeked Waxbill",
+    "nl": "Oranjekaakje"
+  },
+  "latin": "Estrilda melpoda",
+  "look_for": [
+    {
+      "en": "Grey **head** with orange **cheek** patches",
+      "nl": "Grijze **kop** met oranje **wang**vlekken"
+    },
+    {
+      "en": "Red **bill**, orange-red **rump**",
+      "nl": "Rode **snavel**, oranjerode **stuit**"
+    },
+    {
+      "en": "Olive-brown **back**, grey underparts",
+      "nl": "Olijfbruine **rug**, grijze onderkant"
+    }
+  ]
+}

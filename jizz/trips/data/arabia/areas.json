@@ -1,0 +1,96 @@
+{
+  "note": "Places a birding visitor goes, typed by hand, for GeoModel scores. `areas` are the main lowland, city and wadi sites of the seven countries; `packs` is the route mix.",
+  "packs": {
+    "ARABIA-SOUTHWEST": 2,
+    "ARABIA-DHOFAR": 1.5,
+    "ARABIA-DESERT": 1,
+    "ARABIA-COAST": 1.5,
+    "ARABIA-SOCOTRA": 0.3
+  },
+  "areas": [
+    {
+      "name": "Dubai (Ras Al Khor and city parks)",
+      "lat": 25.19,
+      "lon": 55.33,
+      "weight": 1.0
+    },
+    {
+      "name": "Al Ain (Green Mubazzarah)",
+      "lat": 24.1,
+      "lon": 55.74,
+      "weight": 0.7
+    },
+    {
+      "name": "Abu Dhabi (Mangrove National Park)",
+      "lat": 24.45,
+      "lon": 54.43,
+      "weight": 0.7
+    },
+    {
+      "name": "Muscat (Qurum)",
+      "lat": 23.615,
+      "lon": 58.47,
+      "weight": 1.0
+    },
+    {
+      "name": "Sur and Ras al Hadd",
+      "lat": 22.4,
+      "lon": 59.75,
+      "weight": 0.7
+    },
+    {
+      "name": "Hajar foothills (Nizwa)",
+      "lat": 22.93,
+      "lon": 57.53,
+      "weight": 0.7
+    },
+    {
+      "name": "Riyadh (Wadi Hanifah)",
+      "lat": 24.63,
+      "lon": 46.62,
+      "weight": 1.0
+    },
+    {
+      "name": "Al Hofuf oasis",
+      "lat": 25.38,
+      "lon": 49.59,
+      "weight": 0.6
+    },
+    {
+      "name": "Jubail coast",
+      "lat": 27.1,
+      "lon": 49.55,
+      "weight": 0.7
+    },
+    {
+      "name": "Jeddah (south corniche)",
+      "lat": 21.4,
+      "lon": 39.17,
+      "weight": 0.8
+    },
+    {
+      "name": "Tabuk and the north-west",
+      "lat": 28.38,
+      "lon": 36.57,
+      "weight": 0.4
+    },
+    {
+      "name": "Doha (Abu Nakhla and parks)",
+      "lat": 25.15,
+      "lon": 51.43,
+      "weight": 0.8
+    },
+    {
+      "name": "Bahrain (Badaan farms)",
+      "lat": 26.13,
+      "lon": 50.47,
+      "weight": 0.6
+    },
+    {
+      "name": "Kuwait (Jahra Pools)",
+      "lat": 29.36,
+      "lon": 47.68,
+      "weight": 0.8
+    }
+  ]
+}

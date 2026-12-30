@@ -36,18 +36,19 @@ from jizz.marketing import sitemaps as marketing_sitemaps
 from jizz.marketing import course as marketing_course
 from jizz.marketing import taxa as marketing_taxa
 
-from jizz.views import CountryDetailView, CountryViewSet, SpeciesListView, SpeciesDetailView, SpeciesBySlugView, SpeciesCoverView, GameListView, \
-    GameDetailView, GameDetailWithAnswersByPlayerTokenView, QuestionDetailView, QuestionMediaReadyView, QuestionNextMediaView, PlayerCreateView, PlayerView, PlayerLinkView, AnswerView, AnswerDetail, \
+from jizz.views import CountryDetailView, CountryViewSet, SpeciesListView, SpeciesDetailView, SpeciesBySlugView, SpeciesCoverView, GameCreateView, \
+    GameDetailView, GameDetailWithAnswersByPlayerTokenView, QuestionMediaReadyView, QuestionNextMediaView, PlayerCreateView, PlayerView, PlayerLinkView, AnswerView, AnswerDetail, \
     PlayerScoreListView, \
     PlayerStatsView, MemberStatsView, FeedbackListView, QuestionView, \
     ReactionView, \
     FamilyListView, OrderListView, SpeciesGroupListView, LanguageListView, RegisterView, ProfileView, \
     PasswordResetRequestView, PasswordResetConfirmView, OAuthCompleteView, UserGamesView, UserGameDetailView, \
-    MediaListView, MediaReviewSpeciesListView, MediaSourceListView, ReviewMediaView, FirstAssertionReviewView, FlagMediaView, MediaApprovalView, SpeciesReviewStatsView, GoogleLoginView, AppleLoginView, \
+    MediaListView, MediaReviewSpeciesListView, MediaReviewCollectView, MediaSourceListView, ReviewMediaView, FirstAssertionReviewView, FlagMediaView, MediaApprovalView, SpeciesReviewStatsView, GoogleLoginView, AppleLoginView, \
     PageListView, PageDetailView
 from jizz.data_views import (
     data_country_challenge_leaderboard_api_view,
     data_country_challenge_leaderboard_view,
+    data_courses_view,
     data_games_played_api_view,
     data_games_played_view,
     data_index_view,
@@ -57,6 +58,7 @@ from jizz.data_views import (
     data_taxon_orders_view,
     data_taxon_groups_view,
 )
+from jizz.stripe_webhook import stripe_webhook
 from jizz.update_views import (
     UpdateDetailView,
     UpdateEmailOpenTrackingView,
@@ -384,9 +386,19 @@ urlpatterns = [
     path('site/vogelcursus/les-<int:week>-<slug:slug>/', marketing_course.course_lesson, name='marketing-course-lesson'),
     path('site/bird-course/', marketing_course.course_index_uk, name='marketing-course-uk'),
     path('site/bird-course/lesson-<int:week>-<slug:slug>/', marketing_course.course_lesson_uk, name='marketing-course-uk-lesson'),
+    path('site/pauksciu-kursas/', marketing_course.course_index_lt, name='marketing-course-lt'),
+    path('site/pauksciu-kursas/pamoka-<int:week>-<slug:slug>/', marketing_course.course_lesson_lt, name='marketing-course-lt-lesson'),
+    path('site/lithuania-bird-course/', marketing_course.course_index_lt_en, name='marketing-course-lt-en'),
+    path('site/lithuania-bird-course/lesson-<int:week>-<slug:slug>/', marketing_course.course_lesson_lt_en, name='marketing-course-lt-en-lesson'),
     path('site/advanced-bird-course/', marketing_course.course_index_advanced, name='marketing-course-advanced'),
     path('site/advanced-bird-course/practice/', marketing_course.course_practice_advanced, name='marketing-course-advanced-practice'),
     path('site/advanced-bird-course/lesson-<int:week>-<slug:slug>/', marketing_course.course_lesson_advanced, name='marketing-course-advanced-lesson'),
+    path('site/gevorderde-vogelcursus/', marketing_course.course_index_advanced_nl, name='marketing-course-advanced-nl'),
+    path('site/gevorderde-vogelcursus/oefenen/', marketing_course.course_practice_advanced_nl, name='marketing-course-advanced-nl-practice'),
+    path('site/gevorderde-vogelcursus/les-<int:week>-<slug:slug>/', marketing_course.course_lesson_advanced_nl, name='marketing-course-advanced-nl-lesson'),
+    path('site/cours-ornithologie-avance/', marketing_course.course_index_advanced_fr, name='marketing-course-advanced-fr'),
+    path('site/cours-ornithologie-avance/entrainement/', marketing_course.course_practice_advanced_fr, name='marketing-course-advanced-fr-practice'),
+    path('site/cours-ornithologie-avance/lecon-<int:week>-<slug:slug>/', marketing_course.course_lesson_advanced_fr, name='marketing-course-advanced-fr-lesson'),
     path('site/my-edits/', my_edits, name='marketing-my-edits'),
     path('site/logout/', site_logout, name='marketing-logout'),
     path('site/countries/<slug:slug>/', country_page, name='marketing-country'),
@@ -489,6 +501,7 @@ urlpatterns = [
     path('data/taxons/orders/', data_taxon_orders_view, name='data-taxon-orders'),
     path('data/taxons/families/', data_taxon_families_view, name='data-taxon-families'),
     path('data/taxons/groups/', data_taxon_groups_view, name='data-taxon-groups'),
+    path('data/courses/', data_courses_view, name='data-courses'),
     path('data/games-played/', data_games_played_view, name='data-games-played'),
     path('data/games-played/api/', data_games_played_api_view, name='data-games-played-api'),
     path('data/most-games/', data_most_games_view, name='data-most-games'),
@@ -522,6 +535,7 @@ urlpatterns = [
     path('api/register/', RegisterView.as_view(), name='register'),
     path('api/profile/', ProfileView.as_view(), name='profile'),
     path('api/member-stats/', MemberStatsView.as_view(), name='member-stats'),
+    path('api/stripe/webhook/', stripe_webhook, name='stripe-webhook'),
     path('api/analytics/event/', UsageEventCreateView.as_view(), name='analytics-event'),
     path('api/checklist/', ChecklistView.as_view(), name='checklist'),
     path('api/my-games/', UserGamesView.as_view(), name='user-games'),
@@ -544,7 +558,7 @@ urlpatterns = [
     re_path(r"^api/species/(?P<pk>\w+)/cover/$", SpeciesCoverView.as_view(), name="species-cover"),
     re_path(r"^api/species/(?P<pk>\w+)/$", SpeciesDetailView.as_view(), name="species-detail"),
 
-    re_path(r"^api/games/$", GameListView.as_view(), name="game-list"),
+    re_path(r"^api/games/$", GameCreateView.as_view(), name="game-list"),
     re_path(
         r"^api/games/(?P<token>[\w-]+)/share/$",
         GamePublicShareView.as_view(),
@@ -570,6 +584,7 @@ urlpatterns = [
     re_path(r"^api/media/$", MediaListView.as_view(), name="media-list"),
     path('api/media/<int:pk>/approval/', MediaApprovalView.as_view(), name='media-approval'),
     re_path(r"^api/media-review-species/$", MediaReviewSpeciesListView.as_view(), name="media-review-species"),
+    path('api/media-review-species/<int:species_id>/collect/', MediaReviewCollectView.as_view(), name='media-review-collect'),
     re_path(r"^api/media-sources/$", MediaSourceListView.as_view(), name="media-sources"),
     path('api/review-media/first-assertion/', FirstAssertionReviewView.as_view(), name='review-media-first-assertion'),
     re_path(r"^api/review-media/$", ReviewMediaView.as_view(), name="review-media-create"),
@@ -582,7 +597,6 @@ urlpatterns = [
 
     re_path(r"^api/questions/(?P<pk>\d+)/next-media/$", QuestionNextMediaView.as_view(), name="question-next-media"),
     re_path(r"^api/questions/(?P<pk>\d+)/media-ready/$", QuestionMediaReadyView.as_view(), name="question-media-ready"),
-    re_path(r"^api/questions/(?P<pk>\w+)/$", QuestionDetailView.as_view(), name="question-detail"),
     re_path(r"^api/scores/$", PlayerScoreListView.as_view(), name="scores"),
 
     re_path(r"^api/feedback/$", FeedbackListView.as_view(), name="feedback"),

@@ -1,0 +1,22 @@
+{
+  "code": "dunlar4",
+  "name": {
+    "en": "Arabian Lark",
+    "nl": "Arabische Dunns leeuwerik"
+  },
+  "latin": "Eremalauda eremodites",
+  "look_for": [
+    {
+      "en": "Plain sandy lark with a swollen pink **bill**",
+      "nl": "Egaal zandkleurige leeuwerik, dikke roze **snavel**"
+    },
+    {
+      "en": "Black outer **tail** feathers, clear in flight",
+      "nl": "Zwarte buitenste **staartpennen**, goed zichtbaar in vlucht"
+    },
+    {
+      "en": "Faint dark **moustache stripe**, runs and stops abruptly",
+      "nl": "Vage donkere **baardstreep**, rent en stopt abrupt"
+    }
+  ]
+}

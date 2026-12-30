@@ -1,0 +1,673 @@
+{
+  "country": "US-ALASKA",
+  "groups": [
+    {
+      "slug": "waterfowl",
+      "name": {
+        "en": "Waterfowl",
+        "nl": "Watervogels"
+      },
+      "species": [
+        "empgoo",
+        "brant",
+        "steeid",
+        "speeid",
+        "harduc",
+        "whwsco2",
+        "kineid"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "grouse-quail-and-allies",
+      "name": {
+        "en": "Grouse, Quail, and Allies",
+        "nl": "Hoenders, Kwartels en aanverwanten"
+      },
+      "species": [
+        "wilpta",
+        "rocpta1",
+        "sprgro"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "shorebirds",
+      "name": {
+        "en": "Shorebirds",
+        "nl": "Steltlopers"
+      },
+      "species": [
+        "amgplo",
+        "batgod",
+        "hudgod",
+        "redpha1",
+        "rocsan"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "skuas-and-jaegers",
+      "name": {
+        "en": "Skuas and Jaegers",
+        "nl": "Jagers"
+      },
+      "species": [
+        "lotjae",
+        "pomjae",
+        "parjae"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "alcids",
+      "name": {
+        "en": "Alcids",
+        "nl": "Alken en Zeekoeten"
+      },
+      "species": [
+        "tufpuf",
+        "horpuf",
+        "thbmur",
+        "ancmur",
+        "leaauk",
+        "whiauk",
+        "creauk",
+        "parauk",
+        "kitmur",
+        "marmur"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "gulls-terns-and-skimmers",
+      "name": {
+        "en": "Gulls, Terns, and Skimmers",
+        "nl": "Meeuwen, Sterns en Schaarbekken"
+      },
+      "species": [
+        "bklkit",
+        "rosgul",
+        "sabgul",
+        "relkit",
+        "mewgul2",
+        "glagul",
+        "slbgul",
+        "aleter1",
+        "arcter"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "loons",
+      "name": {
+        "en": "Loons",
+        "nl": "Duikers"
+      },
+      "species": [
+        "pacloo",
+        "yebloo"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "storm-petrels",
+      "name": {
+        "en": "Storm-Petrels",
+        "nl": "Stormvogeltjes"
+      },
+      "species": [
+        "lcspet",
+        "ftspet"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "petrels-shearwaters-and-diving-petrels",
+      "name": {
+        "en": "Petrels, Shearwaters, and Diving-Petrels",
+        "nl": "Stormvogels en Pijlstormvogels"
+      },
+      "species": [
+        "norful",
+        "shtshe"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "cormorants-and-anhingas",
+      "name": {
+        "en": "Cormorants and Anhingas",
+        "nl": "Aalscholvers en Slangehalsvogels"
+      },
+      "species": [
+        "refcor"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "vultures-hawks-and-allies",
+      "name": {
+        "en": "Vultures, Hawks, and Allies",
+        "nl": "Gieren, Arenden, Buizerds, Haviken en aanverwanten"
+      },
+      "species": [
+        "norgos"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "owls",
+      "name": {
+        "en": "Owls",
+        "nl": "Uilen"
+      },
+      "species": [
+        "snoowl1",
+        "borowl"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "woodpeckers",
+      "name": {
+        "en": "Woodpeckers",
+        "nl": "Spechten"
+      },
+      "species": [
+        "attwoo1"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "tyrant-flycatchers-pewees-kingbirds-and-allies",
+      "name": {
+        "en": "Tyrant Flycatchers: Pewees, Kingbirds, and Allies",
+        "nl": "Tirannen: Peewees, Koningstirannen en aanverwanten"
+      },
+      "species": [
+        "aldfly"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "jays-magpies-crows-and-ravens",
+      "name": {
+        "en": "Jays, Magpies, Crows, and Ravens",
+        "nl": "Gaaien, Eksters, Kraaien en Raven"
+      },
+      "species": [
+        "gryjay"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "tits-chickadees-and-titmice",
+      "name": {
+        "en": "Tits, Chickadees, and Titmice",
+        "nl": "Mezen"
+      },
+      "species": [
+        "borchi2"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "leaf-warblers",
+      "name": {
+        "en": "Leaf Warblers",
+        "nl": "Boszangers"
+      },
+      "species": [
+        "arcwar1"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "old-world-flycatchers",
+      "name": {
+        "en": "Old World Flycatchers",
+        "nl": "Vliegenvangers van de Oude Wereld"
+      },
+      "species": [
+        "blueth",
+        "norwhe"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "waxwings",
+      "name": {
+        "en": "Waxwings",
+        "nl": "Pestvogels"
+      },
+      "species": [
+        "bohwax"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "wagtails-and-pipits",
+      "name": {
+        "en": "Wagtails and Pipits",
+        "nl": "Kwikstaarten en Piepers"
+      },
+      "species": [
+        "eaywag",
+        "whiwag"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "finches-euphonias-and-allies",
+      "name": {
+        "en": "Finches, Euphonias, and Allies",
+        "nl": "Vinken, Euphonia's en aanverwanten"
+      },
+      "species": [
+        "redpol1",
+        "pingro",
+        "gcrfin",
+        "whwcro"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "longspurs-and-snow-buntings",
+      "name": {
+        "en": "Longspurs and Snow Buntings",
+        "nl": "IJs- en Sneeuwgorzen"
+      },
+      "species": [
+        "laplon",
+        "smilon",
+        "snobun",
+        "mckbun"
+      ],
+      "endemics": [
+        "mckbun"
+      ]
+    }
+  ],
+  "first_day": [],
+  "units": [
+    {
+      "slug": "tundra-geese-and-eiders",
+      "title": {
+        "en": "Geese and eiders of the tundra coast",
+        "nl": "Ganzen en eiders van de toendrakust"
+      },
+      "groups": [
+        "waterfowl"
+      ],
+      "species": [
+        "empgoo",
+        "brant",
+        "speeid",
+        "steeid",
+        "kineid"
+      ],
+      "species_names": [
+        "Emperor Goose",
+        "Brent Goose",
+        "Spectacled Eider",
+        "Steller's Eider",
+        "King Eider"
+      ]
+    },
+    {
+      "slug": "sea-ducks",
+      "title": {
+        "en": "Sea ducks of rivers and coast",
+        "nl": "Zee-eenden van rivier en kust"
+      },
+      "groups": [
+        "waterfowl"
+      ],
+      "species": [
+        "harduc",
+        "whwsco2"
+      ],
+      "species_names": [
+        "Harlequin Duck",
+        "White-winged Scoter"
+      ]
+    },
+    {
+      "slug": "ptarmigans-and-grouse",
+      "title": {
+        "en": "Ptarmigans and grouse",
+        "nl": "Sneeuwhoenders en hoenders"
+      },
+      "groups": [
+        "grouse-quail-and-allies"
+      ],
+      "species": [
+        "wilpta",
+        "rocpta1",
+        "sprgro"
+      ],
+      "species_names": [
+        "Willow Ptarmigan",
+        "Rock Ptarmigan",
+        "Spruce Grouse"
+      ]
+    },
+    {
+      "slug": "tundra-waders",
+      "title": {
+        "en": "Waders of tundra and coast",
+        "nl": "Steltlopers van toendra en kust"
+      },
+      "groups": [
+        "shorebirds"
+      ],
+      "species": [
+        "amgplo",
+        "batgod",
+        "hudgod",
+        "redpha1",
+        "rocsan"
+      ],
+      "species_names": [
+        "American Golden Plover",
+        "Bar-tailed Godwit",
+        "Hudsonian Godwit",
+        "Grey Phalarope",
+        "Rock Sandpiper"
+      ]
+    },
+    {
+      "slug": "jaegers",
+      "title": {
+        "en": "Skuas, the American jaegers",
+        "nl": "Jagers"
+      },
+      "groups": [
+        "skuas-and-jaegers"
+      ],
+      "species": [
+        "lotjae",
+        "pomjae",
+        "parjae"
+      ],
+      "species_names": [
+        "Long-tailed Skua",
+        "Pomarine Skua",
+        "Arctic Skua"
+      ]
+    },
+    {
+      "slug": "cliff-auks",
+      "title": {
+        "en": "Puffins and Brünnich's Guillemot",
+        "nl": "Papegaaiduikers en kortbekzeekoet"
+      },
+      "groups": [
+        "alcids"
+      ],
+      "species": [
+        "tufpuf",
+        "horpuf",
+        "thbmur"
+      ],
+      "species_names": [
+        "Tufted Puffin",
+        "Horned Puffin",
+        "Brünnich's Guillemot"
+      ]
+    },
+    {
+      "slug": "small-auks",
+      "title": {
+        "en": "Auklets of the Bering Sea",
+        "nl": "Alken van de Beringzee"
+      },
+      "groups": [
+        "alcids"
+      ],
+      "species": [
+        "leaauk",
+        "whiauk",
+        "creauk",
+        "parauk"
+      ],
+      "species_names": [
+        "Least Auklet",
+        "Whiskered Auklet",
+        "Crested Auklet",
+        "Parakeet Auklet"
+      ]
+    },
+    {
+      "slug": "murrelets",
+      "title": {
+        "en": "Murrelets",
+        "nl": "Alken van de kustwateren"
+      },
+      "groups": [
+        "alcids"
+      ],
+      "species": [
+        "kitmur",
+        "marmur",
+        "ancmur"
+      ],
+      "species_names": [
+        "Kittlitz's Murrelet",
+        "Marbled Murrelet",
+        "Ancient Murrelet"
+      ]
+    },
+    {
+      "slug": "kittiwakes-and-terns",
+      "title": {
+        "en": "Kittiwakes and terns",
+        "nl": "Drieteenmeeuwen en sterns"
+      },
+      "groups": [
+        "gulls-terns-and-skimmers"
+      ],
+      "species": [
+        "bklkit",
+        "relkit",
+        "sabgul",
+        "arcter",
+        "aleter1"
+      ],
+      "species_names": [
+        "Black-legged Kittiwake",
+        "Red-legged Kittiwake",
+        "Sabine's Gull",
+        "Arctic Tern",
+        "Aleutian Tern"
+      ]
+    },
+    {
+      "slug": "gulls",
+      "title": {
+        "en": "Gulls of the north",
+        "nl": "Meeuwen van het noorden"
+      },
+      "groups": [
+        "gulls-terns-and-skimmers"
+      ],
+      "species": [
+        "rosgul",
+        "mewgul2",
+        "glagul",
+        "slbgul"
+      ],
+      "species_names": [
+        "Ross's Gull",
+        "Short-billed Gull",
+        "Glaucous Gull",
+        "Slaty-backed Gull"
+      ]
+    },
+    {
+      "slug": "divers-and-cormorants",
+      "title": {
+        "en": "Divers and Red-faced Cormorant",
+        "nl": "Duikers en roodmaskeraalscholver"
+      },
+      "groups": [
+        "loons",
+        "cormorants-and-anhingas"
+      ],
+      "species": [
+        "pacloo",
+        "yebloo",
+        "refcor"
+      ],
+      "species_names": [
+        "Pacific Diver",
+        "White-billed Diver",
+        "Red-faced Cormorant"
+      ]
+    },
+    {
+      "slug": "tubenoses",
+      "title": {
+        "en": "Fulmars, shearwaters and storm-petrels",
+        "nl": "Stormvogels en stormvogeltjes"
+      },
+      "groups": [
+        "petrels-shearwaters-and-diving-petrels",
+        "storm-petrels"
+      ],
+      "species": [
+        "norful",
+        "shtshe",
+        "ftspet",
+        "lcspet"
+      ],
+      "species_names": [
+        "Northern Fulmar",
+        "Short-tailed Shearwater",
+        "Fork-tailed Storm-Petrel",
+        "Leach's Storm-Petrel"
+      ]
+    },
+    {
+      "slug": "owls-and-hawk",
+      "title": {
+        "en": "Owls and the goshawk",
+        "nl": "Uilen en de havik"
+      },
+      "groups": [
+        "owls",
+        "vultures-hawks-and-allies"
+      ],
+      "species": [
+        "snoowl1",
+        "borowl",
+        "norgos"
+      ],
+      "species_names": [
+        "Snowy Owl",
+        "Tengmalm's Owl",
+        "American Goshawk"
+      ]
+    },
+    {
+      "slug": "boreal-forest-birds",
+      "title": {
+        "en": "Birds of the boreal forest",
+        "nl": "Vogels van het boreale bos"
+      },
+      "groups": [
+        "woodpeckers",
+        "jays-magpies-crows-and-ravens",
+        "tits-chickadees-and-titmice",
+        "tyrant-flycatchers-pewees-kingbirds-and-allies"
+      ],
+      "species": [
+        "attwoo1",
+        "gryjay",
+        "borchi2",
+        "aldfly"
+      ],
+      "species_names": [
+        "American Three-toed Woodpecker",
+        "Canada Jay",
+        "Boreal Chickadee",
+        "Alder Flycatcher"
+      ]
+    },
+    {
+      "slug": "asian-migrants",
+      "title": {
+        "en": "Asian migrants of western Alaska",
+        "nl": "Aziatische trekvogels van West-Alaska"
+      },
+      "groups": [
+        "leaf-warblers",
+        "old-world-flycatchers",
+        "wagtails-and-pipits"
+      ],
+      "species": [
+        "arcwar1",
+        "blueth",
+        "eaywag",
+        "whiwag",
+        "norwhe"
+      ],
+      "species_names": [
+        "Arctic Warbler",
+        "Bluethroat",
+        "Eastern Yellow Wagtail",
+        "Pied Wagtail/White Wagtail",
+        "Northern Wheatear"
+      ]
+    },
+    {
+      "slug": "finches-and-waxwing",
+      "title": {
+        "en": "Finches and Bohemian Waxwing",
+        "nl": "Vinken en pestvogel"
+      },
+      "groups": [
+        "finches-euphonias-and-allies",
+        "waxwings"
+      ],
+      "species": [
+        "pingro",
+        "whwcro",
+        "redpol1",
+        "gcrfin",
+        "bohwax"
+      ],
+      "species_names": [
+        "Pine Grosbeak",
+        "Two-barred Crossbill",
+        "Redpoll",
+        "Grey-crowned Rosy-Finch",
+        "Bohemian Waxwing"
+      ]
+    },
+    {
+      "slug": "buntings-and-longspurs",
+      "title": {
+        "en": "Buntings and longspurs",
+        "nl": "Gorzen en ijsgorzen"
+      },
+      "groups": [
+        "longspurs-and-snow-buntings"
+      ],
+      "species": [
+        "laplon",
+        "smilon",
+        "snobun",
+        "mckbun"
+      ],
+      "species_names": [
+        "Lapland Bunting",
+        "Smith's Longspur",
+        "Snow Bunting",
+        "McKay's Bunting"
+      ]
+    }
+  ],
+  "endemic_units": []
+}

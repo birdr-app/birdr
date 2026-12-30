@@ -1,0 +1,22 @@
+{
+  "code": "yebtur1",
+  "name": {
+    "en": "Yellow-billed Turaco",
+    "nl": "Geelsnaveltoerako"
+  },
+  "latin": "Tauraco macrorhynchus",
+  "look_for": [
+    {
+      "en": "All-yellow **bill**, dark red at the base",
+      "nl": "Gele **snavel** met een donkerrode basis"
+    },
+    {
+      "en": "Rounded green **crest** with black-and-white tip",
+      "nl": "Ronde groene **kuif** met zwart-witte punt"
+    },
+    {
+      "en": "Violet-blue **back**; crimson **wings** in flight",
+      "nl": "Violetblauwe **rug**; karmozijnrode **vleugels** in de vlucht"
+    }
+  ]
+}

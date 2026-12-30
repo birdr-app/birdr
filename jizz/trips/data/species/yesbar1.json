@@ -1,0 +1,22 @@
+{
+  "code": "yesbar1",
+  "name": {
+    "en": "Yellow-spotted Barbet",
+    "nl": "Geelvlekbaardvogel"
+  },
+  "latin": "Buccanodon duchaillui",
+  "look_for": [
+    {
+      "en": "Red patch on the **forehead**",
+      "nl": "Rode vlek op het **voorhoofd**"
+    },
+    {
+      "en": "Pale yellow stripe behind the **eye**",
+      "nl": "Bleekgele streep achter het **oog**"
+    },
+    {
+      "en": "Black with big yellow spots on **back** and belly",
+      "nl": "Zwart met grote gele vlekken op **rug** en buik"
+    }
+  ]
+}

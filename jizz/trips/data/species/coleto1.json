@@ -1,0 +1,22 @@
+{
+  "code": "coleto1",
+  "name": {
+    "en": "Coleto",
+    "nl": "Kaalkopspreeuw"
+  },
+  "latin": "Sarcops calvus",
+  "look_for": [
+    {
+      "en": "Bare pink **skin** around the eyes",
+      "nl": "Kale roze **huid** rond de ogen"
+    },
+    {
+      "en": "Silvery-grey **nape** and back, black wings",
+      "nl": "Zilvergrijze **nek** en rug, zwarte vleugels"
+    },
+    {
+      "en": "Noisy, often in pairs on dead treetops",
+      "nl": "Luidruchtig, vaak per twee in dode boomtoppen"
+    }
+  ]
+}

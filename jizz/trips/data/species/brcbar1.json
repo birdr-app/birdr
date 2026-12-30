@@ -1,0 +1,22 @@
+{
+  "code": "brcbar1",
+  "name": {
+    "en": "Brown-chested Barbet",
+    "nl": "Kaneelborstbaardvogel"
+  },
+  "latin": "Capito brunneipectus",
+  "look_for": [
+    {
+      "en": "Black above with yellow **stripes** on the back",
+      "nl": "Zwart van boven met gele **strepen** op de rug"
+    },
+    {
+      "en": "Brown **breast band** below an orange-red throat",
+      "nl": "Bruine **borstband** onder een oranjerode keel"
+    },
+    {
+      "en": "Spotted **flanks**; joins mixed flocks in canopy",
+      "nl": "Gevlekte **flanken**; trekt met gemengde groepen mee"
+    }
+  ]
+}

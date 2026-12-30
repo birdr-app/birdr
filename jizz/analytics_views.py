@@ -102,7 +102,7 @@ def staff_usage_view(request):
 @staff_member_required
 def staff_usage_api_view(request):
     start, end, platform, device_type, country_code, event_type, ip_address = _usage_query_params(request)
-    payload, _top_ips = usage_dashboard(
+    payload, top_ips = usage_dashboard(
         start,
         end,
         platform=platform,
@@ -112,4 +112,4 @@ def staff_usage_api_view(request):
         ip_address=ip_address,
         refresh=_refresh_requested(request),
     )
-    return JsonResponse(payload)
+    return JsonResponse({**payload, 'top_ips': top_ips})

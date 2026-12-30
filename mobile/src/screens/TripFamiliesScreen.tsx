@@ -5,6 +5,7 @@ import type { NativeStackNavigationProp } from '@react-navigation/native-stack';
 import { updateTripState, type Trip, type TripGroup, type TripMedia } from '../api/trip';
 import { StepBar } from '../components/CourseParts';
 import { GameArtImage } from '../components/GameArtImage';
+import { AnswerGrid, MediaSlot, tabletAnswerStyle, useTabletStage } from '../components/PlayStage';
 import { TripBackLink, Kicker, Tag, TripLoading, TripPhoto, tripStyles } from '../components/TripParts';
 import { getMoodImage } from '../constants/birdrMoodImages';
 import { useVisualStyle } from '../context/VisualStyleContext';
@@ -26,6 +27,7 @@ export function TripFamiliesScreen() {
   const [quiz, setQuiz] = useState(false);
   const [finished, setFinished] = useState<{ score: number; total: number } | null>(null);
   const scrollRef = useRef<ScrollView>(null);
+  const { onViewportLayout, stageHeight } = useTabletStage();
 
   // Fix the order once the known groups are in, so a group doesn't jump while the player reads.
   const order = useRef<string[] | null>(null);
@@ -61,7 +63,7 @@ export function TripFamiliesScreen() {
   const firstDayDone = local.units_done.includes(trip.first_day.slug);
 
   return (
-    <ScrollView ref={scrollRef} style={tripStyles.container} contentContainerStyle={tripStyles.content}>
+    <ScrollView ref={scrollRef} style={tripStyles.container} contentContainerStyle={tripStyles.content} onLayout={onViewportLayout}>
       <TripBackLink country={trip.country} name={trip.name} />
       {finished ? (
         <View style={tripStyles.section}>
@@ -96,7 +98,8 @@ export function TripFamiliesScreen() {
           </TouchableOpacity>
         </View>
       ) : quiz ? (
-        <FamilyQuiz trip={trip} onDone={finish} />
+        // The back link above the quiz takes about 40 of the height.
+        <FamilyQuiz trip={trip} onDone={finish} stageHeight={stageHeight(16 + 20)} />
       ) : group ? (
         <>
           <StepBar total={groups.length + 1} current={index} />
@@ -183,8 +186,17 @@ function GroupCard({ trip, group, knownGroups, known }: { trip: Trip; group: Tri
   );
 }
 
-function FamilyQuiz({ trip, onDone }: { trip: Trip; onDone: (score: number, total: number) => void }) {
+function FamilyQuiz({
+  trip,
+  onDone,
+  stageHeight,
+}: {
+  trip: Trip;
+  onDone: (score: number, total: number) => void;
+  stageHeight?: number;
+}) {
   const { t } = useTranslation();
+  const { tablet, width } = useTabletStage();
   const questions = useMemo(() => buildFamilyQuiz(trip), [trip]);
   const [index, setIndex] = useState(0);
   const [picked, setPicked] = useState<string | null>(null);
@@ -200,10 +212,13 @@ function FamilyQuiz({ trip, onDone }: { trip: Trip; onDone: (score: number, tota
   }
   const answered = picked !== null;
   return (
-    <View style={tripStyles.section}>
+    <View style={[tripStyles.section, tablet && { minHeight: stageHeight }]}>
       <Kicker>{t('trip_family_q', { n: index + 1, total: questions.length })}</Kicker>
-      <TripPhoto key={`${index}-${q.image.id}`} media={q.image} />
+      <MediaSlot fill={tablet}>
+        {(slotHeight) => <TripPhoto key={`${index}-${q.image.id}`} media={q.image} height={slotHeight} />}
+      </MediaSlot>
       <Text style={tripStyles.question}>{t('trip_which_group')}</Text>
+      <AnswerGrid tablet={tablet} width={width}>
       {q.options.map((slug, i) => {
         const state = answered && slug === q.group ? 'right' : answered && slug === picked ? 'wrong' : 'none';
         return (
@@ -217,6 +232,7 @@ function FamilyQuiz({ trip, onDone }: { trip: Trip; onDone: (score: number, tota
             disabled={answered}
             style={[
               tripStyles.option,
+              tablet && tabletAnswerStyle,
               state === 'right' && tripStyles.optionRight,
               state === 'wrong' && tripStyles.optionWrong,
               answered && state === 'none' && styles.optionFaded,
@@ -231,6 +247,9 @@ function FamilyQuiz({ trip, onDone }: { trip: Trip; onDone: (score: number, tota
           </TouchableOpacity>
         );
       })}
+      </AnswerGrid>
+      {/* On tablets the row is kept free before answering, so the photo doesn't change size. */}
+      <View style={tablet && styles.nextSlot}>
       {answered ? (
         <TouchableOpacity
           style={tripStyles.primaryButton}
@@ -248,6 +267,7 @@ function FamilyQuiz({ trip, onDone }: { trip: Trip; onDone: (score: number, tota
           <Text style={tripStyles.primaryButtonText}>{index + 1 < questions.length ? t('trip_next_question') : t('trip_finish')}</Text>
         </TouchableOpacity>
       ) : null}
+      </View>
     </View>
   );
 }
@@ -257,4 +277,5 @@ const styles = StyleSheet.create({
   groupName: { fontSize: 22, fontWeight: '700', color: colors.primary[800] },
   examples: { flexDirection: 'row', gap: 6 },
   optionFaded: { opacity: 0.5 },
+  nextSlot: { minHeight: 52 },
 });

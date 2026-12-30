@@ -1,0 +1,22 @@
+{
+  "code": "lecspa",
+  "name": {
+    "en": "LeConte's Sparrow",
+    "nl": "Lecontegors"
+  },
+  "latin": "Ammospiza leconteii",
+  "look_for": [
+    {
+      "en": "Orange-buff **face**, grey cheek patch",
+      "nl": "Oranjebruin **gezicht**, grijze wangvlek"
+    },
+    {
+      "en": "Streaked **flanks** on a pale buff chest",
+      "nl": "Gestreepte **flanken** op een bleekgele borst"
+    },
+    {
+      "en": "Hides in wet **grass**, flushes once",
+      "nl": "Verstopt zich in nat **gras**, vliegt één keer op"
+    }
+  ]
+}

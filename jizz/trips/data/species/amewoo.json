@@ -1,0 +1,22 @@
+{
+  "code": "amewoo",
+  "name": {
+    "en": "American Woodcock",
+    "nl": "Amerikaanse houtsnip"
+  },
+  "latin": "Scolopax minor",
+  "look_for": [
+    {
+      "en": "Plump and **long-billed**, buff and brown",
+      "nl": "Gedrongen en **langsnavelig**, bruin en roestgeel"
+    },
+    {
+      "en": "Huge dark **eye** set far back on the head",
+      "nl": "Groot donker **oog**, ver achter op de kop"
+    },
+    {
+      "en": "Dusk display: nasal **peent**, then a spiralling flight",
+      "nl": "Schemervlucht: nasale **peent**, dan een spiraalvlucht"
+    }
+  ]
+}

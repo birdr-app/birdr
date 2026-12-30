@@ -9,12 +9,6 @@
       "port": 8050
     },
     {
-      "name": "tody3d",
-      "runtimeExecutable": "python3",
-      "runtimeArgs": ["-m", "http.server", "8060", "--directory", "marketing/tody/3d"],
-      "port": 8060
-    },
-    {
       "name": "web",
       "url": "http://localhost:3000",
       "port": 3000

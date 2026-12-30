@@ -1,0 +1,22 @@
+{
+  "code": "bacspa",
+  "name": {
+    "en": "Bachman's Sparrow",
+    "nl": "Dennengors"
+  },
+  "latin": "Peucaea aestivalis",
+  "look_for": [
+    {
+      "en": "Plain buff **breast**, streaked back",
+      "nl": "Effen bruingele **borst**, gestreepte rug"
+    },
+    {
+      "en": "Sings from a low **perch** in open pines",
+      "nl": "Zingt vanaf een lage **zangpost** in open dennenbos"
+    },
+    {
+      "en": "Skulks in **wiregrass**, drops when flushed",
+      "nl": "Sluipt door **wiregras**, duikt weg als hij opvliegt"
+    }
+  ]
+}

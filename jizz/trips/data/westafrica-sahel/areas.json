@@ -1,0 +1,83 @@
+{
+  "note": "Sudan and Sahel savanna belt: Mole (Ghana), Pendjari (Benin), W national park (Niger), Nazinga and Ouagadougou (Burkina Faso), Bamako, the Boucle du Baoule and the Inner Niger Delta (Mali), Yankari and Hadejia-Nguru (Nigeria), Dori and Niamey, the Gourma. Coordinates typed by hand; edit by hand.",
+  "areas": [
+    {
+      "name": "Mole (GH)",
+      "lat": 9.27,
+      "lon": -1.85,
+      "weight": 1
+    },
+    {
+      "name": "Pendjari (BJ)",
+      "lat": 11.2,
+      "lon": 1.5,
+      "weight": 1
+    },
+    {
+      "name": "W national park (NE)",
+      "lat": 12.3,
+      "lon": 2.4,
+      "weight": 1
+    },
+    {
+      "name": "Niamey (NE)",
+      "lat": 13.5,
+      "lon": 2.1,
+      "weight": 1
+    },
+    {
+      "name": "Nazinga (BF)",
+      "lat": 11.1,
+      "lon": -1.6,
+      "weight": 1
+    },
+    {
+      "name": "Ouagadougou (BF)",
+      "lat": 12.4,
+      "lon": -1.5,
+      "weight": 1
+    },
+    {
+      "name": "Dori (BF)",
+      "lat": 14.0,
+      "lon": 0.0,
+      "weight": 1
+    },
+    {
+      "name": "Bamako (ML)",
+      "lat": 12.65,
+      "lon": -8.0,
+      "weight": 1
+    },
+    {
+      "name": "Boucle du Baoule (ML)",
+      "lat": 13.7,
+      "lon": -9.3,
+      "weight": 1
+    },
+    {
+      "name": "Inner Niger Delta, Mopti (ML)",
+      "lat": 14.45,
+      "lon": -4.2,
+      "weight": 1
+    },
+    {
+      "name": "Gourma, Gao (ML)",
+      "lat": 16.3,
+      "lon": -0.05,
+      "weight": 1
+    },
+    {
+      "name": "Yankari (NG)",
+      "lat": 9.75,
+      "lon": 10.5,
+      "weight": 1
+    },
+    {
+      "name": "Hadejia-Nguru wetlands (NG)",
+      "lat": 12.8,
+      "lon": 10.5,
+      "weight": 1
+    }
+  ]
+}

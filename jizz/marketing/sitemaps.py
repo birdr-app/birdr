@@ -300,45 +300,32 @@ def birds_lastmods() -> dict[str, date]:
     }
 
 
-def _compare_path(a_id: int, a_slug: str, b_id: int, b_slug: str) -> str:
-    low, high = (a_slug, b_slug) if a_id < b_id else (b_slug, a_slug)
-    return reverse('marketing-compare', kwargs={'pair': compare_pair_slug(low, high)})
+# Only the most searched-for comparisons are listed. Most stored pairs are quiz mistakes
+# between lookalikes nobody searches for, and Google had crawled 51.7K URLs without
+# indexing them (Nov 2026). Pairs outside the cap stay live and indexable and are linked
+# from the bird pages; they are just not pushed through the sitemap. Raise this once the
+# listed pages are indexed.
+COMPARE_SITEMAP_LIMIT = 1_500
 
 
-# Only the comparisons of the most widespread birds are listed, for the same reason as
-# BIRDS_SITEMAP_LIMIT: ~36% of the pages Google crawled but did not index on this young domain
-# are comparison pages, and a pair of birds you can see in many countries is the one people
-# actually search for. The other compare pages stay live, indexable and linked; they are just
-# not pushed through the sitemap. Raise this once the country pages are indexed.
-COMPARE_SITEMAP_LIMIT = 500
-
-
-def _widest_comparisons(found: dict, species_of: dict[str, tuple[int, int]]) -> dict:
-    """The COMPARE_SITEMAP_LIMIT pairs whose rarer bird is seen in the most countries.
-
-    Ordered (widest first, then path), so each sitemap page keeps the same URLs between fetches.
-    """
+def _species_reach() -> dict[int, int]:
+    """Species id -> number of indexable countries it is listed in (same measure as birds)."""
     from django.db.models import Count
 
     from jizz.marketing.pages import indexable_country_codes
     from jizz.models import CountrySpecies
 
-    species_ids = {sid for pair in species_of.values() for sid in pair}
-    countries = dict(
-        CountrySpecies.objects.filter(
-            species_id__in=species_ids, country_id__in=indexable_country_codes()
-        )
-        .values_list('species_id')
-        .annotate(n=Count('country_id', distinct=True))
+    return dict(
+        CountrySpecies.objects.filter(country_id__in=indexable_country_codes())
+        .values('species_id')
+        .annotate(n=Count('pk'))
+        .values_list('species_id', 'n')
     )
 
-    def score(path):
-        a_id, b_id = species_of[path]
-        a, b = countries.get(a_id, 0), countries.get(b_id, 0)
-        return (-min(a, b), -(a + b), path)
 
-    keep = sorted(found, key=score)[:COMPARE_SITEMAP_LIMIT]
-    return {path: found[path] for path in keep}
+def _compare_path(a_id: int, a_slug: str, b_id: int, b_slug: str) -> str:
+    low, high = (a_slug, b_slug) if a_id < b_id else (b_slug, a_slug)
+    return reverse('marketing-compare', kwargs={'pair': compare_pair_slug(low, high)})
 
 
 _snapshot = threading.local()
@@ -369,7 +356,8 @@ def _build_indexable_comparisons() -> dict[str, tuple[datetime, frozenset[str]]]
     are left out; see compare.indexable.
     """
     found: dict[str, tuple[datetime, set[str]]] = {}
-    species_of: dict[str, tuple[int, int]] = {}
+    scores: dict[str, int] = {}
+    reach = _species_reach()
     rows = list(
         indexable_comparisons()
         .filter(
@@ -386,7 +374,7 @@ def _build_indexable_comparisons() -> dict[str, tuple[datetime, frozenset[str]]]
         if not a_slug or not b_slug:
             continue
         path = _compare_path(a_id, a_slug, b_id, b_slug)
-        species_of[path] = (a_id, b_id)
+        scores[path] = min(reach.get(a_id, 0), reach.get(b_id, 0))
         languages = {DEFAULT_LANGUAGE} | (translated.get(comparison_id, set()) & set(INDEXED_LOCALES))
         if path in found:
             updated = max(updated, found[path][0])
@@ -403,13 +391,14 @@ def _build_indexable_comparisons() -> dict[str, tuple[datetime, frozenset[str]]]
         if not a_slug or not b_slug:
             continue
         path = _compare_path(a_id, a_slug, b_id, b_slug)
-        species_of[path] = (a_id, b_id)
+        scores[path] = min(reach.get(a_id, 0), reach.get(b_id, 0))
         if path in found:
             updated = max(updated, found[path][0])
         found[path] = (updated, {DEFAULT_LANGUAGE})
-    if len(found) > COMPARE_SITEMAP_LIMIT:
-        found = _widest_comparisons(found, species_of)
-    return {path: (updated, frozenset(languages)) for path, (updated, languages) in found.items()}
+    # Widest-ranging pair first (the rarer bird of the pair sets the score), then path, so
+    # each sitemap page keeps the same URLs between fetches.
+    ranked = sorted(found, key=lambda path: (-scores[path], path))[:COMPARE_SITEMAP_LIMIT]
+    return {path: (found[path][0], frozenset(found[path][1])) for path in ranked}
 
 
 def compare_paths() -> list[str]:

@@ -1,0 +1,22 @@
+{
+  "code": "hawama",
+  "name": {
+    "en": "Hawaii Amakihi",
+    "nl": "Amakihi"
+  },
+  "latin": "Chlorodrepanis virens",
+  "look_for": [
+    {
+      "en": "Yellow-green **body**, olive above",
+      "nl": "Geelgroen **lijf**, olijfgroen boven"
+    },
+    {
+      "en": "Slightly curved dark **bill**",
+      "nl": "Licht gebogen donkere **snavel**"
+    },
+    {
+      "en": "Dark line through the **eye**",
+      "nl": "Donkere streep door het **oog**"
+    }
+  ]
+}

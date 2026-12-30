@@ -230,6 +230,8 @@ type SharedState = {
   setLevel: Dispatch<SetStateAction<string>>
   playLevel: import('./play-level').PlayLevel
   setPlayLevel: (playLevel: import('./play-level').PlayLevel) => void
+  /** Keep a chosen level for next time: on this device, and on the account when signed in. */
+  rememberPlayLevel?: (playLevel: import('./play-level').PlayLevel) => void
   taxOrder?: TaxOrder
   setTaxOrder?: Dispatch<SetStateAction<TaxOrder | undefined>>
   taxFamily?: TaxFamily

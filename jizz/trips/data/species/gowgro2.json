@@ -1,0 +1,22 @@
+{
+  "code": "gowgro2",
+  "name": {
+    "en": "Arabian Grosbeak",
+    "nl": "Arabische goudvleugelvink"
+  },
+  "latin": "Rhynchostruthus percivali",
+  "look_for": [
+    {
+      "en": "Bright yellow patches on **wings** and tail",
+      "nl": "Felgele vlekken op **vleugels** en staart"
+    },
+    {
+      "en": "Dark **mask** with a clear white cheek",
+      "nl": "Donker **masker** met een duidelijke witte wang"
+    },
+    {
+      "en": "Grey-brown body and a very thick black **bill**",
+      "nl": "Grijsbruin lijf en een heel dikke zwarte **snavel**"
+    }
+  ]
+}

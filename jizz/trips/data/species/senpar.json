@@ -1,0 +1,22 @@
+{
+  "code": "senpar",
+  "name": {
+    "en": "Senegal Parrot",
+    "nl": "Bonte boertje"
+  },
+  "latin": "Poicephalus senegalus",
+  "look_for": [
+    {
+      "en": "Grey **head**, pale yellow **eye**",
+      "nl": "Grijze **kop**, lichtgele **iris**"
+    },
+    {
+      "en": "Green **back** and **wings**, orange belly",
+      "nl": "Groene **rug** en **vleugels**, oranje buik"
+    },
+    {
+      "en": "Green V on the **chest** into the orange",
+      "nl": "Groene V op de **borst** in het oranje"
+    }
+  ]
+}

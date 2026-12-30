@@ -1,0 +1,22 @@
+{
+  "code": "hawpet1",
+  "name": {
+    "en": "Hawaiian Petrel",
+    "nl": "Hawaïstormvogel"
+  },
+  "latin": "Pterodroma sandwichensis",
+  "look_for": [
+    {
+      "en": "Black **cap**, dark above, white below",
+      "nl": "Zwarte **kap**, donker boven, wit onder"
+    },
+    {
+      "en": "Dark edge to the white underwing",
+      "nl": "Donkere rand aan de witte **onderzijde**"
+    },
+    {
+      "en": "Steep, arcing flight on stiff wings",
+      "nl": "Steile, boogvormige vlucht op stijve vleugels"
+    }
+  ]
+}

@@ -600,7 +600,8 @@ class MultiplayerGameTestCase(TestCase):
         )
         self.assertEqual(response.status_code, status.HTTP_201_CREATED)
 
-        # Player 2 answers the same question
+        # Player 2 joins (the websocket does this), then answers the same question
+        PlayerScore.objects.create(player=Player.objects.get(token=player2_token), game_id=game_id)
         response = client.post(
             '/api/answer/',
             {

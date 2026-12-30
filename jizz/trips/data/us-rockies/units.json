@@ -1,0 +1,994 @@
+{
+  "country": "US-ROCKIES",
+  "groups": [
+    {
+      "slug": "waterfowl",
+      "name": {
+        "en": "Waterfowl",
+        "nl": "Watervogels"
+      },
+      "species": [
+        "cintea",
+        "bargol"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "grouse-quail-and-allies",
+      "name": {
+        "en": "Grouse, Quail, and Allies",
+        "nl": "Hoenders, Kwartels en aanverwanten"
+      },
+      "species": [
+        "scaqua",
+        "gamqua",
+        "monqua",
+        "saggro",
+        "dusgro",
+        "shtgro",
+        "whtpta1"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "cuckoos",
+      "name": {
+        "en": "Cuckoos",
+        "nl": "Koekoes"
+      },
+      "species": [
+        "greroa"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "nightjars",
+      "name": {
+        "en": "Nightjars",
+        "nl": "Nachtzwaluwen"
+      },
+      "species": [
+        "lesnig",
+        "compoo",
+        "souwpw1"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "swifts",
+      "name": {
+        "en": "Swifts",
+        "nl": "Gierzwaluwen"
+      },
+      "species": [
+        "whtswi"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "hummingbirds",
+      "name": {
+        "en": "Hummingbirds",
+        "nl": "Kolibries"
+      },
+      "species": [
+        "maghum1",
+        "buthum",
+        "bkchum",
+        "coshum",
+        "calhum",
+        "rufhum",
+        "brthum",
+        "brbhum",
+        "vichum"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "vultures-hawks-and-allies",
+      "name": {
+        "en": "Vultures, Hawks, and Allies",
+        "nl": "Gieren, Arenden, Buizerds, Haviken en aanverwanten"
+      },
+      "species": [
+        "calcon",
+        "comblh1",
+        "gryhaw2",
+        "zothaw",
+        "ferhaw",
+        "goleag"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "owls",
+      "name": {
+        "en": "Owls",
+        "nl": "Uilen"
+      },
+      "species": [
+        "flaowl",
+        "whsowl1",
+        "wesowl1",
+        "nopowl",
+        "elfowl"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "woodpeckers",
+      "name": {
+        "en": "Woodpeckers",
+        "nl": "Spechten"
+      },
+      "species": [
+        "gilfli",
+        "rensap",
+        "wilsap",
+        "lewwoo",
+        "gilwoo",
+        "ariwoo"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "falcons-and-caracaras",
+      "name": {
+        "en": "Falcons and Caracaras",
+        "nl": "Valken en Caracaras"
+      },
+      "species": [
+        "prafal"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "tyrant-flycatchers-elaenias-tyrannulets-and-allies",
+      "name": {
+        "en": "Tyrant Flycatchers: Elaenias, Tyrannulets, and Allies",
+        "nl": "Tirannen: Breekbektirannen en aanverwanten"
+      },
+      "species": [
+        "nobtyr"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "tyrant-flycatchers-pewees-kingbirds-and-allies",
+      "name": {
+        "en": "Tyrant Flycatchers: Pewees, Kingbirds, and Allies",
+        "nl": "Tirannen: Peewees, Koningstirannen en aanverwanten"
+      },
+      "species": [
+        "wewpew",
+        "gryfly",
+        "saypho",
+        "dusfly",
+        "grepew",
+        "hamfly",
+        "verfly",
+        "ducfly",
+        "astfly",
+        "bncfly",
+        "subfly"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "vireos",
+      "name": {
+        "en": "Vireos",
+        "nl": "Vireo's"
+      },
+      "species": [
+        "gryvir",
+        "plsvir"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "jays-magpies-crows-and-ravens",
+      "name": {
+        "en": "Jays, Magpies, Crows, and Ravens",
+        "nl": "Gaaien, Eksters, Kraaien en Raven"
+      },
+      "species": [
+        "chirav",
+        "pinjay",
+        "wooscj2",
+        "mexjay4",
+        "bkbmag1",
+        "clanut"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "tits-chickadees-and-titmice",
+      "name": {
+        "en": "Tits, Chickadees, and Titmice",
+        "nl": "Mezen"
+      },
+      "species": [
+        "mexchi",
+        "mouchi",
+        "britit",
+        "juntit1"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "penduline-tits-and-verdin",
+      "name": {
+        "en": "Penduline-Tits and Verdin",
+        "nl": "Buidelmezen en Staartmezen"
+      },
+      "species": [
+        "verdin"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "nuthatches",
+      "name": {
+        "en": "Nuthatches",
+        "nl": "Boom- en Rotsklevers"
+      },
+      "species": [
+        "pygnut"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "gnatcatchers",
+      "name": {
+        "en": "Gnatcatchers",
+        "nl": "Gnatcatchers"
+      },
+      "species": [
+        "bktgna"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "wrens",
+      "name": {
+        "en": "Wrens",
+        "nl": "Winterkoningen"
+      },
+      "species": [
+        "rocwre",
+        "canwre",
+        "cacwre"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "dippers",
+      "name": {
+        "en": "Dippers",
+        "nl": "Waterspreeuwen"
+      },
+      "species": [
+        "amedip"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "catbirds-mockingbirds-and-thrashers",
+      "name": {
+        "en": "Catbirds, Mockingbirds, and Thrashers",
+        "nl": "Spotlijsters"
+      },
+      "species": [
+        "cubthr",
+        "benthr",
+        "crithr",
+        "sagthr"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "thrushes",
+      "name": {
+        "en": "Thrushes",
+        "nl": "Lijsters"
+      },
+      "species": [
+        "moublu",
+        "towsol"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "silky-flycatchers",
+      "name": {
+        "en": "Silky-flycatchers",
+        "nl": "Silky-flycatchers"
+      },
+      "species": [
+        "phaino"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "olive-warbler",
+      "name": {
+        "en": "Olive Warbler",
+        "nl": "Olive Warbler"
+      },
+      "species": [
+        "oliwar"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "finches-euphonias-and-allies",
+      "name": {
+        "en": "Finches, Euphonias, and Allies",
+        "nl": "Vinken, Euphonia's en aanverwanten"
+      },
+      "species": [
+        "bkrfin",
+        "bcrfin",
+        "casfin",
+        "lesgol"
+      ],
+      "endemics": [
+        "bkrfin",
+        "bcrfin"
+      ]
+    },
+    {
+      "slug": "longspurs-and-snow-buntings",
+      "name": {
+        "en": "Longspurs and Snow Buntings",
+        "nl": "IJs- en Sneeuwgorzen"
+      },
+      "species": [
+        "chclon",
+        "mcclon"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "new-world-sparrows",
+      "name": {
+        "en": "New World Sparrows",
+        "nl": "Gorzen van de Nieuwe Wereld"
+      },
+      "species": [
+        "bkcspa",
+        "larbun",
+        "ruwspa",
+        "botspa",
+        "brespa",
+        "bktspa",
+        "yeejun",
+        "sagspa1",
+        "baispa",
+        "cantow",
+        "abetow",
+        "gnttow"
+      ],
+      "endemics": [
+        "sagspa1"
+      ]
+    },
+    {
+      "slug": "blackbirds",
+      "name": {
+        "en": "Blackbirds",
+        "nl": "Troepialen en Epauletspreeuwen"
+      },
+      "species": [
+        "lilmea2",
+        "bulori",
+        "scoori"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "wood-warblers",
+      "name": {
+        "en": "Wood-Warblers",
+        "nl": "Amerikaanse zangers"
+      },
+      "species": [
+        "lucwar",
+        "virwar",
+        "macwar",
+        "grawar",
+        "refwar",
+        "paired"
+      ],
+      "endemics": []
+    },
+    {
+      "slug": "cardinals-grosbeaks-and-allies",
+      "name": {
+        "en": "Cardinals, Grosbeaks, and Allies",
+        "nl": "Kardinalen, Dikbekken en aanverwanten"
+      },
+      "species": [
+        "pyrrhu",
+        "heptan",
+        "westan",
+        "bkhgro",
+        "lazbun",
+        "varbun"
+      ],
+      "endemics": []
+    }
+  ],
+  "first_day": [],
+  "units": [
+    {
+      "slug": "grouse-and-quail",
+      "title": {
+        "en": "Grouse and quail",
+        "nl": "Hoenders en kwartels"
+      },
+      "groups": [
+        "grouse-quail-and-allies"
+      ],
+      "species": [
+        "saggro",
+        "shtgro",
+        "dusgro",
+        "scaqua",
+        "gamqua",
+        "monqua"
+      ],
+      "species_names": [
+        "Greater Sage-Grouse",
+        "Sharp-tailed Grouse",
+        "Dusky Grouse",
+        "Scaled Quail",
+        "Gambel's Quail",
+        "Montezuma Quail"
+      ]
+    },
+    {
+      "slug": "sagebrush-country",
+      "title": {
+        "en": "Sagebrush country",
+        "nl": "Sagebrush-landschap"
+      },
+      "groups": [
+        "catbirds-mockingbirds-and-thrashers",
+        "new-world-sparrows",
+        "tyrant-flycatchers-pewees-kingbirds-and-allies"
+      ],
+      "species": [
+        "sagthr",
+        "brespa",
+        "sagspa1",
+        "gnttow",
+        "gryfly"
+      ],
+      "species_names": [
+        "Sage Thrasher",
+        "Brewer's Sparrow",
+        "Sagebrush Sparrow",
+        "Green-tailed Towhee",
+        "Grey Flycatcher"
+      ]
+    },
+    {
+      "slug": "prairie-and-grassland",
+      "title": {
+        "en": "Prairie and grassland birds",
+        "nl": "Prairie- en graslandvogels"
+      },
+      "groups": [
+        "new-world-sparrows",
+        "longspurs-and-snow-buntings",
+        "blackbirds"
+      ],
+      "species": [
+        "larbun",
+        "chclon",
+        "mcclon",
+        "baispa",
+        "lilmea2"
+      ],
+      "species_names": [
+        "Lark Bunting",
+        "Chestnut-collared Longspur",
+        "Thick-billed Longspur",
+        "Baird's Sparrow",
+        "Chihuahuan Meadowlark"
+      ]
+    },
+    {
+      "slug": "big-raptors",
+      "title": {
+        "en": "Eagles, condor and big hawks",
+        "nl": "Adelaars, condor en grote buizerds"
+      },
+      "groups": [
+        "vultures-hawks-and-allies",
+        "falcons-and-caracaras"
+      ],
+      "species": [
+        "calcon",
+        "goleag",
+        "ferhaw",
+        "prafal"
+      ],
+      "species_names": [
+        "California Condor",
+        "Golden Eagle",
+        "Ferruginous Hawk",
+        "Prairie Falcon"
+      ]
+    },
+    {
+      "slug": "border-hawks",
+      "title": {
+        "en": "Hawks of the border streams",
+        "nl": "Buizerds van de grensbeken"
+      },
+      "groups": [
+        "vultures-hawks-and-allies"
+      ],
+      "species": [
+        "comblh1",
+        "gryhaw2",
+        "zothaw"
+      ],
+      "species_names": [
+        "Common Black Hawk",
+        "Grey Hawk",
+        "Zone-tailed Hawk"
+      ]
+    },
+    {
+      "slug": "owls-of-the-west",
+      "title": {
+        "en": "Small owls of the west",
+        "nl": "Kleine uilen van het westen"
+      },
+      "groups": [
+        "owls"
+      ],
+      "species": [
+        "elfowl",
+        "flaowl",
+        "whsowl1",
+        "wesowl1",
+        "nopowl"
+      ],
+      "species_names": [
+        "Elf Owl",
+        "Flammulated Owl",
+        "Whiskered Screech-Owl",
+        "Western Screech-Owl",
+        "Northern Pygmy-Owl"
+      ]
+    },
+    {
+      "slug": "dusk-birds",
+      "title": {
+        "en": "Nightjars at dusk",
+        "nl": "Nachtzwaluwen in de schemering"
+      },
+      "groups": [
+        "nightjars"
+      ],
+      "species": [
+        "lesnig",
+        "compoo",
+        "souwpw1"
+      ],
+      "species_names": [
+        "Lesser Nighthawk",
+        "Common Poorwill",
+        "Mexican Whip-poor-will"
+      ]
+    },
+    {
+      "slug": "border-hummingbirds",
+      "title": {
+        "en": "Hummingbirds of the Arizona canyons",
+        "nl": "Kolibries van de canyons van Arizona"
+      },
+      "groups": [
+        "hummingbirds"
+      ],
+      "species": [
+        "maghum1",
+        "buthum",
+        "vichum",
+        "brbhum",
+        "bkchum"
+      ],
+      "species_names": [
+        "Rivoli's Hummingbird",
+        "Blue-throated Mountain-gem",
+        "Violet-crowned Hummingbird",
+        "Broad-billed Hummingbird",
+        "Black-chinned Hummingbird"
+      ]
+    },
+    {
+      "slug": "rockies-hummingbirds",
+      "title": {
+        "en": "Hummingbirds of mountain and desert",
+        "nl": "Kolibries van berg en woestijn"
+      },
+      "groups": [
+        "hummingbirds"
+      ],
+      "species": [
+        "brthum",
+        "calhum",
+        "rufhum",
+        "coshum"
+      ],
+      "species_names": [
+        "Broad-tailed Hummingbird",
+        "Calliope Hummingbird",
+        "Rufous Hummingbird",
+        "Costa's Hummingbird"
+      ]
+    },
+    {
+      "slug": "saguaro-desert",
+      "title": {
+        "en": "Saguaro desert birds",
+        "nl": "Vogels van de saguaro-woestijn"
+      },
+      "groups": [
+        "woodpeckers",
+        "wrens",
+        "penduline-tits-and-verdin",
+        "cuckoos",
+        "silky-flycatchers"
+      ],
+      "species": [
+        "gilwoo",
+        "gilfli",
+        "cacwre",
+        "verdin",
+        "greroa",
+        "phaino"
+      ],
+      "species_names": [
+        "Gila Woodpecker",
+        "Gilded Flicker",
+        "Cactus Wren",
+        "Verdin",
+        "Greater Roadrunner",
+        "Phainopepla"
+      ]
+    },
+    {
+      "slug": "desert-thrashers",
+      "title": {
+        "en": "Thrashers and desert scrub",
+        "nl": "Spotlijsters van de woestijnstruiken"
+      },
+      "groups": [
+        "catbirds-mockingbirds-and-thrashers",
+        "gnatcatchers",
+        "cardinals-grosbeaks-and-allies"
+      ],
+      "species": [
+        "cubthr",
+        "benthr",
+        "crithr",
+        "bktgna",
+        "pyrrhu"
+      ],
+      "species_names": [
+        "Curve-billed Thrasher",
+        "Bendire's Thrasher",
+        "Crissal Thrasher",
+        "Black-tailed Gnatcatcher",
+        "Pyrrhuloxia"
+      ]
+    },
+    {
+      "slug": "desert-sparrows",
+      "title": {
+        "en": "Desert sparrows and towhees",
+        "nl": "Woestijngorzen en towies"
+      },
+      "groups": [
+        "new-world-sparrows"
+      ],
+      "species": [
+        "bktspa",
+        "ruwspa",
+        "bkcspa",
+        "botspa",
+        "cantow",
+        "abetow"
+      ],
+      "species_names": [
+        "Black-throated Sparrow",
+        "Rufous-winged Sparrow",
+        "Black-chinned Sparrow",
+        "Botteri's Sparrow",
+        "Canyon Towhee",
+        "Abert's Towhee"
+      ]
+    },
+    {
+      "slug": "border-flycatchers",
+      "title": {
+        "en": "Flycatchers of the desert and canyons",
+        "nl": "Tirannen van woestijn en canyons"
+      },
+      "groups": [
+        "tyrant-flycatchers-pewees-kingbirds-and-allies",
+        "tyrant-flycatchers-elaenias-tyrannulets-and-allies"
+      ],
+      "species": [
+        "saypho",
+        "verfly",
+        "astfly",
+        "bncfly",
+        "ducfly",
+        "subfly",
+        "nobtyr"
+      ],
+      "species_names": [
+        "Say's Phoebe",
+        "Vermilion Flycatcher",
+        "Ash-throated Flycatcher",
+        "Brown-crested Flycatcher",
+        "Dusky-capped Flycatcher",
+        "Sulphur-bellied Flycatcher",
+        "Northern Beardless-Tyrannulet"
+      ]
+    },
+    {
+      "slug": "mountain-flycatchers",
+      "title": {
+        "en": "Flycatchers of mountain woods",
+        "nl": "Vliegenvangers van het bergbos"
+      },
+      "groups": [
+        "tyrant-flycatchers-pewees-kingbirds-and-allies"
+      ],
+      "species": [
+        "wewpew",
+        "dusfly",
+        "hamfly",
+        "grepew"
+      ],
+      "species_names": [
+        "Western Wood-Pewee",
+        "Dusky Flycatcher",
+        "Hammond's Flycatcher",
+        "Greater Pewee"
+      ]
+    },
+    {
+      "slug": "pinyon-juniper-woods",
+      "title": {
+        "en": "Pinyon-juniper woods",
+        "nl": "Pinyon-jeneverbesbos"
+      },
+      "groups": [
+        "jays-magpies-crows-and-ravens",
+        "tits-chickadees-and-titmice",
+        "vireos"
+      ],
+      "species": [
+        "pinjay",
+        "wooscj2",
+        "juntit1",
+        "plsvir",
+        "gryvir"
+      ],
+      "species_names": [
+        "Pinyon Jay",
+        "Woodhouse's Scrub-Jay",
+        "Juniper Titmouse",
+        "Plumbeous Vireo",
+        "Grey Vireo"
+      ]
+    },
+    {
+      "slug": "rocky-mountain-conifers",
+      "title": {
+        "en": "Rocky Mountain conifer forest",
+        "nl": "Naaldbos van de Rocky Mountains"
+      },
+      "groups": [
+        "jays-magpies-crows-and-ravens",
+        "tits-chickadees-and-titmice",
+        "nuthatches",
+        "woodpeckers",
+        "thrushes",
+        "finches-euphonias-and-allies"
+      ],
+      "species": [
+        "clanut",
+        "mouchi",
+        "pygnut",
+        "wilsap",
+        "rensap",
+        "towsol",
+        "casfin"
+      ],
+      "species_names": [
+        "Clark's Nutcracker",
+        "Mountain Chickadee",
+        "Pygmy Nuthatch",
+        "Williamson's Sapsucker",
+        "Red-naped Sapsucker",
+        "Townsend's Solitaire",
+        "Cassin's Finch"
+      ]
+    },
+    {
+      "slug": "rosy-finches-and-rock-birds",
+      "title": {
+        "en": "Rosy-finches, ptarmigan, cliff birds",
+        "nl": "Bergvinken, sneeuwhoen, rotsvogels"
+      },
+      "groups": [
+        "finches-euphonias-and-allies",
+        "grouse-quail-and-allies",
+        "wrens",
+        "swifts"
+      ],
+      "species": [
+        "bcrfin",
+        "bkrfin",
+        "whtpta1",
+        "rocwre",
+        "canwre",
+        "whtswi"
+      ],
+      "species_names": [
+        "Brown-capped Rosy-Finch",
+        "Black Rosy-Finch",
+        "White-tailed Ptarmigan",
+        "Rock Wren",
+        "Canyon Wren",
+        "White-throated Swift"
+      ]
+    },
+    {
+      "slug": "ranchland-and-river-valleys",
+      "title": {
+        "en": "Ranchland and river valleys",
+        "nl": "Weidegebied en riviervalleien"
+      },
+      "groups": [
+        "woodpeckers",
+        "jays-magpies-crows-and-ravens",
+        "finches-euphonias-and-allies",
+        "thrushes"
+      ],
+      "species": [
+        "lewwoo",
+        "bkbmag1",
+        "chirav",
+        "lesgol",
+        "moublu"
+      ],
+      "species_names": [
+        "Lewis's Woodpecker",
+        "Black-billed Magpie",
+        "Chihuahuan Raven",
+        "Lesser Goldfinch",
+        "Mountain Bluebird"
+      ]
+    },
+    {
+      "slug": "streams-and-lakes",
+      "title": {
+        "en": "Streams, lakes and marshes",
+        "nl": "Beken, meren en moerassen"
+      },
+      "groups": [
+        "dippers",
+        "waterfowl"
+      ],
+      "species": [
+        "amedip",
+        "bargol",
+        "cintea"
+      ],
+      "species_names": [
+        "American Dipper",
+        "Barrow's Goldeneye",
+        "Cinnamon Teal"
+      ]
+    },
+    {
+      "slug": "sky-island-woods",
+      "title": {
+        "en": "Sky-island oak and pine woods",
+        "nl": "Eiken- en dennenbos van de sky islands"
+      },
+      "groups": [
+        "jays-magpies-crows-and-ravens",
+        "tits-chickadees-and-titmice",
+        "woodpeckers",
+        "olive-warbler",
+        "new-world-sparrows"
+      ],
+      "species": [
+        "mexjay4",
+        "britit",
+        "ariwoo",
+        "mexchi",
+        "oliwar",
+        "yeejun"
+      ],
+      "species_names": [
+        "Mexican Jay",
+        "Bridled Titmouse",
+        "Arizona Woodpecker",
+        "Mexican Chickadee",
+        "Olive Warbler",
+        "Yellow-eyed Junco"
+      ]
+    },
+    {
+      "slug": "canyon-warblers",
+      "title": {
+        "en": "Warblers of the canyons",
+        "nl": "Zangers van de canyons"
+      },
+      "groups": [
+        "wood-warblers",
+        "cardinals-grosbeaks-and-allies"
+      ],
+      "species": [
+        "paired",
+        "refwar",
+        "grawar",
+        "virwar",
+        "heptan",
+        "lucwar"
+      ],
+      "species_names": [
+        "Painted Redstart",
+        "Red-faced Warbler",
+        "Grace's Warbler",
+        "Virginia's Warbler",
+        "Hepatic Tanager",
+        "Lucy's Warbler"
+      ]
+    },
+    {
+      "slug": "summer-songbirds",
+      "title": {
+        "en": "Tanagers, orioles and buntings",
+        "nl": "Tangaren, troepialen en gorzen"
+      },
+      "groups": [
+        "cardinals-grosbeaks-and-allies",
+        "blackbirds",
+        "wood-warblers"
+      ],
+      "species": [
+        "westan",
+        "bkhgro",
+        "bulori",
+        "lazbun",
+        "scoori",
+        "varbun",
+        "macwar"
+      ],
+      "species_names": [
+        "Western Tanager",
+        "Black-headed Grosbeak",
+        "Bullock's Oriole",
+        "Lazuli Bunting",
+        "Scott's Oriole",
+        "Varied Bunting",
+        "MacGillivray's Warbler"
+      ]
+    }
+  ],
+  "endemic_units": []
+}

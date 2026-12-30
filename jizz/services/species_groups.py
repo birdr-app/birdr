@@ -36,6 +36,7 @@ GROUP_NAME_EBIRD_LOCALES: dict[str, str] = {
     'it': 'it',
     'pt_br': 'pt_BR',
     'ja': 'ja',
+    'lt': 'lt',
 }
 
 GROUP_NAME_FIELDS: tuple[str, ...] = tuple(
@@ -51,10 +52,11 @@ APP_LOCALE_TO_NAME_FIELD: dict[str, str] = {
     'it': 'name_it',
     'pt-BR': 'name_pt_br',
     'ja': 'name_ja',
+    'lt': 'name_lt',
 }
 
 # eBird returns English for these groupNameLocale values.
-OPENAI_GROUP_NAME_SUFFIXES = frozenset({'it', 'ja'})
+OPENAI_GROUP_NAME_SUFFIXES = frozenset({'it', 'ja', 'lt'})
 TRANSLATE_BATCH = 50
 GROUP_NAMES_PATH = Path(__file__).resolve().parent.parent / 'data' / 'species_group_names.json'
 
@@ -213,7 +215,7 @@ def overlay_bundled_names(
     rows: list[dict[str, Any]],
     catalog: dict[str, dict[str, str]] | None = None,
 ) -> None:
-    """Fill empty/English names from the committed catalog (used for it/ja)."""
+    """Fill empty/English names from the committed catalog (used for it/ja/lt)."""
     data = load_bundled_group_names() if catalog is None else catalog
     if not data:
         return

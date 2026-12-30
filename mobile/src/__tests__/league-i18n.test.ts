@@ -1,6 +1,6 @@
 import { translations } from '../i18n/translations';
 
-const LOCALES = ['en', 'nl', 'de', 'es', 'fr', 'it', 'pt-BR', 'ja'];
+const LOCALES = ['en', 'nl', 'de', 'es', 'fr', 'it', 'pt-BR', 'ja', 'lt'];
 
 function placeholders(s: string): string[] {
   return (s.match(/\{(\w+)\}/g) ?? []).sort();
