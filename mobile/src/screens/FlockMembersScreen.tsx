@@ -13,11 +13,13 @@ import { useNavigation, useRoute, useFocusEffect } from '@react-navigation/nativ
 import { useTranslation } from '../i18n/TranslationContext';
 import {
   leaveFlock,
-  listFlockMembers,
+  fetchFlockMemberStats, listFlockMembers,
   removeFlockMember,
   type FlockMember,
 } from '../api/flocks';
 import { colors } from '../theme';
+import { MemberStatsModal } from '../components/MemberStatsModal';
+import { FlockBackLink } from '../components/FlockBackLink';
 
 function roleKey(role: string): string {
   if (role === 'owner') return 'flocks_role_owner';
@@ -39,6 +41,10 @@ export function FlockMembersScreen() {
   const [busyUserId, setBusyUserId] = useState<number | null>(null);
   const [leaving, setLeaving] = useState(false);
   const [error, setError] = useState<string | null>(null);
+
+  const [statsMember, setStatsMember] = useState<FlockMember | null>(null);
+  const statsUserId = statsMember?.user_id;
+  const loadStats = useCallback(() => fetchFlockMemberStats(slug!, statsUserId!), [slug, statsUserId]);
 
   const load = useCallback(async () => {
     if (!slug) return;
@@ -125,7 +131,7 @@ export function FlockMembersScreen() {
       refreshControl={<RefreshControl refreshing={loading} onRefresh={load} />}
     >
       <Text style={styles.title}>{t('flock_members')}</Text>
-      {flockName ? <Text style={styles.meta}>{flockName}</Text> : null}
+      <FlockBackLink slug={slug} name={flockName} />
       {error ? <Text style={styles.errorText}>{error}</Text> : null}
       {loading && members.length === 0 ? (
         <ActivityIndicator size="small" color={colors.primary[500]} style={{ marginVertical: 24 }} />
@@ -134,10 +140,15 @@ export function FlockMembersScreen() {
           const canRemove = isAdmin && m.role !== 'owner' && m.user_id !== viewerUserId;
           return (
             <View key={m.user_id} style={styles.row}>
-              <View style={styles.rowText}>
+              <TouchableOpacity
+                style={styles.rowText}
+                onPress={() => setStatsMember(m)}
+                accessibilityRole="button"
+                testID="flock.member"
+              >
                 <Text style={styles.name}>{m.display_name}</Text>
                 <Text style={styles.role}>{t(roleKey(m.role))}</Text>
-              </View>
+              </TouchableOpacity>
               {canRemove ? (
                 busyUserId === m.user_id ? (
                   <ActivityIndicator size="small" color={colors.error[500]} />
@@ -170,12 +181,12 @@ export function FlockMembersScreen() {
           )}
         </TouchableOpacity>
       ) : null}
-      <TouchableOpacity
-        style={styles.linkButton}
-        onPress={() => (navigation as any).navigate('FlockDetail', { slug })}
-      >
-        <Text style={styles.linkButtonText}>{t('back_to_flock')}</Text>
-      </TouchableOpacity>
+      <MemberStatsModal
+        visible={!!statsMember}
+        onClose={() => setStatsMember(null)}
+        title={statsMember?.display_name}
+        load={loadStats}
+      />
     </ScrollView>
   );
 }

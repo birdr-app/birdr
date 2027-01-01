@@ -3,7 +3,7 @@ import {useContext, useEffect, useMemo, useState, type ComponentType, type React
 import {generatedPlayerName, sawOnboarding} from '../core/placement'
 import {useGameModes} from '../core/use-game-modes'
 import AppContext, {Player} from "../core/app-context"
-import {Image, Box, Button, Checkbox, Dialog, Flex, Heading, Link, RadioCard, Text} from "@chakra-ui/react"
+import {Box, Button, Checkbox, Dialog, Flex, Heading, Link, RadioCard, Text} from "@chakra-ui/react"
 import {FormattedMessage} from "react-intl"
 import SelectCountry from "./select-country"
 import SelectLanguage from "./select-language"
@@ -27,6 +27,7 @@ import {
   SHARED_GAME_DURATIONS,
   SharedGameError,
   type SharedGameDuration, addSharedGameToFlock} from "../api/sharedGames"
+import {FlockBackLink} from './flocks/back-link'
 
 
 /** Chakra RadioCard slot typings omit `children` / conflict with Ark props; runtime is fine. */
@@ -242,12 +243,9 @@ export const CreateGame = ({
 
         {(!simple || flockSlug) && <Box>
           {flockSlug ? (
-            <Flex align="center" gap={3} data-testid="start-flock">
-              {flock?.logo_url ? <Image src={flock.logo_url} alt="" boxSize="48px" borderRadius="xl" objectFit="cover"/> : null}
-              <Text fontWeight="bold" fontSize="lg" color="primary.800">
-                <FormattedMessage id="flock_home_creating_for" defaultMessage="Creating a game for {flock}" values={{flock: flock?.name ?? ''}}/>
-              </Text>
-            </Flex>
+            <Box data-testid="start-flock">
+              <FlockBackLink slug={flockSlug} name={flock?.name ?? ''} />
+            </Box>
           ) : (
             <>
           <Heading size="md" mb={4} colorPalette="primary">

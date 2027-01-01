@@ -17,7 +17,6 @@ import {
   buildFlockChallengeShareUrl,
   formatFlockLeaderboardShareMessage,
   getFlock,
-  getFlockDetailPath,
   getFlockLeaderboard,
   getFlockResultPath,
   getFlockStandings,
@@ -29,6 +28,7 @@ import { authService } from '../../api/services/auth.service';
 import { BirdrArtImage } from '../../components/birdr-art-image';
 import { FlockRankRow } from '../../components/flocks/home';
 import { Page } from '../../shared/components/layout';
+import { FlockBackLink } from '../../components/flocks/back-link';
 
 export function FlockLeaderboardPage() {
   const { slug = '', challengeId: challengeIdParam } = useParams<{
@@ -113,11 +113,7 @@ export function FlockLeaderboardPage() {
       </Page.Header>
       <Page.Body>
         <Container maxW="container.md" py={4}>
-          {flock ? (
-            <Text fontSize="sm" color="gray.600" mb={1}>
-              {flock.name}
-            </Text>
-          ) : null}
+          <FlockBackLink slug={slug} name={flock?.name ?? ''} />
           {error ? (
             <Alert.Root status="error" mb={4}>
               <AlertIndicator />
@@ -213,12 +209,6 @@ export function FlockLeaderboardPage() {
               )}
             </>
           )}
-
-          <Flex mt={6}>
-            <Button variant="outline" onClick={() => navigate(getFlockDetailPath(slug))}>
-              <FormattedMessage id="back_to_flock" defaultMessage="Back to flock" />
-            </Button>
-          </Flex>
         </Container>
       </Page.Body>
     </Page>

@@ -1,3 +1,4 @@
+import type { MemberStats } from './memberStats';
 import { apiUrl } from './config';
 import { getAuthHeaders } from './auth';
 import type { FlockExtraGame } from './sharedGames';
@@ -382,6 +383,16 @@ export async function leaveFlock(slug: string): Promise<void> {
 }
 
 /** Remove a member from a flock (admin/owner only). */
+/** A fellow member's Member stats. */
+export async function fetchFlockMemberStats(slug: string, userId: number): Promise<MemberStats> {
+  const response = await flockRequest(apiUrl(`/api/flocks/${slug}/members/${userId}/stats/`), { method: 'GET' });
+  const data = await response.json().catch(() => ({}));
+  if (!response.ok) {
+    throw new Error(parseError(data, 'Failed to load stats'));
+  }
+  return data as MemberStats;
+}
+
 export async function removeFlockMember(slug: string, userId: number): Promise<void> {
   const response = await flockRequest(apiUrl(`/api/flocks/${slug}/members/${userId}/`), {
     method: 'DELETE',

@@ -16,16 +16,18 @@ import {
 import { FormattedMessage } from 'react-intl';
 import { useNavigate, useParams } from 'react-router-dom';
 import {
-  getFlockDetailPath,
   getFlockInvitePath,
   getFlocksPath,
   leaveFlock,
+  fetchFlockMemberStats,
   listFlockMembers,
   removeFlockMember,
   type FlockMember,
 } from '../../api/flocks';
 import { authService } from '../../api/services/auth.service';
 import { Page } from '../../shared/components/layout';
+import { MemberStatsModal } from '../../components/member-stats-modal';
+import { FlockBackLink } from '../../components/flocks/back-link';
 
 function roleLabel(role: string) {
   if (role === 'owner') return { id: 'flocks_role_owner', defaultMessage: 'Owner' };
@@ -45,6 +47,10 @@ export function FlockMembersPage() {
   const [busyUserId, setBusyUserId] = useState<number | null>(null);
   const [leaving, setLeaving] = useState(false);
   const [error, setError] = useState<string | null>(null);
+
+  const [statsMember, setStatsMember] = useState<FlockMember | null>(null);
+  const statsUserId = statsMember?.user_id;
+  const loadStats = useCallback(() => fetchFlockMemberStats(slug, statsUserId!), [slug, statsUserId]);
 
   const load = useCallback(async () => {
     if (!slug || !authService.getAccessToken()) {
@@ -116,11 +122,7 @@ export function FlockMembersPage() {
       </Page.Header>
       <Page.Body>
         <Container maxW="container.md" py={4}>
-          {flockName ? (
-            <Text fontSize="sm" color="gray.600" mb={4}>
-              {flockName}
-            </Text>
-          ) : null}
+          <FlockBackLink slug={slug} name={flockName} />
 
           {error ? (
             <Alert.Root status="error" mb={4}>
@@ -154,7 +156,15 @@ export function FlockMembersPage() {
                     bg="white"
                   >
                     <Flex justify="space-between" align="center" gap={3}>
-                      <Box flex="1" minW={0}>
+                      <Box
+                        as="button"
+                        flex="1"
+                        minW={0}
+                        textAlign="left"
+                        cursor="pointer"
+                        onClick={() => setStatsMember(m)}
+                        data-testid="flock-member"
+                      >
                         <Text fontWeight="600">{m.display_name}</Text>
                         <Text fontSize="sm" color="gray.500">
                           <FormattedMessage id={role.id} defaultMessage={role.defaultMessage} />
@@ -179,9 +189,6 @@ export function FlockMembersPage() {
           )}
 
           <Flex gap={3} flexWrap="wrap" align="center">
-            <Button variant="outline" onClick={() => navigate(getFlockDetailPath(slug))}>
-              <FormattedMessage id="back_to_flock" defaultMessage="Back to flock" />
-            </Button>
             <Button colorPalette="primary" onClick={() => navigate(getFlockInvitePath(slug))}>
               <FormattedMessage id="flocks_invite_members" defaultMessage="Invite members" />
             </Button>
@@ -197,6 +204,12 @@ export function FlockMembersPage() {
             ) : null}
           </Flex>
         </Container>
+        <MemberStatsModal
+          isOpen={!!statsMember}
+          onClose={() => setStatsMember(null)}
+          title={statsMember?.display_name}
+          load={loadStats}
+        />
       </Page.Body>
     </Page>
   );

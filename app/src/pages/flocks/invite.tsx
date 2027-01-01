@@ -18,7 +18,6 @@ import {
   buildFlockInviteWebUrl,
   formatFlockInviteShareMessage,
   getFlock,
-  getFlockDetailPath,
   rotateFlockInvite,
   type Flock,
 } from '../../api/flocks';
@@ -26,6 +25,7 @@ import { authService } from '../../api/services/auth.service';
 import { FlockShareBlock } from '../../components/flocks/share-block';
 import { BirdrArtImage } from '../../components/birdr-art-image';
 import { Page } from '../../shared/components/layout';
+import { FlockBackLink } from '../../components/flocks/back-link';
 
 export function FlockInvitePage() {
   const { slug = '' } = useParams<{ slug: string }>();
@@ -102,6 +102,7 @@ export function FlockInvitePage() {
       </Page.Header>
       <Page.Body>
         <Container maxW="container.md" py={4}>
+          <FlockBackLink slug={slug} name={flock?.name ?? ''} />
           {error ? (
             <Alert.Root status="error" mb={4}>
               <AlertIndicator />
@@ -111,11 +112,6 @@ export function FlockInvitePage() {
             </Alert.Root>
           ) : null}
 
-          {flock ? (
-            <Text fontSize="sm" color="gray.600" mb={4}>
-              {flock.name}
-            </Text>
-          ) : null}
 
           <BirdrArtImage
             filename="birdr-flock-invite.png"
@@ -166,10 +162,6 @@ export function FlockInvitePage() {
               />
             </Text>
           )}
-
-          <Button mt={6} variant="outline" onClick={() => navigate(getFlockDetailPath(slug))}>
-            <FormattedMessage id="back_to_flock" defaultMessage="Back to flock" />
-          </Button>
         </Container>
       </Page.Body>
     </Page>

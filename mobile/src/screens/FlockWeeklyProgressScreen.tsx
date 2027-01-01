@@ -19,6 +19,7 @@ import {
   FlockProgressLineChart,
   type FlockProgressSeries,
 } from '../components/FlockProgressLineChart';
+import { FlockBackLink } from '../components/FlockBackLink';
 
 type WeeklyMetric = 'correct' | 'rank';
 
@@ -92,7 +93,7 @@ export function FlockWeeklyProgressScreen() {
         {logoUrl ? <Image source={{ uri: logoUrl }} style={styles.logo} /> : null}
         <View style={styles.headerText}>
           <Text style={styles.title}>{t('flocks_weekly_progress')}</Text>
-          {progress ? <Text style={styles.meta}>{progress.flock_name}</Text> : null}
+          <FlockBackLink slug={slug} name={progress?.flock_name} />
         </View>
       </View>
       <Text style={styles.lede}>{t('flocks_weekly_progress_lede')}</Text>

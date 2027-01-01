@@ -500,6 +500,8 @@ class FlockDetailView(APIView):
         flock = get_object_or_404(Flock, slug=slug)
         _require_admin(flock, request.user)
         if 'name' in request.data:
+            if flock.owner_id != request.user.id:
+                raise PermissionDenied('Only the owner can rename the flock.')
             name = (request.data.get('name') or '').strip()
             if not name:
                 raise ValidationError({'name': 'Required.'})
@@ -600,6 +602,23 @@ class FlockMembersView(APIView):
             'viewer_user_id': request.user.id,
             'can_leave': _can_leave_flock(flock, request.user),
         })
+
+
+class FlockMemberStatsView(APIView):
+    """GET — a member's Member stats, for fellow flock members only."""
+
+    authentication_classes = [JWTAuthentication]
+    permission_classes = [IsAuthenticated]
+
+    def get(self, request, slug, user_id):
+        from jizz.player_stats import member_stats_for_user
+
+        flock = get_object_or_404(Flock, slug=slug)
+        _require_member(flock, request.user)
+        membership = get_object_or_404(
+            FlockMembership.objects.select_related('user'), flock=flock, user_id=user_id
+        )
+        return Response(member_stats_for_user(membership.user, request=request))
 
 
 class FlockLeaveView(APIView):
@@ -1381,6 +1400,7 @@ def flock_challenge_history_page(request, public_token: str):
         {
             'missing': False,
             'flock_name': flock.name,
+            'flock_slug': flock.slug,
             'logo_url': _logo_url(flock, request),
             'chart_json': chart,
             'has_history': chart['challenge_count'] > 1,

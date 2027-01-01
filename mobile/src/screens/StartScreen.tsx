@@ -49,6 +49,7 @@ import {
   SHARED_GAME_DURATION_LABEL_KEYS,
   SharedGameError,
   type SharedGameDuration, addSharedGameToFlock } from '../api/sharedGames';
+import { FlockBackLink } from '../components/FlockBackLink';
 
 /** single/multi: live game in the lobby. share: everyone plays the same quiz by link, on their own time. */
 type PlayMode = 'single' | 'multi' | 'share';
@@ -752,9 +753,8 @@ export function StartScreen() {
       </AccessibleSheetModal>
 
       {flockSlug ? (
-        <View style={styles.flockBanner} testID="start.flock">
-          {preset.flockLogo ? <Image source={{ uri: preset.flockLogo }} style={styles.flockLogo} /> : null}
-          <Text style={styles.flockBannerText}>{t('flock_home_creating_for', { flock: preset.flockName ?? '' })}</Text>
+        <View testID="start.flock">
+          <FlockBackLink slug={flockSlug} name={preset.flockName} />
         </View>
       ) : !simple ? (
         <>
@@ -1068,9 +1068,6 @@ const styles = StyleSheet.create({
     backgroundColor: '#fff',
   },
   playModeChip: { flex: 1, justifyContent: 'center', paddingVertical: 12 },
-  flockBanner: { flexDirection: 'row', alignItems: 'center', gap: 12, marginTop: 20, marginBottom: 4 },
-  flockLogo: { width: 48, height: 48, borderRadius: 12 },
-  flockBannerText: { flex: 1, fontSize: 17, fontWeight: '700', color: colors.primary[800] },
   playModeHint: { fontSize: 14, color: colors.primary[700], marginTop: 8 },
   moreSettingsLink: { alignItems: 'center', paddingVertical: 16 },
   moreInfoLink: { alignSelf: 'flex-start', paddingVertical: 6 },

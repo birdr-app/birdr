@@ -31,6 +31,7 @@ import {
   type SharedGameQuestionStat,
   type SharedGameStats,
 } from '../api/sharedGames';
+import { FlockBackLink } from '../components/FlockBackLink';
 
 const ERROR_KEYS: Record<string, string> = {
   finished: 'shared_game_error_finished',
@@ -255,6 +256,9 @@ export function SharedGameDetailScreen() {
 
   return (
     <ScrollView style={styles.container} contentContainerStyle={styles.content} testID="sharedGame.screen">
+      {game.my_flocks?.filter((flock) => flock.shared).map((flock) => (
+        <FlockBackLink key={flock.slug} slug={flock.slug} name={flock.name} />
+      ))}
       <Text style={styles.summary}>{summary}</Text>
       <Text style={styles.status}>{statusText}</Text>
       <Text style={styles.muted}>

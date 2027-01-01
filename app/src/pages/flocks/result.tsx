@@ -19,7 +19,6 @@ import { useNavigate, useParams } from 'react-router-dom';
 import {
   buildFlockResultWebUrl,
   formatFlockResultShareMessage,
-  getFlockDetailPath,
   getFlockInvitePath,
   getFlockLeaderboardPath,
   getPublicFlockResult,
@@ -30,6 +29,7 @@ import { FlockShareBlock } from '../../components/flocks/share-block';
 import { BirdrArtImage } from '../../components/birdr-art-image';
 import { Page } from '../../shared/components/layout';
 import AppStoreBanner from '../../components/app-store-banner';
+import { FlockBackLink } from '../../components/flocks/back-link';
 
 export function FlockResultPage() {
   const { token = '' } = useParams<{ token: string }>();
@@ -120,6 +120,7 @@ export function FlockResultPage() {
       </Page.Header>
       <Page.Body>
         <Container maxW="container.md" py={4}>
+          <FlockBackLink slug={result.flock_slug} name={result.flock_name} />
           <VStack align="stretch" gap={6}>
             <Box borderWidth="1px" borderRadius="lg" p={6} bg="white" textAlign="center">
               <BirdrArtImage
@@ -193,14 +194,6 @@ export function FlockResultPage() {
                   }
                 >
                   <FormattedMessage id="flocks_view_leaderboard" defaultMessage="View leaderboard" />
-                </Button>
-              ) : null}
-              {result.flock_slug ? (
-                <Button
-                  variant="ghost"
-                  onClick={() => navigate(getFlockDetailPath(result.flock_slug))}
-                >
-                  <FormattedMessage id="back_to_flock" defaultMessage="Back to flock" />
                 </Button>
               ) : null}
             </Flex>

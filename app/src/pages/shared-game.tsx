@@ -46,6 +46,7 @@ import {
   type SharedGameQuestionStat,
   type SharedGameStats,
 } from '../api/sharedGames';
+import { FlockBackLink } from '../components/flocks/back-link';
 
 function Leaderboard({ entries }: { entries: SharedGameEntry[] }) {
   if (!entries.length) {
@@ -306,6 +307,9 @@ export function SharedGamePage() {
       </Page.Header>
       <Page.Body>
         <Container maxW="container.md" py={4}>
+          {game?.my_flocks?.filter((flock) => flock.shared).map((flock) => (
+            <FlockBackLink key={flock.slug} slug={flock.slug} name={flock.name} />
+          ))}
           {loading ? (
             <Flex justify="center" py={8}>
               <Spinner size="sm" color="primary.500" />

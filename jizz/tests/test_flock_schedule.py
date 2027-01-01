@@ -148,6 +148,30 @@ class FlockScheduleTests(TestCase):
         self.assertEqual(res.status_code, status.HTTP_200_OK, res.data)
         self.assertTrue(res.data['auto_renew_challenges'])
 
+    def test_only_owner_can_rename(self):
+        FlockMembership.objects.filter(flock=self.flock, user=self.member).update(role=FlockMembership.ROLE_ADMIN)
+        _auth(self.client, self.member)
+        res = self.client.patch('/api/flocks/owls/', {'name': 'Hawks'}, format='json')
+        self.assertEqual(res.status_code, status.HTTP_403_FORBIDDEN)
+        _auth(self.client, self.admin)
+        res = self.client.patch('/api/flocks/owls/', {'name': ' Barn owls '}, format='json')
+        self.assertEqual(res.status_code, status.HTTP_200_OK, res.data)
+        self.assertEqual((res.data['name'], res.data['slug']), ('Barn owls', 'owls'))
+
+    def test_member_stats_only_between_flock_members(self):
+        url = f'/api/flocks/owls/members/{self.quiet.id}/stats/'
+        _auth(self.client, self.member)
+        res = self.client.get(url)
+        self.assertEqual(res.status_code, status.HTTP_200_OK, res.data)
+        self.assertEqual(res.data['flocks_joined'], 1)
+        outsider = User.objects.create_user('out', password='x')
+        self.assertEqual(
+            self.client.get(f'/api/flocks/owls/members/{outsider.id}/stats/').status_code,
+            status.HTTP_404_NOT_FOUND,
+        )
+        _auth(self.client, outsider)
+        self.assertEqual(self.client.get(url).status_code, status.HTTP_403_FORBIDDEN)
+
     def test_member_toggles_own_notifications(self):
         _auth(self.client, self.member)
         self.assertTrue(self.client.get('/api/flocks/owls/').data['notifications_enabled'])

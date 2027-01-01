@@ -841,6 +841,7 @@
   "flock_minutes_left": "mancano {count} min",
   "flock_players_one": "1 giocatore",
   "flock_players": "{count} giocatori",
+  "save": "Salva",
   "flock_league_full": "Vedi la classifica",
   "league_players": "Giocatori",
   "flock_league_total_failed": "Impossibile caricare il totale."

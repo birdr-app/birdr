@@ -31,6 +31,10 @@ const {
 type Props = {
   isOpen: boolean;
   onClose: () => void;
+  /** Heading; defaults to "Member stats". */
+  title?: string;
+  /** Whose stats to load; defaults to your own. Keep it stable while open. */
+  load?: () => Promise<MemberStats>;
 };
 
 function StatRow({ label, value }: { label: React.ReactNode; value: React.ReactNode }) {
@@ -59,7 +63,7 @@ function Section({ title, children }: { title: React.ReactNode; children: React.
   );
 }
 
-export function MemberStatsModal({ isOpen, onClose }: Props) {
+export function MemberStatsModal({ isOpen, onClose, title, load = fetchMemberStats }: Props) {
   const intl = useIntl();
   const { appLanguage } = useContext(AppContext);
   const locale = appLanguage || 'en';
@@ -72,7 +76,8 @@ export function MemberStatsModal({ isOpen, onClose }: Props) {
     let cancelled = false;
     setLoading(true);
     setError(null);
-    fetchMemberStats()
+    setStats(null);
+    load()
       .then((data) => {
         if (!cancelled) setStats(data);
       })
@@ -88,7 +93,7 @@ export function MemberStatsModal({ isOpen, onClose }: Props) {
     return () => {
       cancelled = true;
     };
-  }, [isOpen]);
+  }, [isOpen, load]);
 
   const memberSince = stats?.member_since
     ? format(parseISO(stats.member_since), 'd MMM yyyy')
@@ -101,7 +106,7 @@ export function MemberStatsModal({ isOpen, onClose }: Props) {
         <DialogContent>
           <DialogHeader>
             <Heading size="md" m={0}>
-              <FormattedMessage id="member_stats" defaultMessage="Member stats" />
+              {title ?? <FormattedMessage id="member_stats" defaultMessage="Member stats" />}
             </Heading>
             <DialogCloseTrigger />
           </DialogHeader>

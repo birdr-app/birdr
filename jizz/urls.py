@@ -141,7 +141,7 @@ from jizz.flock_views import (
     FlockListCreateView,
     FlockDetailView,
     FlockProgressView,
-    FlockMembersView,
+    FlockMembersView, FlockMemberStatsView,
     FlockLeaveView,
     FlockMemberDetailView,
     FlockInviteRotateView,
@@ -729,6 +729,11 @@ urlpatterns = [
     path('api/flocks/<slug:slug>/standings/', FlockStandingsView.as_view(), name='flock-standings'),
     path('api/flocks/<slug:slug>/progress/', FlockProgressView.as_view(), name='flock-progress'),
     path('api/flocks/<slug:slug>/members/', FlockMembersView.as_view(), name='flock-members'),
+    path(
+        'api/flocks/<slug:slug>/members/<int:user_id>/stats/',
+        FlockMemberStatsView.as_view(),
+        name='flock-member-stats',
+    ),
     path(
         'api/flocks/<slug:slug>/members/<int:user_id>/',
         FlockMemberDetailView.as_view(),

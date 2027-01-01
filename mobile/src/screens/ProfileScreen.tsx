@@ -22,7 +22,6 @@ import { useAuth } from '../context/AuthContext';
 import { useProfile } from '../context/ProfileContext';
 import { useGame } from '../context/GameContext';
 import { useTranslation } from '../i18n/TranslationContext';
-import { getChallengeCountryName } from '../i18n/countryNames';
 import { setSpeciesLanguageIndependent } from '../i18n/speciesLanguagePreference';
 import { getProfile, updateProfile, updateProfileAvatar, getAvatarUrl, deleteAccount, type UserProfile } from '../api/profile';
 import { useVisualStyle } from '../context/VisualStyleContext';
@@ -37,8 +36,7 @@ import { speciesLanguageFromAppLocale } from '../i18n/appLocales';
 import { RateAppLink } from '../components/RateAppLink';
 import { colors } from '../theme';
 import { fetchLeagueOverview, type LeagueOverview } from '../api/league';
-import { fetchMemberStats, type MemberStats } from '../api/memberStats';
-import { BirdrLevelImage } from '../components/BirdrLevelImage';
+import { MemberStatsModal } from '../components/MemberStatsModal';
 import { LeagueCapsBadge } from '../components/LeagueCapsBadge';
 import { leagueFlag } from '../lib/league';
 
@@ -65,9 +63,6 @@ export function ProfileScreen() {
   const [languageModalVisible, setLanguageModalVisible] = useState(false);
   const [languageSearch, setLanguageSearch] = useState('');
   const [memberStatsVisible, setMemberStatsVisible] = useState(false);
-  const [memberStats, setMemberStats] = useState<MemberStats | null>(null);
-  const [memberStatsLoading, setMemberStatsLoading] = useState(false);
-  const [memberStatsError, setMemberStatsError] = useState<string | null>(null);
   const [avatarPreviewUri, setAvatarPreviewUri] = useState<string | null>(null);
   const [uploadingAvatar, setUploadingAvatar] = useState(false);
   const [deletingAccount, setDeletingAccount] = useState(false);
@@ -348,15 +343,6 @@ export function ProfileScreen() {
           style={styles.memberStatsButton}
           onPress={() => {
             setMemberStatsVisible(true);
-            setMemberStatsError(null);
-            setMemberStatsLoading(true);
-            fetchMemberStats()
-              .then(setMemberStats)
-              .catch((e: unknown) => {
-                setMemberStats(null);
-                setMemberStatsError(e instanceof Error ? e.message : t('member_stats_failed'));
-              })
-              .finally(() => setMemberStatsLoading(false));
           }}
         >
           <Text style={styles.memberStatsButtonText}>{t('member_stats')}</Text>
@@ -543,176 +529,7 @@ export function ProfileScreen() {
         </View>
       </Modal>
 
-      <Modal
-        visible={memberStatsVisible}
-        transparent
-        animationType="slide"
-        onRequestClose={() => setMemberStatsVisible(false)}
-      >
-        {/* Backdrop is a sibling layer, not a parent: a Pressable around the card swallows the
-            drag gestures the stats ScrollView needs. */}
-        <View style={styles.modalBackdrop}>
-          <Pressable
-            style={StyleSheet.absoluteFill}
-            onPress={() => setMemberStatsVisible(false)}
-            accessibilityLabel={t('close')}
-          />
-          <View style={[styles.modalContent, styles.memberStatsModal]}>
-            <Text style={styles.modalTitle}>{t('member_stats')}</Text>
-            {memberStatsLoading ? (
-              <ActivityIndicator color={colors.primary[500]} style={{ marginVertical: 24 }} />
-            ) : memberStatsError ? (
-              <Text style={styles.errorText}>{memberStatsError}</Text>
-            ) : memberStats ? (
-              <ScrollView style={styles.memberStatsScroll} contentContainerStyle={styles.memberStatsScrollContent}>
-                <View style={styles.statRow}>
-                  <Text style={styles.statLabel}>{t('member_since')}</Text>
-                  <Text style={styles.statValue}>
-                    {new Date(memberStats.member_since).toLocaleDateString(locale, {
-                      day: 'numeric',
-                      month: 'short',
-                      year: 'numeric',
-                    })}
-                  </Text>
-                </View>
-                <View style={styles.statRow}>
-                  <Text style={styles.statLabel}>{t('games_played')}</Text>
-                  <Text style={styles.statValue}>{memberStats.games_played}</Text>
-                </View>
-                <View style={styles.statRow}>
-                  <Text style={styles.statLabel}>{t('correct_answers')}</Text>
-                  <Text style={styles.statValue}>{memberStats.correct_answers}</Text>
-                </View>
-                <View style={styles.statRow}>
-                  <Text style={styles.statLabel}>{t('species_identified')}</Text>
-                  <Text style={styles.statValue}>{memberStats.species_identified}</Text>
-                </View>
-                {memberStats.best_score ? (
-                  <View style={styles.statRow}>
-                    <Text style={styles.statLabel}>{t('best_quiz_score')}</Text>
-                    <Text style={styles.statValue}>
-                      {memberStats.best_score.score.toLocaleString()}
-                      {memberStats.best_score.country_name
-                        ? ` · ${leagueFlag(memberStats.best_score.country_code)} ${memberStats.best_score.country_name}`
-                        : ''}
-                    </Text>
-                  </View>
-                ) : null}
-
-                <Text style={styles.statsSection}>{t('country_challenge')}</Text>
-                {memberStats.country_challenges.length === 0 ? (
-                  <Text style={styles.statEmpty}>{t('member_stats_no_challenge')}</Text>
-                ) : (
-                  memberStats.country_challenges.map((row) => (
-                    // Same card as the Country Challenge leaderboard: country, level, step, level icon.
-                    <View key={row.country_code} style={styles.challengeCard}>
-                      <View style={styles.challengeBody}>
-                        <Text style={styles.challengeCountry} numberOfLines={1}>
-                          {leagueFlag(row.country_code)}{' '}
-                          {getChallengeCountryName(
-                            {
-                              code: row.country_code,
-                              name: row.country_name,
-                              parent: row.parent_code,
-                              parent_name: row.parent_name,
-                              kind: row.country_kind,
-                            },
-                            locale,
-                          )}
-                        </Text>
-                        <Text style={styles.challengeLevel} numberOfLines={2}>
-                          {row.is_champion ? '🏆 ' : ''}
-                          {row.level_title}
-                        </Text>
-                        {row.step_label ? (
-                          <Text style={styles.challengeStep}>
-                            {row.step_total ? `${row.step_label} / ${row.step_total}` : row.step_label}
-                          </Text>
-                        ) : null}
-                      </View>
-                      <BirdrLevelImage
-                        iconUrl={row.level_icon_url}
-                        sequence={row.level_index}
-                        variant="plain"
-                        size={56}
-                      />
-                    </View>
-                  ))
-                )}
-
-                <Text style={styles.statsSection}>{t('survival')}</Text>
-                {memberStats.survival.best_streak > 0 ? (
-                  <>
-                    <View style={styles.statRow}>
-                      <Text style={styles.statLabel}>{t('best_survival_streak')}</Text>
-                      <Text style={styles.statValue}>
-                        {memberStats.survival.best_streak}
-                        {memberStats.survival.best_country_name
-                          ? ` · ${leagueFlag(memberStats.survival.best_country_code)} ${memberStats.survival.best_country_name}`
-                          : ''}
-                      </Text>
-                    </View>
-                    {memberStats.survival.records.slice(0, 5).map((row) => (
-                      <View key={row.country_code} style={styles.statRow}>
-                        <Text style={styles.statLabel}>
-                          {leagueFlag(row.country_code)} {row.country_name}
-                        </Text>
-                        <Text style={styles.statValue}>{t('survival_streak_n', { count: row.streak })}</Text>
-                      </View>
-                    ))}
-                  </>
-                ) : (
-                  <Text style={styles.statEmpty}>{t('member_stats_no_survival')}</Text>
-                )}
-
-                <Text style={styles.statsSection}>{t('national_league')}</Text>
-                {memberStats.national_league.memberships === 0 ? (
-                  <Text style={styles.statEmpty}>{t('member_stats_no_league')}</Text>
-                ) : (
-                  <>
-                    <View style={styles.statRow}>
-                      <Text style={styles.statLabel}>{t('league_quizzes_played')}</Text>
-                      <Text style={styles.statValue}>{memberStats.national_league.quizzes_played}</Text>
-                    </View>
-                    <View style={styles.statRow}>
-                      <Text style={styles.statLabel}>{t('daily_wins')}</Text>
-                      <Text style={styles.statValue}>{memberStats.national_league.daily_wins}</Text>
-                    </View>
-                    <View style={styles.statRow}>
-                      <Text style={styles.statLabel}>{t('week_champions')}</Text>
-                      <Text style={styles.statValue}>{memberStats.national_league.week_champions}</Text>
-                    </View>
-                    {memberStats.national_league.leagues.map((row) => (
-                      <View key={row.country_code} style={styles.statRow}>
-                        <Text style={styles.statLabel}>
-                          {row.flag || leagueFlag(row.country_code)} {row.country_name}
-                        </Text>
-                        <Text style={styles.statValue}>
-                          {[
-                            row.daily_wins > 0 ? t('daily_wins_n', { count: row.daily_wins }) : '',
-                            row.week_champions > 0 ? t('week_champions_n', { count: row.week_champions }) : '',
-                          ]
-                            .filter(Boolean)
-                            .join(' · ') || '—'}
-                        </Text>
-                      </View>
-                    ))}
-                  </>
-                )}
-
-                <Text style={styles.statsSection}>{t('flocks')}</Text>
-                <View style={styles.statRow}>
-                  <Text style={styles.statLabel}>{t('flocks_joined')}</Text>
-                  <Text style={styles.statValue}>{memberStats.flocks_joined}</Text>
-                </View>
-              </ScrollView>
-            ) : null}
-            <TouchableOpacity style={styles.modalClose} onPress={() => setMemberStatsVisible(false)}>
-              <Text style={styles.modalCloseText}>{t('close')}</Text>
-            </TouchableOpacity>
-          </View>
-        </View>
-      </Modal>
+      <MemberStatsModal visible={memberStatsVisible} onClose={() => setMemberStatsVisible(false)} />
 
     </ScrollView>
     {saveToast != null ? (
@@ -745,68 +562,6 @@ const styles = StyleSheet.create({
     fontWeight: '600',
     color: colors.primary[700],
     textAlign: 'center',
-  },
-  challengeCard: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: 8,
-    backgroundColor: '#fff',
-    borderRadius: 12,
-    borderWidth: 1,
-    borderColor: colors.primary[200],
-    paddingVertical: 10,
-    paddingLeft: 12,
-    paddingRight: 6,
-    marginBottom: 8,
-  },
-  challengeBody: { flex: 1, minWidth: 0 },
-  challengeCountry: { fontSize: 13, color: colors.primary[700], marginBottom: 4 },
-  challengeLevel: { fontSize: 16, fontWeight: '600', color: colors.primary[800] },
-  challengeStep: { fontSize: 14, color: colors.primary[600], marginTop: 2 },
-  memberStatsModal: {
-    maxHeight: '85%',
-  },
-  memberStatsScroll: {
-    maxHeight: 420,
-  },
-  memberStatsScrollContent: {
-    paddingBottom: 8,
-  },
-  statRow: {
-    flexDirection: 'row',
-    justifyContent: 'space-between',
-    alignItems: 'flex-start',
-    gap: 12,
-    paddingVertical: 6,
-  },
-  statLabel: {
-    flex: 1,
-    fontSize: 14,
-    color: colors.primary[700],
-  },
-  statValue: {
-    fontSize: 14,
-    fontWeight: '600',
-    color: colors.primary[900],
-    textAlign: 'right',
-    maxWidth: '55%',
-  },
-  statHint: {
-    fontSize: 12,
-    color: colors.primary[500],
-    marginTop: 2,
-  },
-  statEmpty: {
-    fontSize: 13,
-    color: colors.primary[500],
-    marginBottom: 8,
-  },
-  statsSection: {
-    fontSize: 15,
-    fontWeight: '700',
-    color: colors.primary[800],
-    marginTop: 14,
-    marginBottom: 4,
   },
   screenRoot: { flex: 1, backgroundColor: '#fff' },
   container: { flex: 1, backgroundColor: '#fff' },

@@ -26,6 +26,7 @@ import { useVisualStyle } from '../context/VisualStyleContext';
 import { useGameModes } from '../context/GameModesContext';
 import { useReviewPrompt } from '../hooks/useReviewPrompt';
 import { isGoodAccuracy } from '../game/reviewPrompt';
+import { FlockBackLink } from '../components/FlockBackLink';
 
 type ResultParams = {
   resultToken?: string;
@@ -195,6 +196,7 @@ export function FlockChallengeResultScreen() {
 
   return (
     <ScrollView style={styles.container} contentContainerStyle={styles.content}>
+      <FlockBackLink slug={display.flockSlug || flockSlug} name={display.flockName} onPress={handleBack} />
       <GameArtImage
         source={getFlockImage('leaderboard', visualStyle)}
         style={styles.heroImage}
@@ -243,10 +245,6 @@ export function FlockChallengeResultScreen() {
           <Text style={styles.secondaryButtonText}>{t('flocks_view_leaderboard')}</Text>
         </TouchableOpacity>
       ) : null}
-
-      <TouchableOpacity style={styles.linkButton} onPress={handleBack}>
-        <Text style={styles.linkButtonText}>{t('back_to_flock')}</Text>
-      </TouchableOpacity>
     </ScrollView>
   );
 }

@@ -173,8 +173,9 @@
         {% if logo_url %}
           <img class="logo" src="{{ logo_url }}" alt="">
         {% endif %}
-        <h1>{{ flock_name }}</h1>
+        <h1>Progress</h1>
       </div>
+      <p><a href="/flocks/{{ flock_slug }}">‹ {{ flock_name }}</a></p>
       <p class="lede">Scores, rank, and cumulative correct answers across weekly challenges.</p>
       {% if has_history %}
         <div class="chart-block">

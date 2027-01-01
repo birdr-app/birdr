@@ -10,6 +10,7 @@ import {
   RefreshControl,
   Alert,
   Switch,
+  TextInput,
   AppState,
 } from 'react-native';
 import FontAwesome5 from '@expo/vector-icons/FontAwesome5';
@@ -47,6 +48,9 @@ export function FlockDetailScreen() {
   const { loadGame, setGame } = useGame();
 
   const [flock, setFlock] = useState<Flock | null>(null);
+  // null = untouched, so the field follows the flock's name.
+  const [nameDraft, setNameDraft] = useState<string | null>(null);
+  const [savingName, setSavingName] = useState(false);
   const [challengeDetail, setChallengeDetail] = useState<FlockChallengeDetail | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
@@ -102,6 +106,21 @@ export function FlockDetailScreen() {
       Alert.alert(t('error'), e instanceof Error ? e.message : t('failed_load'));
     } finally {
       setSavingSetting(null);
+    }
+  };
+
+  const saveName = async () => {
+    const name = nameDraft?.trim();
+    if (!slug || !name || name === flock?.name) return;
+    setSavingName(true);
+    try {
+      const saved = await updateFlock(slug, { name });
+      setFlock((f) => ({ ...f, ...saved }));
+      setNameDraft(null);
+    } catch (e) {
+      Alert.alert(t('error'), e instanceof Error ? e.message : t('failed_load'));
+    } finally {
+      setSavingName(false);
     }
   };
 
@@ -444,6 +463,29 @@ export function FlockDetailScreen() {
         contentStyle={styles.modalContent}
       >
         <Text style={styles.modalTitle} accessibilityRole="header">{t('flock_home_settings')}</Text>
+          {flock.is_owner ? (
+            <View style={styles.nameRow}>
+              <TextInput
+                style={styles.nameInput}
+                value={nameDraft ?? flock.name}
+                onChangeText={setNameDraft}
+                onSubmitEditing={() => void saveName()}
+                returnKeyType="done"
+                maxLength={120}
+                accessibilityLabel={t('flock_name_placeholder')}
+                testID="flock.name"
+              />
+              {nameDraft?.trim() && nameDraft.trim() !== flock.name ? (
+                <TouchableOpacity onPress={() => void saveName()} disabled={savingName} accessibilityRole="button" testID="flock.name.save">
+                  {savingName ? (
+                    <ActivityIndicator size="small" color={colors.primary[500]} />
+                  ) : (
+                    <Text style={styles.linkText}>{t('save')}</Text>
+                  )}
+                </TouchableOpacity>
+              ) : null}
+            </View>
+          ) : null}
           <View style={styles.switchRow}>
             <View style={styles.switchText}>
               <Text style={styles.switchTitle}>{t('flock_notifications')}</Text>
@@ -542,6 +584,17 @@ const styles = StyleSheet.create({
     alignItems: 'center',
   },
   secondaryButtonText: { fontSize: 16, fontWeight: '700', color: colors.primary[700] },
+  nameRow: { flexDirection: 'row', alignItems: 'center', gap: 12, paddingVertical: 8 },
+  nameInput: {
+    flex: 1,
+    borderWidth: 1,
+    borderColor: colors.primary[200],
+    borderRadius: 8,
+    paddingHorizontal: 12,
+    paddingVertical: 10,
+    fontSize: 16,
+    color: colors.primary[800],
+  },
   switchRow: { flexDirection: 'row', alignItems: 'center', gap: 12, paddingVertical: 12 },
   switchRowDivider: { borderTopWidth: 1, borderTopColor: colors.primary[100] },
   switchText: { flex: 1, gap: 2 },

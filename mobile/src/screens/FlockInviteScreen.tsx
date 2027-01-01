@@ -24,6 +24,7 @@ import { colors } from '../theme';
 import { getFlockImage } from '../constants/birdrFlockImages';
 import { GameArtImage } from '../components/GameArtImage';
 import { useVisualStyle } from '../context/VisualStyleContext';
+import { FlockBackLink } from '../components/FlockBackLink';
 
 export function FlockInviteScreen() {
   const navigation = useNavigation();
@@ -105,7 +106,7 @@ export function FlockInviteScreen() {
       refreshControl={<RefreshControl refreshing={loading} onRefresh={load} />}
     >
       <Text style={styles.title}>{t('flock_invite_members')}</Text>
-      {flock ? <Text style={styles.meta}>{flock.name}</Text> : null}
+      <FlockBackLink slug={slug} name={flock?.name} />
       {error ? <Text style={styles.errorText}>{error}</Text> : null}
 
       <GameArtImage source={getFlockImage('invite', visualStyle)} style={styles.heroImage} resizeMode="contain" />
@@ -150,12 +151,6 @@ export function FlockInviteScreen() {
         <Text style={styles.meta}>{t('flocks_invite_unavailable')}</Text>
       )}
 
-      <TouchableOpacity
-        style={styles.linkButton}
-        onPress={() => (navigation as any).navigate('FlockDetail', { slug })}
-      >
-        <Text style={styles.linkButtonText}>{t('back_to_flock')}</Text>
-      </TouchableOpacity>
     </ScrollView>
   );
 }

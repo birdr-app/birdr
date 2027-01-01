@@ -10,6 +10,7 @@ import {
   Flex,
   Heading,
   Image,
+  Input,
   Spinner,
   Switch,
   Text,
@@ -55,6 +56,9 @@ export function FlockDetailPage() {
   const logoInputRef = useRef<HTMLInputElement>(null);
 
   const [flock, setFlock] = useState<Flock | null>(null);
+  // null = untouched, so the field follows the flock's name.
+  const [nameDraft, setNameDraft] = useState<string | null>(null);
+  const [savingName, setSavingName] = useState(false);
   const [savingSetting, setSavingSetting] = useState<'notifications' | 'renew' | null>(null);
 
   const toggleNotifications = async (value: boolean) => {
@@ -123,6 +127,22 @@ export function FlockDetailPage() {
   useEffect(() => {
     void load();
   }, [load]);
+
+  const saveName = async () => {
+    const name = nameDraft?.trim();
+    if (!slug || !name) return;
+    setSavingName(true);
+    setError(null);
+    try {
+      const saved = await updateFlock(slug, { name });
+      setFlock((f) => ({ ...f, ...saved }));
+      setNameDraft(null);
+    } catch (err: unknown) {
+      setError(err instanceof Error ? err.message : 'Failed to update flock');
+    } finally {
+      setSavingName(false);
+    }
+  };
 
   const handleCreateChallenge = async () => {
     if (!slug) return;
@@ -320,6 +340,37 @@ export function FlockDetailPage() {
 
           {flock.is_member && settingsOpen ? (
             <Box data-testid="flock-settings" bg="white" borderWidth="2px" borderColor="primary.200" borderRadius="xl" px={4} py={2} mb={4}>
+              {flock.is_owner ? (
+                <Box py={2} borderBottomWidth="1px" borderColor="primary.100">
+                  <Text fontWeight="700" color="primary.800" mb={1}>
+                    <FormattedMessage id="flocks_name" defaultMessage="Flock name" />
+                  </Text>
+                  <Flex
+                    as="form"
+                    gap={2}
+                    onSubmit={(e: React.FormEvent) => {
+                      e.preventDefault();
+                      void saveName();
+                    }}
+                  >
+                    <Input
+                      value={nameDraft ?? flock.name}
+                      onChange={(e) => setNameDraft(e.target.value)}
+                      maxLength={120}
+                      aria-label={intl.formatMessage({ id: 'flocks_name', defaultMessage: 'Flock name' })}
+                      data-testid="flock-name-input"
+                    />
+                    <Button
+                      type="submit"
+                      colorPalette="primary"
+                      loading={savingName}
+                      disabled={!nameDraft?.trim() || nameDraft.trim() === flock.name}
+                    >
+                      <FormattedMessage id="save" defaultMessage="Save" />
+                    </Button>
+                  </Flex>
+                </Box>
+              ) : null}
               <Flex justify="space-between" align="center" gap={4} py={2}>
                 <Box>
                   <Text fontWeight="700" color="primary.800">
