@@ -279,9 +279,6 @@
   "flock_home_challenge_title": "Certamen: {name}",
   "flock_league": "Certamen gregis",
   "flock_league_quiz": "Quaestio huius hebdomadis · aves: {count}",
-  "flock_league_players": "Hac hebdomade luserunt: {count}",
-  "flock_league_your_rank": "Locus tuus",
-  "flock_league_your_score": "Puncta tua",
   "flock_league_this_week": "Haec hebdomas",
   "flock_league_total": "Summa",
   "flock_league_total_hint": "Praemia hebdomadum confectarum",
@@ -293,7 +290,7 @@
   "flock_minutes_left": "minutae restant: {count}",
   "flock_players_one": "1 lusor",
   "flock_players": "lusores: {count}",
-  "flock_league_full": "Tabula tota",
+  "flock_league_full": "Tabulam inspice",
   "league_players": "Lusores",
   "flock_league_total_failed": "Summa onerari non potuit."
 }

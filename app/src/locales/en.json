@@ -978,9 +978,6 @@
   "flock_home_challenge_title": "{name}'s challenge",
   "flock_league": "Flock league",
   "flock_league_quiz": "This week's quiz · {count} birds",
-  "flock_league_players": "Played this week: {count}",
-  "flock_league_your_rank": "Your rank",
-  "flock_league_your_score": "Your score",
   "flock_league_this_week": "This week",
   "flock_league_total": "Total",
   "flock_league_total_hint": "Medals from finished weeks",
@@ -992,7 +989,7 @@
   "flock_minutes_left": "{count} min left",
   "flock_players_one": "1 player",
   "flock_players": "{count} players",
-  "flock_league_full": "Full leaderboard",
+  "flock_league_full": "View leaderboard",
   "league_players": "Players",
   "flock_league_total_failed": "Could not load the totals."
 }

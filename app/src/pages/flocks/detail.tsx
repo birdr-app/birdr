@@ -39,7 +39,7 @@ import {
 } from '../../api/flocks';
 import { authService } from '../../api/services/auth.service';
 import { FlockExtraGames } from '../../components/flocks/extra-games';
-import { FlockFaces, FlockLately, FlockRankRow } from '../../components/flocks/home';
+import { FlockFaces, FlockLately } from '../../components/flocks/home';
 import { timeLeftLabel } from '../../components/flocks/time-left';
 import { getSharedGamePath } from '../../api/sharedGames';
 import { Page } from '../../shared/components/layout';
@@ -271,9 +271,11 @@ export function FlockDetailPage() {
 
   const challenge = flock.active_challenge;
   const board = challengeDetail?.leaderboard;
-  const podium = board?.top.slice(0, 3) ?? [];
   const me = board?.me ?? null;
-  const rows = me && !podium.some((row) => row.user_id === me.user_id) ? [...podium, me] : podium;
+  const attempt = challengeDetail?.my_ranked_attempt;
+  const players = board?.total_participants ?? 0;
+  const openLeaderboard = () =>
+    navigate(challenge ? getFlockLeaderboardPath(slug, challenge.id) : getFlockLatestLeaderboardPath(slug));
 
   return (
     <Page>
@@ -448,21 +450,18 @@ export function FlockDetailPage() {
                 <Text fontWeight="700" color="primary.100" mb={2}>
                   <FormattedMessage id="flock_league_quiz" defaultMessage="This week's quiz · {count} birds" values={{ count: challenge.length }} />
                 </Text>
-                {challengeDetail?.my_ranked_attempt ? (
-                  <Flex
-                    as="button"
-                    direction="column"
-                    align="center"
-                    cursor="pointer"
-                    onClick={() => navigate(getFlockResultPath(challengeDetail.my_ranked_attempt!.result_token))}
+                {me || attempt ? (
+                  <Text
+                    as={attempt ? 'button' : 'p'}
+                    fontSize="4xl"
+                    fontWeight="800"
+                    color="#fcd34d"
+                    cursor={attempt ? 'pointer' : undefined}
+                    onClick={attempt ? () => navigate(getFlockResultPath(attempt.result_token)) : undefined}
                   >
-                    <Text fontSize="4xl" fontWeight="800" color="#fcd34d">
-                      {challengeDetail.my_ranked_attempt.correct_count}/{challenge.length}
-                    </Text>
-                    <Text fontSize="sm" textDecoration="underline" color="primary.100">
-                      <FormattedMessage id="flocks_view_result" defaultMessage="View result" />
-                    </Text>
-                  </Flex>
+                    {me ? `#${me.rank}  ` : ''}
+                    {me ? `${me.correct_count}/${me.length}` : `${attempt!.correct_count}/${challenge.length}`}
+                  </Text>
                 ) : null}
                 {challenge.status === 'active' && flock.is_member && challengeDetail?.can_play_ranked ? (
                   <Button w="full" size="lg" bg="#fbbf24" color="primary.900" loading={startingPlay} onClick={() => void handleStart()}>
@@ -474,39 +473,18 @@ export function FlockDetailPage() {
                     <FormattedMessage id="flocks_continue_game" defaultMessage="Continue game" />
                   </Button>
                 ) : null}
-                <Text fontSize="sm" fontWeight="600" color="primary.100" mt={2}>{timeLeftLabel(challenge.ends_at, intl)}</Text>
-                <Text fontSize="sm" color="primary.200">
-                  <FormattedMessage id="flock_league_players" defaultMessage="Played this week: {count}" values={{ count: board?.total_participants ?? 0 }} />
+                <Text fontSize="sm" fontWeight="600" color="primary.100" mt={2}>
+                  {[
+                    players === 1
+                      ? intl.formatMessage({ id: 'flock_players_one', defaultMessage: '1 player' })
+                      : intl.formatMessage({ id: 'flock_players', defaultMessage: '{count} players' }, { count: players }),
+                    timeLeftLabel(challenge.ends_at, intl),
+                  ].filter(Boolean).join(' · ')}
                 </Text>
+                <Button variant="plain" color="primary.100" textDecoration="underline" mt={1} onClick={openLeaderboard}>
+                  <FormattedMessage id="flock_league_full" defaultMessage="View leaderboard" />
+                </Button>
               </Flex>
-
-              <Flex gap={2} mt={4}>
-                {[
-                  { id: 'flock_league_your_rank', value: me ? `#${me.rank}` : '–' },
-                  { id: 'flock_league_your_score', value: me ? `${me.correct_count}/${me.length}` : '–' },
-                  { id: 'league_players', value: String(board?.total_participants ?? 0) },
-                ].map((stat) => (
-                  <Box key={stat.id} flex="1" textAlign="center" borderWidth="1px" borderColor="primary.200" borderRadius="xl" py={3}>
-                    <Text fontSize="2xl" fontWeight="800" color="primary.800">{stat.value}</Text>
-                    <Text fontSize="xs" fontWeight="600" color="primary.600">
-                      <FormattedMessage id={stat.id} />
-                    </Text>
-                  </Box>
-                ))}
-              </Flex>
-
-              <Heading size="sm" mt={5} mb={2}>
-                <FormattedMessage id="flock_league_this_week" defaultMessage="This week" />
-              </Heading>
-              {rows.length ? (
-                rows.map((row) => (
-                  <FlockRankRow key={row.user_id} rank={row.rank} name={row.display_name} value={row.score_label} mine={row.user_id === me?.user_id} />
-                ))
-              ) : (
-                <Text fontSize="sm" color="primary.700" textAlign="center">
-                  <FormattedMessage id="flocks_leaderboard_empty" defaultMessage="No scores yet." />
-                </Text>
-              )}
             </>
           ) : (
             <Box>
@@ -520,17 +498,12 @@ export function FlockDetailPage() {
               ) : null}
             </Box>
           )}
-          <Button
-            variant="outline"
-            colorPalette="primary"
-            w="full"
-            mt={2}
-            mb={6}
-            onClick={() => navigate(challenge ? getFlockLeaderboardPath(slug, challenge.id) : getFlockLatestLeaderboardPath(slug))}
-          >
-            <FormattedMessage id="flock_league_full" defaultMessage="Full leaderboard" />
-          </Button>
-
+          {!challenge ? (
+            <Button variant="outline" colorPalette="primary" w="full" mt={2} onClick={openLeaderboard}>
+              <FormattedMessage id="flock_league_full" defaultMessage="View leaderboard" />
+            </Button>
+          ) : null}
+          <Box mb={6} />
           {flock.is_member ? (
             <>
               <FlockExtraGames

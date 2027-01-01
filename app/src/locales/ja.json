@@ -830,9 +830,6 @@
   "flock_home_challenge_title": "{name}さんのチャレンジ",
   "flock_league": "群れリーグ",
   "flock_league_quiz": "今週のクイズ · {count}種",
-  "flock_league_players": "今週の参加者：{count}",
-  "flock_league_your_rank": "あなたの順位",
-  "flock_league_your_score": "あなたの成績",
   "flock_league_this_week": "今週",
   "flock_league_total": "通算",
   "flock_league_total_hint": "終了した週のメダル",
@@ -844,7 +841,7 @@
   "flock_minutes_left": "残り{count}分",
   "flock_players_one": "1人",
   "flock_players": "{count}人",
-  "flock_league_full": "すべての順位",
+  "flock_league_full": "順位を見る",
   "league_players": "参加者",
   "flock_league_total_failed": "通算成績を読み込めませんでした。"
 }

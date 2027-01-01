@@ -830,9 +830,6 @@
   "flock_home_challenge_title": "Sfida di {name}",
   "flock_league": "Campionato del flock",
   "flock_league_quiz": "Quiz della settimana · {count} uccelli",
-  "flock_league_players": "Hanno giocato questa settimana: {count}",
-  "flock_league_your_rank": "Il tuo posto",
-  "flock_league_your_score": "Il tuo punteggio",
   "flock_league_this_week": "Questa settimana",
   "flock_league_total": "Totale",
   "flock_league_total_hint": "Medaglie delle settimane concluse",
@@ -844,7 +841,7 @@
   "flock_minutes_left": "mancano {count} min",
   "flock_players_one": "1 giocatore",
   "flock_players": "{count} giocatori",
-  "flock_league_full": "Classifica completa",
+  "flock_league_full": "Vedi la classifica",
   "league_players": "Giocatori",
   "flock_league_total_failed": "Impossibile caricare il totale."
 }

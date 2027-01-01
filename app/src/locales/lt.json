@@ -968,9 +968,6 @@
   "flock_home_challenge_title": "{name} iššūkis",
   "flock_league": "Būrio lyga",
   "flock_league_quiz": "Šios savaitės viktorina · paukščių: {count}",
-  "flock_league_players": "Šią savaitę žaidė: {count}",
-  "flock_league_your_rank": "Jūsų vieta",
-  "flock_league_your_score": "Jūsų rezultatas",
   "flock_league_this_week": "Ši savaitė",
   "flock_league_total": "Iš viso",
   "flock_league_total_hint": "Baigtų savaičių medaliai",
@@ -982,7 +979,7 @@
   "flock_minutes_left": "liko {count} min.",
   "flock_players_one": "1 žaidėjas",
   "flock_players": "žaidėjų: {count}",
-  "flock_league_full": "Visa lentelė",
+  "flock_league_full": "Peržiūrėti lentelę",
   "league_players": "Žaidėjai",
   "flock_league_total_failed": "Nepavyko įkelti bendrų rezultatų."
 }

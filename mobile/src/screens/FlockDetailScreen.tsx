@@ -32,7 +32,7 @@ import {
 } from '../api/flocks';
 import { resolveMediaUrl } from '../api/config';
 import { FlockExtraGames } from '../components/SharedGameFlocks';
-import { FlockFaces, FlockLately, FlockRankRow } from '../components/FlockHome';
+import { FlockFaces, FlockLately } from '../components/FlockHome';
 import { timeLeftLabel } from '../utils/timeLeft';
 import { AccessibleSheetModal } from '../components/AccessibleSheetModal';
 import { getCountryDisplayName } from '../i18n/countryNames';
@@ -318,9 +318,9 @@ export function FlockDetailScreen() {
   const logoUri = resolveMediaUrl(flock.logo_url);
   const go = (name: string, params?: object) => (navigation as any).navigate(name, params);
   const board = challengeDetail?.leaderboard;
-  const podium = board?.top.slice(0, 3) ?? [];
   const me = board?.me ?? null;
-  const rows = me && !podium.some((row) => row.user_id === me.user_id) ? [...podium, me] : podium;
+  const attempt = challengeDetail?.my_ranked_attempt;
+  const players = board?.total_participants ?? 0;
   const createChallenge = () => go('Start', {
     flockSlug: flock.slug,
     flockName: flock.name,
@@ -376,14 +376,15 @@ export function FlockDetailScreen() {
         <>
           <View style={styles.now} testID="flock.now">
             <Text style={styles.nowKicker}>{t('flock_league_quiz', { count: challenge.length })}</Text>
-            {challengeDetail?.my_ranked_attempt ? (
+            {me || attempt ? (
               <TouchableOpacity
-                style={styles.nowResult}
-                onPress={() => go('FlockChallengeResult', { resultToken: challengeDetail.my_ranked_attempt!.result_token, flockSlug: slug })}
-                accessibilityRole="button"
+                disabled={!attempt}
+                onPress={() => go('FlockChallengeResult', { resultToken: attempt!.result_token, flockSlug: slug })}
+                accessibilityRole={attempt ? 'button' : 'text'}
               >
-                <Text style={styles.nowScore}>{challengeDetail.my_ranked_attempt.correct_count}/{challenge.length}</Text>
-                <Text style={styles.nowResultLink}>{t('flocks_view_result')}</Text>
+                <Text style={styles.nowScore}>
+                  {me ? `#${me.rank}  ${me.correct_count}/${me.length}` : `${attempt!.correct_count}/${challenge.length}`}
+                </Text>
               </TouchableOpacity>
             ) : null}
             {challenge.status === 'active' && flock.is_member && challengeDetail?.can_play_ranked ? (
@@ -396,37 +397,16 @@ export function FlockDetailScreen() {
                 <Text style={styles.playButtonText}>{t('flock_continue_game')}</Text>
               </TouchableOpacity>
             ) : null}
-            <Text style={styles.countdown}>{timeLeftLabel(challenge.ends_at, t)}</Text>
-            <Text style={styles.nowPlayers}>{t('flock_league_players', { count: board?.total_participants ?? 0 })}</Text>
+            <Text style={styles.countdown}>
+              {[
+                players === 1 ? t('flock_players_one') : t('flock_players', { count: players }),
+                timeLeftLabel(challenge.ends_at, t),
+              ].filter(Boolean).join(' · ')}
+            </Text>
+            <TouchableOpacity style={styles.nowLink} onPress={openLeaderboard} accessibilityRole="button" testID="flock.leaderboard">
+              <Text style={styles.nowLinkText}>{t('flock_league_full')}</Text>
+            </TouchableOpacity>
           </View>
-
-          <View style={styles.statsRow}>
-            {[
-              [me ? `#${me.rank}` : '–', t('flock_league_your_rank')],
-              [me ? `${me.correct_count}/${me.length}` : '–', t('flock_league_your_score')],
-              [String(board?.total_participants ?? 0), t('league_players')],
-            ].map(([value, label]) => (
-              <View key={label} style={styles.statBox}>
-                <Text style={styles.statValue}>{value}</Text>
-                <Text style={styles.statLabel}>{label}</Text>
-              </View>
-            ))}
-          </View>
-
-          <Text style={styles.sectionTitle}>{t('flock_league_this_week')}</Text>
-          {rows.length ? (
-            rows.map((row) => (
-              <FlockRankRow
-                key={row.user_id}
-                rank={row.rank}
-                name={row.display_name}
-                value={row.score_label}
-                mine={row.user_id === me?.user_id}
-              />
-            ))
-          ) : (
-            <Text style={styles.empty}>{t('league_no_scores_yet')}</Text>
-          )}
         </>
       ) : (
         <View style={styles.now}>
@@ -438,9 +418,11 @@ export function FlockDetailScreen() {
           ) : null}
         </View>
       )}
-      <TouchableOpacity style={styles.secondaryButton} onPress={openLeaderboard} accessibilityRole="button" testID="flock.leaderboard">
-        <Text style={styles.secondaryButtonText}>{t('flock_league_full')}</Text>
-      </TouchableOpacity>
+      {!challenge ? (
+        <TouchableOpacity style={styles.secondaryButton} onPress={openLeaderboard} accessibilityRole="button" testID="flock.leaderboard">
+          <Text style={styles.secondaryButtonText}>{t('flock_league_full')}</Text>
+        </TouchableOpacity>
+      ) : null}
 
       {flock.is_member ? (
         <>
@@ -536,9 +518,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
   },
   nowKicker: { fontSize: 15, fontWeight: '700', color: colors.primary[100], marginBottom: 10 },
-  nowResult: { alignItems: 'center' },
   nowScore: { fontSize: 36, fontWeight: '800', color: '#fcd34d' },
-  nowResultLink: { fontSize: 14, fontWeight: '600', color: colors.primary[200], textDecorationLine: 'underline' },
   playButton: {
     alignSelf: 'stretch',
     backgroundColor: colors.primary[400],
@@ -550,19 +530,8 @@ const styles = StyleSheet.create({
   playButtonText: { fontSize: 20, fontWeight: '800', color: colors.primary[900] },
   countdown: { fontSize: 14, fontWeight: '600', color: colors.primary[200], marginTop: 10 },
   nowPlayers: { fontSize: 13, color: colors.primary[300], marginTop: 4 },
-  statsRow: { flexDirection: 'row', gap: 10, marginTop: 16 },
-  statBox: {
-    flex: 1,
-    alignItems: 'center',
-    paddingVertical: 12,
-    borderRadius: 12,
-    borderWidth: 1,
-    borderColor: colors.primary[200],
-  },
-  statValue: { fontSize: 22, fontWeight: '800', color: colors.primary[800] },
-  statLabel: { fontSize: 12, fontWeight: '600', color: colors.primary[600], textAlign: 'center', marginTop: 2 },
-  sectionTitle: { fontSize: 18, fontWeight: '700', color: colors.primary[800], marginTop: 20, marginBottom: 8 },
-  empty: { fontSize: 14, color: colors.primary[600], textAlign: 'center', marginVertical: 8 },
+  nowLink: { marginTop: 4, paddingVertical: 8, paddingHorizontal: 12 },
+  nowLinkText: { fontSize: 14, fontWeight: '600', color: colors.primary[200], textDecorationLine: 'underline' },
   secondaryButton: {
     marginTop: 6,
     marginBottom: 8,
