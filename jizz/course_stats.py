@@ -9,7 +9,7 @@ from __future__ import annotations
 
 from datetime import date, datetime, timedelta
 
-from django.db.models import Count, Sum
+from django.db.models import Count, Max, Sum
 from django.utils import timezone
 
 from jizz.games_played_stats import Granularity, _TRUNC, _period_start, iter_periods, normalize_range
@@ -18,6 +18,8 @@ from jizz.models import CourseBirdResult, CourseLessonResult, Species
 # A bird needs this many answers before its error rate says anything.
 MIN_ANSWERS_HARDEST = 10
 HARDEST_BIRDS = 10
+# An unfinished player who has done nothing in a course for this long counts as stopped.
+STOPPED_AFTER_DAYS = 14
 
 
 def _course_rows() -> list[dict]:
@@ -30,12 +32,30 @@ def _percent(part: float, whole: float) -> float | None:
     return round(100 * part / whole, 1) if whole else None
 
 
+def _where_unfinished(lessons, birds, course_lessons: int, since: datetime) -> tuple[dict, dict]:
+    """Unfinished players by the furthest lesson they completed: (stopped, still going).
+
+    Still going means any lesson or practice activity since ``since``.
+    """
+    practised = dict(birds.values('user_id').annotate(last=Max('last_seen')).values_list('user_id', 'last'))
+    stopped: dict[int, int] = {}
+    going: dict[int, int] = {}
+    for row in lessons.values('user_id').annotate(done=Count('id'), furthest=Max('week'), last=Max('updated_at')):
+        if row['done'] >= course_lessons:
+            continue
+        last = max(row['last'], practised.get(row['user_id'], row['last']))
+        bucket = going if last >= since else stopped
+        bucket[row['furthest']] = bucket.get(row['furthest'], 0) + 1
+    return stopped, going
+
+
 def course_stats_payload(start: date, end: date, *, granularity: Granularity = 'month') -> dict:
     start, end = normalize_range(start, end, granularity=granularity)
     start_dt = timezone.make_aware(datetime.combine(start, datetime.min.time()))
     end_dt = timezone.make_aware(datetime.combine(end, datetime.max.time()))
     now = timezone.now()
     week_ago, month_ago = now - timedelta(days=7), now - timedelta(days=30)
+    stopped_since = now - timedelta(days=STOPPED_AFTER_DAYS)
     trunc = _TRUNC[granularity]('completed_at')
 
     periods = [p.isoformat() for p in iter_periods(start, end, granularity)]
@@ -54,6 +74,8 @@ def course_stats_payload(start: date, end: date, *, granularity: Granularity = '
         per_player = list(lessons.values('user_id').annotate(done=Count('id')).values_list('done', flat=True))
         finished = sum(1 for done in per_player if done >= row['lessons'])
 
+        stopped, going = _where_unfinished(lessons, birds, row['lessons'], stopped_since)
+
         funnel = []
         for week_row in lessons.values('week').annotate(
             players=Count('user_id', distinct=True), score=Sum('score'), total=Sum('total'),
@@ -62,6 +84,8 @@ def course_stats_payload(start: date, end: date, *, granularity: Granularity = '
                 'week': week_row['week'],
                 'players': week_row['players'],
                 'average_score': _percent(week_row['score'] or 0, week_row['total'] or 0),
+                'stopped_here': stopped.get(week_row['week'], 0),
+                'going_here': going.get(week_row['week'], 0),
             })
         first = funnel[0]['players'] if funnel else 0
         for item in funnel:
@@ -107,6 +131,8 @@ def course_stats_payload(start: date, end: date, *, granularity: Granularity = '
             'lessons_in_range': in_range.count(),
             'average_lessons': round(sum(per_player) / len(per_player), 1) if per_player else 0,
             'finished': finished,
+            'stopped': sum(stopped.values()),
+            'still_going': sum(going.values()),
             'average_score': _percent(
                 lessons.aggregate(s=Sum('score'))['s'] or 0, lessons.aggregate(t=Sum('total'))['t'] or 0,
             ),
@@ -124,6 +150,7 @@ def course_stats_payload(start: date, end: date, *, granularity: Granularity = '
         'start': start.isoformat(),
         'end': end.isoformat(),
         'granularity': granularity,
+        'stopped_after_days': STOPPED_AFTER_DAYS,
         'labels': periods,
         'courses': courses,
         'series': series,

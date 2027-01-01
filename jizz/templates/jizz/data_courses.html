@@ -12,10 +12,12 @@
         .stat b { display: block; font-size: 1.5rem; font-variant-numeric: tabular-nums; }
         .stat span { font-size: 0.82rem; color: #6d5c48; }
         .funnel { margin: 0.6rem 0 0; }
-        .funnel-row { display: grid; grid-template-columns: 5rem 1fr 11rem; align-items: center; gap: 0.6rem; font-size: 0.88rem; margin: 3px 0; }
+        .funnel-row { display: grid; grid-template-columns: 5rem 1fr 11rem 10rem; align-items: center; gap: 0.6rem; font-size: 0.88rem; margin: 3px 0; }
         .funnel-bar { height: 14px; background: var(--birdr-100, #f4ece0); border-radius: 7px; overflow: hidden; }
         .funnel-bar i { display: block; height: 100%; background: #1c7a4c; border-radius: 7px; }
         .funnel-row .num { color: #6d5c48; }
+        .funnel-row .here b { color: #a2561b; }
+        @media (max-width: 640px) { .funnel-row { grid-template-columns: 4.5rem 1fr 8rem; } .funnel-row .here { grid-column: 2 / -1; margin-bottom: 0.5rem; } .funnel-row .here:empty { display: none; } }
         .granularity-group { display: inline-flex; border: 1px solid var(--birdr-200); border-radius: 8px; overflow: hidden; }
         .granularity-group label { margin: 0; }
         .granularity-group input { position: absolute; opacity: 0; }
@@ -84,6 +86,8 @@
             <div class="stat"><b>{{ course.active_7d }} / {{ course.active_30d }}</b><span>active, last 7 / 30 days</span></div>
             <div class="stat"><b>{{ course.average_lessons }}</b><span>lessons done per player</span></div>
             <div class="stat"><b>{{ course.finished }}</b><span>finished all {{ course.lessons }} lessons</span></div>
+            <div class="stat"><b>{{ course.still_going }}</b><span>unfinished, still going</span></div>
+            <div class="stat"><b>{{ course.stopped }}</b><span>unfinished, stopped</span></div>
         </div>
 
         <h3>Where players get to</h3>
@@ -94,10 +98,11 @@
                 <span>Lesson {{ step.week }}</span>
                 <span class="funnel-bar"><i style="width: {{ step.share|default:0 }}%"></i></span>
                 <span class="num">{{ step.players }} players{% if step.average_score != None %} · {{ step.average_score }}%{% endif %}</span>
+                <span class="num here">{% if step.stopped_here %}<b>{{ step.stopped_here }} stopped</b>{% endif %}{% if step.stopped_here and step.going_here %} · {% endif %}{% if step.going_here %}{{ step.going_here }} going{% endif %}</span>
             </div>
             {% endfor %}
         </div>
-        <p class="muted">Bars show players who completed each lesson, relative to the first one; the percentage is the average quiz score.</p>
+        <p class="muted">Bars show players who completed each lesson, relative to the first one; the percentage is the average quiz score. The last column counts unfinished players at the furthest lesson they completed: <strong>stopped</strong> means no lesson or practice activity for {{ stats.stopped_after_days }} days, <strong>going</strong> means some since then. These counts cover all time, whatever range is selected.</p>
         {% else %}
         <p class="muted">No signed-in player has completed a lesson yet.</p>
         {% endif %}
