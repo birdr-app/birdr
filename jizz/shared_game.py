@@ -233,11 +233,11 @@ def share_preview(shared_game: SharedGame) -> dict:
 FLOCK_PUSH_MESSAGES = {
     'en': {
         'title': 'Motmot: {flock}',
-        'body': '{name} shared a new game: {country}, {length} birds. Tap to play!',
+        'body': '{name} created a new challenge: {country}, {length} birds. Tap to play!',
     },
     'nl': {
         'title': 'Motmot: {flock}',
-        'body': '{name} heeft een nieuw spel gedeeld: {country}, {length} vogels. Tik om te spelen!',
+        'body': '{name} heeft een nieuwe uitdaging gemaakt: {country}, {length} vogels. Tik om te spelen!',
     },
 }
 

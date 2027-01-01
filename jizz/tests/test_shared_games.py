@@ -342,7 +342,7 @@ class SharedGameFlockTests(TestCase):
         self.assertEqual(pushed_to, [self.owner])  # not the sharer, not muted members
         title, body = push.call_args.args[1], push.call_args.args[2]
         self.assertEqual(title, 'Motmot: Waders')
-        self.assertIn('sfmember shared a new game: Netherlands, 5 birds', body)
+        self.assertIn('sfmember created a new challenge: Netherlands, 5 birds', body)
         self.assertEqual(
             push.call_args.kwargs['data'],
             {'type': 'shared_game', 'token': self.token, 'flock_slug': 'waders'},
