@@ -33,6 +33,7 @@ from jizz.flock_challenge import (
     persist_challenge_snapshot,
     unique_flock_slug,
 )
+from jizz.flock_home import flock_activity, flock_faces
 from jizz.models import (
     Answer,
     Country,
@@ -490,6 +491,9 @@ class FlockDetailView(APIView):
         data['extra_games'] = flock_extra_games(flock, request.user)
         # Finished games beyond the list (it holds the most recent ones only).
         data['extra_games_finished_total'] = flock_finished_extra_games_total(flock)
+        if flock.is_member(request.user):
+            data['faces'] = flock_faces(flock, request)
+            data['activity'] = flock_activity(flock)
         return Response(data)
 
     def patch(self, request, slug):
@@ -1108,6 +1112,57 @@ class FlockChallengeLeaderboardView(APIView):
             raise NotFound()
         challenge = get_object_or_404(FlockChallenge, pk=challenge_id, flock=flock)
         return Response(_build_leaderboard_payload(challenge, request.user))
+
+
+def _medal_standings(flock: Flock) -> dict:
+    """Gold, silver and bronze per player over the finished weeks of the Flock league."""
+    now_ts = timezone.now()
+    players: dict[int, dict] = {}
+    weeks = 0
+    for challenge in _published_challenges(flock):
+        if _challenge_status(challenge) != 'ended':
+            continue
+        rows = _leaderboard_rows(challenge)
+        if not rows:
+            continue
+        weeks += 1
+        for rank, attempt in enumerate(rows, start=1):
+            entry = players.setdefault(
+                attempt.user_id,
+                {
+                    'user_id': attempt.user_id,
+                    'display_name': _display_name(attempt.user),
+                    'gold': 0, 'silver': 0, 'bronze': 0, 'played': 0,
+                },
+            )
+            entry['played'] += 1
+            if rank <= 3:
+                entry[('gold', 'silver', 'bronze')[rank - 1]] += 1
+    ordered = sorted(
+        players.values(),
+        key=lambda p: (-p['gold'], -p['silver'], -p['bronze'], -p['played'], p['display_name'].lower()),
+    )
+    previous = None
+    for index, entry in enumerate(ordered, start=1):
+        medals = (entry['gold'], entry['silver'], entry['bronze'])
+        # Equal medals share a place.
+        entry['rank'] = previous[1] if previous and previous[0] == medals else index
+        previous = (medals, entry['rank'])
+    return {'weeks': weeks, 'rows': ordered}
+
+
+class FlockStandingsView(APIView):
+    authentication_classes = [JWTAuthentication]
+    permission_classes = [IsAuthenticated]
+
+    def get(self, request, slug):
+        flock = get_object_or_404(Flock, slug=slug)
+        if flock.is_private and not flock.is_member(request.user):
+            raise NotFound()
+        data = _medal_standings(flock)
+        for row in data['rows']:
+            row['is_me'] = row['user_id'] == request.user.id
+        return Response(data)
 
 
 class FlockPublicResultView(APIView):
