@@ -254,6 +254,30 @@ class CourseStatsPageTestCase(TestCase):
                 box=1, due_at=now, last_seen=now, right=right, wrong=wrong,
             )
 
+    def test_unfinished_players_are_split_into_stopped_and_still_going(self):
+        from datetime import date, timedelta
+
+        from django.utils import timezone
+
+        from jizz.course_stats import STOPPED_AFTER_DAYS, course_stats_payload
+        from jizz.models import CourseLessonResult
+
+        def uk():
+            payload = course_stats_payload(date.today() - timedelta(days=30), date.today())
+            return next(c for c in payload['courses'] if c['course'] == 'uk-beginners')
+
+        course = uk()
+        self.assertEqual((course['still_going'], course['stopped']), (2, 0))
+
+        long_ago = timezone.now() - timedelta(days=STOPPED_AFTER_DAYS + 1)
+        CourseLessonResult.objects.filter(user=self.b).update(updated_at=long_ago)
+        course = uk()
+        self.assertEqual((course['still_going'], course['stopped']), (1, 1))
+        self.assertEqual(
+            [(s['week'], s['stopped_here'], s['going_here']) for s in course['funnel']],
+            [(1, 1, 0), (2, 0, 0), (3, 0, 1)],
+        )
+
     def test_page_counts_players_lessons_and_hardest_birds_without_naming_anyone(self):
         response = self.client.get('/data/courses/')
         self.assertEqual(response.status_code, 200)
