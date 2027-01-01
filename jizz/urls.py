@@ -136,6 +136,7 @@ from jizz.daily_challenge_views import (
 )
 from jizz.mobile_push.views import PushRegisterView
 from jizz.flock_views import (
+    FlockStandingsView,
     FlockMyMembershipView,
     FlockListCreateView,
     FlockDetailView,
@@ -725,6 +726,7 @@ urlpatterns = [
     path('api/flocks/invite/<str:token>/', FlockInvitePreviewView.as_view(), name='flock-invite-preview'),
     path('api/flocks/results/<str:result_token>/', FlockPublicResultView.as_view(), name='flock-public-result'),
     path('api/flocks/<slug:slug>/', FlockDetailView.as_view(), name='flock-detail'),
+    path('api/flocks/<slug:slug>/standings/', FlockStandingsView.as_view(), name='flock-standings'),
     path('api/flocks/<slug:slug>/progress/', FlockProgressView.as_view(), name='flock-progress'),
     path('api/flocks/<slug:slug>/members/', FlockMembersView.as_view(), name='flock-members'),
     path(
