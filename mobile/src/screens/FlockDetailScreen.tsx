@@ -9,10 +9,10 @@ import {
   ActivityIndicator,
   RefreshControl,
   Alert,
-  Share,
   Switch,
   AppState,
 } from 'react-native';
+import FontAwesome5 from '@expo/vector-icons/FontAwesome5';
 import { useNavigation, useRoute, useFocusEffect } from '@react-navigation/native';
 import * as ImagePicker from 'expo-image-picker';
 import { useTranslation } from '../i18n/TranslationContext';
@@ -25,8 +25,6 @@ import {
   setStoredMainFlockSlug,
   updateFlockLogo,
   leaveFlock,
-  flockChallengeShareUrl,
-  buildFlockLeaderboardShareMessage,
   setFlockNotifications,
   updateFlock,
   type Flock,
@@ -34,6 +32,9 @@ import {
 } from '../api/flocks';
 import { resolveMediaUrl } from '../api/config';
 import { FlockExtraGames } from '../components/SharedGameFlocks';
+import { FlockFaces, FlockLately, FlockRankRow } from '../components/FlockHome';
+import { timeLeftLabel } from '../utils/timeLeft';
+import { AccessibleSheetModal } from '../components/AccessibleSheetModal';
 import { getCountryDisplayName } from '../i18n/countryNames';
 import { colors } from '../theme';
 import { isPushPermissionGranted, requestPushPermissionAndRegister } from '../lib/notifications';
@@ -52,6 +53,8 @@ export function FlockDetailScreen() {
   const [actionLoading, setActionLoading] = useState(false);
   const [uploadingLogo, setUploadingLogo] = useState(false);
   const [leaving, setLeaving] = useState(false);
+  const [settingsVisible, setSettingsVisible] = useState(false);
+  const [showHistory, setShowHistory] = useState(false);
   // null = not checked yet; re-checked when returning from the phone's Settings.
   const [phonePushAllowed, setPhonePushAllowed] = useState<boolean | null>(null);
   const [savingSetting, setSavingSetting] = useState<'notifications' | 'renew' | null>(null);
@@ -92,7 +95,8 @@ export function FlockDetailScreen() {
     setSavingSetting('renew');
     setFlock({ ...flock, auto_renew_challenges: value });
     try {
-      setFlock(await updateFlock(slug, { auto_renew_challenges: value }));
+      const saved = await updateFlock(slug, { auto_renew_challenges: value });
+      setFlock((f) => ({ ...f, ...saved }));
     } catch (e) {
       setFlock((f) => (f ? { ...f, auto_renew_challenges: !value } : f));
       Alert.alert(t('error'), e instanceof Error ? e.message : t('failed_load'));
@@ -176,25 +180,6 @@ export function FlockDetailScreen() {
     await navigateToGame(challengeDetail.in_progress_game_token, flock.active_challenge.id);
   };
 
-  const handleShareLeaderboard = useCallback(async () => {
-    if (!flock?.active_challenge) return;
-    const shareUrl = flockChallengeShareUrl(flock.active_challenge);
-    if (!shareUrl) return;
-    const message = buildFlockLeaderboardShareMessage(
-      {
-        flockName: flock.name,
-        challengeTitle: flock.active_challenge.title,
-        shareUrl,
-      },
-      locale
-    );
-    try {
-      await Share.share({ message, url: shareUrl });
-    } catch {
-      // cancelled
-    }
-  }, [flock, locale]);
-
   const pickLogo = useCallback(
     async (source: 'camera' | 'library') => {
       if (!slug) return;
@@ -232,7 +217,7 @@ export function FlockDetailScreen() {
         const uri = result.assets[0].uri;
         const fileName = uri.split('/').pop() || 'logo.jpg';
         const updated = await updateFlockLogo(slug, uri, fileName);
-        setFlock(updated);
+        setFlock((f) => ({ ...f, ...updated }));
       } catch (e: unknown) {
         setError(e instanceof Error ? e.message : t('failed_load'));
       } finally {
@@ -263,7 +248,7 @@ export function FlockDetailScreen() {
             setError(null);
             try {
               const updated = await updateFlockLogo(slug, null);
-              setFlock(updated);
+              setFlock((f) => ({ ...f, ...updated }));
             } catch (e: unknown) {
               setError(e instanceof Error ? e.message : t('failed_load'));
             } finally {
@@ -331,6 +316,18 @@ export function FlockDetailScreen() {
 
   const challenge = flock.active_challenge;
   const logoUri = resolveMediaUrl(flock.logo_url);
+  const go = (name: string, params?: object) => (navigation as any).navigate(name, params);
+  const board = challengeDetail?.leaderboard;
+  const podium = board?.top.slice(0, 3) ?? [];
+  const me = board?.me ?? null;
+  const rows = me && !podium.some((row) => row.user_id === me.user_id) ? [...podium, me] : podium;
+  const createChallenge = () => go('Start', {
+    flockSlug: flock.slug,
+    flockName: flock.name,
+    flockLogo: logoUri,
+    country: flock.default_country.code,
+  });
+  const openLeaderboard = () => go('FlockLeaderboard', { slug, challengeId: challenge?.id });
 
   return (
     <ScrollView
@@ -339,33 +336,25 @@ export function FlockDetailScreen() {
       refreshControl={<RefreshControl refreshing={loading} onRefresh={load} />}
     >
       <View style={styles.headerRow}>
-        {flock.is_admin ? (
+        {logoUri ? <Image source={{ uri: logoUri }} style={styles.logo} resizeMode="cover" /> : null}
+        <View style={styles.headerText}>
+          <Text style={styles.title}>{flock.name}</Text>
+          <Text style={styles.meta}>
+            {getCountryDisplayName(flock.default_country, locale)} · {t('flock_member_count', { count: flock.member_count })}
+          </Text>
+        </View>
+        {flock.is_member ? (
           <TouchableOpacity
-            onPress={handleLogoPress}
-            disabled={uploadingLogo}
+            style={styles.gear}
+            onPress={() => setSettingsVisible(true)}
             accessibilityRole="button"
-            accessibilityLabel={flock.logo_url ? t('flock_change_logo') : t('flock_add_logo')}
+            accessibilityLabel={t('flock_home_settings')}
+            testID="flock.settings"
           >
-            {logoUri ? (
-              <Image source={{ uri: logoUri }} style={styles.logo} resizeMode="cover" />
-            ) : (
-              <View style={styles.logoPlaceholder}>
-                {uploadingLogo ? (
-                  <ActivityIndicator size="small" color={colors.primary[500]} />
-                ) : (
-                  <Text style={styles.logoPlaceholderText}>+</Text>
-                )}
-              </View>
-            )}
+            <FontAwesome5 name="cog" size={22} color={colors.primary[700]} />
           </TouchableOpacity>
-        ) : logoUri ? (
-          <Image source={{ uri: logoUri }} style={styles.logo} resizeMode="cover" />
         ) : null}
-        <Text style={styles.title}>{flock.name}</Text>
       </View>
-      <Text style={styles.meta}>
-        {getCountryDisplayName(flock.default_country, locale)}
-      </Text>
 
       {error ? (
         <View style={styles.errorBox}>
@@ -373,105 +362,106 @@ export function FlockDetailScreen() {
         </View>
       ) : null}
 
-      <View style={styles.memberRow}>
-        <TouchableOpacity onPress={() => (navigation as any).navigate('FlockMembers', { slug })}>
-          <Text style={styles.memberCountLink}>
-            {t('flock_member_count', { count: flock.member_count })}
-          </Text>
-        </TouchableOpacity>
-        {flock.is_member ? (
-          <TouchableOpacity onPress={() => (navigation as any).navigate('FlockInvite', { slug })}>
-            <Text style={styles.subtleLink}>{t('flock_invite_members')}</Text>
-          </TouchableOpacity>
-        ) : null}
-      </View>
+      {flock.is_member ? (
+        <FlockFaces
+          faces={flock.faces ?? []}
+          memberCount={flock.member_count}
+          onPress={() => go('FlockMembers', { slug })}
+          onInvite={() => go('FlockInvite', { slug })}
+        />
+      ) : null}
 
-      <Text style={styles.sectionTitle}>{t('flock_weekly_challenge')}</Text>
-
+      <Text style={styles.leagueTitle}>{t('flock_league')}</Text>
       {challenge ? (
-        <View style={styles.card}>
-          <Text style={styles.cardTitle}>{challenge.title}</Text>
-          <Text style={styles.cardMeta}>
-            {challenge.length} · {t('flock_participants', { count: challenge.participant_count })}
-          </Text>
-
-          {challengeDetail?.my_ranked_attempt ? (
-            <View style={styles.scoreBox}>
-              <Text style={styles.scoreText}>
-                {t('flock_your_score')}: {challengeDetail.my_ranked_attempt.correct_count}/
-                {challenge.length}
-              </Text>
+        <>
+          <View style={styles.now} testID="flock.now">
+            <Text style={styles.nowKicker}>{t('flock_league_quiz', { count: challenge.length })}</Text>
+            {challengeDetail?.my_ranked_attempt ? (
               <TouchableOpacity
-                onPress={() =>
-                  (navigation as any).navigate('FlockChallengeResult', {
-                    resultToken: challengeDetail.my_ranked_attempt!.result_token,
-                    flockSlug: slug,
-                  })
-                }
+                style={styles.nowResult}
+                onPress={() => go('FlockChallengeResult', { resultToken: challengeDetail.my_ranked_attempt!.result_token, flockSlug: slug })}
+                accessibilityRole="button"
               >
-                <Text style={styles.linkText}>{t('flocks_view_result')}</Text>
+                <Text style={styles.nowScore}>{challengeDetail.my_ranked_attempt.correct_count}/{challenge.length}</Text>
+                <Text style={styles.nowResultLink}>{t('flocks_view_result')}</Text>
               </TouchableOpacity>
-            </View>
-          ) : null}
+            ) : null}
+            {challenge.status === 'active' && flock.is_member && challengeDetail?.can_play_ranked ? (
+              <TouchableOpacity style={styles.playButton} onPress={() => void handleStart()} disabled={actionLoading}>
+                <Text style={styles.playButtonText}>{t('flock_play_challenge')}</Text>
+              </TouchableOpacity>
+            ) : null}
+            {challenge.status === 'active' && flock.is_member && challengeDetail?.in_progress_game_token ? (
+              <TouchableOpacity style={styles.playButton} onPress={() => void handleContinue()} disabled={actionLoading}>
+                <Text style={styles.playButtonText}>{t('flock_continue_game')}</Text>
+              </TouchableOpacity>
+            ) : null}
+            <Text style={styles.countdown}>{timeLeftLabel(challenge.ends_at, t)}</Text>
+            <Text style={styles.nowPlayers}>{t('flock_league_players', { count: board?.total_participants ?? 0 })}</Text>
+          </View>
 
-          {challenge.status === 'active' && flock.is_member ? (
-            <View style={styles.actions}>
-              {challengeDetail?.can_play_ranked ? (
-                <TouchableOpacity
-                  style={styles.primaryButton}
-                  onPress={() => void handleStart()}
-                  disabled={actionLoading}
-                >
-                  <Text style={styles.primaryButtonText}>{t('flock_play_challenge')}</Text>
-                </TouchableOpacity>
-              ) : null}
-              {challengeDetail?.in_progress_game_token ? (
-                <TouchableOpacity
-                  style={styles.secondaryButton}
-                  onPress={() => void handleContinue()}
-                  disabled={actionLoading}
-                >
-                  <Text style={styles.secondaryButtonText}>{t('flock_continue_game')}</Text>
-                </TouchableOpacity>
-              ) : null}
-            </View>
-          ) : null}
+          <View style={styles.statsRow}>
+            {[
+              [me ? `#${me.rank}` : '–', t('flock_league_your_rank')],
+              [me ? `${me.correct_count}/${me.length}` : '–', t('flock_league_your_score')],
+              [String(board?.total_participants ?? 0), t('league_players')],
+            ].map(([value, label]) => (
+              <View key={label} style={styles.statBox}>
+                <Text style={styles.statValue}>{value}</Text>
+                <Text style={styles.statLabel}>{label}</Text>
+              </View>
+            ))}
+          </View>
 
-          <TouchableOpacity
-            onPress={() =>
-              (navigation as any).navigate('FlockLeaderboard', {
-                slug,
-                challengeId: challenge.id,
-              })
-            }
-          >
-            <Text style={styles.linkText}>{t('flocks_view_leaderboard')}</Text>
-          </TouchableOpacity>
-          {challenge.public_token ? (
-            <TouchableOpacity onPress={() => void handleShareLeaderboard()}>
-              <Text style={styles.linkText}>{t('flock_share_leaderboard')}</Text>
-            </TouchableOpacity>
-          ) : null}
-        </View>
+          <Text style={styles.sectionTitle}>{t('flock_league_this_week')}</Text>
+          {rows.length ? (
+            rows.map((row) => (
+              <FlockRankRow
+                key={row.user_id}
+                rank={row.rank}
+                name={row.display_name}
+                value={row.score_label}
+                mine={row.user_id === me?.user_id}
+              />
+            ))
+          ) : (
+            <Text style={styles.empty}>{t('league_no_scores_yet')}</Text>
+          )}
+        </>
       ) : (
-        <View style={styles.emptyChallenge}>
-          <Text style={styles.muted}>{t('flock_no_active_challenge')}</Text>
+        <View style={styles.now}>
+          <Text style={styles.nowPlayers}>{t('flock_no_active_challenge')}</Text>
           {flock.is_admin ? (
-            <TouchableOpacity
-              style={styles.primaryButton}
-              onPress={() => void handleCreateChallenge()}
-              disabled={actionLoading}
-            >
-              <Text style={styles.primaryButtonText}>{t('flock_create_challenge')}</Text>
+            <TouchableOpacity style={styles.playButton} onPress={() => void handleCreateChallenge()} disabled={actionLoading}>
+              <Text style={styles.playButtonText}>{t('flock_league_start')}</Text>
             </TouchableOpacity>
           ) : null}
         </View>
       )}
-
-      {flock.is_member ? <FlockExtraGames games={flock.extra_games ?? []} finishedTotal={flock.extra_games_finished_total} /> : null}
+      <TouchableOpacity style={styles.secondaryButton} onPress={openLeaderboard} accessibilityRole="button" testID="flock.leaderboard">
+        <Text style={styles.secondaryButtonText}>{t('flock_league_full')}</Text>
+      </TouchableOpacity>
 
       {flock.is_member ? (
-        <View style={styles.settingsCard}>
+        <>
+          <FlockExtraGames
+            games={flock.extra_games ?? []}
+            finishedTotal={flock.extra_games_finished_total}
+            showFinished={showHistory}
+            onCreate={createChallenge}
+            onToggleHistory={() => setShowHistory((v) => !v)}
+          />
+          <FlockLately activity={flock.activity ?? []} onOpenGame={(token) => go('SharedGameDetail', { token })} />
+        </>
+      ) : null}
+
+      <AccessibleSheetModal
+        visible={settingsVisible}
+        onClose={() => setSettingsVisible(false)}
+        backdropStyle={styles.modalBackdrop}
+        contentStyle={styles.modalContent}
+      >
+        <Text style={styles.modalTitle} accessibilityRole="header">{t('flock_home_settings')}</Text>
           <View style={styles.switchRow}>
             <View style={styles.switchText}>
               <Text style={styles.switchTitle}>{t('flock_notifications')}</Text>
@@ -508,148 +498,120 @@ export function FlockDetailScreen() {
               />
             </View>
           ) : null}
-        </View>
-      ) : null}
-
-      {flock.history_path ? (
-        <TouchableOpacity
-          onPress={() => (navigation as any).navigate('FlockWeeklyProgress', { slug })}
-        >
-          <Text style={styles.linkText}>{t('flocks_weekly_progress')}</Text>
+        {flock.is_admin ? (
+          <TouchableOpacity onPress={handleLogoPress} disabled={uploadingLogo} style={styles.sheetRow}>
+            {uploadingLogo ? (
+              <ActivityIndicator size="small" color={colors.primary[500]} />
+            ) : (
+              <Text style={styles.linkText}>{flock.logo_url ? t('flock_change_logo') : t('flock_add_logo')}</Text>
+            )}
+          </TouchableOpacity>
+        ) : null}
+        {flock.is_member && !flock.is_owner ? (
+          <TouchableOpacity style={styles.dangerButton} onPress={handleLeave} disabled={leaving}>
+            {leaving ? (
+              <ActivityIndicator size="small" color={colors.error[500]} />
+            ) : (
+              <Text style={styles.dangerButtonText}>{t('flocks_leave')}</Text>
+            )}
+          </TouchableOpacity>
+        ) : null}
+        <TouchableOpacity style={styles.sheetClose} onPress={() => setSettingsVisible(false)} accessibilityRole="button">
+          <Text style={styles.linkText}>{t('close')}</Text>
         </TouchableOpacity>
-      ) : null}
-
-      {flock.is_member && !flock.is_owner ? (
-        <TouchableOpacity
-          style={styles.dangerButton}
-          onPress={handleLeave}
-          disabled={leaving}
-        >
-          {leaving ? (
-            <ActivityIndicator size="small" color={colors.error[500]} />
-          ) : (
-            <Text style={styles.dangerButtonText}>{t('flocks_leave')}</Text>
-          )}
-        </TouchableOpacity>
-      ) : null}
+      </AccessibleSheetModal>
     </ScrollView>
   );
 }
 
 const styles = StyleSheet.create({
-  settingsCard: {
-    marginTop: 16,
-    borderRadius: 14,
+  leagueTitle: { fontSize: 18, fontWeight: '700', color: colors.primary[800], marginTop: 4 },
+  now: {
+    marginTop: 8,
+    padding: 16,
+    borderRadius: 16,
+    backgroundColor: colors.primary[800],
     borderWidth: 2,
-    borderColor: colors.primary[200],
-    paddingHorizontal: 14,
-    backgroundColor: '#fff',
+    borderColor: colors.primary[400],
+    alignItems: 'center',
   },
+  nowKicker: { fontSize: 15, fontWeight: '700', color: colors.primary[100], marginBottom: 10 },
+  nowResult: { alignItems: 'center' },
+  nowScore: { fontSize: 36, fontWeight: '800', color: '#fcd34d' },
+  nowResultLink: { fontSize: 14, fontWeight: '600', color: colors.primary[200], textDecorationLine: 'underline' },
+  playButton: {
+    alignSelf: 'stretch',
+    backgroundColor: colors.primary[400],
+    paddingVertical: 16,
+    borderRadius: 12,
+    alignItems: 'center',
+    marginTop: 8,
+  },
+  playButtonText: { fontSize: 20, fontWeight: '800', color: colors.primary[900] },
+  countdown: { fontSize: 14, fontWeight: '600', color: colors.primary[200], marginTop: 10 },
+  nowPlayers: { fontSize: 13, color: colors.primary[300], marginTop: 4 },
+  statsRow: { flexDirection: 'row', gap: 10, marginTop: 16 },
+  statBox: {
+    flex: 1,
+    alignItems: 'center',
+    paddingVertical: 12,
+    borderRadius: 12,
+    borderWidth: 1,
+    borderColor: colors.primary[200],
+  },
+  statValue: { fontSize: 22, fontWeight: '800', color: colors.primary[800] },
+  statLabel: { fontSize: 12, fontWeight: '600', color: colors.primary[600], textAlign: 'center', marginTop: 2 },
+  sectionTitle: { fontSize: 18, fontWeight: '700', color: colors.primary[800], marginTop: 20, marginBottom: 8 },
+  empty: { fontSize: 14, color: colors.primary[600], textAlign: 'center', marginVertical: 8 },
+  secondaryButton: {
+    marginTop: 6,
+    marginBottom: 8,
+    paddingVertical: 12,
+    borderRadius: 12,
+    borderWidth: 1,
+    borderColor: colors.primary[500],
+    alignItems: 'center',
+  },
+  secondaryButtonText: { fontSize: 16, fontWeight: '700', color: colors.primary[700] },
   switchRow: { flexDirection: 'row', alignItems: 'center', gap: 12, paddingVertical: 12 },
   switchRowDivider: { borderTopWidth: 1, borderTopColor: colors.primary[100] },
   switchText: { flex: 1, gap: 2 },
   switchTitle: { fontSize: 16, fontWeight: '700', color: colors.primary[800] },
   switchHint: { fontSize: 13, color: colors.primary[600] },
   container: { flex: 1, backgroundColor: '#fff' },
-  content: { padding: 24, paddingBottom: 48 },
+  content: { padding: 20, paddingBottom: 48 },
   centered: { flex: 1, justifyContent: 'center', alignItems: 'center', padding: 24 },
-  title: { fontSize: 26, fontWeight: '800', color: colors.primary[800], flexShrink: 1 },
-  headerRow: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: 12,
-    marginBottom: 6,
-  },
-  logo: {
-    width: 56,
-    height: 56,
-    borderRadius: 10,
-    backgroundColor: colors.primary[100],
-  },
-  logoPlaceholder: {
-    width: 56,
-    height: 56,
-    borderRadius: 10,
-    borderWidth: 1,
-    borderColor: colors.primary[300],
-    borderStyle: 'dashed',
-    alignItems: 'center',
-    justifyContent: 'center',
-    backgroundColor: colors.primary[50],
-  },
-  logoPlaceholderText: { fontSize: 28, color: colors.primary[400], fontWeight: '300' },
-  meta: { fontSize: 14, color: colors.primary[600], marginBottom: 16 },
-  memberRow: {
-    flexDirection: 'row',
-    flexWrap: 'wrap',
-    alignItems: 'baseline',
-    gap: 16,
-    marginBottom: 28,
-  },
-  memberCountLink: {
-    fontSize: 16,
-    fontWeight: '600',
-    color: colors.primary[800],
-    textDecorationLine: 'underline',
-  },
-  subtleLink: {
-    fontSize: 14,
-    fontWeight: '500',
-    color: colors.primary[500],
-  },
-  sectionTitle: {
-    fontSize: 18,
-    fontWeight: '700',
-    color: colors.primary[800],
-    marginBottom: 12,
-  },
-  card: {
-    borderWidth: 1,
-    borderColor: colors.primary[200],
-    borderRadius: 12,
-    padding: 16,
-    backgroundColor: '#fff',
-    marginBottom: 16,
-  },
-  cardTitle: { fontSize: 18, fontWeight: '700', color: colors.primary[800], marginBottom: 4 },
-  cardMeta: { fontSize: 13, color: colors.primary[600], marginBottom: 12 },
-  scoreBox: {
-    backgroundColor: colors.primary[50],
-    borderRadius: 8,
-    padding: 12,
-    marginBottom: 12,
-  },
-  scoreText: { fontSize: 15, fontWeight: '600', color: colors.primary[800], marginBottom: 4 },
-  actions: { gap: 10, marginBottom: 12 },
-  emptyChallenge: { marginBottom: 16 },
+  headerRow: { flexDirection: 'row', alignItems: 'center', gap: 12, marginBottom: 16 },
+  headerText: { flex: 1 },
+  title: { fontSize: 24, fontWeight: '800', color: colors.primary[800] },
+  meta: { fontSize: 14, color: colors.primary[600], marginTop: 2 },
+  logo: { width: 64, height: 64, borderRadius: 14, backgroundColor: colors.primary[100] },
+  gear: { padding: 8 },
   primaryButton: {
     backgroundColor: colors.primary[500],
     paddingVertical: 14,
-    borderRadius: 8,
+    borderRadius: 10,
     alignItems: 'center',
+    marginTop: 4,
   },
-  primaryButtonText: { color: colors.primary[50], fontSize: 16, fontWeight: '600' },
-  secondaryButton: {
-    borderWidth: 1,
-    borderColor: colors.primary[300],
-    paddingVertical: 14,
-    borderRadius: 8,
-    alignItems: 'center',
-    marginBottom: 8,
-  },
-  secondaryButtonText: { color: colors.primary[700], fontSize: 16, fontWeight: '600' },
+  primaryButtonText: { color: colors.primary[50], fontSize: 16, fontWeight: '700' },
   dangerButton: {
     borderWidth: 1,
     borderColor: colors.error[500],
-    paddingVertical: 14,
+    paddingVertical: 12,
     borderRadius: 8,
     alignItems: 'center',
-    marginTop: 24,
+    marginTop: 12,
     minHeight: 48,
     justifyContent: 'center',
   },
   dangerButtonText: { color: colors.error[500], fontSize: 16, fontWeight: '600' },
-  linkText: { color: colors.primary[500], fontSize: 15, fontWeight: '600', marginTop: 4 },
+  modalBackdrop: { flex: 1, backgroundColor: 'rgba(0,0,0,0.4)', justifyContent: 'center', padding: 24 },
+  modalContent: { backgroundColor: '#fff', borderRadius: 12, padding: 20 },
+  modalTitle: { fontSize: 18, fontWeight: '700', color: colors.primary[800], marginBottom: 4 },
+  sheetRow: { paddingVertical: 12 },
+  sheetClose: { paddingTop: 16, alignItems: 'center' },
+  linkText: { color: colors.primary[500], fontSize: 15, fontWeight: '600' },
   muted: { fontSize: 14, color: colors.primary[600], marginBottom: 12 },
   errorBox: { backgroundColor: colors.error[50], padding: 12, borderRadius: 8, marginBottom: 16 },
   errorText: { fontSize: 14, color: colors.error[500] },

@@ -171,6 +171,10 @@ export const MainContent = () => {
             <Route path="/flocks/:slug/members" element={<FlockMembersPage />} />
             <Route path="/flocks/:slug/invite" element={<FlockInvitePage />} />
             <Route
+              path="/flocks/:slug/leaderboard"
+              element={<FlockLeaderboardPage />}
+            />
+            <Route
               path="/flocks/:slug/challenges/:challengeId/leaderboard"
               element={<FlockLeaderboardPage />}
             />

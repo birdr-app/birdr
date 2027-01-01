@@ -9,6 +9,7 @@ import {
   ActivityIndicator,
   Alert,
   FlatList,
+  Image,
 } from 'react-native';
 import { useFocusEffect, useNavigation, useRoute } from '@react-navigation/native';
 import { useGame } from '../context/GameContext';
@@ -47,8 +48,7 @@ import {
   SHARED_GAME_DURATIONS,
   SHARED_GAME_DURATION_LABEL_KEYS,
   SharedGameError,
-  type SharedGameDuration,
-} from '../api/sharedGames';
+  type SharedGameDuration, addSharedGameToFlock } from '../api/sharedGames';
 
 /** single/multi: live game in the lobby. share: everyone plays the same quiz by link, on their own time. */
 type PlayMode = 'single' | 'multi' | 'share';
@@ -78,7 +78,7 @@ const MEDIA = [
 export function StartScreen() {
   const navigation = useNavigation();
   // A link can preset country and level (e.g. after Trip prep).
-  const preset = (useRoute().params ?? {}) as { country?: string; level?: PlayLevel };
+  const preset = (useRoute().params ?? {}) as { country?: string; level?: PlayLevel; playMode?: PlayMode; flockSlug?: string; flockName?: string; flockLogo?: string | null };
   const { t, locale } = useTranslation();
   const { isAuthenticated } = useAuth();
   const { profile, ready: profileReady, refreshProfile } = useProfile();
@@ -132,6 +132,11 @@ export function StartScreen() {
   const [saveToProfile, setSaveToProfile] = useState(false);
   const [playMode, setPlayMode] = useState<PlayMode>('single');
   const [duration, setDuration] = useState<SharedGameDuration>('72');
+  // A flock's "Dare the flock": always a shared game, posted to that flock.
+  const flockSlug = preset.flockSlug;
+  useEffect(() => {
+    if (flockSlug) setPlayMode('share');
+  }, [flockSlug]);
   const [modesInfoVisible, setModesInfoVisible] = useState(false);
   const [creatingShared, setCreatingShared] = useState(false);
 
@@ -322,6 +327,15 @@ export function StartScreen() {
         await refreshProfile();
       }
       const shared = await createSharedGame(gameSettingsBody(), duration);
+      if (flockSlug) {
+        try {
+          await addSharedGameToFlock(shared.token, flockSlug);
+          (navigation as any).popTo('FlockDetail', { slug: flockSlug });
+          return;
+        } catch {
+          // The game exists: its own page offers "add to flock" again.
+        }
+      }
       (navigation as any).navigate('SharedGameDetail', { token: shared.token, justCreated: true });
     } catch (e: unknown) {
       const code = e instanceof SharedGameError ? e.code : '';
@@ -385,7 +399,7 @@ export function StartScreen() {
   return (
     <ScrollView style={styles.container} contentContainerStyle={styles.content}>
       <Text style={styles.title} testID="start.title" accessibilityLabel={t('start_new_game')}>{t('start_new_game')}</Text>
-      {!simple && (
+      {!simple && !flockSlug && (
         <>
       <Text style={styles.hint}>
         {t('start_hint')}
@@ -737,7 +751,12 @@ export function StartScreen() {
         </TouchableOpacity>
       </AccessibleSheetModal>
 
-      {!simple && (
+      {flockSlug ? (
+        <View style={styles.flockBanner} testID="start.flock">
+          {preset.flockLogo ? <Image source={{ uri: preset.flockLogo }} style={styles.flockLogo} /> : null}
+          <Text style={styles.flockBannerText}>{t('flock_home_creating_for', { flock: preset.flockName ?? '' })}</Text>
+        </View>
+      ) : !simple ? (
         <>
       <Text style={styles.label}>{t('play_mode_heading')}</Text>
       <View style={styles.row} accessibilityRole="radiogroup" accessibilityLabel={t('play_mode_heading')}>
@@ -793,6 +812,11 @@ export function StartScreen() {
         </TouchableOpacity>
       </AccessibleSheetModal>
 
+        </>
+      ) : null}
+
+      {!simple || flockSlug ? (
+        <>
       {playMode === 'share' ? (
         isAuthenticated ? (
           <>
@@ -831,13 +855,13 @@ export function StartScreen() {
         )
       ) : null}
         </>
-      )}
+      ) : null}
 
       {(() => {
         const sharing = playMode === 'share';
         const busy = sharing ? creatingShared : loading;
         const disabled = busy || !country || (sharing ? !isAuthenticated : !playerName.trim());
-        const label = t(sharing ? 'shared_game_create' : 'create_game');
+        const label = t(flockSlug ? 'flock_home_create_challenge' : sharing ? 'shared_game_create' : 'create_game');
         return (
           <TouchableOpacity
             style={[styles.startButton, disabled && styles.startButtonDisabled]}
@@ -1044,6 +1068,9 @@ const styles = StyleSheet.create({
     backgroundColor: '#fff',
   },
   playModeChip: { flex: 1, justifyContent: 'center', paddingVertical: 12 },
+  flockBanner: { flexDirection: 'row', alignItems: 'center', gap: 12, marginTop: 20, marginBottom: 4 },
+  flockLogo: { width: 48, height: 48, borderRadius: 12 },
+  flockBannerText: { flex: 1, fontSize: 17, fontWeight: '700', color: colors.primary[800] },
   playModeHint: { fontSize: 14, color: colors.primary[700], marginTop: 8 },
   moreSettingsLink: { alignItems: 'center', paddingVertical: 16 },
   moreInfoLink: { alignSelf: 'flex-start', paddingVertical: 6 },

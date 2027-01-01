@@ -31,7 +31,22 @@ export type FlockInvite = {
   share_message: string;
 };
 
+export type FlockFace = { user_id: number; display_name: string; avatar_url: string | null };
+
+export type FlockActivity = {
+  type: 'joined' | 'challenge_score' | 'game_added' | 'game_score';
+  at: string;
+  user_id: number;
+  name: string;
+  correct: number | null;
+  length: number | null;
+  game_token: string | null;
+};
+
 export type Flock = {
+  /** Detail endpoint, members only. */
+  faces?: FlockFace[];
+  activity?: FlockActivity[];
   id: number;
   name: string;
   slug: string;
@@ -663,6 +678,31 @@ export async function completeFlockChallenge(
     throw new Error(parseError(data, 'Failed to complete challenge'));
   }
   return data as CompleteChallengeResponse;
+}
+
+export type FlockStandingRow = {
+  rank: number;
+  user_id: number;
+  display_name: string;
+  gold: number;
+  silver: number;
+  bronze: number;
+  played: number;
+  is_me: boolean;
+};
+
+/** Medals over the finished weeks of the Flock league. */
+export async function getFlockStandings(slug: string): Promise<{ weeks: number; rows: FlockStandingRow[] }> {
+  const response = await flockRequest(apiUrl(`/api/flocks/${slug}/standings/`));
+  const data = await response.json().catch(() => ({}));
+  if (!response.ok) {
+    throw new Error(parseError(data, 'Failed to load standings'));
+  }
+  return data as { weeks: number; rows: FlockStandingRow[] };
+}
+
+export function getFlockLatestLeaderboardPath(slug: string): string {
+  return `/flocks/${slug}/leaderboard`;
 }
 
 export async function getFlockLeaderboard(

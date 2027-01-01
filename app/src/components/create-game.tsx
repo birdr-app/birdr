@@ -1,15 +1,16 @@
+import {getFlock, getFlockDetailPath, type Flock} from '../api/flocks'
 import {useContext, useEffect, useMemo, useState, type ComponentType, type ReactNode} from "react"
 import {generatedPlayerName, sawOnboarding} from '../core/placement'
 import {useGameModes} from '../core/use-game-modes'
 import AppContext, {Player} from "../core/app-context"
-import {Box, Button, Checkbox, Dialog, Flex, Heading, Link, RadioCard, Text} from "@chakra-ui/react"
+import {Image, Box, Button, Checkbox, Dialog, Flex, Heading, Link, RadioCard, Text} from "@chakra-ui/react"
 import {FormattedMessage} from "react-intl"
 import SelectCountry from "./select-country"
 import SelectLanguage from "./select-language"
 import SelectLevel from "./select-level"
 import {SelectLength} from "./select-length"
 import WebsocketContext from "../core/websocket-context"
-import {useNavigate} from "react-router-dom"
+import {useNavigate, useSearchParams} from "react-router-dom"
 import {SelectMediaType} from "./select-media-type"
 import {SetName} from "./set-name"
 import {SelectSpeciesStatus} from "./select-species-status"
@@ -25,8 +26,7 @@ import {
   getSharedGamePath,
   SHARED_GAME_DURATIONS,
   SharedGameError,
-  type SharedGameDuration,
-} from "../api/sharedGames"
+  type SharedGameDuration, addSharedGameToFlock} from "../api/sharedGames"
 
 
 /** Chakra RadioCard slot typings omit `children` / conflict with Ark props; runtime is fine. */
@@ -85,7 +85,12 @@ export const CreateGame = ({
   const {profile, applyProfile, isAuthenticated} = useAuthProfile()
   const [loading, setLoading] = useState(false)
   const [saveToProfile, setSaveToProfile] = useState(false)
-  const [playMode, setPlayMode] = useState<PlayMode>('single')
+  // A flock's "Dare the flock" (/start?flock=<slug>): always a shared game, posted to that flock.
+  const [searchParams] = useSearchParams()
+  const flockSlug = searchParams.get('flock')
+  const [flock, setFlock] = useState<Flock | null>(null)
+  const [chosenMode, setPlayMode] = useState<PlayMode>('single')
+  const playMode: PlayMode = flockSlug ? 'share' : chosenMode
   const [duration, setDuration] = useState<SharedGameDuration>('72')
   const [shareError, setShareError] = useState<string | null>(null)
   const [modesInfoOpen, setModesInfoOpen] = useState(false)
@@ -122,6 +127,21 @@ export const CreateGame = ({
     setPlayLevel, setMediaType, setLength, setCountry
   ]);
 
+  useEffect(() => {
+    if (!flockSlug) return
+    let cancelled = false
+    getFlock(flockSlug)
+      .then((found) => !cancelled && setFlock(found))
+      .catch(() => {})
+    return () => { cancelled = true }
+  }, [flockSlug])
+
+  // Start from the flock's own country; it can still be changed.
+  useEffect(() => {
+    const own = countries.find((c) => c.code === flock?.default_country.code)
+    if (own) setCountry(own)
+  }, [flock?.default_country.code, countries.length, setCountry])
+
   // Someone who skipped the welcome screen shouldn't have to type a name before the first bird.
   useEffect(() => {
     if (!playerName && !player && sawOnboarding()) setPlayerName?.(generatedPlayerName())
@@ -155,6 +175,15 @@ export const CreateGame = ({
         setShareError(null)
         try {
           const shared = await createSharedGame(gameSettingsBody(), duration)
+          if (flockSlug) {
+            try {
+              await addSharedGameToFlock(shared.token, flockSlug)
+              navigate(getFlockDetailPath(flockSlug), {replace: true})
+              return
+            } catch {
+              // The game exists: its own page offers "add to flock" again.
+            }
+          }
           navigate(getSharedGamePath(shared.token), {state: {justCreated: true} satisfies SharedGameLocationState})
         } catch (e) {
           setShareError(e instanceof SharedGameError ? e.code : 'error')
@@ -177,7 +206,9 @@ export const CreateGame = ({
   const sharing = playMode === 'share'
   const canStart = Boolean(country?.code && (sharing ? isAuthenticated : playerName?.trim()))
   const startDisabled = loading || !canStart
-  const createLabel = sharing
+  const createLabel = flockSlug
+    ? <FormattedMessage id={'flock_home_create_challenge'} defaultMessage={'Create challenge'}/>
+    : sharing
     ? <FormattedMessage id={'shared_game_create'} defaultMessage={'Create & share'}/>
     : <FormattedMessage id={'create game'} defaultMessage={"Create game"}/>
 
@@ -198,7 +229,7 @@ export const CreateGame = ({
             </Box>
           </Flex>
         )}
-        {!simple && (
+        {!simple && !flockSlug && (
           <>
             <FormattedMessage
               defaultMessage={'To get a high score, you need to identify the birds correctly, but you also need to be fast! After each answer you see how many points you got.'}
@@ -209,7 +240,16 @@ export const CreateGame = ({
         <SelectLanguage/>
         {!pickCountry && <SelectCountry/>}
 
-        {!simple && <Box>
+        {(!simple || flockSlug) && <Box>
+          {flockSlug ? (
+            <Flex align="center" gap={3} data-testid="start-flock">
+              {flock?.logo_url ? <Image src={flock.logo_url} alt="" boxSize="48px" borderRadius="xl" objectFit="cover"/> : null}
+              <Text fontWeight="bold" fontSize="lg" color="primary.800">
+                <FormattedMessage id="flock_home_creating_for" defaultMessage="Creating a game for {flock}" values={{flock: flock?.name ?? ''}}/>
+              </Text>
+            </Flex>
+          ) : (
+            <>
           <Heading size="md" mb={4} colorPalette="primary">
             <FormattedMessage id={'play_mode_heading'} defaultMessage={'How do you want to play?'}/>
           </Heading>
@@ -255,6 +295,8 @@ export const CreateGame = ({
             </Link>
           </Flex>
           <PlayModesInfoDialog open={modesInfoOpen} onClose={() => setModesInfoOpen(false)}/>
+            </>
+          )}
           {sharing && (
             <SharedGameOptions
               duration={duration}

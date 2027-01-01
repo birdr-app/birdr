@@ -4,6 +4,7 @@ import { useNavigation } from '@react-navigation/native';
 import { useTranslation } from '../i18n/TranslationContext';
 import { getCountryDisplayName } from '../i18n/countryNames';
 import { AccessibleSheetModal } from './AccessibleSheetModal';
+import { timeLeftLabel } from '../utils/timeLeft';
 import { colors } from '../theme';
 import {
   addSharedGameToFlock,
@@ -129,43 +130,45 @@ export function AddToFlockCard({ game, onAdded }: { game: SharedGame; onAdded: (
   );
 }
 
+/** An open challenge: tap to play it, or to see how everyone did. */
 function ExtraGameRow({ game }: { game: FlockExtraGame }) {
   const { t } = useTranslation();
   const navigation = useNavigation<any>();
   const summary = useSharedGameSummary(game.game);
   const status = useSharedGameStatusText(game.is_open, game.ends_at, game.owner_name);
   const played = !!game.my_attempt?.completed;
-  const playable = game.is_open && !played;
-  const meta = [
-    game.participants
-      ? t('shared_game_players_count', { count: game.participants })
-      : t('shared_game_nobody_played'),
-    played
-      ? t('flock_extra_game_my_score', {
-          correct: game.my_attempt!.correct_count,
-          length: game.game.length,
-          score: game.my_attempt!.score,
-        })
-      : '',
-  ]
-    .filter(Boolean)
-    .join(' · ');
+  const players = !game.participants
+    ? t('shared_game_nobody_played')
+    : game.participants === 1
+      ? t('flock_players_one')
+      : t('flock_players', { count: game.participants });
+  // A challenge without an end date says who has to finish it instead.
+  const left = timeLeftLabel(game.ends_at, t) || status;
   return (
-    <View style={styles.card} testID="flock.extraGame">
-      <Text style={styles.cardTitle}>{t('shared_game_title', { name: game.owner_name })}</Text>
-      <Text style={styles.text}>{summary}</Text>
-      <Text style={styles.muted}>{status}</Text>
-      <Text style={styles.muted}>{meta}</Text>
-      <TouchableOpacity
-        style={[styles.button, playable && styles.buttonPrimary]}
-        onPress={() => navigation.navigate('SharedGameDetail', { token: game.token })}
-        accessibilityRole="button"
-      >
-        <Text style={[styles.buttonText, playable && styles.buttonPrimaryText]}>
-          {t(playable ? 'shared_game_play' : 'shared_game_see_leaderboard')}
+    <TouchableOpacity
+      style={styles.challengeCard}
+      onPress={() => navigation.navigate('SharedGameDetail', { token: game.token })}
+      accessibilityRole="button"
+      testID="flock.extraGame"
+    >
+      <View style={styles.finishedMain}>
+        <Text style={styles.finishedTitle} numberOfLines={1}>
+          {t('flock_home_challenge_title', { name: game.owner_name })}
         </Text>
-      </TouchableOpacity>
-    </View>
+        <Text style={styles.finishedDetails}>{summary}</Text>
+        <Text style={styles.finishedDetails}>{`${players} - ${left}`}</Text>
+      </View>
+      {played ? (
+        <>
+          <Text style={styles.finishedScore}>{game.my_attempt!.correct_count}/{game.game.length}</Text>
+          <Text style={styles.chevron}>›</Text>
+        </>
+      ) : (
+        <View style={styles.playPill}>
+          <Text style={styles.buttonPrimaryText}>{t('shared_game_play')}</Text>
+        </View>
+      )}
+    </TouchableOpacity>
   );
 }
 
@@ -197,7 +200,7 @@ function FinishedGameRow({ game, last }: { game: FlockExtraGame; last: boolean }
     >
       <View style={styles.finishedMain}>
         <Text style={styles.finishedTitle} numberOfLines={1}>
-          {t('shared_game_title', { name: game.owner_name })}
+          {t('flock_home_challenge_title', { name: game.owner_name })}
         </Text>
         <Text style={styles.finishedDetails} numberOfLines={1}>
           {details}
@@ -236,33 +239,47 @@ function FinishedGames({ games, total }: { games: FlockExtraGame[]; total: numbe
   );
 }
 
-/** Shared games members posted to the flock: open ones as cards, finished ones compact. */
-export function FlockExtraGames({ games, finishedTotal }: { games: FlockExtraGame[]; finishedTotal?: number }) {
+/** The flock's challenges: open ones as cards, finished ones behind History. */
+export function FlockExtraGames({
+  games,
+  finishedTotal,
+  showFinished,
+  onCreate,
+  onToggleHistory,
+}: {
+  games: FlockExtraGame[];
+  finishedTotal?: number;
+  showFinished: boolean;
+  onCreate: () => void;
+  onToggleHistory: () => void;
+}) {
   const { t } = useTranslation();
-  const navigation = useNavigation<any>();
   const open = games.filter((game) => game.is_open);
   const finished = games.filter((game) => !game.is_open);
   return (
     <View testID="flock.extraGames">
-      <Text style={styles.sectionTitle}>{t('flock_extra_games')}</Text>
-      {open.length ? (
-        open.map((game) => <ExtraGameRow key={game.token} game={game} />)
-      ) : (
-        <View style={[styles.card, styles.emptyCard]}>
-          <Text style={styles.text}>
-            {t(finished.length ? 'flock_extra_games_none_open' : 'flock_extra_games_empty')}
-          </Text>
-          <TouchableOpacity
-            style={styles.button}
-            onPress={() => navigation.navigate('Start')}
-            accessibilityRole="button"
-          >
-            <Text style={styles.buttonText}>{t('flock_extra_games_create')}</Text>
-          </TouchableOpacity>
-        </View>
-      )}
-      {finished.length ? (
-        <FinishedGames games={finished} total={Math.max(finishedTotal ?? 0, finished.length)} />
+      <Text style={styles.sectionTitle}>{t('flock_home_challenges')}</Text>
+      {open.map((game) => <ExtraGameRow key={game.token} game={game} />)}
+      <View style={styles.actions}>
+        <TouchableOpacity style={[styles.action, styles.buttonPrimary]} onPress={onCreate} accessibilityRole="button" testID="flock.createChallenge">
+          <Text style={styles.buttonPrimaryText}>{t('flock_home_create_challenge')}</Text>
+        </TouchableOpacity>
+        <TouchableOpacity
+          style={[styles.action, showFinished && styles.actionSelected]}
+          onPress={onToggleHistory}
+          accessibilityRole="button"
+          accessibilityState={{ selected: showFinished }}
+          testID="flock.history"
+        >
+          <Text style={styles.buttonText}>{t('flock_home_history')}</Text>
+        </TouchableOpacity>
+      </View>
+      {showFinished ? (
+        finished.length ? (
+          <FinishedGames games={finished} total={Math.max(finishedTotal ?? 0, finished.length)} />
+        ) : (
+          <Text style={[styles.muted, styles.noHistory]}>{t('flock_home_no_history')}</Text>
+        )
       ) : null}
     </View>
   );
@@ -279,7 +296,22 @@ const styles = StyleSheet.create({
     marginBottom: 12,
     gap: 4,
   },
-  emptyCard: { borderStyle: 'dashed' },
+  noHistory: { marginBottom: 12 },
+  challengeCard: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 10,
+    padding: 12,
+    borderRadius: 12,
+    borderWidth: 1,
+    borderColor: colors.primary[200],
+    backgroundColor: '#fff',
+    marginBottom: 8,
+  },
+  playPill: { backgroundColor: colors.primary[500], borderRadius: 8, paddingVertical: 8, paddingHorizontal: 14 },
+  actions: { flexDirection: 'row', gap: 10, marginTop: 4, marginBottom: 12 },
+  action: { flex: 1, borderWidth: 1, borderColor: colors.primary[500], borderRadius: 10, paddingVertical: 12, alignItems: 'center' },
+  actionSelected: { backgroundColor: colors.primary[100] },
   cardTitle: { fontSize: 16, fontWeight: '700', color: colors.primary[800] },
   text: { fontSize: 14, color: colors.primary[800], lineHeight: 20 },
   muted: { fontSize: 14, color: colors.primary[600] },

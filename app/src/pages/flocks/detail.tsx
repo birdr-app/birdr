@@ -14,15 +14,15 @@ import {
   Switch,
   Text,
 } from '@chakra-ui/react';
-import { FormattedMessage } from 'react-intl';
+import { FaCog } from 'react-icons/fa';
+import { FormattedMessage, useIntl } from 'react-intl';
 import { useNavigate, useParams } from 'react-router-dom';
 import {
-  buildFlockChallengeShareUrl,
   createFlockChallenge,
-  formatFlockLeaderboardShareMessage,
   getChallengeDetail,
   getFlock,
   getFlockInvitePath,
+  getFlockLatestLeaderboardPath,
   getFlockLeaderboardPath,
   getFlockMembersPath,
   getFlockResultPath,
@@ -39,6 +39,9 @@ import {
 } from '../../api/flocks';
 import { authService } from '../../api/services/auth.service';
 import { FlockExtraGames } from '../../components/flocks/extra-games';
+import { FlockFaces, FlockLately, FlockRankRow } from '../../components/flocks/home';
+import { timeLeftLabel } from '../../components/flocks/time-left';
+import { getSharedGamePath } from '../../api/sharedGames';
 import { Page } from '../../shared/components/layout';
 import AppContext from '../../core/app-context';
 import { getCountryDisplayName } from '../../data/country-names-nl';
@@ -48,6 +51,7 @@ export function FlockDetailPage() {
   const navigate = useNavigate();
   const { appLanguage, loadGame, loadPlayer, setGame } = useContext(AppContext);
   const locale = appLanguage || 'en';
+  const intl = useIntl();
   const logoInputRef = useRef<HTMLInputElement>(null);
 
   const [flock, setFlock] = useState<Flock | null>(null);
@@ -72,7 +76,9 @@ export function FlockDetailPage() {
     setSavingSetting('renew');
     setFlock({ ...flock, auto_renew_challenges: value });
     try {
-      setFlock(await updateFlock(slug, { auto_renew_challenges: value }));
+      const saved = await updateFlock(slug, { auto_renew_challenges: value });
+      // A PATCH answer carries no faces, activity or games: keep those.
+      setFlock((f) => ({ ...f, ...saved }));
     } catch {
       setFlock((f) => (f ? { ...f, auto_renew_challenges: !value } : f));
     } finally {
@@ -86,6 +92,8 @@ export function FlockDetailPage() {
   const [startingPlay, setStartingPlay] = useState(false);
   const [uploadingLogo, setUploadingLogo] = useState(false);
   const [leaving, setLeaving] = useState(false);
+  const [settingsOpen, setSettingsOpen] = useState(false);
+  const [showHistory, setShowHistory] = useState(false);
 
   const load = useCallback(async () => {
     if (!slug || !authService.getAccessToken()) {
@@ -185,7 +193,7 @@ export function FlockDetailPage() {
     setError(null);
     try {
       const updated = await updateFlockLogo(slug, file);
-      setFlock(updated);
+      setFlock((f) => ({ ...f, ...updated }));
     } catch (err: unknown) {
       setError(err instanceof Error ? err.message : 'Failed to update logo');
     } finally {
@@ -207,31 +215,6 @@ export function FlockDetailPage() {
     } catch (err: unknown) {
       setError(err instanceof Error ? err.message : 'Failed to leave flock');
       setLeaving(false);
-    }
-  };
-
-  const handleShareLeaderboard = async () => {
-    if (!flock?.active_challenge) return;
-    const challenge = flock.active_challenge;
-    const shareUrl =
-      challenge.share_url || buildFlockChallengeShareUrl(challenge.public_token);
-    const shareMessage = formatFlockLeaderboardShareMessage(
-      flock.name,
-      challenge.title,
-      shareUrl
-    );
-    try {
-      if (typeof navigator !== 'undefined' && navigator.share) {
-        await navigator.share({ title: flock.name, text: shareMessage, url: shareUrl });
-        return;
-      }
-    } catch {
-      // fall through to clipboard
-    }
-    try {
-      await navigator.clipboard.writeText(shareMessage);
-    } catch {
-      // ignore
     }
   };
 
@@ -287,23 +270,39 @@ export function FlockDetailPage() {
   }
 
   const challenge = flock.active_challenge;
+  const board = challengeDetail?.leaderboard;
+  const podium = board?.top.slice(0, 3) ?? [];
+  const me = board?.me ?? null;
+  const rows = me && !podium.some((row) => row.user_id === me.user_id) ? [...podium, me] : podium;
 
   return (
     <Page>
       <Page.Header>
-        <Flex align="center" gap={3}>
+        <Flex align="center" gap={3} w="100%">
           {flock.logo_url ? (
-            <Image
-              src={flock.logo_url}
-              alt=""
-              boxSize="48px"
-              borderRadius="md"
-              objectFit="cover"
-            />
+            <Image src={flock.logo_url} alt="" boxSize="64px" borderRadius="xl" objectFit="cover" />
           ) : null}
-          <Heading color="gray.800" size="lg" m={0}>
-            {flock.name}
-          </Heading>
+          <Box flex="1" minW={0}>
+            <Heading color="gray.800" size="lg" m={0}>
+              {flock.name}
+            </Heading>
+            <Text fontSize="sm" color="gray.600">
+              {getCountryDisplayName(flock.default_country, locale)} ·{' '}
+              <FormattedMessage id="flocks_member_count" defaultMessage="{count} members" values={{ count: flock.member_count }} />
+            </Text>
+          </Box>
+          {flock.is_member ? (
+            <Button
+              variant="ghost"
+              color="primary.700"
+              onClick={() => setSettingsOpen((v) => !v)}
+              aria-expanded={settingsOpen}
+              aria-label={intl.formatMessage({ id: 'flock_home_settings', defaultMessage: 'Flock settings' })}
+              data-testid="flock-settings-button"
+            >
+              <FaCog />
+            </Button>
+          ) : null}
         </Flex>
       </Page.Header>
       <Page.Body>
@@ -317,204 +316,8 @@ export function FlockDetailPage() {
             </Alert.Root>
           )}
 
-          <Text fontSize="sm" color="gray.600" mb={2}>
-            {getCountryDisplayName(flock.default_country, locale)}
-          </Text>
-
-          {flock.is_admin ? (
-            <Flex gap={3} alignItems="center" flexWrap="wrap" mb={4}>
-              <input
-                ref={logoInputRef}
-                type="file"
-                accept="image/*"
-                hidden
-                onChange={(e) => {
-                  const file = e.target.files?.[0] ?? null;
-                  if (file) void handleLogoFile(file);
-                }}
-              />
-              <Button
-                variant="ghost"
-                size="sm"
-                color="gray.600"
-                fontWeight="500"
-                px={0}
-                h="auto"
-                minH="unset"
-                loading={uploadingLogo}
-                onClick={() => logoInputRef.current?.click()}
-              >
-                {flock.logo_url ? (
-                  <FormattedMessage id="flocks_change_logo" defaultMessage="Change logo" />
-                ) : (
-                  <FormattedMessage id="flocks_add_logo" defaultMessage="Add logo" />
-                )}
-              </Button>
-              {flock.logo_url ? (
-                <Button
-                  variant="ghost"
-                  size="sm"
-                  color="gray.500"
-                  fontWeight="500"
-                  px={0}
-                  h="auto"
-                  minH="unset"
-                  loading={uploadingLogo}
-                  onClick={() => void handleLogoFile(null)}
-                >
-                  <FormattedMessage id="flocks_remove_logo" defaultMessage="Remove logo" />
-                </Button>
-              ) : null}
-            </Flex>
-          ) : null}
-
-          <Flex gap={4} alignItems="baseline" flexWrap="wrap" mb={8}>
-            <Text
-              as="button"
-              fontSize="md"
-              fontWeight="600"
-              color="primary.800"
-              textDecoration="underline"
-              textUnderlineOffset="3px"
-              cursor="pointer"
-              onClick={() => navigate(getFlockMembersPath(slug))}
-            >
-              <FormattedMessage
-                id="flocks_member_count"
-                defaultMessage="{count} members"
-                values={{ count: flock.member_count }}
-              />
-            </Text>
-            {flock.is_member ? (
-              <Button
-                variant="ghost"
-                size="sm"
-                color="gray.600"
-                fontWeight="500"
-                px={0}
-                h="auto"
-                minH="unset"
-                onClick={() => navigate(getFlockInvitePath(slug))}
-              >
-                <FormattedMessage id="flocks_invite_members" defaultMessage="Invite members" />
-              </Button>
-            ) : null}
-          </Flex>
-
-          <Heading size="md" mb={3}>
-            <FormattedMessage id="flocks_weekly_challenge" defaultMessage="Weekly challenge" />
-          </Heading>
-
-          {challenge ? (
-            <Box borderWidth="1px" borderRadius="lg" p={4} mb={4} bg="white">
-              <Text fontWeight="700" fontSize="lg" mb={1}>
-                {challenge.title}
-              </Text>
-              <Text fontSize="sm" color="gray.600" mb={4}>
-                <FormattedMessage
-                  id="flocks_challenge_meta"
-                  defaultMessage="{length} birds · {count} players · {status}"
-                  values={{
-                    length: challenge.length,
-                    count: challenge.participant_count,
-                    status: challenge.status,
-                  }}
-                />
-              </Text>
-
-              {challengeDetail?.my_ranked_attempt ? (
-                <Box mb={4} p={3} bg="primary.50" borderRadius="md">
-                  <Text fontWeight="600">
-                    <FormattedMessage id="flocks_your_score" defaultMessage="Your score" />:{' '}
-                    {challengeDetail.my_ranked_attempt.correct_count}/{challenge.length}
-                  </Text>
-                  <Button
-                    variant="ghost"
-                    size="sm"
-                    mt={1}
-                    onClick={() =>
-                      navigate(getFlockResultPath(challengeDetail.my_ranked_attempt!.result_token))
-                    }
-                  >
-                    <FormattedMessage id="flocks_view_result" defaultMessage="View result" />
-                  </Button>
-                </Box>
-              ) : null}
-
-              {challenge.status === 'active' && flock.is_member ? (
-                <Flex gap={3} mb={4} flexWrap="wrap">
-                  {challengeDetail?.can_play_ranked ? (
-                    <Button
-                      colorPalette="primary"
-                      loading={startingPlay}
-                      onClick={() => void handleStart()}
-                    >
-                      <FormattedMessage id="flocks_play" defaultMessage="Play challenge" />
-                    </Button>
-                  ) : null}
-                  {challengeDetail?.in_progress_game_token ? (
-                    <Button
-                      variant="outline"
-                      loading={startingPlay}
-                      onClick={() => void handleContinue()}
-                    >
-                      <FormattedMessage id="flocks_continue_game" defaultMessage="Continue game" />
-                    </Button>
-                  ) : null}
-                </Flex>
-              ) : null}
-
-              <Flex gap={3} flexWrap="wrap" mb={2}>
-                <Button
-                  variant="ghost"
-                  colorPalette="primary"
-                  size="sm"
-                  onClick={() => navigate(getFlockLeaderboardPath(slug, challenge.id))}
-                >
-                  <FormattedMessage id="flocks_view_leaderboard" defaultMessage="View leaderboard" />
-                </Button>
-                {challenge.public_token ? (
-                  <Button
-                    variant="ghost"
-                    size="sm"
-                    color="gray.600"
-                    onClick={() => void handleShareLeaderboard()}
-                  >
-                    <FormattedMessage
-                      id="flocks_share_leaderboard"
-                      defaultMessage="Share leaderboard"
-                    />
-                  </Button>
-                ) : null}
-              </Flex>
-            </Box>
-          ) : (
-            <Box mb={4}>
-              <Text fontSize="sm" color="gray.600" mb={3}>
-                <FormattedMessage
-                  id="flocks_no_active_challenge"
-                  defaultMessage="No active challenge"
-                />
-              </Text>
-              {flock.is_admin ? (
-                <Button
-                  colorPalette="primary"
-                  loading={creatingChallenge}
-                  onClick={() => void handleCreateChallenge()}
-                >
-                  <FormattedMessage
-                    id="flocks_start_challenge"
-                    defaultMessage="Start weekly challenge"
-                  />
-                </Button>
-              ) : null}
-            </Box>
-          )}
-
-          {flock.is_member ? <FlockExtraGames games={flock.extra_games ?? []} finishedTotal={flock.extra_games_finished_total} /> : null}
-
-          {flock.is_member ? (
-            <Box borderWidth="2px" borderColor="primary.200" borderRadius="xl" px={4} py={2} mb={4}>
+          {flock.is_member && settingsOpen ? (
+            <Box data-testid="flock-settings" bg="white" borderWidth="2px" borderColor="primary.200" borderRadius="xl" px={4} py={2} mb={4}>
               <Flex justify="space-between" align="center" gap={4} py={2}>
                 <Box>
                   <Text fontWeight="700" color="primary.800">
@@ -568,22 +371,54 @@ export function FlockDetailPage() {
             </Box>
           ) : null}
 
-          {flock.history_path ? (
-            <Button
-              variant="ghost"
-              colorPalette="primary"
-              size="sm"
-              mb={4}
-              onClick={() => window.location.assign(flock.history_path as string)}
-            >
-              <FormattedMessage
-                id="flocks_weekly_progress"
-                defaultMessage="Weekly progress"
+          {flock.is_admin && settingsOpen ? (
+            <Flex gap={3} alignItems="center" flexWrap="wrap" mb={4}>
+              <input
+                ref={logoInputRef}
+                type="file"
+                accept="image/*"
+                hidden
+                onChange={(e) => {
+                  const file = e.target.files?.[0] ?? null;
+                  if (file) void handleLogoFile(file);
+                }}
               />
-            </Button>
+              <Button
+                variant="ghost"
+                size="sm"
+                color="gray.600"
+                fontWeight="500"
+                px={0}
+                h="auto"
+                minH="unset"
+                loading={uploadingLogo}
+                onClick={() => logoInputRef.current?.click()}
+              >
+                {flock.logo_url ? (
+                  <FormattedMessage id="flocks_change_logo" defaultMessage="Change logo" />
+                ) : (
+                  <FormattedMessage id="flocks_add_logo" defaultMessage="Add logo" />
+                )}
+              </Button>
+              {flock.logo_url ? (
+                <Button
+                  variant="ghost"
+                  size="sm"
+                  color="gray.500"
+                  fontWeight="500"
+                  px={0}
+                  h="auto"
+                  minH="unset"
+                  loading={uploadingLogo}
+                  onClick={() => void handleLogoFile(null)}
+                >
+                  <FormattedMessage id="flocks_remove_logo" defaultMessage="Remove logo" />
+                </Button>
+              ) : null}
+            </Flex>
           ) : null}
 
-          {flock.is_member && !flock.is_owner ? (
+          {flock.is_member && !flock.is_owner && settingsOpen ? (
             <Button
               variant="ghost"
               colorPalette="red"
@@ -593,6 +428,120 @@ export function FlockDetailPage() {
             >
               <FormattedMessage id="flocks_leave" defaultMessage="Leave flock" />
             </Button>
+          ) : null}
+
+          {flock.is_member ? (
+            <FlockFaces
+              faces={flock.faces ?? []}
+              memberCount={flock.member_count}
+              onOpen={() => navigate(getFlockMembersPath(slug))}
+              onInvite={() => navigate(getFlockInvitePath(slug))}
+            />
+          ) : null}
+
+          <Heading size="md" mb={2}>
+            <FormattedMessage id="flock_league" defaultMessage="Flock league" />
+          </Heading>
+          {challenge ? (
+            <>
+              <Flex direction="column" align="center" bg="primary.700" color="white" borderRadius="2xl" borderWidth="2px" borderColor="primary.400" p={5} data-testid="flock-now">
+                <Text fontWeight="700" color="primary.100" mb={2}>
+                  <FormattedMessage id="flock_league_quiz" defaultMessage="This week's quiz · {count} birds" values={{ count: challenge.length }} />
+                </Text>
+                {challengeDetail?.my_ranked_attempt ? (
+                  <Flex
+                    as="button"
+                    direction="column"
+                    align="center"
+                    cursor="pointer"
+                    onClick={() => navigate(getFlockResultPath(challengeDetail.my_ranked_attempt!.result_token))}
+                  >
+                    <Text fontSize="4xl" fontWeight="800" color="#fcd34d">
+                      {challengeDetail.my_ranked_attempt.correct_count}/{challenge.length}
+                    </Text>
+                    <Text fontSize="sm" textDecoration="underline" color="primary.100">
+                      <FormattedMessage id="flocks_view_result" defaultMessage="View result" />
+                    </Text>
+                  </Flex>
+                ) : null}
+                {challenge.status === 'active' && flock.is_member && challengeDetail?.can_play_ranked ? (
+                  <Button w="full" size="lg" bg="#fbbf24" color="primary.900" loading={startingPlay} onClick={() => void handleStart()}>
+                    <FormattedMessage id="flocks_play" defaultMessage="Play challenge" />
+                  </Button>
+                ) : null}
+                {challenge.status === 'active' && flock.is_member && challengeDetail?.in_progress_game_token ? (
+                  <Button w="full" size="lg" bg="#fbbf24" color="primary.900" loading={startingPlay} onClick={() => void handleContinue()}>
+                    <FormattedMessage id="flocks_continue_game" defaultMessage="Continue game" />
+                  </Button>
+                ) : null}
+                <Text fontSize="sm" fontWeight="600" color="primary.100" mt={2}>{timeLeftLabel(challenge.ends_at, intl)}</Text>
+                <Text fontSize="sm" color="primary.200">
+                  <FormattedMessage id="flock_league_players" defaultMessage="Played this week: {count}" values={{ count: board?.total_participants ?? 0 }} />
+                </Text>
+              </Flex>
+
+              <Flex gap={2} mt={4}>
+                {[
+                  { id: 'flock_league_your_rank', value: me ? `#${me.rank}` : '–' },
+                  { id: 'flock_league_your_score', value: me ? `${me.correct_count}/${me.length}` : '–' },
+                  { id: 'league_players', value: String(board?.total_participants ?? 0) },
+                ].map((stat) => (
+                  <Box key={stat.id} flex="1" textAlign="center" borderWidth="1px" borderColor="primary.200" borderRadius="xl" py={3}>
+                    <Text fontSize="2xl" fontWeight="800" color="primary.800">{stat.value}</Text>
+                    <Text fontSize="xs" fontWeight="600" color="primary.600">
+                      <FormattedMessage id={stat.id} />
+                    </Text>
+                  </Box>
+                ))}
+              </Flex>
+
+              <Heading size="sm" mt={5} mb={2}>
+                <FormattedMessage id="flock_league_this_week" defaultMessage="This week" />
+              </Heading>
+              {rows.length ? (
+                rows.map((row) => (
+                  <FlockRankRow key={row.user_id} rank={row.rank} name={row.display_name} value={row.score_label} mine={row.user_id === me?.user_id} />
+                ))
+              ) : (
+                <Text fontSize="sm" color="primary.700" textAlign="center">
+                  <FormattedMessage id="flocks_leaderboard_empty" defaultMessage="No scores yet." />
+                </Text>
+              )}
+            </>
+          ) : (
+            <Box>
+              <Text fontSize="sm" color="gray.600" mb={3}>
+                <FormattedMessage id="flocks_no_active_challenge" defaultMessage="No active challenge" />
+              </Text>
+              {flock.is_admin ? (
+                <Button colorPalette="primary" loading={creatingChallenge} onClick={() => void handleCreateChallenge()}>
+                  <FormattedMessage id="flock_league_start" defaultMessage="Start the Flock league" />
+                </Button>
+              ) : null}
+            </Box>
+          )}
+          <Button
+            variant="outline"
+            colorPalette="primary"
+            w="full"
+            mt={2}
+            mb={6}
+            onClick={() => navigate(challenge ? getFlockLeaderboardPath(slug, challenge.id) : getFlockLatestLeaderboardPath(slug))}
+          >
+            <FormattedMessage id="flock_league_full" defaultMessage="Full leaderboard" />
+          </Button>
+
+          {flock.is_member ? (
+            <>
+              <FlockExtraGames
+                games={flock.extra_games ?? []}
+                finishedTotal={flock.extra_games_finished_total}
+                showFinished={showHistory}
+                onCreate={() => navigate(`/start?flock=${encodeURIComponent(slug)}`)}
+                onToggleHistory={() => setShowHistory((v) => !v)}
+              />
+              <FlockLately activity={flock.activity ?? []} onOpenGame={(token) => navigate(getSharedGamePath(token))} />
+            </>
           ) : null}
         </Container>
       </Page.Body>
