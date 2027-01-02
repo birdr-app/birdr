@@ -32,12 +32,8 @@
   </div>
 </section>
 
+{% if locale == 'nl' or locale == 'en' %}
 <section id="learning-guides" class="grid">
-  <article class="card">
-    <h2>{% mt "New: Trip prep" %}</h2>
-    <p>{% mt "Going birding abroad? Pick a destination, get to know its birds with photo cards and identification tips, then see what you remember in short quizzes." %}</p>
-    <p><a class="btn" href="/trips">{% mt "Explore trip destinations" %}</a></p>
-  </article>
   {% if locale == 'nl' %}
   <article class="card">
     <h2>Beginnerscursus</h2>
@@ -52,6 +48,7 @@
   </article>
   {% endif %}
 </section>
+{% endif %}
 
 <section>
   <h2>{% mt "How Motmot teaches" %}</h2>
@@ -79,6 +76,29 @@
   <h2>{% mt "What you can play" %}</h2>
   <p class="lead-inline">{% mt "Motmot is built around different ways to train. Pick a short custom quiz, grind a country list, race survival, compete in the national league, play with a flock, or drill the species you keep missing." %}</p>
   <div class="features">
+    <article class="feature tint-olive" id="feature-home">
+      <div class="feature-text">
+        <p class="kicker">{% mt "One screen" %}</p>
+        <h3 class="feature-title">{% mt "Learn, practise, compete" %}</h3>
+        <p>{% mt "The home screen shows what to do next. Learn the birds of your country or region with a course or Country Challenge, practise with a quick game or your tricky birds, and compete in a league or with your Flock." %}</p>
+      </div>
+      <div class="feature-art">
+        {% mt "The Motmot home screen for Belgium, with the sections Learn, Practise and Compete" as alt %}{% include "marketing/mockups/_shot.html" with shot="home" alt=alt %}
+      </div>
+    </article>
+
+    <article class="feature " id="feature-trip">
+      <div class="feature-text">
+        <p class="kicker">{% mt "Before you travel" %}</p>
+        <h3 class="feature-title">{% mt "Trip prep" %}</h3>
+        <p>{% mt "Switch to Trip on the home screen to prepare for your next destination. See how many of its birds you know, follow the path from your first day to families and units, and test yourself with your trip birds only." %}</p>
+        <p><a class="btn" href="/trips">{% mt "Explore trip destinations" %}</a></p>
+      </div>
+      <div class="feature-art">
+        {% mt "The Trip tab for Iberia: 168 of 223 species known, with the next step and the learning path" as alt %}{% include "marketing/mockups/_shot.html" with shot="trip" alt=alt %}
+      </div>
+    </article>
+
     <article class="feature tint-brow" id="feature-quizzes">
       <div class="feature-text">
         <p class="kicker">{% mt "Photos, sounds and video" %}</p>
@@ -130,11 +150,11 @@
       <div class="feature-text">
         <p class="kicker">{% mt "Play with friends" %}</p>
         <h3 class="feature-title">{% mt "Flocks" %}</h3>
-        <p>{% mt "Play with a group of fellow birders in a small competition. You get one shared game each week, and every member has the entire week to complete it." %}</p>
+        <p>{% mt "Every Flock has its own league. Each week there is one shared quiz, and everyone has the entire week to play it. See this week’s ranking, the medals from finished weeks and each member’s stats." %}</p>
         <p><a class="btn" href="{{ '/site/flocks/'|mpath }}">{% mt "Learn about Flocks" %}</a></p>
       </div>
       <div class="feature-art">
-        {% mt "The Motmot home screen with a quick game, the Country Challenge, Survival, the National League and your flock" as alt %}{% include "marketing/mockups/_shot.html" with shot="home" alt=alt %}
+        {% mt "A game lobby: invite players with a link, WhatsApp or a QR code" as alt %}{% include "marketing/mockups/_shot.html" with shot="lobby" alt=alt %}
         <img class="tody" src="/images/motmot/tody-flock.webp" width="600" height="323" alt="" loading="lazy">
       </div>
     </article>
@@ -143,7 +163,7 @@
       <div class="feature-text">
         <p class="kicker">{% mt "Fix your weak spots" %}</p>
         <h3 class="feature-title">{% mt "My Tricky Birds" %}</h3>
-        <p>{% mt "After you have played some games, open Difficult species to see what you miss most and which pairs you mix up a lot. Play focused quizzes to close those gaps in your birding knowledge." %}</p>
+        <p>{% mt "After you have played some games, open My Tricky Birds to see what you miss most and which pairs you mix up. Tap a bird or a pair to study it, or practise it straight away. Did not pass? Try again with one tap." %}</p>
         <p><a class="btn" href="{{ '/site/my-tricky-birds/'|mpath }}">{% mt "Practise difficult birds" %}</a></p>
       </div>
       <div class="feature-art">
@@ -274,7 +294,7 @@
 <section id="support-birdr">
   <article class="card support-home">
     <h2>{% mt "Support Motmot" %}</h2>
-    <p>{% mt "Motmot is free, open source, and built in spare time. There is no funding behind it right now. A donation via Stripe helps cover hosting and AI credits so the quiz can stay free." %}</p>
+    <p>{% mt "Motmot is free, open source, and built in spare time. There is no funding behind it right now. A donation via Stripe helps cover the running costs so the quiz can stay free." %}</p>
     <p>{% mt "Donating is one way. If you have another idea for how to fund Motmot—a partnership, a grant, a club, a company—write to <a href=\"mailto:info@motmot.club\">info@motmot.club</a>. I would like to talk." %}</p>
     {% include "marketing/_support_goal.html" with hide_bar=True %}
     <p><a href="mailto:info@motmot.club">{% mt "Write about funding or a partnership" %}</a></p>

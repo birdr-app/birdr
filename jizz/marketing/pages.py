@@ -110,6 +110,9 @@ INTENT_PAGES = {
         'cta_label': 'Try a quiz in the browser',
         'body': [
             (
+                'The home screen brings it together: Learn, Practise and Compete for where you live, and a Trip tab for where you are going next.'
+            ),
+            (
                 'Start with a photo quiz. You choose a country list and a level. Each question '
                 'is a real photograph (or video or sound). Pick the species, then see whether '
                 'you were right and what to look for next time.'
@@ -345,8 +348,7 @@ INTENT_PAGES = {
                 'width': 600,
                 'height': 1304,
                 'alt': (
-                    'My Tricky Birds, Pairs tab: lookalike pairs you mix up in the Netherlands, '
-                    'such as Tundra Swan and Whooper Swan, each with a Practice button'
+                    'My Tricky Birds, Pairs tab: lookalike pairs you mix up, such as Tundra Swan and Whooper Swan, each with a Practice button'
                 ),
                 'caption': 'Your tricky pairs',
             },
@@ -387,6 +389,9 @@ INTENT_PAGES = {
             (
                 'It is built for real groups of birders, not a global anonymous ladder. '
                 'Start from the app or the web after you sign in.'
+            ),
+            (
+                'The Flock league ranks this week’s quiz and keeps the medals from finished weeks.'
             ),
         ],
         'links': [
