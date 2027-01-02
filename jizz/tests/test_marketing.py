@@ -181,7 +181,7 @@ class MarketingPagesTests(TestCase):
         self.assertIn('Flocks', html)
         self.assertIn('entire week', html)
         self.assertIn('My Tricky Birds', html)
-        self.assertIn('Difficult species', html)
+        self.assertIn('Tap a bird or a pair', html)
         self.assertIn('Multiplayer', html)
         self.assertIn('two or more players', html)
         self.assertIn('Shared games', html)
