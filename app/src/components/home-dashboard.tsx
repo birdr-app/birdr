@@ -19,6 +19,7 @@ import { useTripMonth } from '../pages/trip/month';
 import { TripChecks, testsProgress } from '../pages/trip/checks';
 import { Bar, ProgressRing } from '../pages/trip/parts';
 import { orderedUnits, tripNextStep, useRegionKnown, useTrip, useTripText } from '../pages/trip/use-trip';
+import { useCachedState } from '../core/home-cache';
 
 /** "At home" or the trip you are preparing. */
 export function HomeSwitch({
@@ -117,7 +118,7 @@ export function DashTile({
 export function TrickyTile({ countryCode, language }: { countryCode?: string; language: string }) {
   const navigate = useNavigate();
   const t = useTripText();
-  const [data, setData] = useState<TroubleSpotsResponse | null>(null);
+  const [data, setData] = useCachedState<TroubleSpotsResponse | null>(`tricky:${countryCode}:${language}`, null);
 
   useEffect(() => {
     let cancelled = false;
@@ -125,9 +126,7 @@ export function TrickyTile({ countryCode, language }: { countryCode?: string; la
       .then((response) => {
         if (!cancelled) setData(response);
       })
-      .catch(() => {
-        if (!cancelled) setData(null);
-      });
+      .catch(() => {});
     return () => {
       cancelled = true;
     };
@@ -311,7 +310,7 @@ export function MonthBirdsCard({ countryCode, locale }: { countryCode: string; l
   const navigate = useNavigate();
   const t = useTripText();
   const { loadGame, loadPlayer, setGame } = useContext(AppContext);
-  const [data, setData] = useState<BirdsThisMonth | null>(null);
+  const [data, setData] = useCachedState<BirdsThisMonth | null>(`month:${countryCode}`, null);
   const [starting, setStarting] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
@@ -321,9 +320,7 @@ export function MonthBirdsCard({ countryCode, locale }: { countryCode: string; l
       .then((response) => {
         if (!cancelled) setData(response);
       })
-      .catch(() => {
-        if (!cancelled) setData(null);
-      });
+      .catch(() => {});
     return () => {
       cancelled = true;
     };

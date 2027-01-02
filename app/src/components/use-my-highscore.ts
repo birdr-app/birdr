@@ -1,9 +1,10 @@
 import { useEffect, useState } from 'react';
 import { fetchMyHighscore, type MyHighscore } from '../api/hiscores';
+import { useCachedState } from '../core/home-cache';
 
 /** Your place on the highscore list of your home country. */
 export function useMyHighscore(country?: string): MyHighscore | null {
-  const [data, setData] = useState<{ country: string; mine: MyHighscore | null } | null>(null);
+  const [data, setData] = useCachedState<{ country: string; mine: MyHighscore | null } | null>(`highscore:${country}`, null);
 
   useEffect(() => {
     if (!country) return undefined;
@@ -12,9 +13,7 @@ export function useMyHighscore(country?: string): MyHighscore | null {
       .then((mine) => {
         if (!cancelled) setData({ country, mine });
       })
-      .catch(() => {
-        if (!cancelled) setData(null);
-      });
+      .catch(() => {});
     return () => {
       cancelled = true;
     };

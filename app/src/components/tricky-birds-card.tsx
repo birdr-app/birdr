@@ -4,11 +4,12 @@ import { FormattedMessage } from 'react-intl';
 import { useNavigate } from 'react-router-dom';
 import { fetchTroubleSpots, type TroubleSpotsResponse } from '../api/practice';
 import { trickyRows } from '../core/tricky-rows';
+import { useCachedState } from '../core/home-cache';
 
 /** Home card with the player's worst mix-ups; renders nothing while there is nothing to fix. */
 export function TrickyBirdsCard({ countryCode, language }: { countryCode?: string; language: string }) {
   const navigate = useNavigate();
-  const [data, setData] = useState<TroubleSpotsResponse | null>(null);
+  const [data, setData] = useCachedState<TroubleSpotsResponse | null>(`tricky:${countryCode}:${language}`, null);
 
   useEffect(() => {
     let cancelled = false;
@@ -16,9 +17,7 @@ export function TrickyBirdsCard({ countryCode, language }: { countryCode?: strin
       .then((response) => {
         if (!cancelled) setData(response);
       })
-      .catch(() => {
-        if (!cancelled) setData(null);
-      });
+      .catch(() => {});
     return () => {
       cancelled = true;
     };

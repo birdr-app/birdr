@@ -1,10 +1,11 @@
 import { useCallback, useState } from 'react';
 import { useFocusEffect } from '@react-navigation/native';
 import { fetchMyHighscore, type MyHighscore } from '../api/scores';
+import { useCachedState } from '../lib/homeCache';
 
 /** Your place on the highscore list of your home country. */
 export function useMyHighscore(country?: string): MyHighscore | null {
-  const [data, setData] = useState<{ country: string; mine: MyHighscore | null } | null>(null);
+  const [data, setData] = useCachedState<{ country: string; mine: MyHighscore | null } | null>(`highscore:${country}`, null);
 
   useFocusEffect(
     useCallback(() => {
@@ -12,7 +13,7 @@ export function useMyHighscore(country?: string): MyHighscore | null {
       let cancelled = false;
       fetchMyHighscore(country)
         .then((mine) => !cancelled && setData({ country, mine }))
-        .catch(() => !cancelled && setData(null));
+        .catch(() => {});
       return () => {
         cancelled = true;
       };

@@ -9,6 +9,7 @@ import { useTranslation } from '../i18n/TranslationContext';
 import { leagueFlag } from '../lib/league';
 import { colors } from '../theme';
 import { Bar } from './TripParts';
+import { useCachedState } from '../lib/homeCache';
 
 /** A practice asks this many birds at most (PRACTICE_LENGTH on the server). */
 const ROUND = 20;
@@ -18,7 +19,7 @@ export function MonthBirdsCard({ countryCode }: { countryCode: string }) {
   const navigation = useNavigation<any>();
   const { t, locale } = useTranslation();
   const { loadGame, setGame, setPlayer } = useGame();
-  const [data, setData] = useState<BirdsThisMonth | null>(null);
+  const [data, setData] = useCachedState<BirdsThisMonth | null>(`month:${countryCode}`, null);
   const [starting, setStarting] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
@@ -27,7 +28,7 @@ export function MonthBirdsCard({ countryCode }: { countryCode: string }) {
       let cancelled = false;
       fetchBirdsThisMonth(countryCode)
         .then((response) => !cancelled && setData(response))
-        .catch(() => !cancelled && setData(null));
+        .catch(() => {});
       return () => {
         cancelled = true;
       };

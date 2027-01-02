@@ -7,12 +7,13 @@ import { getChallengeTimeRemaining } from '../utils/challengeCountdown';
 import { colors } from '../theme';
 import { resolveMediaUrl } from '../api/config';
 import { AppIcon } from './AppIcon';
+import { useCachedState } from '../lib/homeCache';
 
 /** Your Flock, with how its league stands this week. */
 export function FlockHomeCard({ flock }: { flock: Flock }) {
   const navigation = useNavigation<any>();
   const { t } = useTranslation();
-  const [detail, setDetail] = useState<FlockChallengeDetail | null>(null);
+  const [detail, setDetail] = useCachedState<FlockChallengeDetail | null>(`flock:${flock.slug}`, null);
   const challenge = flock.active_challenge?.status === 'active' ? flock.active_challenge : null;
   const challengeId = challenge?.id;
 
@@ -22,7 +23,7 @@ export function FlockHomeCard({ flock }: { flock: Flock }) {
       let cancelled = false;
       getFlockChallengeDetail(flock.slug, challengeId)
         .then((response) => !cancelled && setDetail(response))
-        .catch(() => !cancelled && setDetail(null));
+        .catch(() => {});
       return () => {
         cancelled = true;
       };

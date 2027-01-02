@@ -1,7 +1,7 @@
 import { Flex, Heading, TableRoot, Box, TableBody, TableColumnHeader, TableHeader, TableRow, Select, Portal, createListCollection, useBreakpoint } from "@chakra-ui/react";
 import { Page } from "../shared/components/layout";
 import { FormattedMessage, useIntl } from "react-intl";
-import { useContext, useEffect, useState, useMemo } from "react";
+import { useContext, useEffect, useState, useMemo, useRef } from "react";
 import { useSearchParams } from "react-router-dom";
 import AppContext, { Country, Score } from "../core/app-context";
 import { Loading } from "../components/loading";
@@ -32,7 +32,11 @@ const HomePage = () => {
     if (match) setCountry(match);
   }, [urlFilters.country, countriesList]);
 
+  // Answers can arrive out of order (all countries is slow), so only the latest request counts.
+  const latestRequest = useRef(0)
+
   const loadScores = async () => {
+    const request = ++latestRequest.current
     setLoading(true)
     const params = new URLSearchParams()
     if (playLevel) {
@@ -45,8 +49,9 @@ const HomePage = () => {
     if (country?.code) params.set('game__country', country.code)
     const url = `/api/scores/?${params.toString()}`
     const response = await fetchHiscores(url)
-    if (response.status === 200) {
-      const data = await response.json()
+    const data = response.status === 200 ? await response.json() : null
+    if (request !== latestRequest.current) return
+    if (data) {
       setScores(data.results)
     } else {
       console.log('Could not load scores.')

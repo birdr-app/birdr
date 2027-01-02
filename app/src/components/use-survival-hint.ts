@@ -3,13 +3,14 @@ import { countryCodeToFlag } from '../api/birdrJourney';
 import { fetchSurvivalRecord, type SurvivalRecordResponse } from '../api/survival';
 import AppContext from '../core/app-context';
 import { useTripText } from '../pages/trip/use-trip';
+import { useCachedState } from '../core/home-cache';
 
 /** Your best Survival streak (0: not played) and the leader's line, for the country Survival starts in. */
 export function useSurvivalHint(homeCountry?: string): { best: number; bestLabel: string; leader?: string } {
   const t = useTripText();
   const { country } = useContext(AppContext);
   const code = country?.code ?? homeCountry;
-  const [data, setData] = useState<(SurvivalRecordResponse & { code: string }) | null>(null);
+  const [data, setData] = useCachedState<(SurvivalRecordResponse & { code: string }) | null>(`survival:${code}`, null);
 
   useEffect(() => {
     if (!code) return undefined;
@@ -18,9 +19,7 @@ export function useSurvivalHint(homeCountry?: string): { best: number; bestLabel
       .then((record) => {
         if (!cancelled) setData({ ...record, code });
       })
-      .catch(() => {
-        if (!cancelled) setData(null);
-      });
+      .catch(() => {});
     return () => {
       cancelled = true;
     };

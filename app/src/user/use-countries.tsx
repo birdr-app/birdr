@@ -1,4 +1,5 @@
 import {useEffect, useState} from "react";
+import { useCachedState } from '../core/home-cache';
 import { apiUrl } from "../api/baseUrl"
 
 export interface Country {
@@ -10,28 +11,24 @@ export interface Country {
 }
 
 export const UseCountries = () => {
-  const [countries, setCountries] = useState<Country[]>([])
+  const [countries, setCountries] = useCachedState<Country[]>('countries', [])
   useEffect(() => {
-    if (countries.length === 0) {
-      const fetchCountries = async () => {
-        try {
-          const response: Response = await fetch(apiUrl('/api/countries/'));
-          const data: any = await response.json();
-          
-          if (Array.isArray(data)) {
-            setCountries(data);
-          } else {
-            console.error('Unexpected response format:', data);
-            setCountries([]);
-          }
-        } catch (error) {
-          console.error('Error fetching countries:', error);
-          setCountries([]);
+    const fetchCountries = async () => {
+      try {
+        const response: Response = await fetch(apiUrl('/api/countries/'));
+        const data: any = await response.json();
+        
+        if (Array.isArray(data)) {
+          setCountries(data);
+        } else {
+          console.error('Unexpected response format:', data);
         }
-      };
-      
-      fetchCountries();
-    }
+      } catch (error) {
+        console.error('Error fetching countries:', error);
+      }
+    };
+
+    fetchCountries();
   }, []) // Only run once on mount
 
 

@@ -3,6 +3,7 @@ import { ScrollView, StyleSheet, Text, TouchableOpacity, View } from 'react-nati
 import { useNavigation } from '@react-navigation/native';
 import type { NativeStackNavigationProp } from '@react-navigation/native-stack';
 import { fetchTrips, tripLanguage, tripSections, type TripCountryLink, type TripSummary } from '../api/trip';
+import { CountrySelect } from '../components/CountrySelect';
 import { TripLoading, tripStyles } from '../components/TripParts';
 import { TripRequestForm } from '../components/TripRequestForm';
 import { UnderConstruction } from '../components/UnderConstruction';
@@ -48,6 +49,10 @@ export function TripListScreen() {
     </View>
   );
 
+  const sections = tripSections(trips, lang);
+  // Every country you can prepare for, also those that are part of a larger trip.
+  const available = sections.flatMap((s) => [...s.countries, ...s.groups.flatMap((g) => g.countries)]);
+
   return (
     <ScrollView
       style={tripStyles.container}
@@ -56,18 +61,38 @@ export function TripListScreen() {
       automaticallyAdjustKeyboardInsets
     >
       <Text style={tripStyles.body}>{t('trip_list_intro')}</Text>
+      <CountrySelect
+        value={null}
+        countries={available.map((c) => ({ code: c.code, name: c.name }))}
+        onChange={(picked) => {
+          const match = available.find((c) => c.code === picked?.code);
+          if (match) navigation.navigate('TripHome', { country: match.trip.country });
+        }}
+        testID="trip.list.country"
+      />
       <UnderConstruction feature="Trip prep" lang={lang} />
-      {tripSections(trips, lang).map((section) => (
+      {sections.map((section) => (
         <View key={section.continent}>
           <Text style={styles.continent} accessibilityRole="header">
             {t(`trip_continent_${section.continent}`)}
           </Text>
           {section.countries.length ? countryLinks(section.countries) : null}
           {section.groups.map((group) => (
-            <View key={group.trip.country} style={styles.group}>
-              <Text style={styles.region}>{group.trip.name}</Text>
-              {countryLinks(group.countries)}
-            </View>
+            // A trip over several countries is played as a whole: one button, its countries only named.
+            <TouchableOpacity
+              key={group.trip.country}
+              style={styles.group}
+              onPress={() => navigation.navigate('TripHome', { country: group.trip.country })}
+              accessibilityRole="link"
+              accessibilityLabel={`${group.trip.name}: ${group.countries.map((c) => c.name).join(', ')}`}
+              testID={`trip.list.${group.trip.country}`}
+            >
+              <View style={styles.groupTitle}>
+                <Text style={styles.name}>{group.trip.name}</Text>
+                <Text style={styles.chevron}>›</Text>
+              </View>
+              <Text style={styles.member}>{group.countries.map((c) => c.name).join(', ')}</Text>
+            </TouchableOpacity>
           ))}
         </View>
       ))}
@@ -78,15 +103,27 @@ export function TripListScreen() {
 
 const styles = StyleSheet.create({
   continent: {
-    fontSize: 18,
-    fontWeight: '700',
-    color: colors.primary[800],
-    borderBottomWidth: 1,
-    borderBottomColor: colors.primary[200],
-    paddingBottom: 2,
+    fontSize: 24,
+    fontWeight: '800',
+    color: colors.primary[600],
+    borderBottomWidth: 3,
+    borderBottomColor: colors.primary[300],
+    paddingBottom: 4,
+    marginTop: 12,
+    marginBottom: 4,
   },
-  group: { marginTop: 6 },
-  region: { fontSize: 12, color: colors.primary[600] },
+  group: {
+    marginTop: 8,
+    paddingHorizontal: 12,
+    paddingVertical: 8,
+    borderWidth: 1,
+    borderColor: colors.primary[200],
+    borderRadius: 10,
+    backgroundColor: '#fff',
+  },
+  groupTitle: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: 8 },
+  chevron: { fontSize: 22, color: colors.primary[500] },
+  member: { fontSize: 14, color: colors.primary[700] },
   links: { flexDirection: 'row', flexWrap: 'wrap', columnGap: 16 },
   link: { paddingVertical: 6 },
   name: { fontSize: 16, fontWeight: '600', color: colors.primary[800] },

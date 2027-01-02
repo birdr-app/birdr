@@ -17,6 +17,7 @@ import { getChallengeCountryName } from '../data/country-names-nl';
 import { useTripText } from '../pages/trip/use-trip';
 import { BirdrArtImage } from './birdr-art-image';
 import { BirdrLevelImage } from './birdr-level-image';
+import { useCachedState } from '../core/home-cache';
 
 /** The Country challenge of one country: where you are in it, or one tap to start it. */
 export function ChallengeCard({ countryCode, countryName, locale }: { countryCode: string; countryName: string; locale: string }) {
@@ -24,7 +25,7 @@ export function ChallengeCard({ countryCode, countryName, locale }: { countryCod
   const t = useTripText();
   const { language } = useContext(AppContext);
   const { isAuthenticated } = useAuthProfile();
-  const [found, setFound] = useState<{ country: string; journey: BirdrJourneyListItem | null } | null>(null);
+  const [found, setFound] = useCachedState<{ country: string; journey: BirdrJourneyListItem | null } | null>(`challenge:${countryCode}`, null);
   const [starting, setStarting] = useState(false);
   const [failed, setFailed] = useState('');
 

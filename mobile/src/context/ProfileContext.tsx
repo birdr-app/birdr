@@ -1,6 +1,7 @@
 import React, { createContext, useContext, useState, useCallback, useEffect, ReactNode } from 'react';
 import { getProfile, getAvatarUrl, type UserProfile } from '../api/profile';
 import { useAuth } from './AuthContext';
+import { readCache, wasSignedIn, writeCache } from '../lib/homeCache';
 
 type ProfileContextType = {
   profile: UserProfile | null;
@@ -31,7 +32,10 @@ function deriveInitials(profile: UserProfile | null): string {
 
 export function ProfileProvider({ children }: { children: ReactNode }) {
   const { isAuthenticated } = useAuth();
-  const [profile, setProfile] = useState<UserProfile | null>(null);
+  // Starts from the last visit, so screens can draw before the profile has been fetched again.
+  const [profile, setProfile] = useState<UserProfile | null>(() =>
+    wasSignedIn() ? readCache<UserProfile>('profile') ?? null : null
+  );
   const [loading, setLoading] = useState(false);
   /** Guests: true. After login: false until the auth-triggered GET /api/profile/ settles (so UI can avoid duplicate fetches). */
   const [ready, setReady] = useState(() => !isAuthenticated);
@@ -41,8 +45,9 @@ export function ProfileProvider({ children }: { children: ReactNode }) {
     try {
       const p = await getProfile();
       setProfile(p);
+      writeCache('profile', p);
     } catch {
-      setProfile(null);
+      // Offline: keep what we have. Signing out clears it below.
     } finally {
       setLoading(false);
     }

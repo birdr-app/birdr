@@ -10,6 +10,7 @@ import { UseCountries } from '../user/use-countries';
 import { ChallengeCard } from './challenge-card';
 import { HomeCountryShortcut } from './home-country-shortcut';
 import { TripDashboard } from './home-dashboard';
+import { useCachedState } from '../core/home-cache';
 
 /**
  * The trip tab under the name of where you are going. Switching goes to the trip prep of that
@@ -29,9 +30,9 @@ export function TripSection({
   const t = useTripText();
   const { country: gameCountry } = useContext(AppContext);
   const { countries } = UseCountries();
-  const [trips, setTrips] = useState<TripSummary[] | null>(null);
+  const [trips, setTrips] = useCachedState<TripSummary[] | null>(`trips:${locale}`, null);
   useEffect(() => {
-    fetchTrips(locale === 'nl' ? 'nl' : 'en').then(setTrips).catch(() => setTrips([]));
+    fetchTrips(locale === 'nl' ? 'nl' : 'en').then(setTrips).catch(() => setTrips(trips ?? []));
   }, [locale]);
 
   const trip = trips ? tripFor(trips, country) : undefined;

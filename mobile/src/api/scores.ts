@@ -37,6 +37,9 @@ type ScoresResponse = { results: Score[] };
 
 export async function loadScores(params: {
   playLevel?: PlayLevel | '';
+  /** Exact level and rarity of a game, for when there is no play level to go by. */
+  level?: string;
+  rarity?: string;
   length?: string;
   media?: string;
   country?: string;
@@ -49,6 +52,8 @@ export async function loadScores(params: {
     q.set('game__level', preset.level);
     q.set('game__rarity', preset.rarity);
   }
+  if (params.level) q.set('game__level', params.level);
+  if (params.rarity) q.set('game__rarity', params.rarity);
   if (params.length) q.set('game__length', params.length);
   if (params.media) q.set('game__media', params.media);
   if (params.country) q.set('game__country', params.country);

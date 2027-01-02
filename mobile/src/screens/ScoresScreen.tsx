@@ -11,7 +11,7 @@ import {
   FlatList,
   RefreshControl,
 } from 'react-native';
-import { useFocusEffect, useRoute, RouteProp } from '@react-navigation/native';
+import { useFocusEffect, useNavigation, useRoute, RouteProp } from '@react-navigation/native';
 import { loadScores, Score } from '../api/scores';
 import { loadCountries } from '../api/countries';
 import { useTranslation } from '../i18n/TranslationContext';
@@ -152,6 +152,7 @@ export function ScoresScreen() {
   const { t, locale } = useTranslation();
   const route = useRoute<RouteProp<ScoresRouteParams, 'Scores'>>();
   const initial = route.params;
+  const navigation = useNavigation();
   const [scores, setScores] = useState<Score[]>([]);
   const [countries, setCountries] = useState<Country[]>([]);
   const [loading, setLoading] = useState(true);
@@ -171,8 +172,12 @@ export function ScoresScreen() {
     });
   }, [initial?.countryCode]);
 
+  // Answers can arrive out of order (all countries is slow), so only the latest request counts.
+  const latestRequest = useRef(0);
+
   const fetchScores = useCallback((opts?: { cacheBust?: boolean }) => {
     setLoading(true);
+    const request = ++latestRequest.current;
     loadScores({
       country: country?.code ?? undefined,
       playLevel,
@@ -180,8 +185,11 @@ export function ScoresScreen() {
       media: media || undefined,
       cacheBust: opts?.cacheBust,
     })
-      .then(setScores)
+      .then((results) => {
+        if (request === latestRequest.current) setScores(results);
+      })
       .finally(() => {
+        if (request !== latestRequest.current) return;
         setLoading(false);
         setRefreshing(false);
       });
@@ -231,16 +239,31 @@ export function ScoresScreen() {
     >
       <View style={styles.titleRow}>
         <Text style={styles.title}>{t('high_scores')}</Text>
-        <TouchableOpacity
-          style={styles.refreshButton}
-          onPress={onRefresh}
-          disabled={loading || refreshing}
-          activeOpacity={0.7}
-        >
-          <Text style={[styles.refreshButtonText, (loading || refreshing) && styles.refreshButtonDisabled]}>
-            {refreshing ? t('loading') ?? 'Loading…' : t('refresh') ?? 'Refresh'}
-          </Text>
-        </TouchableOpacity>
+        <View style={styles.titleButtons}>
+          <TouchableOpacity
+            style={styles.refreshButton}
+            onPress={onRefresh}
+            disabled={loading || refreshing}
+            activeOpacity={0.7}
+          >
+            <Text style={[styles.refreshButtonText, (loading || refreshing) && styles.refreshButtonDisabled]}>
+              {refreshing ? t('loading') ?? 'Loading…' : t('refresh') ?? 'Refresh'}
+            </Text>
+          </TouchableOpacity>
+          <TouchableOpacity
+            style={styles.playButton}
+            onPress={() =>
+              (navigation as any).navigate('Start', {
+                country: country?.code,
+                level: playLevel || undefined,
+              })
+            }
+            accessibilityRole="button"
+            activeOpacity={0.7}
+          >
+            <Text style={styles.playButtonText}>{t('play')}</Text>
+          </TouchableOpacity>
+        </View>
       </View>
 
       <View style={styles.filterRow}>
@@ -311,6 +334,16 @@ const styles = StyleSheet.create({
   content: { padding: 16, paddingBottom: 48 },
   titleRow: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', marginBottom: 16, flexWrap: 'wrap', gap: 8 },
   title: { fontSize: 22, fontWeight: '700', color: colors.primary[800] },
+  titleButtons: { flexDirection: 'row', gap: 8 },
+  playButton: {
+    paddingVertical: 8,
+    paddingHorizontal: 18,
+    borderRadius: 8,
+    backgroundColor: colors.primary[500],
+    borderWidth: 1,
+    borderColor: colors.primary[500],
+  },
+  playButtonText: { fontSize: 15, fontWeight: '700', color: '#fff' },
   refreshButton: {
     paddingVertical: 8,
     paddingHorizontal: 14,
