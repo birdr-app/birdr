@@ -1,0 +1,1440 @@
+region_code,species_code,name
+AR-CUYO,budger,Budgerigar
+AR-CUYO,fislov1,Fischer's Lovebird
+AR-CUYO,helgui,Helmeted Guineafowl
+AR-CUYO,lillov1,Lilian's Lovebird
+AR-NE,budger,Budgerigar
+AR-NE,cockat,Cockatiel
+AR-NE,helgui,Helmeted Guineafowl
+AR-NE,swagoo1,Swan Goose
+AR-NE,yeclov,Yellow-collared Lovebird
+AR-NW,budger,Budgerigar
+AR-NW,cockat,Cockatiel
+AR-NW,helgui,Helmeted Guineafowl
+AR-NW,swagoo1,Swan Goose
+AR-PAMPAS,blkswa,Black Swan
+AR-PAMPAS,budger,Budgerigar
+AR-PAMPAS,cangoo,Canada Goose
+AR-PAMPAS,cockat,Cockatiel
+AR-PAMPAS,comcan,Atlantic Canary
+AR-PAMPAS,easros1,Eastern Rosella
+AR-PAMPAS,fislov1,Fischer's Lovebird
+AR-PAMPAS,helgui,Helmeted Guineafowl
+AR-PAMPAS,javspa,Java Sparrow
+AR-PAMPAS,redbis,Southern Red Bishop
+AR-PAMPAS,rerpar1,Red-rumped Parrot
+AR-PAMPAS,rudshe,Ruddy Shelduck
+AR-PAMPAS,viotur1,Violet Turaco
+AR-PAMPAS,zebfin2,Zebra Finch
+AR-PAT,budger,Budgerigar
+AR-PAT,helgui,Helmeted Guineafowl
+AU-ACT,alepar2,Alexandrine Parakeet
+AU-ACT,fislov1,Fischer's Lovebird
+AU-ACT,swagoo1,Swan Goose
+AU-NSW,alepar2,Alexandrine Parakeet
+AU-NSW,baymac,Blue-and-yellow Macaw
+AU-NSW,blhpar4,Black-headed Parrot
+AU-NSW,bltmac1,Blue-throated Macaw
+AU-NSW,derpar1,Derbyan Parakeet
+AU-NSW,fislov1,Fischer's Lovebird
+AU-NSW,golphe,Golden Pheasant
+AU-NSW,grepar,Grey Parrot
+AU-NSW,namdov1,Namaqua Dove
+AU-NSW,ragmac1,Red-and-green Macaw
+AU-NSW,rudshe,Ruddy Shelduck
+AU-NSW,scamac1,Scarlet Macaw
+AU-NSW,whwwid1,White-winged Widowbird
+AU-NSW,yeclov,Yellow-collared Lovebird
+AU-NSW,yelcan1,Yellow Canary
+AU-NT,alepar2,Alexandrine Parakeet
+AU-QLD,alepar2,Alexandrine Parakeet
+AU-QLD,baymac,Blue-and-yellow Macaw
+AU-QLD,chephe1,Cheer Pheasant
+AU-QLD,cubgra,Cuban Grassquit
+AU-QLD,golphe,Golden Pheasant
+AU-QLD,janpar1,Jandaya Parakeet
+AU-QLD,japqua,Japanese Quail
+AU-QLD,sunpar1,Sun Parakeet
+AU-QLD,swagoo1,Swan Goose
+AU-QLD,yeclov,Yellow-collared Lovebird
+AU-QLD,yecmac,Yellow-collared Macaw
+AU-QLD,zebwax2,Zebra Waxbill
+AU-SA,alepar2,Alexandrine Parakeet
+AU-SA,yeclov,Yellow-collared Lovebird
+AU-TAS,orimag1,Oriental Magpie
+AU-VIC,alepar2,Alexandrine Parakeet
+AU-VIC,baymac,Blue-and-yellow Macaw
+AU-VIC,comcan,Atlantic Canary
+AU-VIC,fislov1,Fischer's Lovebird
+AU-VIC,golphe,Golden Pheasant
+AU-VIC,orimag1,Oriental Magpie
+AU-VIC,refpar4,Red-crowned Parakeet
+AU-VIC,rinphe2,Green Pheasant
+AU-VIC,scamac1,Scarlet Macaw
+AU-VIC,slhpar1,Slaty-headed Parakeet
+AU-VIC,sunpar1,Sun Parakeet
+AU-VIC,swagoo1,Swan Goose
+AU-VIC,yeclov,Yellow-collared Lovebird
+AU-WA,alepar2,Alexandrine Parakeet
+AU-WA,comcan,Atlantic Canary
+AU-WA,redsis1,Red Siskin
+AU-WA,swagoo1,Swan Goose
+CA-AB,blkswa,Black Swan
+CA-AB,budger,Budgerigar
+CA-AB,cockat,Cockatiel
+CA-AB,eurgol,European Goldfinch
+CA-AB,golphe,Golden Pheasant
+CA-AB,helgui,Helmeted Guineafowl
+CA-AB,litcor2,Little Corella
+CA-AB,relpar1,Red-legged Partridge
+CA-AB,swagoo1,Swan Goose
+CA-BC,blkswa,Black Swan
+CA-BC,budger,Budgerigar
+CA-BC,cockat,Cockatiel
+CA-BC,comqua1,Common Quail
+CA-BC,emu1,Emu
+CA-BC,eurgol,European Goldfinch
+CA-BC,gncpar,Green-cheeked Parakeet
+CA-BC,golphe,Golden Pheasant
+CA-BC,helgui,Helmeted Guineafowl
+CA-BC,hrshaw,Harris's Hawk
+CA-BC,japqua,Japanese Quail
+CA-BC,recpoc,Red-crested Pochard
+CA-BC,rintea1,Ringed Teal
+CA-BC,saffin,Saffron Finch
+CA-BC,swagoo1,Swan Goose
+CA-BC,whcsta1,White-cheeked Starling
+CA-BC,whrmun,White-rumped Munia
+CA-BC,zebfin2,Zebra Finch
+CA-MB,budger,Budgerigar
+CA-MB,crepig1,Crested Pigeon
+CA-MB,eurgol,European Goldfinch
+CA-MB,golphe,Golden Pheasant
+CA-MB,helgui,Helmeted Guineafowl
+CA-MB,swagoo1,Swan Goose
+CA-NB,chifla1,Chilean Flamingo
+CA-NB,eurgol,European Goldfinch
+CA-NB,helgui,Helmeted Guineafowl
+CA-NL,chetea1,Chestnut Teal
+CA-NL,diadov1,Diamond Dove
+CA-NL,golphe,Golden Pheasant
+CA-NL,swagoo1,Swan Goose
+CA-NS,blkswa,Black Swan
+CA-NS,eurgol,European Goldfinch
+CA-NS,golphe,Golden Pheasant
+CA-NS,helgui,Helmeted Guineafowl
+CA-NT,budger,Budgerigar
+CA-ON,blkswa,Black Swan
+CA-ON,blutit,Eurasian Blue Tit
+CA-ON,budger,Budgerigar
+CA-ON,chifla1,Chilean Flamingo
+CA-ON,chiwig1,Chiloe Wigeon
+CA-ON,cockat,Cockatiel
+CA-ON,comqua1,Common Quail
+CA-ON,diadov1,Diamond Dove
+CA-ON,dobfin1,Double-barred Finch
+CA-ON,eurgol,European Goldfinch
+CA-ON,eurgol2,Grey-crowned Goldfinch
+CA-ON,flsjay,Florida Scrub-Jay
+CA-ON,gamqua,Gambel's Quail
+CA-ON,gncpar,Green-cheeked Parakeet
+CA-ON,golphe,Golden Pheasant
+CA-ON,gretit1,Great Tit
+CA-ON,helgui,Helmeted Guineafowl
+CA-ON,hilmyn,Common Hill Myna
+CA-ON,hrshaw,Harris's Hawk
+CA-ON,japqua,Japanese Quail
+CA-ON,javspa,Java Sparrow
+CA-ON,laaphe1,Lady Amherst's Pheasant
+CA-ON,orabis1,Northern Red Bishop
+CA-ON,rebgoo1,Red-breasted Goose
+CA-ON,rebpar1,Red-bellied Parrot
+CA-ON,reccor,Red-cheeked Cordonbleu
+CA-ON,recpoc,Red-crested Pochard
+CA-ON,redbis,Southern Red Bishop
+CA-ON,reephe1,Reeves's Pheasant
+CA-ON,rehlov1,Red-headed Lovebird
+CA-ON,rerpar1,Red-rumped Parrot
+CA-ON,rindov,Ring-necked Dove
+CA-ON,rocpar2,Rock Partridge
+CA-ON,saffin,Saffron Finch
+CA-ON,scaibi,Scarlet Ibis
+CA-ON,scamac1,Scarlet Macaw
+CA-ON,soashe1,South African Shelduck
+CA-ON,swagoo1,Swan Goose
+CA-ON,whebul1,White-eared Bulbul
+CA-ON,yefcan,Yellow-fronted Canary
+CA-ON,zebfin2,Zebra Finch
+CA-PE,eurgol,European Goldfinch
+CA-QC,blbqua1,Blue-breasted Quail
+CA-QC,blkswa,Black Swan
+CA-QC,budger,Budgerigar
+CA-QC,chiwig1,Chiloe Wigeon
+CA-QC,cockat,Cockatiel
+CA-QC,colfin1,Collared Finchbill
+CA-QC,comcan,Atlantic Canary
+CA-QC,comqua1,Common Quail
+CA-QC,comwax,Common Waxbill
+CA-QC,cosswa1,Coscoroba Swan
+CA-QC,eapwhy1,Eastern Paradise-Whydah
+CA-QC,eurgol,European Goldfinch
+CA-QC,eurgol2,Grey-crowned Goldfinch
+CA-QC,eurrob1,European Robin
+CA-QC,fislov1,Fischer's Lovebird
+CA-QC,gamqua,Gambel's Quail
+CA-QC,golphe,Golden Pheasant
+CA-QC,goufin3,Gouldian Finch
+CA-QC,gretit1,Great Tit
+CA-QC,grwpel1,Great White Pelican
+CA-QC,helgui,Helmeted Guineafowl
+CA-QC,hilmyn,Common Hill Myna
+CA-QC,hoocro1,Hooded Crow
+CA-QC,hrshaw,Harris's Hawk
+CA-QC,isbduc1,Indian Spot-billed Duck
+CA-QC,japqua,Japanese Quail
+CA-QC,laaphe1,Lady Amherst's Pheasant
+CA-QC,laudov1,Laughing Dove
+CA-QC,lavwax,Lavender Waxbill
+CA-QC,martea1,Marbled Duck
+CA-QC,ncbeat1,Northern Carmine Bee-eater
+CA-QC,nutman,Scaly-breasted Munia
+CA-QC,orcwax,Orange-cheeked Waxbill
+CA-QC,piecro1,Pied Crow
+CA-QC,reblei,Red-billed Leiothrix
+CA-QC,rebque1,Red-billed Quelea
+CA-QC,reccar,Red-crested Cardinal
+CA-QC,recpoc,Red-crested Pochard
+CA-QC,redava,Red Avadavat
+CA-QC,rehfin1,Red-headed Finch
+CA-QC,relpar1,Red-legged Partridge
+CA-QC,rintea1,Ringed Teal
+CA-QC,rocpar2,Rock Partridge
+CA-QC,soashe1,South African Shelduck
+CA-QC,spodov,Spotted Dove
+CA-QC,succoc,Sulphur-crested Cockatoo
+CA-QC,swagoo1,Swan Goose
+CA-QC,whrmun,White-rumped Munia
+CA-QC,yefcan,Yellow-fronted Canary
+CA-QC,zebdov,Zebra Dove
+CA-QC,zebfin2,Zebra Finch
+CA-SK,cockat,Cockatiel
+CA-SK,helgui,Helmeted Guineafowl
+CN-EAST,baymac,Blue-and-yellow Macaw
+CN-EAST,blkswa,Black Swan
+CN-EAST,budger,Budgerigar
+CN-EAST,cockat,Cockatiel
+CN-EAST,comcan,Atlantic Canary
+CN-EAST,eapwhy1,Eastern Paradise-Whydah
+CN-EAST,fislov1,Fischer's Lovebird
+CN-EAST,wooduc,Wood Duck
+CN-EAST,yefcan,Yellow-fronted Canary
+CN-NORTH,blkswa,Black Swan
+CN-NORTH,budger,Budgerigar
+CN-NORTH,cockat,Cockatiel
+CN-NORTH,fislov1,Fischer's Lovebird
+CN-NORTH,wooduc,Wood Duck
+CN-NORTH,yefcan,Yellow-fronted Canary
+CN-NORTH,zebfin2,Zebra Finch
+CN-SOUTH,baymac,Blue-and-yellow Macaw
+CN-SOUTH,blkswa,Black Swan
+CN-SOUTH,budger,Budgerigar
+CN-SOUTH,cockat,Cockatiel
+CN-SOUTH,fislov1,Fischer's Lovebird
+CN-SOUTH,grefla2,American Flamingo
+CN-SOUTH,grepar,Grey Parrot
+CN-SOUTH,scaibi,Scarlet Ibis
+CN-SOUTH,senpar,Senegal Parrot
+CN-SOUTH,wooduc,Wood Duck
+CN-SOUTH,yefcan,Yellow-fronted Canary
+CN-SOUTH,zebfin2,Zebra Finch
+CN-WEST,blkswa,Black Swan
+CN-WEST,zebfin2,Zebra Finch
+MX-AGU,budger,Budgerigar
+MX-AGU,comcan,Atlantic Canary
+MX-BCN,budger,Budgerigar
+MX-BCN,cockat,Cockatiel
+MX-BCN,swagoo1,Swan Goose
+MX-BCN,yeclov,Yellow-collared Lovebird
+MX-BCS,blkswa,Black Swan
+MX-BCS,budger,Budgerigar
+MX-BCS,cockat,Cockatiel
+MX-CAM,budger,Budgerigar
+MX-CAM,cockat,Cockatiel
+MX-CHH,bahgoo,Bar-headed Goose
+MX-CHH,budger,Budgerigar
+MX-CHH,cockat,Cockatiel
+MX-CHH,swagoo1,Swan Goose
+MX-CHP,budger,Budgerigar
+MX-CHP,cockat,Cockatiel
+MX-COA,budger,Budgerigar
+MX-COA,cockat,Cockatiel
+MX-COA,swagoo1,Swan Goose
+MX-COA,yeclov,Yellow-collared Lovebird
+MX-COL,budger,Budgerigar
+MX-DIF,budger,Budgerigar
+MX-DIF,cockat,Cockatiel
+MX-DIF,comcan,Atlantic Canary
+MX-DIF,fislov1,Fischer's Lovebird
+MX-DIF,goufin3,Gouldian Finch
+MX-DIF,swagoo1,Swan Goose
+MX-DIF,yeclov,Yellow-collared Lovebird
+MX-GRO,budger,Budgerigar
+MX-GRO,swagoo1,Swan Goose
+MX-GUA,bahgoo,Bar-headed Goose
+MX-GUA,budger,Budgerigar
+MX-GUA,chifla1,Chilean Flamingo
+MX-GUA,cockat,Cockatiel
+MX-GUA,fislov1,Fischer's Lovebird
+MX-GUA,swagoo1,Swan Goose
+MX-GUA,yeclov,Yellow-collared Lovebird
+MX-JAL,budger,Budgerigar
+MX-JAL,cockat,Cockatiel
+MX-JAL,easros1,Eastern Rosella
+MX-JAL,fislov1,Fischer's Lovebird
+MX-JAL,schpar1,Scaly-headed Parrot
+MX-JAL,swagoo1,Swan Goose
+MX-JAL,yeclov,Yellow-collared Lovebird
+MX-MEX,bahgoo,Bar-headed Goose
+MX-MEX,blkswa,Black Swan
+MX-MEX,budger,Budgerigar
+MX-MEX,cockat,Cockatiel
+MX-MEX,comcan,Atlantic Canary
+MX-MEX,grefla3,Greater Flamingo
+MX-MEX,swagoo1,Swan Goose
+MX-MIC,budger,Budgerigar
+MX-MIC,chifla1,Chilean Flamingo
+MX-MIC,cockat,Cockatiel
+MX-MIC,swagoo1,Swan Goose
+MX-MIC,zebfin2,Zebra Finch
+MX-MOR,budger,Budgerigar
+MX-MOR,bufpar,Turquoise-fronted Amazon
+MX-MOR,cockat,Cockatiel
+MX-MOR,yeclov,Yellow-collared Lovebird
+MX-NAY,blkswa,Black Swan
+MX-NAY,budger,Budgerigar
+MX-NAY,grefla3,Greater Flamingo
+MX-NAY,yeclov,Yellow-collared Lovebird
+MX-NLE,budger,Budgerigar
+MX-NLE,cockat,Cockatiel
+MX-NLE,fislov1,Fischer's Lovebird
+MX-NLE,swagoo1,Swan Goose
+MX-NLE,yeclov,Yellow-collared Lovebird
+MX-OAX,budger,Budgerigar
+MX-PUE,blkswa,Black Swan
+MX-PUE,budger,Budgerigar
+MX-PUE,swagoo1,Swan Goose
+MX-QUE,budger,Budgerigar
+MX-QUE,chifla1,Chilean Flamingo
+MX-QUE,cockat,Cockatiel
+MX-QUE,yeclov,Yellow-collared Lovebird
+MX-ROO,blkswa,Black Swan
+MX-ROO,budger,Budgerigar
+MX-ROO,cockat,Cockatiel
+MX-ROO,fislov1,Fischer's Lovebird
+MX-SIN,budger,Budgerigar
+MX-SON,budger,Budgerigar
+MX-SON,swagoo1,Swan Goose
+MX-SON,zebfin2,Zebra Finch
+MX-TAM,budger,Budgerigar
+MX-TAM,swagoo1,Swan Goose
+MX-VER,budger,Budgerigar
+MX-VER,cockat,Cockatiel
+MX-VER,swagoo1,Swan Goose
+MX-YUC,budger,Budgerigar
+MX-YUC,cockat,Cockatiel
+MX-YUC,swagoo1,Swan Goose
+MX-YUC,yeclov,Yellow-collared Lovebird
+MX-YUC,zebfin2,Zebra Finch
+US-AK,cintit13,Asian Tit
+US-AK,cockat,Cockatiel
+US-AK,helgui,Helmeted Guineafowl
+US-AK,swagoo1,Swan Goose
+US-AL,blkswa,Black Swan
+US-AL,cockat,Cockatiel
+US-AL,emu1,Emu
+US-AL,eurjay1,Eurasian Jay
+US-AL,helgui,Helmeted Guineafowl
+US-AL,plwduc1,Plumed Whistling-Duck
+US-AL,recpoc,Red-crested Pochard
+US-AL,rintea1,Ringed Teal
+US-AL,robpoc1,Rosy-billed Pochard
+US-AL,rudshe,Ruddy Shelduck
+US-AL,swagoo1,Swan Goose
+US-AR,blkswa,Black Swan
+US-AR,cockat,Cockatiel
+US-AR,helgui,Helmeted Guineafowl
+US-AR,rudshe,Ruddy Shelduck
+US-AR,swagoo1,Swan Goose
+US-AZ,blccor1,Blue-capped Cordonbleu
+US-AZ,blkswa,Black Swan
+US-AZ,cockat,Cockatiel
+US-AZ,elequa,Elegant Quail
+US-AZ,eurmag1,Common Magpie
+US-AZ,fislov1,Fischer's Lovebird
+US-AZ,grygab1,Grey Go-away-bird
+US-AZ,helgui,Helmeted Guineafowl
+US-AZ,indsil,Indian Silverbill
+US-AZ,pefpar1,Peach-fronted Parakeet
+US-AZ,recpoc,Red-crested Pochard
+US-AZ,refmac1,Red-fronted Macaw
+US-AZ,relpar1,Red-legged Partridge
+US-AZ,rintea1,Ringed Teal
+US-AZ,swagoo1,Swan Goose
+US-AZ,vilind,Village Indigobird
+US-AZ,vimwea1,Vitelline Masked-Weaver
+US-AZ,wtmjay1,White-throated Magpie-Jay
+US-AZ,yeclov,Yellow-collared Lovebird
+US-AZ,zebfin2,Zebra Finch
+US-CA,afffin,African Firefinch
+US-CA,afmwea,Southern Masked-Weaver
+US-CA,alepar2,Alexandrine Parakeet
+US-CA,bahgoo,Bar-headed Goose
+US-CA,balmyn1,Bali Myna
+US-CA,bkrwax,Black-rumped Waxbill
+US-CA,blasis1,Black Siskin
+US-CA,blbqua1,Blue-breasted Quail
+US-CA,blccor1,Blue-capped Cordonbleu
+US-CA,blcpar1,Black-capped Parakeet
+US-CA,blhwea1,Black-headed Weaver
+US-CA,blkswa,Black Swan
+US-CA,blnswa2,Black-necked Swan
+US-CA,bltcan1,Black-throated Canary
+US-CA,bludac1,Blue Dacnis
+US-CA,blutit,Eurasian Blue Tit
+US-CA,blwbis1,Black-winged Bishop
+US-CA,boupar2,Bourke's Parrot
+US-CA,brasta1,Brahminy Starling
+US-CA,broman1,Bronze Mannikin
+US-CA,broqua1,Brown Quail
+US-CA,btpwhy1,Broad-tailed Paradise-Whydah
+US-CA,bufpar,Turquoise-fronted Amazon
+US-CA,chifla1,Chilean Flamingo
+US-CA,chiwig1,Chiloe Wigeon
+US-CA,cintit13,Asian Tit
+US-CA,cockat,Cockatiel
+US-CA,comcan,Atlantic Canary
+US-CA,comqua1,Common Quail
+US-CA,creduc1,Crested Duck
+US-CA,cremyn,Crested Myna
+US-CA,creoro1,Crested Oropendola
+US-CA,crepig1,Crested Pigeon
+US-CA,criros2,Crimson Rosella
+US-CA,crrwax1,Crimson-rumped Waxbill
+US-CA,cutthr1,Cut-throat
+US-CA,diadov1,Diamond Dove
+US-CA,diafir1,Diamond Firetail
+US-CA,dobfin1,Double-barred Finch
+US-CA,easros1,Eastern Rosella
+US-CA,emu1,Emu
+US-CA,epaori1,Epaulet Oriole
+US-CA,eurgol2,Grey-crowned Goldfinch
+US-CA,eurgre1,European Greenfinch
+US-CA,eurmag1,Common Magpie
+US-CA,eurser1,European Serin
+US-CA,fislov1,Fischer's Lovebird
+US-CA,gncpar,Green-cheeked Parakeet
+US-CA,goflea1,Golden-fronted Leafbird
+US-CA,golphe,Golden Pheasant
+US-CA,gopwea1,Golden Palm Weaver
+US-CA,goufin3,Gouldian Finch
+US-CA,grccra1,Grey Crowned-Crane
+US-CA,grefla3,Greater Flamingo
+US-CA,grepar,Grey Parrot
+US-CA,grwpyt1,Green-winged Pytilia
+US-CA,grygab1,Grey Go-away-bird
+US-CA,grypep2,Grey Peacock-Pheasant
+US-CA,helgui,Helmeted Guineafowl
+US-CA,hoosis1,Hooded Siskin
+US-CA,hyamac1,Hyacinth Macaw
+US-CA,indsil,Indian Silverbill
+US-CA,indwhe1,Indian White-eye
+US-CA,janpar1,Jandaya Parakeet
+US-CA,kebtou1,Keel-billed Toucan
+US-CA,laaphe1,Lady Amherst's Pheasant
+US-CA,laudov1,Laughing Dove
+US-CA,lesfla1,Lesser Flamingo
+US-CA,librol2,Lilac-breasted Roller
+US-CA,mabpar,Maroon-bellied Parakeet
+US-CA,meypar1,Meyer's Parrot
+US-CA,milmac,Military Macaw
+US-CA,namdov1,Namaqua Dove
+US-CA,orbbun1,Orange-breasted Bunting
+US-CA,orphor1,Oriental Pied-Hornbill
+US-CA,ostric2,Common Ostrich
+US-CA,pabsee1,Parrot-billed Seedeater
+US-CA,pacpar2,Pacific Parrotlet
+US-CA,peakit1,Pearl Kite
+US-CA,pettwi1,Red-throated Twinspot
+US-CA,piecro1,Pied Crow
+US-CA,pugsta1,Purple Starling
+US-CA,ragmac1,Red-and-green Macaw
+US-CA,railor5,Rainbow Lorikeet
+US-CA,rebfir1,Red-browed Firetail
+US-CA,rebfir2,Red-billed Firefinch
+US-CA,rebgoo1,Red-breasted Goose
+US-CA,reccor,Red-cheeked Cordonbleu
+US-CA,recpoc,Red-crested Pochard
+US-CA,redbis,Southern Red Bishop
+US-CA,reephe1,Reeves's Pheasant
+US-CA,rintea1,Ringed Teal
+US-CA,rudshe,Ruddy Shelduck
+US-CA,scamac1,Scarlet Macaw
+US-CA,schpar1,Scaly-headed Parrot
+US-CA,silphe,Silver Pheasant
+US-CA,soashe1,South African Shelduck
+US-CA,spepig1,Speckled Pigeon
+US-CA,stafin1,Star Finch
+US-CA,strsee1,Streaky Seedeater
+US-CA,succoc,Sulphur-crested Cockatoo
+US-CA,sugspa1,Sudan Golden Sparrow
+US-CA,sunpar1,Sun Parakeet
+US-CA,swagoo1,Swan Goose
+US-CA,tagwea1,Taveta Golden-Weaver
+US-CA,topwhy1,Togo Paradise-Whydah
+US-CA,uplgoo1,Upland Goose
+US-CA,vilind,Village Indigobird
+US-CA,vilwea1,Village Weaver
+US-CA,vitpar1,Vinous-throated Parrotbill
+US-CA,whctur1,White-cheeked Turaco
+US-CA,whebul1,White-eared Bulbul
+US-CA,whltan1,White-lined Tanager
+US-CA,whrmun,White-rumped Munia
+US-CA,whrsee,White-rumped Seedeater
+US-CA,whwwid1,White-winged Widowbird
+US-CA,wtmjay1,White-throated Magpie-Jay
+US-CA,yecbis,Yellow-crowned Bishop
+US-CA,yeclov,Yellow-collared Lovebird
+US-CA,zanbis1,Zanzibar Red Bishop
+US-CA,zebfin2,Zebra Finch
+US-CA,zebwax2,Zebra Waxbill
+US-CO,bahgoo,Bar-headed Goose
+US-CO,blkswa,Black Swan
+US-CO,cockat,Cockatiel
+US-CO,comcan,Atlantic Canary
+US-CO,emu1,Emu
+US-CO,golphe,Golden Pheasant
+US-CO,helgui,Helmeted Guineafowl
+US-CO,swagoo1,Swan Goose
+US-CO,zebfin2,Zebra Finch
+US-CT,blkswa,Black Swan
+US-CT,chtsee1,Chestnut-throated Seedeater
+US-CT,cockat,Cockatiel
+US-CT,golphe,Golden Pheasant
+US-CT,helgui,Helmeted Guineafowl
+US-CT,pefpar1,Peach-fronted Parakeet
+US-CT,recpoc,Red-crested Pochard
+US-CT,redbis,Southern Red Bishop
+US-CT,rudshe,Ruddy Shelduck
+US-CT,senpar,Senegal Parrot
+US-CT,sunpar1,Sun Parakeet
+US-CT,swagoo1,Swan Goose
+US-CT,zebfin2,Zebra Finch
+US-DC,blkswa,Black Swan
+US-DC,cockat,Cockatiel
+US-DE,bahgoo,Bar-headed Goose
+US-DE,blkswa,Black Swan
+US-DE,cockat,Cockatiel
+US-DE,helgui,Helmeted Guineafowl
+US-DE,rintea1,Ringed Teal
+US-DE,rudshe,Ruddy Shelduck
+US-DE,silgul2,Silver Gull
+US-DE,swagoo1,Swan Goose
+US-EAST,alepar2,Alexandrine Parakeet
+US-EAST,azutit2,Azure Tit
+US-EAST,azwmag2,Azure-winged Magpie
+US-EAST,baepoc1,Baer's Pochard
+US-EAST,bahgoo,Bar-headed Goose
+US-EAST,bawhor2,Black-and-white-casqued Hornbill
+US-EAST,bawman1,Black-and-white Mannikin
+US-EAST,bkrwax,Black-rumped Waxbill
+US-EAST,blbqua1,Blue-breasted Quail
+US-EAST,blbrol1,Blue-bellied Roller
+US-EAST,blchor1,Black-casqued Hornbill
+US-EAST,blclov1,Black-cheeked Lovebird
+US-EAST,blhpar4,Black-headed Parrot
+US-EAST,blhsis1,Black-headed Siskin
+US-EAST,blhwea1,Black-headed Weaver
+US-EAST,blkswa,Black Swan
+US-EAST,blnsto1,Black-necked Stork
+US-EAST,blnswa2,Black-necked Swan
+US-EAST,blucra2,Blue Crane
+US-EAST,blutit,Eurasian Blue Tit
+US-EAST,broman1,Bronze Mannikin
+US-EAST,bubcor1,Southern Cordonbleu
+US-EAST,bufpar,Turquoise-fronted Amazon
+US-EAST,buwgoo1,Blue-winged Goose
+US-EAST,chalor1,Chattering Lory
+US-EAST,chetea1,Chestnut Teal
+US-EAST,chifla1,Chilean Flamingo
+US-EAST,chiwig1,Chiloe Wigeon
+US-EAST,chtsee1,Chestnut-throated Seedeater
+US-EAST,cockat,Cockatiel
+US-EAST,comcan,Atlantic Canary
+US-EAST,comqua1,Common Quail
+US-EAST,cosswa1,Coscoroba Swan
+US-EAST,creduc1,Crested Duck
+US-EAST,cremyn,Crested Myna
+US-EAST,criros2,Crimson Rosella
+US-EAST,diadov1,Diamond Dove
+US-EAST,duhpar,Dusky-headed Parakeet
+US-EAST,duslor1,Dusky Lory
+US-EAST,eapwhy1,Eastern Paradise-Whydah
+US-EAST,easros1,Eastern Rosella
+US-EAST,eclpar4,Papuan Eclectus
+US-EAST,emu1,Emu
+US-EAST,eueowl1,Eurasian Eagle Owl
+US-EAST,eurgol2,Grey-crowned Goldfinch
+US-EAST,eurgre1,European Greenfinch
+US-EAST,eurjay1,Eurasian Jay
+US-EAST,eurser1,European Serin
+US-EAST,ferduc,Ferruginous Duck
+US-EAST,fislov1,Fischer's Lovebird
+US-EAST,galah,Galah
+US-EAST,giwrai1,Giant Wood-Rail
+US-EAST,gncpar,Green-cheeked Parakeet
+US-EAST,golpar3,Golden Parakeet
+US-EAST,golphe,Golden Pheasant
+US-EAST,goufin3,Gouldian Finch
+US-EAST,grccra1,Grey Crowned-Crane
+US-EAST,grefla3,Greater Flamingo
+US-EAST,grepar,Grey Parrot
+US-EAST,grepea1,Green Peafowl
+US-EAST,grerhe1,Greater Rhea
+US-EAST,grgmac,Great Green Macaw
+US-EAST,grwpel1,Great White Pelican
+US-EAST,helgui,Helmeted Guineafowl
+US-EAST,hottea1,Blue-billed Teal
+US-EAST,hyamac1,Hyacinth Macaw
+US-EAST,indsil,Indian Silverbill
+US-EAST,kebtou1,Keel-billed Toucan
+US-EAST,laaphe1,Lady Amherst's Pheasant
+US-EAST,laukoo1,Laughing Kookaburra
+US-EAST,lesfla1,Lesser Flamingo
+US-EAST,lesrhe2,Lesser Rhea
+US-EAST,lillov1,Lilian's Lovebird
+US-EAST,linsee1,Lined Seedeater
+US-EAST,litcor2,Little Corella
+US-EAST,litlor1,Little Lorikeet
+US-EAST,ltgsta1,Long-tailed Glossy Starling
+US-EAST,mabpar,Maroon-bellied Parakeet
+US-EAST,maggoo1,Magpie Goose
+US-EAST,magman1,Magpie Mannikin
+US-EAST,magshr1,Magpie Shrike
+US-EAST,malpar1,Malabar Parakeet
+US-EAST,manduc1,Maned Duck
+US-EAST,marsto1,Marabou Stork
+US-EAST,martea1,Marbled Duck
+US-EAST,milmac,Military Macaw
+US-EAST,orbbun1,Orange-breasted Bunting
+US-EAST,pacpar2,Pacific Parrotlet
+US-EAST,parshe1,Paradise Shelduck
+US-EAST,partan1,Paradise Tanager
+US-EAST,pefpar1,Peach-fronted Parakeet
+US-EAST,piecro1,Pied Crow
+US-EAST,piphor1,Piping Hornbill
+US-EAST,plhpar1,Plum-headed Parakeet
+US-EAST,plwduc1,Plumed Whistling-Duck
+US-EAST,pubjay1,Purplish-backed Jay
+US-EAST,purhon1,Purple Honeycreeper
+US-EAST,radshe1,Radjah Shelduck
+US-EAST,ragmac1,Red-and-green Macaw
+US-EAST,rbbmag,Red-billed Blue-Magpie
+US-EAST,rebfir1,Red-browed Firetail
+US-EAST,rebfir2,Red-billed Firefinch
+US-EAST,rebgoo1,Red-breasted Goose
+US-EAST,rebhor1,Northern Red-billed Hornbill
+US-EAST,rebpar4,Red-breasted Parakeet
+US-EAST,reccor,Red-cheeked Cordonbleu
+US-EAST,recpoc,Red-crested Pochard
+US-EAST,recwid3,Red-collared Widowbird
+US-EAST,redbis,Southern Red Bishop
+US-EAST,redfod1,Red Fody
+US-EAST,redlor1,Red Lory
+US-EAST,redsis1,Red Siskin
+US-EAST,reephe1,Reeves's Pheasant
+US-EAST,regpar1,Regent Parrot
+US-EAST,rehlov1,Red-headed Lovebird
+US-EAST,relpar1,Red-legged Partridge
+US-EAST,rerpar1,Red-rumped Parrot
+US-EAST,resmac2,Red-shouldered Macaw
+US-EAST,respar2,Red-spectacled Amazon
+US-EAST,rindov,Ring-necked Dove
+US-EAST,rintea1,Ringed Teal
+US-EAST,robpoc1,Rosy-billed Pochard
+US-EAST,rudshe,Ruddy Shelduck
+US-EAST,sabjay,San Blas Jay
+US-EAST,sakfal1,Saker Falcon
+US-EAST,scamac1,Scarlet Macaw
+US-EAST,scfpar2,Scarlet-fronted Parakeet
+US-EAST,schpar1,Scaly-headed Parrot
+US-EAST,senpar,Senegal Parrot
+US-EAST,sibtan2,Silver-beaked Tanager
+US-EAST,silgul2,Silver Gull
+US-EAST,silphe,Silver Pheasant
+US-EAST,siltea1,Silver Teal
+US-EAST,soashe1,South African Shelduck
+US-EAST,soupoc1,Southern Pochard
+US-EAST,spepig1,Speckled Pigeon
+US-EAST,succoc,Sulphur-crested Cockatoo
+US-EAST,sunpar1,Sun Parakeet
+US-EAST,supsta1,Superb Starling
+US-EAST,swagoo1,Swan Goose
+US-EAST,swiphe1,Swinhoe's Pheasant
+US-EAST,truhor1,Trumpeter Hornbill
+US-EAST,vilind,Village Indigobird
+US-EAST,vilwea1,Village Weaver
+US-EAST,whctur1,White-cheeked Turaco
+US-EAST,whicoc1,White Cockatoo
+US-EAST,whnrav1,White-necked Raven
+US-EAST,whrsee,White-rumped Seedeater
+US-EAST,whthor1,White-thighed Hornbill
+US-EAST,whwwid1,White-winged Widowbird
+US-EAST,wonsto2,African Woolly-necked Stork
+US-EAST,wrbhor2,Western Red-billed Hornbill
+US-EAST,yebpin1,Yellow-billed Pintail
+US-EAST,yebtea1,Yellow-billed Teal
+US-EAST,yecbis,Yellow-crowned Bishop
+US-EAST,yeclov,Yellow-collared Lovebird
+US-EAST,yefpar4,Yellow-fronted Parrot
+US-EAST,yellow2,Yellowhammer
+US-EAST,yelpar1,Yellow-lored Amazon
+US-EAST,yenpar1,Yellow-naped Amazon
+US-EAST,yespar1,Yellow-shouldered Amazon
+US-EAST,zebfin2,Zebra Finch
+US-EAST,zebwax2,Zebra Waxbill
+US-FL,alepar2,Alexandrine Parakeet
+US-FL,bahgoo,Bar-headed Goose
+US-FL,bawhor2,Black-and-white-casqued Hornbill
+US-FL,bawman1,Black-and-white Mannikin
+US-FL,blbrol1,Blue-bellied Roller
+US-FL,blchor1,Black-casqued Hornbill
+US-FL,blclov1,Black-cheeked Lovebird
+US-FL,blhpar4,Black-headed Parrot
+US-FL,blhwea1,Black-headed Weaver
+US-FL,blkswa,Black Swan
+US-FL,blnsto1,Black-necked Stork
+US-FL,blnswa2,Black-necked Swan
+US-FL,broman1,Bronze Mannikin
+US-FL,bubcor1,Southern Cordonbleu
+US-FL,bufpar,Turquoise-fronted Amazon
+US-FL,buwgoo1,Blue-winged Goose
+US-FL,chalor1,Chattering Lory
+US-FL,chetea1,Chestnut Teal
+US-FL,chiwig1,Chiloe Wigeon
+US-FL,cockat,Cockatiel
+US-FL,comcan,Atlantic Canary
+US-FL,cosswa1,Coscoroba Swan
+US-FL,cremyn,Crested Myna
+US-FL,criros2,Crimson Rosella
+US-FL,diadov1,Diamond Dove
+US-FL,duhpar,Dusky-headed Parakeet
+US-FL,duslor1,Dusky Lory
+US-FL,easros1,Eastern Rosella
+US-FL,eclpar4,Papuan Eclectus
+US-FL,emu1,Emu
+US-FL,fislov1,Fischer's Lovebird
+US-FL,galah,Galah
+US-FL,giwrai1,Giant Wood-Rail
+US-FL,gncpar,Green-cheeked Parakeet
+US-FL,golpar3,Golden Parakeet
+US-FL,golphe,Golden Pheasant
+US-FL,goufin3,Gouldian Finch
+US-FL,grccra1,Grey Crowned-Crane
+US-FL,grepar,Grey Parrot
+US-FL,grepea1,Green Peafowl
+US-FL,grgmac,Great Green Macaw
+US-FL,grwpel1,Great White Pelican
+US-FL,helgui,Helmeted Guineafowl
+US-FL,hottea1,Blue-billed Teal
+US-FL,hyamac1,Hyacinth Macaw
+US-FL,indsil,Indian Silverbill
+US-FL,kebtou1,Keel-billed Toucan
+US-FL,laukoo1,Laughing Kookaburra
+US-FL,litlor1,Little Lorikeet
+US-FL,ltgsta1,Long-tailed Glossy Starling
+US-FL,mabpar,Maroon-bellied Parakeet
+US-FL,maggoo1,Magpie Goose
+US-FL,magman1,Magpie Mannikin
+US-FL,malpar1,Malabar Parakeet
+US-FL,milmac,Military Macaw
+US-FL,partan1,Paradise Tanager
+US-FL,pefpar1,Peach-fronted Parakeet
+US-FL,piecro1,Pied Crow
+US-FL,piphor1,Piping Hornbill
+US-FL,plhpar1,Plum-headed Parakeet
+US-FL,plwduc1,Plumed Whistling-Duck
+US-FL,purhon1,Purple Honeycreeper
+US-FL,radshe1,Radjah Shelduck
+US-FL,ragmac1,Red-and-green Macaw
+US-FL,rebfir2,Red-billed Firefinch
+US-FL,rebhor1,Northern Red-billed Hornbill
+US-FL,rebpar4,Red-breasted Parakeet
+US-FL,reccor,Red-cheeked Cordonbleu
+US-FL,recpoc,Red-crested Pochard
+US-FL,redbis,Southern Red Bishop
+US-FL,redlor1,Red Lory
+US-FL,regpar1,Regent Parrot
+US-FL,relpar1,Red-legged Partridge
+US-FL,resmac2,Red-shouldered Macaw
+US-FL,respar2,Red-spectacled Amazon
+US-FL,rintea1,Ringed Teal
+US-FL,robpoc1,Rosy-billed Pochard
+US-FL,rudshe,Ruddy Shelduck
+US-FL,sabjay,San Blas Jay
+US-FL,scamac1,Scarlet Macaw
+US-FL,scfpar2,Scarlet-fronted Parakeet
+US-FL,schpar1,Scaly-headed Parrot
+US-FL,sibtan2,Silver-beaked Tanager
+US-FL,soashe1,South African Shelduck
+US-FL,spepig1,Speckled Pigeon
+US-FL,succoc,Sulphur-crested Cockatoo
+US-FL,sunpar1,Sun Parakeet
+US-FL,supsta1,Superb Starling
+US-FL,swagoo1,Swan Goose
+US-FL,truhor1,Trumpeter Hornbill
+US-FL,vilind,Village Indigobird
+US-FL,vilwea1,Village Weaver
+US-FL,whctur1,White-cheeked Turaco
+US-FL,whicoc1,White Cockatoo
+US-FL,whthor1,White-thighed Hornbill
+US-FL,wonsto2,African Woolly-necked Stork
+US-FL,yeclov,Yellow-collared Lovebird
+US-FL,yefpar4,Yellow-fronted Parrot
+US-FL,yenpar1,Yellow-naped Amazon
+US-FL,yespar1,Yellow-shouldered Amazon
+US-FL,zebfin2,Zebra Finch
+US-FL,zebwax2,Zebra Waxbill
+US-GA,blkswa,Black Swan
+US-GA,cockat,Cockatiel
+US-GA,cosswa1,Coscoroba Swan
+US-GA,golphe,Golden Pheasant
+US-GA,grepea1,Green Peafowl
+US-GA,helgui,Helmeted Guineafowl
+US-GA,rudshe,Ruddy Shelduck
+US-GA,swagoo1,Swan Goose
+US-GA,zebfin2,Zebra Finch
+US-IA,blkswa,Black Swan
+US-IA,helgui,Helmeted Guineafowl
+US-IA,rintea1,Ringed Teal
+US-IA,rudshe,Ruddy Shelduck
+US-IA,swagoo1,Swan Goose
+US-ID,bahgoo,Bar-headed Goose
+US-ID,chifla1,Chilean Flamingo
+US-ID,cockat,Cockatiel
+US-ID,golphe,Golden Pheasant
+US-ID,helgui,Helmeted Guineafowl
+US-ID,relpar1,Red-legged Partridge
+US-ID,rudshe,Ruddy Shelduck
+US-ID,swagoo1,Swan Goose
+US-ID,yeclov,Yellow-collared Lovebird
+US-ID,zebfin2,Zebra Finch
+US-IL,bahgoo,Bar-headed Goose
+US-IL,bkrwax,Black-rumped Waxbill
+US-IL,blkswa,Black Swan
+US-IL,blutit,Eurasian Blue Tit
+US-IL,cockat,Cockatiel
+US-IL,comcan,Atlantic Canary
+US-IL,comqua1,Common Quail
+US-IL,diadov1,Diamond Dove
+US-IL,duhpar,Dusky-headed Parakeet
+US-IL,eurgol2,Grey-crowned Goldfinch
+US-IL,eurgre1,European Greenfinch
+US-IL,eurjay1,Eurasian Jay
+US-IL,fislov1,Fischer's Lovebird
+US-IL,golphe,Golden Pheasant
+US-IL,helgui,Helmeted Guineafowl
+US-IL,marsto1,Marabou Stork
+US-IL,rebfir1,Red-browed Firetail
+US-IL,redbis,Southern Red Bishop
+US-IL,rudshe,Ruddy Shelduck
+US-IL,sunpar1,Sun Parakeet
+US-IL,swagoo1,Swan Goose
+US-IL,yeclov,Yellow-collared Lovebird
+US-IL,yelpar1,Yellow-lored Amazon
+US-IL,zebfin2,Zebra Finch
+US-IN,bahgoo,Bar-headed Goose
+US-IN,blkswa,Black Swan
+US-IN,cockat,Cockatiel
+US-IN,eurgre1,European Greenfinch
+US-IN,golphe,Golden Pheasant
+US-IN,helgui,Helmeted Guineafowl
+US-IN,marsto1,Marabou Stork
+US-IN,rintea1,Ringed Teal
+US-IN,rudshe,Ruddy Shelduck
+US-IN,swagoo1,Swan Goose
+US-IN,zebfin2,Zebra Finch
+US-KS,bahgoo,Bar-headed Goose
+US-KS,blkswa,Black Swan
+US-KS,cockat,Cockatiel
+US-KS,emu1,Emu
+US-KS,helgui,Helmeted Guineafowl
+US-KS,swagoo1,Swan Goose
+US-KY,bahgoo,Bar-headed Goose
+US-KY,blkswa,Black Swan
+US-KY,cockat,Cockatiel
+US-KY,helgui,Helmeted Guineafowl
+US-KY,swagoo1,Swan Goose
+US-KY,zebfin2,Zebra Finch
+US-LA,blkswa,Black Swan
+US-LA,cockat,Cockatiel
+US-LA,diadov1,Diamond Dove
+US-LA,ferduc,Ferruginous Duck
+US-LA,golphe,Golden Pheasant
+US-LA,helgui,Helmeted Guineafowl
+US-LA,rintea1,Ringed Teal
+US-LA,robpoc1,Rosy-billed Pochard
+US-LA,rudshe,Ruddy Shelduck
+US-LA,swagoo1,Swan Goose
+US-MA,baepoc1,Baer's Pochard
+US-MA,bahgoo,Bar-headed Goose
+US-MA,blbqua1,Blue-breasted Quail
+US-MA,blkswa,Black Swan
+US-MA,chifla1,Chilean Flamingo
+US-MA,cockat,Cockatiel
+US-MA,comcan,Atlantic Canary
+US-MA,comqua1,Common Quail
+US-MA,diadov1,Diamond Dove
+US-MA,eurgol2,Grey-crowned Goldfinch
+US-MA,golphe,Golden Pheasant
+US-MA,helgui,Helmeted Guineafowl
+US-MA,laaphe1,Lady Amherst's Pheasant
+US-MA,rudshe,Ruddy Shelduck
+US-MA,silphe,Silver Pheasant
+US-MA,soashe1,South African Shelduck
+US-MA,succoc,Sulphur-crested Cockatoo
+US-MA,swagoo1,Swan Goose
+US-MA,whwwid1,White-winged Widowbird
+US-MA,yebtea1,Yellow-billed Teal
+US-MA,zebfin2,Zebra Finch
+US-MD,bahgoo,Bar-headed Goose
+US-MD,blkswa,Black Swan
+US-MD,blucra2,Blue Crane
+US-MD,chiwig1,Chiloe Wigeon
+US-MD,cockat,Cockatiel
+US-MD,emu1,Emu
+US-MD,eurgre1,European Greenfinch
+US-MD,golphe,Golden Pheasant
+US-MD,helgui,Helmeted Guineafowl
+US-MD,piecro1,Pied Crow
+US-MD,recpoc,Red-crested Pochard
+US-MD,rintea1,Ringed Teal
+US-MD,rudshe,Ruddy Shelduck
+US-MD,senpar,Senegal Parrot
+US-MD,silgul2,Silver Gull
+US-MD,silphe,Silver Pheasant
+US-MD,swagoo1,Swan Goose
+US-MD,whicoc1,White Cockatoo
+US-MD,zebfin2,Zebra Finch
+US-ME,blkswa,Black Swan
+US-ME,helgui,Helmeted Guineafowl
+US-ME,laaphe1,Lady Amherst's Pheasant
+US-ME,swagoo1,Swan Goose
+US-MI,blkswa,Black Swan
+US-MI,cockat,Cockatiel
+US-MI,eurgol2,Grey-crowned Goldfinch
+US-MI,eurgre1,European Greenfinch
+US-MI,golphe,Golden Pheasant
+US-MI,helgui,Helmeted Guineafowl
+US-MI,lesrhe2,Lesser Rhea
+US-MI,pacpar2,Pacific Parrotlet
+US-MI,piecro1,Pied Crow
+US-MI,rbbmag,Red-billed Blue-Magpie
+US-MI,rudshe,Ruddy Shelduck
+US-MI,silphe,Silver Pheasant
+US-MI,swagoo1,Swan Goose
+US-MN,bahgoo,Bar-headed Goose
+US-MN,blkswa,Black Swan
+US-MN,cockat,Cockatiel
+US-MN,diadov1,Diamond Dove
+US-MN,emu1,Emu
+US-MN,helgui,Helmeted Guineafowl
+US-MN,magshr1,Magpie Shrike
+US-MN,relpar1,Red-legged Partridge
+US-MN,silphe,Silver Pheasant
+US-MN,swagoo1,Swan Goose
+US-MO,bahgoo,Bar-headed Goose
+US-MO,blkswa,Black Swan
+US-MO,cockat,Cockatiel
+US-MO,helgui,Helmeted Guineafowl
+US-MO,rudshe,Ruddy Shelduck
+US-MO,swagoo1,Swan Goose
+US-MO,yebpin1,Yellow-billed Pintail
+US-MO,zebfin2,Zebra Finch
+US-MS,golphe,Golden Pheasant
+US-MS,helgui,Helmeted Guineafowl
+US-MS,redfod1,Red Fody
+US-MS,rintea1,Ringed Teal
+US-MS,rudshe,Ruddy Shelduck
+US-MS,swagoo1,Swan Goose
+US-MS,zebfin2,Zebra Finch
+US-MT,cockat,Cockatiel
+US-MT,helgui,Helmeted Guineafowl
+US-MT,scamac1,Scarlet Macaw
+US-MT,swagoo1,Swan Goose
+US-NC,blkswa,Black Swan
+US-NC,golphe,Golden Pheasant
+US-NC,helgui,Helmeted Guineafowl
+US-NC,martea1,Marbled Duck
+US-NC,plwduc1,Plumed Whistling-Duck
+US-NC,swagoo1,Swan Goose
+US-ND,cockat,Cockatiel
+US-ND,golphe,Golden Pheasant
+US-ND,helgui,Helmeted Guineafowl
+US-ND,reccor,Red-cheeked Cordonbleu
+US-ND,rudshe,Ruddy Shelduck
+US-NE,bahgoo,Bar-headed Goose
+US-NE,cockat,Cockatiel
+US-NE,helgui,Helmeted Guineafowl
+US-NE,rudshe,Ruddy Shelduck
+US-NE,swagoo1,Swan Goose
+US-NH,bahgoo,Bar-headed Goose
+US-NH,blkswa,Black Swan
+US-NH,helgui,Helmeted Guineafowl
+US-NH,swagoo1,Swan Goose
+US-NH,zebfin2,Zebra Finch
+US-NJ,blkswa,Black Swan
+US-NJ,cockat,Cockatiel
+US-NJ,comcan,Atlantic Canary
+US-NJ,eurgre1,European Greenfinch
+US-NJ,galah,Galah
+US-NJ,golphe,Golden Pheasant
+US-NJ,helgui,Helmeted Guineafowl
+US-NJ,piecro1,Pied Crow
+US-NJ,rehlov1,Red-headed Lovebird
+US-NJ,relpar1,Red-legged Partridge
+US-NJ,rintea1,Ringed Teal
+US-NJ,rudshe,Ruddy Shelduck
+US-NJ,sakfal1,Saker Falcon
+US-NJ,scamac1,Scarlet Macaw
+US-NJ,silgul2,Silver Gull
+US-NJ,sunpar1,Sun Parakeet
+US-NJ,swagoo1,Swan Goose
+US-NJ,whnrav1,White-necked Raven
+US-NJ,zebfin2,Zebra Finch
+US-NM,alepar2,Alexandrine Parakeet
+US-NM,bahgoo,Bar-headed Goose
+US-NM,cockat,Cockatiel
+US-NM,fislov1,Fischer's Lovebird
+US-NM,golphe,Golden Pheasant
+US-NM,helgui,Helmeted Guineafowl
+US-NM,milmac,Military Macaw
+US-NM,rudshe,Ruddy Shelduck
+US-NM,scamac1,Scarlet Macaw
+US-NM,sunpar1,Sun Parakeet
+US-NM,swagoo1,Swan Goose
+US-NM,zebfin2,Zebra Finch
+US-NV,blkswa,Black Swan
+US-NV,cockat,Cockatiel
+US-NV,emu1,Emu
+US-NV,helgui,Helmeted Guineafowl
+US-NV,lesfla1,Lesser Flamingo
+US-NV,milmac,Military Macaw
+US-NV,ostric2,Common Ostrich
+US-NV,rintea1,Ringed Teal
+US-NV,swagoo1,Swan Goose
+US-NY,bahgoo,Bar-headed Goose
+US-NY,blbqua1,Blue-breasted Quail
+US-NY,blkswa,Black Swan
+US-NY,blnswa2,Black-necked Swan
+US-NY,chifla1,Chilean Flamingo
+US-NY,cockat,Cockatiel
+US-NY,comqua1,Common Quail
+US-NY,cremyn,Crested Myna
+US-NY,diadov1,Diamond Dove
+US-NY,eapwhy1,Eastern Paradise-Whydah
+US-NY,emu1,Emu
+US-NY,eueowl1,Eurasian Eagle Owl
+US-NY,eurgre1,European Greenfinch
+US-NY,eurser1,European Serin
+US-NY,golphe,Golden Pheasant
+US-NY,grccra1,Grey Crowned-Crane
+US-NY,grepar,Grey Parrot
+US-NY,grepea1,Green Peafowl
+US-NY,grgmac,Great Green Macaw
+US-NY,helgui,Helmeted Guineafowl
+US-NY,laukoo1,Laughing Kookaburra
+US-NY,linsee1,Lined Seedeater
+US-NY,parshe1,Paradise Shelduck
+US-NY,rebgoo1,Red-breasted Goose
+US-NY,reccor,Red-cheeked Cordonbleu
+US-NY,recpoc,Red-crested Pochard
+US-NY,recwid3,Red-collared Widowbird
+US-NY,redbis,Southern Red Bishop
+US-NY,redsis1,Red Siskin
+US-NY,relpar1,Red-legged Partridge
+US-NY,rindov,Ring-necked Dove
+US-NY,rudshe,Ruddy Shelduck
+US-NY,sakfal1,Saker Falcon
+US-NY,silphe,Silver Pheasant
+US-NY,soashe1,South African Shelduck
+US-NY,sunpar1,Sun Parakeet
+US-NY,swagoo1,Swan Goose
+US-NY,yecbis,Yellow-crowned Bishop
+US-NY,yeclov,Yellow-collared Lovebird
+US-NY,zebfin2,Zebra Finch
+US-OH,azwmag2,Azure-winged Magpie
+US-OH,bahgoo,Bar-headed Goose
+US-OH,blkswa,Black Swan
+US-OH,chiwig1,Chiloe Wigeon
+US-OH,cockat,Cockatiel
+US-OH,comcan,Atlantic Canary
+US-OH,eurgre1,European Greenfinch
+US-OH,golphe,Golden Pheasant
+US-OH,helgui,Helmeted Guineafowl
+US-OH,laaphe1,Lady Amherst's Pheasant
+US-OH,rebgoo1,Red-breasted Goose
+US-OH,relpar1,Red-legged Partridge
+US-OH,rudshe,Ruddy Shelduck
+US-OH,swagoo1,Swan Goose
+US-OK,helgui,Helmeted Guineafowl
+US-OK,rudshe,Ruddy Shelduck
+US-OK,swagoo1,Swan Goose
+US-OR,bahgoo,Bar-headed Goose
+US-OR,blkswa,Black Swan
+US-OR,cockat,Cockatiel
+US-OR,golphe,Golden Pheasant
+US-OR,helgui,Helmeted Guineafowl
+US-OR,laaphe1,Lady Amherst's Pheasant
+US-OR,lanfal1,Lanner Falcon
+US-OR,rebgoo1,Red-breasted Goose
+US-OR,reephe1,Reeves's Pheasant
+US-OR,relpar1,Red-legged Partridge
+US-OR,rintea1,Ringed Teal
+US-OR,rudshe,Ruddy Shelduck
+US-OR,swagoo1,Swan Goose
+US-OR,swiphe1,Swinhoe's Pheasant
+US-OR,zebfin2,Zebra Finch
+US-PA,bahgoo,Bar-headed Goose
+US-PA,blkswa,Black Swan
+US-PA,chifla1,Chilean Flamingo
+US-PA,cockat,Cockatiel
+US-PA,comcan,Atlantic Canary
+US-PA,emu1,Emu
+US-PA,golphe,Golden Pheasant
+US-PA,helgui,Helmeted Guineafowl
+US-PA,manduc1,Maned Duck
+US-PA,recpoc,Red-crested Pochard
+US-PA,redbis,Southern Red Bishop
+US-PA,relpar1,Red-legged Partridge
+US-PA,rintea1,Ringed Teal
+US-PA,rudshe,Ruddy Shelduck
+US-PA,silphe,Silver Pheasant
+US-PA,swagoo1,Swan Goose
+US-PA,zebfin2,Zebra Finch
+US-RI,bahgoo,Bar-headed Goose
+US-RI,blkswa,Black Swan
+US-RI,cockat,Cockatiel
+US-RI,helgui,Helmeted Guineafowl
+US-RI,reephe1,Reeves's Pheasant
+US-RI,swagoo1,Swan Goose
+US-SC,blkswa,Black Swan
+US-SC,chifla1,Chilean Flamingo
+US-SC,cosswa1,Coscoroba Swan
+US-SC,golphe,Golden Pheasant
+US-SC,helgui,Helmeted Guineafowl
+US-SC,laaphe1,Lady Amherst's Pheasant
+US-SC,rindov,Ring-necked Dove
+US-SC,rintea1,Ringed Teal
+US-SC,rudshe,Ruddy Shelduck
+US-SC,swagoo1,Swan Goose
+US-SD,blkswa,Black Swan
+US-SD,helgui,Helmeted Guineafowl
+US-SD,swagoo1,Swan Goose
+US-TN,blhpar4,Black-headed Parrot
+US-TN,blkswa,Black Swan
+US-TN,chiwig1,Chiloe Wigeon
+US-TN,comqua1,Common Quail
+US-TN,golphe,Golden Pheasant
+US-TN,helgui,Helmeted Guineafowl
+US-TN,laaphe1,Lady Amherst's Pheasant
+US-TN,parshe1,Paradise Shelduck
+US-TN,rebgoo1,Red-breasted Goose
+US-TN,rintea1,Ringed Teal
+US-TN,rudshe,Ruddy Shelduck
+US-TN,soashe1,South African Shelduck
+US-TN,soupoc1,Southern Pochard
+US-TN,swagoo1,Swan Goose
+US-TN,zebfin2,Zebra Finch
+US-TX,alepar2,Alexandrine Parakeet
+US-TX,bahgoo,Bar-headed Goose
+US-TX,bkrwax,Black-rumped Waxbill
+US-TX,blhsis1,Black-headed Siskin
+US-TX,blkswa,Black Swan
+US-TX,blnswa2,Black-necked Swan
+US-TX,broman1,Bronze Mannikin
+US-TX,chiwig1,Chiloe Wigeon
+US-TX,cockat,Cockatiel
+US-TX,comcan,Atlantic Canary
+US-TX,cosswa1,Coscoroba Swan
+US-TX,creduc1,Crested Duck
+US-TX,diadov1,Diamond Dove
+US-TX,emu1,Emu
+US-TX,ferduc,Ferruginous Duck
+US-TX,fislov1,Fischer's Lovebird
+US-TX,gncpar,Green-cheeked Parakeet
+US-TX,golphe,Golden Pheasant
+US-TX,grccra1,Grey Crowned-Crane
+US-TX,grefla3,Greater Flamingo
+US-TX,grerhe1,Greater Rhea
+US-TX,helgui,Helmeted Guineafowl
+US-TX,hyamac1,Hyacinth Macaw
+US-TX,indsil,Indian Silverbill
+US-TX,kebtou1,Keel-billed Toucan
+US-TX,laaphe1,Lady Amherst's Pheasant
+US-TX,lesfla1,Lesser Flamingo
+US-TX,lillov1,Lilian's Lovebird
+US-TX,litcor2,Little Corella
+US-TX,maggoo1,Magpie Goose
+US-TX,magman1,Magpie Mannikin
+US-TX,martea1,Marbled Duck
+US-TX,milmac,Military Macaw
+US-TX,orbbun1,Orange-breasted Bunting
+US-TX,pubjay1,Purplish-backed Jay
+US-TX,rebfir2,Red-billed Firefinch
+US-TX,recpoc,Red-crested Pochard
+US-TX,rerpar1,Red-rumped Parrot
+US-TX,rindov,Ring-necked Dove
+US-TX,rintea1,Ringed Teal
+US-TX,robpoc1,Rosy-billed Pochard
+US-TX,rudshe,Ruddy Shelduck
+US-TX,sabjay,San Blas Jay
+US-TX,scamac1,Scarlet Macaw
+US-TX,sibtan2,Silver-beaked Tanager
+US-TX,siltea1,Silver Teal
+US-TX,soashe1,South African Shelduck
+US-TX,succoc,Sulphur-crested Cockatoo
+US-TX,sunpar1,Sun Parakeet
+US-TX,swagoo1,Swan Goose
+US-TX,vilwea1,Village Weaver
+US-TX,whrsee,White-rumped Seedeater
+US-TX,wrbhor2,Western Red-billed Hornbill
+US-TX,yeclov,Yellow-collared Lovebird
+US-TX,yelpar1,Yellow-lored Amazon
+US-TX,yenpar1,Yellow-naped Amazon
+US-TX,zebfin2,Zebra Finch
+US-UT,bahgoo,Bar-headed Goose
+US-UT,blkswa,Black Swan
+US-UT,chifla1,Chilean Flamingo
+US-UT,cockat,Cockatiel
+US-UT,fislov1,Fischer's Lovebird
+US-UT,grepea1,Green Peafowl
+US-UT,helgui,Helmeted Guineafowl
+US-UT,lesfla1,Lesser Flamingo
+US-UT,maupar1,Echo Parakeet
+US-UT,reccor,Red-cheeked Cordonbleu
+US-UT,recpoc,Red-crested Pochard
+US-UT,rintea1,Ringed Teal
+US-UT,rudshe,Ruddy Shelduck
+US-UT,sunpar1,Sun Parakeet
+US-UT,swagoo1,Swan Goose
+US-UT,vilind,Village Indigobird
+US-UT,zebfin2,Zebra Finch
+US-VA,bahgoo,Bar-headed Goose
+US-VA,blkswa,Black Swan
+US-VA,blnswa2,Black-necked Swan
+US-VA,chifla1,Chilean Flamingo
+US-VA,cockat,Cockatiel
+US-VA,comcan,Atlantic Canary
+US-VA,diadov1,Diamond Dove
+US-VA,emu1,Emu
+US-VA,eurgre1,European Greenfinch
+US-VA,golphe,Golden Pheasant
+US-VA,grepea1,Green Peafowl
+US-VA,helgui,Helmeted Guineafowl
+US-VA,laaphe1,Lady Amherst's Pheasant
+US-VA,rintea1,Ringed Teal
+US-VA,rudshe,Ruddy Shelduck
+US-VA,swagoo1,Swan Goose
+US-VA,zebfin2,Zebra Finch
+US-VT,bahgoo,Bar-headed Goose
+US-VT,cockat,Cockatiel
+US-VT,comqua1,Common Quail
+US-VT,golphe,Golden Pheasant
+US-VT,helgui,Helmeted Guineafowl
+US-VT,rudshe,Ruddy Shelduck
+US-VT,swagoo1,Swan Goose
+US-WA,bahgoo,Bar-headed Goose
+US-WA,bawman1,Black-and-white Mannikin
+US-WA,blkswa,Black Swan
+US-WA,chitin1,Chilean Tinamou
+US-WA,cockat,Cockatiel
+US-WA,emu1,Emu
+US-WA,giwrai1,Giant Wood-Rail
+US-WA,golphe,Golden Pheasant
+US-WA,grccra1,Grey Crowned-Crane
+US-WA,grepea1,Green Peafowl
+US-WA,helgui,Helmeted Guineafowl
+US-WA,lotmoc1,Long-tailed Mockingbird
+US-WA,milmac,Military Macaw
+US-WA,reephe1,Reeves's Pheasant
+US-WA,relpar1,Red-legged Partridge
+US-WA,rerpar1,Red-rumped Parrot
+US-WA,rintea1,Ringed Teal
+US-WA,swagoo1,Swan Goose
+US-WA,vilwea1,Village Weaver
+US-WA,zebfin2,Zebra Finch
+US-WEST,afffin,African Firefinch
+US-WEST,afmwea,Southern Masked-Weaver
+US-WEST,alepar2,Alexandrine Parakeet
+US-WEST,bahgoo,Bar-headed Goose
+US-WEST,balmyn1,Bali Myna
+US-WEST,bawman1,Black-and-white Mannikin
+US-WEST,bkrwax,Black-rumped Waxbill
+US-WEST,blasis1,Black Siskin
+US-WEST,blbqua1,Blue-breasted Quail
+US-WEST,blccor1,Blue-capped Cordonbleu
+US-WEST,blcpar1,Black-capped Parakeet
+US-WEST,blhwea1,Black-headed Weaver
+US-WEST,blkswa,Black Swan
+US-WEST,blnswa2,Black-necked Swan
+US-WEST,bltcan1,Black-throated Canary
+US-WEST,bludac1,Blue Dacnis
+US-WEST,blutit,Eurasian Blue Tit
+US-WEST,blwbis1,Black-winged Bishop
+US-WEST,boupar2,Bourke's Parrot
+US-WEST,brasta1,Brahminy Starling
+US-WEST,broman1,Bronze Mannikin
+US-WEST,broqua1,Brown Quail
+US-WEST,btpwhy1,Broad-tailed Paradise-Whydah
+US-WEST,bufpar,Turquoise-fronted Amazon
+US-WEST,chifla1,Chilean Flamingo
+US-WEST,chitin1,Chilean Tinamou
+US-WEST,chiwig1,Chiloe Wigeon
+US-WEST,cintit13,Asian Tit
+US-WEST,cockat,Cockatiel
+US-WEST,comcan,Atlantic Canary
+US-WEST,comqua1,Common Quail
+US-WEST,creduc1,Crested Duck
+US-WEST,cremyn,Crested Myna
+US-WEST,creoro1,Crested Oropendola
+US-WEST,crepig1,Crested Pigeon
+US-WEST,criros2,Crimson Rosella
+US-WEST,crrwax1,Crimson-rumped Waxbill
+US-WEST,cutthr1,Cut-throat
+US-WEST,diadov1,Diamond Dove
+US-WEST,diafir1,Diamond Firetail
+US-WEST,dobfin1,Double-barred Finch
+US-WEST,easros1,Eastern Rosella
+US-WEST,elequa,Elegant Quail
+US-WEST,emu1,Emu
+US-WEST,epaori1,Epaulet Oriole
+US-WEST,eurgol2,Grey-crowned Goldfinch
+US-WEST,eurgre1,European Greenfinch
+US-WEST,eurmag1,Common Magpie
+US-WEST,eurser1,European Serin
+US-WEST,fislov1,Fischer's Lovebird
+US-WEST,giwrai1,Giant Wood-Rail
+US-WEST,gncpar,Green-cheeked Parakeet
+US-WEST,goflea1,Golden-fronted Leafbird
+US-WEST,golphe,Golden Pheasant
+US-WEST,gopwea1,Golden Palm Weaver
+US-WEST,goufin3,Gouldian Finch
+US-WEST,grccra1,Grey Crowned-Crane
+US-WEST,grefla3,Greater Flamingo
+US-WEST,grepar,Grey Parrot
+US-WEST,grepea1,Green Peafowl
+US-WEST,grwpyt1,Green-winged Pytilia
+US-WEST,grygab1,Grey Go-away-bird
+US-WEST,grypep2,Grey Peacock-Pheasant
+US-WEST,helgui,Helmeted Guineafowl
+US-WEST,hoosis1,Hooded Siskin
+US-WEST,hyamac1,Hyacinth Macaw
+US-WEST,indsil,Indian Silverbill
+US-WEST,indwhe1,Indian White-eye
+US-WEST,janpar1,Jandaya Parakeet
+US-WEST,kebtou1,Keel-billed Toucan
+US-WEST,laaphe1,Lady Amherst's Pheasant
+US-WEST,lanfal1,Lanner Falcon
+US-WEST,laudov1,Laughing Dove
+US-WEST,lesfla1,Lesser Flamingo
+US-WEST,librol2,Lilac-breasted Roller
+US-WEST,lotmoc1,Long-tailed Mockingbird
+US-WEST,mabpar,Maroon-bellied Parakeet
+US-WEST,maupar1,Echo Parakeet
+US-WEST,meypar1,Meyer's Parrot
+US-WEST,milmac,Military Macaw
+US-WEST,namdov1,Namaqua Dove
+US-WEST,orbbun1,Orange-breasted Bunting
+US-WEST,orphor1,Oriental Pied-Hornbill
+US-WEST,ostric2,Common Ostrich
+US-WEST,pabsee1,Parrot-billed Seedeater
+US-WEST,pacpar2,Pacific Parrotlet
+US-WEST,peakit1,Pearl Kite
+US-WEST,pefpar1,Peach-fronted Parakeet
+US-WEST,pettwi1,Red-throated Twinspot
+US-WEST,piecro1,Pied Crow
+US-WEST,pugsta1,Purple Starling
+US-WEST,ragmac1,Red-and-green Macaw
+US-WEST,railor5,Rainbow Lorikeet
+US-WEST,rebfir1,Red-browed Firetail
+US-WEST,rebfir2,Red-billed Firefinch
+US-WEST,rebgoo1,Red-breasted Goose
+US-WEST,reccor,Red-cheeked Cordonbleu
+US-WEST,recpoc,Red-crested Pochard
+US-WEST,redbis,Southern Red Bishop
+US-WEST,reephe1,Reeves's Pheasant
+US-WEST,refmac1,Red-fronted Macaw
+US-WEST,relpar1,Red-legged Partridge
+US-WEST,rerpar1,Red-rumped Parrot
+US-WEST,rindov,Ring-necked Dove
+US-WEST,rintea1,Ringed Teal
+US-WEST,rudshe,Ruddy Shelduck
+US-WEST,scamac1,Scarlet Macaw
+US-WEST,schpar1,Scaly-headed Parrot
+US-WEST,silphe,Silver Pheasant
+US-WEST,soashe1,South African Shelduck
+US-WEST,spepig1,Speckled Pigeon
+US-WEST,spwlap1,Spur-winged Lapwing
+US-WEST,stafin1,Star Finch
+US-WEST,strsee1,Streaky Seedeater
+US-WEST,succoc,Sulphur-crested Cockatoo
+US-WEST,sugspa1,Sudan Golden Sparrow
+US-WEST,sunpar1,Sun Parakeet
+US-WEST,swagoo1,Swan Goose
+US-WEST,swiphe1,Swinhoe's Pheasant
+US-WEST,tagwea1,Taveta Golden-Weaver
+US-WEST,topwhy1,Togo Paradise-Whydah
+US-WEST,uplgoo1,Upland Goose
+US-WEST,vilind,Village Indigobird
+US-WEST,vilwea1,Village Weaver
+US-WEST,vimwea1,Vitelline Masked-Weaver
+US-WEST,vitpar1,Vinous-throated Parrotbill
+US-WEST,whctur1,White-cheeked Turaco
+US-WEST,whebul1,White-eared Bulbul
+US-WEST,whltan1,White-lined Tanager
+US-WEST,whrmun,White-rumped Munia
+US-WEST,whrsee,White-rumped Seedeater
+US-WEST,whwwid1,White-winged Widowbird
+US-WEST,wtmjay1,White-throated Magpie-Jay
+US-WEST,yecbis,Yellow-crowned Bishop
+US-WEST,yeclov,Yellow-collared Lovebird
+US-WEST,zanbis1,Zanzibar Red Bishop
+US-WEST,zebfin2,Zebra Finch
+US-WEST,zebwax2,Zebra Waxbill
+US-WI,azutit2,Azure Tit
+US-WI,blkswa,Black Swan
+US-WI,blutit,Eurasian Blue Tit
+US-WI,cockat,Cockatiel
+US-WI,eurgre1,European Greenfinch
+US-WI,golphe,Golden Pheasant
+US-WI,helgui,Helmeted Guineafowl
+US-WI,marsto1,Marabou Stork
+US-WI,rebfir1,Red-browed Firetail
+US-WI,relpar1,Red-legged Partridge
+US-WI,swagoo1,Swan Goose
+US-WI,swiphe1,Swinhoe's Pheasant
+US-WI,yellow2,Yellowhammer
+US-WV,bahgoo,Bar-headed Goose
+US-WV,blkswa,Black Swan
+US-WV,emu1,Emu
+US-WV,fislov1,Fischer's Lovebird
+US-WV,golphe,Golden Pheasant
+US-WV,helgui,Helmeted Guineafowl
+US-WV,redlor1,Red Lory
+US-WV,rudshe,Ruddy Shelduck
+US-WV,swagoo1,Swan Goose
+US-WY,cockat,Cockatiel
+US-WY,emu1,Emu
+US-WY,helgui,Helmeted Guineafowl
+US-WY,rudshe,Ruddy Shelduck
+US-WY,swagoo1,Swan Goose
