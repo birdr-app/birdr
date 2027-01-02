@@ -821,7 +821,7 @@ export const translations: Record<string, Record<string, string>> = {
     // Flocks
     flocks: 'Flocks',
     flocks_start: 'Start flock',
-    flocks_home_my_cta: 'Play club challenges with your friends',
+    flocks_home_my_cta: 'Start a flock with your birding pals',
     flocks_home_start_cta: 'Start a club and compete with friends',
     flocks_home_continue: 'Continue',
     flocks_home_time_left: '{time} left',
@@ -2036,7 +2036,7 @@ export const translations: Record<string, Record<string, string>> = {
     // Flocks
     flocks: 'Flocks',
     flocks_start: 'Start flock',
-    flocks_home_my_cta: 'Speel clubuitdagingen met je vrienden',
+    flocks_home_my_cta: 'Begin een flock met je vogelvrienden',
     flocks_home_start_cta: 'Start een club en speel mee met vrienden',
     flocks_home_continue: 'Doorgaan',
     flocks_home_time_left: 'Nog {time}',

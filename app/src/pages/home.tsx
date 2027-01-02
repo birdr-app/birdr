@@ -359,17 +359,19 @@ const HomePage = () => {
             <>
               {vis.league === 'full' ? <LeagueHomeCard /> : null}
               {mainFlock && vis.flocks === 'full' ? <FlockHomeCard flock={mainFlock} /> : null}
+              {vis.flocks === 'full' && !mainFlock ? (
+                <DashTile
+                  wide
+                  icon="flock"
+                  title={t('flocks_title', 'Flocks')}
+                  hint={t('flocks_home_my_cta', 'Start a flock with your birding pals')}
+                  onClick={() => navigate(isAuthenticated ? '/flocks/list' : '/flocks/intro')}
+                  testId="home-flocks"
+                />
+              ) : null}
               <Flex gap={3} align="stretch">
                 {vis.survival === 'full' ? (
                   <DashTile icon="survival" title={t('survival', 'Survival')} hint={survival.leader} art={survival.best ? <Text fontSize="40px" lineHeight="48px" fontWeight="800" color="primary.800" aria-label={survival.bestLabel}>{survival.best}</Text> : undefined} onClick={() => navigate('/survival')} testId="home-survival" />
-                ) : null}
-                {vis.flocks === 'full' && !mainFlock ? (
-                  <DashTile
-                    icon="flock"
-                    title={t('flocks_title', 'Flocks')}
-                    onClick={() => navigate(isAuthenticated ? '/flocks/list' : '/flocks/intro')}
-                    testId="home-flocks"
-                  />
                 ) : null}
                 <DashTile
                   icon="trophy"
@@ -456,7 +458,7 @@ const HomePage = () => {
                     <FormattedMessage id="flocks_title" defaultMessage="Flocks" />
                   </Text>
                   <Text fontSize="sm" fontWeight="600" color="primary.700">
-                    <FormattedMessage id="flocks_home_my_cta" defaultMessage="Play club challenges with your friends" />
+                    <FormattedMessage id="flocks_home_my_cta" defaultMessage="Start a flock with your birding pals" />
                   </Text>
                 </Flex>
               </Flex>
