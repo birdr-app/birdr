@@ -1,0 +1,159 @@
+{
+  "country": "CA-PACIFIC",
+  "intro": {
+    "en": "British Columbia has a long, ragged coast, rainforest, dry interior valleys and high mountains. Go from April to July for songbirds, owls and seabird colonies, and in winter for rock shorebirds on the shore. This pack adds 73 species to the Canada trip; some are very rare here and take luck or a boat.",
+    "nl": "Brits-Columbia heeft een lange, grillige kust, regenwoud, droge valleien in het binnenland en hoge bergen. Ga van april tot juli voor zangvogels, uilen en zeevogelkolonies, en in de winter voor steltlopers op de rotskust. Dit pakket voegt 73 soorten toe aan de reis naar Canada; sommige zijn hier heel zeldzaam en vragen geluk of een boot."
+  },
+  "units": {
+    "waterfowl": {
+      "title": {
+        "en": "Grouse, quail and a wigeon",
+        "nl": "Hoenders, kwartel en een smient"
+      },
+      "intro": {
+        "en": "Sooty Grouse lives in coastal mountain forest and Dusky Grouse in the drier interior; males of both hoot in spring. California Quail and Chukar are introduced or local birds of open, dry country. Eurasian Wigeon is a rare winter visitor, so check flocks of American Wigeon for a rusty head.",
+        "nl": "Het grauwe sneeuwhoen leeft in bergbos aan de kust, het blauwe in het drogere binnenland; de mannetjes van beide laten in het voorjaar een diepe roep horen. Californische kuifkwartel en Aziatische steenpatrijs zijn uitgezette of plaatselijke vogels van open, droog land. De smient is een zeldzame wintergast, dus zoek in groepen Amerikaanse smienten naar een roestrode kop."
+      }
+    },
+    "pigeons-and-doves": {
+      "title": {
+        "en": "Swifts, pigeons and a poorwill",
+        "nl": "Gierzwaluwen, duiven en een nachtzwaluw"
+      },
+      "intro": {
+        "en": "Vaux's Swift is small and flutters low over forest and lakes, while Black Swift and White-throated Swift hunt high near cliffs. Band-tailed Pigeon is a large pigeon of coastal forest with a pale tail tip. Common Poorwill calls its own name on warm nights in the dry interior.",
+        "nl": "De Vauxgierzwaluw is klein en fladdert laag over bos en meren, terwijl de zwarte en de bonte gierzwaluw hoog bij kliffen jagen. De bandstaartduif is een grote duif van het kustbos met een bleke staartpunt. De winternachtzwaluw roept op warme nachten in het droge binnenland."
+      }
+    },
+    "hummingbirds": {
+      "title": {
+        "en": "Hummingbirds and a rail",
+        "nl": "Kolibries en een ral"
+      },
+      "intro": {
+        "en": "Rufous Hummingbird is the common hummingbird on the coast from spring to summer, and Anna's Hummingbird stays all year around gardens. Calliope and Black-chinned Hummingbird belong to the interior valleys; look at the colour and shape of the throat. Virginia Rail hides in cattails and gives itself away by its grunting calls.",
+        "nl": "De rosse kolibrie is van voorjaar tot zomer de gewone kolibrie aan de kust, en de Annakolibrie blijft het hele jaar rond tuinen. Calliopekolibrie en zwartkinkolibrie horen bij de valleien in het binnenland; let op de kleur en vorm van de keel. De Virginiaral verschuilt zich in de lisdodden en verraadt zich met knorrende geluiden."
+      }
+    },
+    "shorebirds": {
+      "title": {
+        "en": "Shorebirds of rocks and mudflats",
+        "nl": "Steltlopers van rotsen en slik"
+      },
+      "intro": {
+        "en": "Black Oystercatcher, Black Turnstone, Surfbird and Rock Sandpiper feed on wave-splashed rocks, mostly outside the summer for the last three. Western Sandpiper passes over the mudflats in huge numbers in spring. Check rocky shores and jetties at a rising tide.",
+        "nl": "Zwarte scholekster, zwarte steenloper, brandingloper en Beringstrandloper foerageren op rotsen in de branding, de laatste drie vooral buiten de zomer. De Alaskastrandloper trekt in het voorjaar in enorme aantallen over het slik. Kijk bij opkomend water op rotskusten en pieren."
+      }
+    },
+    "alcids": {
+      "title": {
+        "en": "Auklets, murrelets and a puffin",
+        "nl": "Alken en een papegaaiduiker"
+      },
+      "intro": {
+        "en": "These small seabirds dive for fish and are best seen from ferries, headlands and boat trips. Rhinoceros Auklet and Pigeon Guillemot are the ones you are likely to meet. Marbled Murrelet flies inland to nest in old forest, and Tufted Puffin is scarce, mainly off remote islands.",
+        "nl": "Deze kleine zeevogels duiken naar vis en zie je het best vanaf veerboten, landtongen en op boottochten. Neushoornalk en duifzeekoet kom je het waarschijnlijkst tegen. De Amerikaanse marmeralk vliegt landinwaarts om in oud bos te broeden, en de kuifpapegaaiduiker is schaars, vooral bij afgelegen eilanden."
+      }
+    },
+    "gulls-terns-and-skimmers": {
+      "title": {
+        "en": "Four western gulls",
+        "nl": "Vier meeuwen van het westen"
+      },
+      "intro": {
+        "en": "Glaucous-winged Gull is the common large gull of the coast, with wing tips about as grey as its back. California Gull is smaller with yellow legs. Heermann's Gull visits in late summer and Western Gull is a rare visitor; both have a dark look.",
+        "nl": "De Beringmeeuw is de gewone grote meeuw van de kust, met vleugelpunten die ongeveer zo grijs zijn als de rug. De prairiemeeuw is kleiner en heeft gele poten. De Heermannmeeuw komt in de nazomer en de Californische meeuw is een zeldzame gast; beide ogen donker."
+      }
+    },
+    "albatrosses": {
+      "title": {
+        "en": "Ocean birds and cormorants",
+        "nl": "Zeevogels en aalscholvers"
+      },
+      "intro": {
+        "en": "Pelagic and Brandt's Cormorant sit on rocks, piers and islands along the coast. For Black-footed Albatross, Short-tailed Shearwater and Fork-tailed Storm-Petrel you usually need a boat trip far off the west coast of Vancouver Island, and even then you need luck.",
+        "nl": "Pelagische en Brandts aalscholver zitten op rotsen, pieren en eilandjes langs de kust. Voor zwartvoetalbatros, dunbekpijlstormvogel en parelgrijs stormvogeltje heb je meestal een boottocht ver voor de westkust van Vancouver Island nodig, en dan nog geluk."
+      }
+    },
+    "owls": {
+      "title": {
+        "en": "Sapsuckers, woodpecker and small owls",
+        "nl": "Spechten en kleine uilen"
+      },
+      "intro": {
+        "en": "Sapsuckers drill neat rows of holes in trunks and come back to drink the sap. Red-breasted Sapsucker is a coastal bird, Red-naped Sapsucker and Lewis's Woodpecker belong to the interior. Northern Pygmy-Owl hunts by day, and Western Screech-Owl is a rare voice in the night.",
+        "nl": "Sapspechten hakken nette rijen gaatjes in stammen en komen terug om het sap te drinken. De roodborstsapspecht is een vogel van de kust, roodneksapspecht en Lewisspecht horen bij het binnenland. De bergdwerguil jaagt overdag, de westelijke schreeuwuil hoor je heel soms in de nacht."
+      }
+    },
+    "tyrant-flycatchers-pewees-kingbirds-and-allies": {
+      "title": {
+        "en": "Small flycatchers and a pewee",
+        "nl": "Feetirannen en een piewie"
+      },
+      "intro": {
+        "en": "These grey-olive flycatchers look very alike, so listen to the song and note the habitat. Western Flycatcher likes damp shady forest, Hammond's tall conifers and Dusky open brushy slopes. Western Wood-Pewee is darker and sits upright on bare branches.",
+        "nl": "Deze grijsolijfgroene vliegenvangers lijken sterk op elkaar, dus let op de zang en de plek. De westelijke feetiran houdt van vochtig, schaduwrijk bos, de sparrenfeetiran van hoge naaldbomen en de struikfeetiran van open hellingen met struiken. De westelijke bospiewie is donkerder en zit rechtop op kale takken."
+      }
+    },
+    "vireos": {
+      "title": {
+        "en": "Vireos, a jay and a nutcracker",
+        "nl": "Vireo's, een gaai en een notenkraker"
+      },
+      "intro": {
+        "en": "Vireos move slowly through the leaves and sing over and over. Look for spectacles on Cassin's and Hutton's Vireo and a plain face with a pale brow on Western Warbling Vireo. Steller's Jay is the dark blue jay with a crest in conifer forest, and Clark's Nutcracker lives high in the mountains.",
+        "nl": "Vireo's bewegen rustig door het blad en zingen onafgebroken. Cassinvireo en Huttonvireo hebben een oogring of bril, de westelijke orpheusvireo een effen gezicht met een bleke wenkbrauw. De Stellergaai is de donkerblauwe gaai met kuif in naaldbos, en de grijze notenkraker leeft hoog in de bergen."
+      }
+    },
+    "tits-chickadees-and-titmice": {
+      "title": {
+        "en": "Chickadees, a swallow and a skylark",
+        "nl": "Mezen, een zwaluw en een leeuwerik"
+      },
+      "intro": {
+        "en": "Chestnut-backed Chickadee lives in wet coastal forest and Mountain Chickadee, with its white eyebrow, in the interior mountains. Violet-green Swallow shows white patches on the sides of the rump. Eurasian Skylark was introduced near Victoria; only a few may be left, so do not count on it.",
+        "nl": "De kastanjerugmees leeft in nat kustbos en de Gambelmees, met witte wenkbrauw, in de bergen van het binnenland. De groene zwaluw heeft witte vlekken opzij van de stuit. De veldleeuwerik is bij Victoria uitgezet; er zijn er misschien nog maar een paar, dus reken er niet op."
+      }
+    },
+    "long-tailed-tits-and-bushtit": {
+      "title": {
+        "en": "Wrens, a nuthatch and the Bushtit",
+        "nl": "Winterkoningen, boomklever, struikmees"
+      },
+      "intro": {
+        "en": "Pacific Wren sings a long, fast song from the dark forest floor. Bewick's Wren has a white eyebrow and lives in gardens and brush, Canyon Wren on cliffs. Bushtits roam in chattering flocks, and Pygmy Nuthatches keep to ponderosa pines in the interior.",
+        "nl": "De Pacifische winterkoning zingt een lange, snelle zang vanuit het donkere bos. De Bewickwinterkoning heeft een witte wenkbrauw en leeft in tuinen en struweel, de kloofwinterkoning op rotswanden. Struikmezen trekken in kwetterende groepjes rond, en dwergboomklevers blijven bij de ponderosadennen in het binnenland."
+      }
+    },
+    "dippers": {
+      "title": {
+        "en": "Thrushes and a dipper",
+        "nl": "Lijsters en een waterspreeuw"
+      },
+      "intro": {
+        "en": "Varied Thrush sings single buzzy whistles in dark wet forest and shows an orange brow and a black breast band. Townsend's Solitaire and Western Bluebird prefer open slopes and woodland edges. American Dipper bobs on stones in fast streams.",
+        "nl": "De bonte lijster fluit losse, zoemende tonen in donker nat bos en heeft een oranje wenkbrauw en een zwarte borstband. Bergsolitaire en blauwkeelsialia houden van open hellingen en bosranden. De Noord-Amerikaanse waterspreeuw wipt op stenen in snelle beken."
+      }
+    },
+    "finches-euphonias-and-allies": {
+      "title": {
+        "en": "Finch, sparrow, towhee and oriole",
+        "nl": "Roodmus, gorzen en een troepiaal"
+      },
+      "intro": {
+        "en": "A mixed set of seed and insect eaters. Golden-crowned Sparrow comes mainly on migration and in winter, Spotted Towhee scratches in leaf litter under bushes. Cassin's Finch and Bullock's Oriole are birds of the interior.",
+        "nl": "Een gemengd groepje zaad- en insecteneters. De goudkruingors komt vooral tijdens de trek en in de winter, de gevlekte towie scharrelt in dood blad onder struiken. Cassinroodmus en Bullocktroepiaal zijn vogels van het binnenland."
+      }
+    },
+    "wood-warblers": {
+      "title": {
+        "en": "Warblers, tanager, grosbeak and bunting",
+        "nl": "Zangers, tangare, kardinaal en gors"
+      },
+      "intro": {
+        "en": "These are the bright summer birds of forest and brush. Townsend's and Black-throated Grey Warbler stay high in conifers, MacGillivray's Warbler low in thickets. Western Tanager, Black-headed Grosbeak and Lazuli Bunting are most colourful in May and June.",
+        "nl": "Dit zijn de kleurige zomervogels van bos en struweel. Townsendzanger en grijze zwartkeelzanger blijven hoog in naaldbomen, de rouwkopzanger laag in dicht struikgewas. Dennentangare, zwartkopkardinaal en lazuligors zijn in mei en juni het kleurigst."
+      }
+    }
+  }
+}

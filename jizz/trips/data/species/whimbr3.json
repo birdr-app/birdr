@@ -1,0 +1,22 @@
+{
+  "code": "whimbr3",
+  "name": {
+    "en": "Hudsonian Whimbrel",
+    "nl": "Amerikaanse regenwulp"
+  },
+  "latin": "Numenius hudsonicus",
+  "look_for": [
+    {
+      "en": "Long **bill** curving down towards the tip",
+      "nl": "Lange **snavel** die naar de punt omlaag buigt"
+    },
+    {
+      "en": "Striped **crown** and a dark eye stripe",
+      "nl": "Gestreepte **kruin** en een donkere oogstreep"
+    },
+    {
+      "en": "Warm brown overall, dark **rump** in flight",
+      "nl": "Warmbruin verenkleed, in vlucht een donkere **stuit**"
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "note": "Sample areas for GeoModel scores: the busiest eBird hotspots of the regions below. Edit by hand to add or drop places; weight 1 unless a place matters more.",
+  "source": "eBird hotspots (eBird API, Cornell Lab of Ornithology)",
+  "ebird_regions": [
+    "CA-ON",
+    "CA-QC"
+  ],
+  "areas": [
+    {
+      "name": "Point Pelee NP* general (use more precise loc.)",
+      "lat": 41.9554,
+      "lon": -82.514,
+      "weight": 1,
+      "loc_id": "L131153",
+      "region": "CA-ON",
+      "checklists": 96665,
+      "species": 379
+    },
+    {
+      "name": "Algonquin PP* general (use more precise loc.)",
+      "lat": 45.8001,
+      "lon": -78.3396,
+      "weight": 1,
+      "loc_id": "L280534",
+      "region": "CA-ON",
+      "checklists": 55331,
+      "species": 272
+    },
+    {
+      "name": "Ottawa--Britannia CA* general",
+      "lat": 45.3731,
+      "lon": -75.7978,
+      "weight": 1,
+      "loc_id": "L826615",
+      "region": "CA-ON",
+      "checklists": 35204,
+      "species": 294
+    },
+    {
+      "name": "The Spit",
+      "lat": 43.6283,
+      "lon": -79.3292,
+      "weight": 1,
+      "loc_id": "L351715",
+      "region": "CA-ON",
+      "checklists": 34579,
+      "species": 329
+    },
+    {
+      "name": "RNF du Cap-Tourmente (utilisez un site plus précis)",
+      "lat": 47.0748,
+      "lon": -70.7942,
+      "weight": 1,
+      "loc_id": "L164932",
+      "region": "CA-QC",
+      "checklists": 32290,
+      "species": 321
+    },
+    {
+      "name": "Rondeau Provincial Park* general (use more precise loc.)",
+      "lat": 42.2954,
+      "lon": -81.8572,
+      "weight": 1,
+      "loc_id": "L265518",
+      "region": "CA-ON",
+      "checklists": 31732,
+      "species": 340
+    },
+    {
+      "name": "Presqu'ile Provincial Park* general (use more precise loc.)",
+      "lat": 43.9942,
+      "lon": -77.7106,
+      "weight": 1,
+      "loc_id": "L351706",
+      "region": "CA-ON",
+      "checklists": 31146,
+      "species": 331
+    },
+    {
+      "name": "Domaine de Maizerets",
+      "lat": 46.8377,
+      "lon": -71.2122,
+      "weight": 1,
+      "loc_id": "L342893",
+      "region": "CA-QC",
+      "checklists": 24456,
+      "species": 262
+    },
+    {
+      "name": "Jardin botanique de Montréal",
+      "lat": 45.5596,
+      "lon": -73.5615,
+      "weight": 1,
+      "loc_id": "L165056",
+      "region": "CA-QC",
+      "checklists": 23556,
+      "species": 219
+    },
+    {
+      "name": "RF Marguerite-D'Youville",
+      "lat": 45.3915,
+      "lon": -73.7612,
+      "weight": 1,
+      "loc_id": "L465864",
+      "region": "CA-QC",
+      "checklists": 16420,
+      "species": 251
+    },
+    {
+      "name": "Arboretum, parcs de la Frayère et des Voiles",
+      "lat": 45.6469,
+      "lon": -73.4426,
+      "weight": 1,
+      "loc_id": "L320417",
+      "region": "CA-QC",
+      "checklists": 15393,
+      "species": 247
+    },
+    {
+      "name": "Rte Janelle, Baie-du-Febvre (station d'épuration, étangs et route)",
+      "lat": 46.1449,
+      "lon": -72.7305,
+      "weight": 1,
+      "loc_id": "L1020630",
+      "region": "CA-QC",
+      "checklists": 13876,
+      "species": 269
+    }
+  ]
+}

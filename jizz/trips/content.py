@@ -579,6 +579,40 @@ TRIPS: dict[str, dict] = {
         'languages': ('en', 'nl'),
         'parent': 'PH',
     },
+    # Canada: the widespread birds, with five packs by group of provinces (split from eBird records per province).
+    # Draft: photos and texts are not reviewed yet. American Herring Gull, Hudsonian Whimbrel, Northern Yellow Warbler
+    # and Western Warbling Vireo need a CountrySpecies row for CA (repair_species_countries).
+    'CA': {'name': {'en': 'Canada', 'nl': 'Canada'}, 'languages': ('en', 'nl'), 'draft': True},
+    'CA-PACIFIC': {
+        'name': {'en': 'British Columbia', 'nl': 'Brits-Columbia'},
+        'languages': ('en', 'nl'),
+        'parent': 'CA',
+        'draft': True,
+    },
+    'CA-PRAIRIES': {
+        'name': {'en': 'Prairies', 'nl': 'Prairies'},
+        'languages': ('en', 'nl'),
+        'parent': 'CA',
+        'draft': True,
+    },
+    'CA-EAST': {
+        'name': {'en': 'Ontario and Quebec', 'nl': 'Ontario en Quebec'},
+        'languages': ('en', 'nl'),
+        'parent': 'CA',
+        'draft': True,
+    },
+    'CA-ATLANTIC': {
+        'name': {'en': 'Atlantic Canada', 'nl': 'Atlantisch Canada'},
+        'languages': ('en', 'nl'),
+        'parent': 'CA',
+        'draft': True,
+    },
+    'CA-NORTH': {
+        'name': {'en': 'The North', 'nl': 'Het hoge noorden'},
+        'languages': ('en', 'nl'),
+        'parent': 'CA',
+        'draft': True,
+    },
 }
 
 LANGUAGES = ('en', 'nl')

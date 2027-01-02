@@ -1,0 +1,151 @@
+{
+  "note": "Sample areas for GeoModel scores: the busiest eBird hotspots of the regions below. Edit by hand to add or drop places; weight 1 unless a place matters more.",
+  "source": "eBird hotspots (eBird API, Cornell Lab of Ornithology)",
+  "ebird_regions": [
+    "CA-YT",
+    "CA-NT",
+    "CA-NU"
+  ],
+  "areas": [
+    {
+      "name": "Whitehorse--Porter Creek--1402 Elm Street",
+      "lat": 60.7661,
+      "lon": -135.1382,
+      "weight": 1,
+      "loc_id": "L986331",
+      "region": "CA-YT",
+      "checklists": 4514,
+      "species": 119
+    },
+    {
+      "name": "Teslin Lake--Teslin Lake Bird Observatory",
+      "lat": 60.2319,
+      "lon": -132.916,
+      "weight": 1,
+      "loc_id": "L784707",
+      "region": "CA-YT",
+      "checklists": 3490,
+      "species": 208
+    },
+    {
+      "name": "Marsh Lake--M'Clintock Bay",
+      "lat": 60.5454,
+      "lon": -134.4978,
+      "weight": 1,
+      "loc_id": "L767519",
+      "region": "CA-YT",
+      "checklists": 2135,
+      "species": 177
+    },
+    {
+      "name": "Albert Creek--Albert Creek Bird Observatory",
+      "lat": 60.0618,
+      "lon": -128.9166,
+      "weight": 1,
+      "loc_id": "L479902",
+      "region": "CA-YT",
+      "checklists": 1213,
+      "species": 174
+    },
+    {
+      "name": "Yellowknife--Niven Lake",
+      "lat": 62.4611,
+      "lon": -114.3706,
+      "weight": 1,
+      "loc_id": "L346160",
+      "region": "CA-NT",
+      "checklists": 1168,
+      "species": 164
+    },
+    {
+      "name": "Mayo",
+      "lat": 63.5956,
+      "lon": -135.8937,
+      "weight": 1,
+      "loc_id": "L1014124",
+      "region": "CA-YT",
+      "checklists": 1146,
+      "species": 143
+    },
+    {
+      "name": "Tagish--Tagish Narrows",
+      "lat": 60.3158,
+      "lon": -134.266,
+      "weight": 1,
+      "loc_id": "L767520",
+      "region": "CA-YT",
+      "checklists": 1090,
+      "species": 183
+    },
+    {
+      "name": "Fort Simpson",
+      "lat": 61.862,
+      "lon": -121.3533,
+      "weight": 1,
+      "loc_id": "L346329",
+      "region": "CA-NT",
+      "checklists": 790,
+      "species": 216
+    },
+    {
+      "name": "Prelude Lake area",
+      "lat": 62.56,
+      "lon": -113.9317,
+      "weight": 1,
+      "loc_id": "L347414",
+      "region": "CA-NT",
+      "checklists": 537,
+      "species": 118
+    },
+    {
+      "name": "Iqaluit--town",
+      "lat": 63.7472,
+      "lon": -68.5184,
+      "weight": 1,
+      "loc_id": "L346299",
+      "region": "CA-NU",
+      "checklists": 464,
+      "species": 65
+    },
+    {
+      "name": "Baker Lake (Qamanittuaq)",
+      "lat": 64.3167,
+      "lon": -96.0167,
+      "weight": 1,
+      "loc_id": "L346345",
+      "region": "CA-NU",
+      "checklists": 456,
+      "species": 60
+    },
+    {
+      "name": "Akimiski island--OMNR base camp",
+      "lat": 53.0961,
+      "lon": -80.9734,
+      "weight": 1,
+      "loc_id": "L1287185",
+      "region": "CA-NU",
+      "checklists": 383,
+      "species": 156
+    },
+    {
+      "name": "Cambridge Bay--Dump and Sewage Pond",
+      "lat": 69.1265,
+      "lon": -105.0344,
+      "weight": 1,
+      "loc_id": "L2980639",
+      "region": "CA-NU",
+      "checklists": 376,
+      "species": 64
+    },
+    {
+      "name": "Marcil Lake--outflow",
+      "lat": 72.9951,
+      "lon": -85.0178,
+      "weight": 1,
+      "loc_id": "L1019486",
+      "region": "CA-NU",
+      "checklists": 343,
+      "species": 43
+    }
+  ]
+}

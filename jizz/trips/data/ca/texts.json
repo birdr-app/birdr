@@ -1,0 +1,644 @@
+{
+  "country": "CA",
+  "intro": {
+    "en": "Canada is forest, lakes, prairie, tundra and three coasts. Late spring and summer are the richest months, when warblers, sparrows and ducks arrive to breed; many leave again in autumn. This trip covers 194 birds, and five regions (British Columbia, Prairies, Ontario and Quebec, Atlantic Canada and the North) add regional birds.",
+    "nl": "Canada is bos, meren, prairie, toendra en drie kusten. De late lente en de zomer zijn het rijkst, als zangers, gorzen en eenden komen broeden; veel vertrekken weer in het najaar. Deze reis omvat 194 vogels, en vijf regio's (Brits-Columbia, de prairies, Ontario en Quebec, Atlantisch Canada en het Noorden) voegen vogels van de streek toe."
+  },
+  "groups": {
+    "waterfowl": {
+      "here": {
+        "en": "Thirty-one ducks, geese and swans. Canada Goose and Mallard are the ones you meet first; lakes, marshes and prairie ponds fill with breeding ducks in summer, and sea ducks gather on the coasts in winter.",
+        "nl": "Eenendertig eenden, ganzen en zwanen. De Grote Canadese gans en de wilde eend zie je het eerst; meren, moerassen en prairieplassen zitten in de zomer vol broedende eenden, en zee-eenden verzamelen zich in de winter aan de kusten."
+      }
+    },
+    "grouse-quail-and-allies": {
+      "here": {
+        "en": "Two birds: Ruffed Grouse in the woods and Wild Turkey on southern farmland. The grouse is often heard before it is seen.",
+        "nl": "Twee soorten: het kraaghoen in het bos en de kalkoen op zuidelijk akkerland. Het kraaghoen hoor je vaak voordat je het ziet."
+      }
+    },
+    "pigeons-and-doves": {
+      "here": {
+        "en": "Two doves. Rock Dove lives around buildings, and Mourning Dove, with its long pointed tail, sits on wires and under feeders in the south.",
+        "nl": "Twee duiven. De rotsduif leeft bij gebouwen, en de treurduif, met zijn lange puntige staart, zit in het zuiden op draden en onder voederplaatsen."
+      }
+    },
+    "nightjars": {
+      "here": {
+        "en": "Common Nighthawk is the one nightjar here. Look up on summer evenings for long pointed wings with a white bar, and listen for its nasal call.",
+        "nl": "De Amerikaanse nachtzwaluw is hier de enige nachtzwaluw. Kijk op zomeravonden omhoog naar lange puntige vleugels met een witte band en luister naar de nasale roep."
+      }
+    },
+    "swifts": {
+      "here": {
+        "en": "Chimney Swift is a summer visitor, mostly to the east, where it twitters over towns and roosts in chimneys. It has declined and is protected.",
+        "nl": "De schoorsteengierzwaluw is een zomergast, vooral in het oosten, waar hij kwetterend boven stadjes vliegt en in schoorstenen slaapt. De soort is achteruitgegaan en beschermd."
+      }
+    },
+    "hummingbirds": {
+      "here": {
+        "en": "Ruby-throated Hummingbird is the only hummingbird in most of central and eastern Canada. It visits flowers and feeders in summer.",
+        "nl": "De robijnkeelkolibrie is de enige kolibrie in het grootste deel van Midden- en Oost-Canada. Hij bezoekt in de zomer bloemen en voederflesjes."
+      }
+    },
+    "rails-gallinules-and-allies": {
+      "here": {
+        "en": "Two marsh birds. American Coot swims in the open, while Sora hides in the reeds and gives itself away with a whinnying call.",
+        "nl": "Twee moerasvogels. De Amerikaanse meerkoet zwemt in het zicht, terwijl de soraral zich in het riet verstopt en zich verraadt met een hinnikende roep."
+      }
+    },
+    "cranes": {
+      "here": {
+        "en": "Sandhill Crane breeds in bogs and wetlands and passes over the prairies in large flocks, with big gatherings in Saskatchewan in autumn.",
+        "nl": "De Canadese kraanvogel broedt in venen en moerassen en trekt in grote groepen over de prairies, met grote verzamelingen in Saskatchewan in het najaar."
+      }
+    },
+    "shorebirds": {
+      "here": {
+        "en": "Eighteen waders. Killdeer, Spotted Sandpiper and Wilson's Snipe breed widely; many others nest in the north and pass through in spring and late summer. In August the upper Bay of Fundy holds huge flocks of Semipalmated Sandpipers.",
+        "nl": "Achttien steltlopers. Killdeerplevier, Amerikaanse oeverloper en Amerikaanse watersnip broeden op veel plekken; veel andere broeden in het noorden en trekken in het voorjaar en de nazomer door. In augustus zitten er in het binnenste van de Fundybaai enorme groepen grijze strandlopers."
+      }
+    },
+    "gulls-terns-and-skimmers": {
+      "here": {
+        "en": "Six gulls and terns. Ring-billed Gull is the one in car parks and on lakes; American Herring Gull is the larger gull of coasts and big lakes.",
+        "nl": "Zes meeuwen en sterns. De ringsnavelmeeuw zit op parkeerplaatsen en meren; de Amerikaanse zilvermeeuw is de grotere meeuw van kusten en grote meren."
+      }
+    },
+    "grebes": {
+      "here": {
+        "en": "Three grebes. Red-necked and Slavonian Grebe (Horned Grebe in Canada) and the stubby-billed Pied-billed Grebe nest on lakes and marshes.",
+        "nl": "Drie futen. Roodhalsfuut, kuifduiker (in Canada Horned Grebe) en de dikbekfuut met zijn korte snavel broeden op meren en in moerassen."
+      }
+    },
+    "loons": {
+      "here": {
+        "en": "Two divers, called loons in Canada. The wailing call of Great Northern Diver on a northern lake is one of the sounds of the country, and the bird is on the one-dollar coin.",
+        "nl": "Twee duikers, in Canada loons genoemd. De jammerende roep van de ijsduiker op een noordelijk meer hoort bij het land, en de vogel staat op de munt van één dollar."
+      }
+    },
+    "cormorants-and-anhingas": {
+      "here": {
+        "en": "Double-crested Cormorant is the cormorant you see on lakes, rivers and coasts, often drying its wings on a rock or post.",
+        "nl": "De geoorde aalscholver is de aalscholver die je op meren, rivieren en aan de kust ziet, vaak met gespreide vleugels op een rots of paal."
+      }
+    },
+    "herons-ibis-and-allies": {
+      "here": {
+        "en": "Three herons. Great Blue Heron is the one you will see; American Bittern hides in marshes, and Black-crowned Night Heron roosts by water in the south.",
+        "nl": "Drie reigers. De Amerikaanse blauwe reiger zie je wel; de Noord-Amerikaanse roerdomp verstopt zich in moerassen en de kwak rust in het zuiden bij het water."
+      }
+    },
+    "vultures-hawks-and-allies": {
+      "here": {
+        "en": "Ten birds of prey. Bald Eagle is common on the coasts, especially in British Columbia, and Red-tailed Hawk watches from roadside poles in farmland.",
+        "nl": "Tien roofvogels. De Amerikaanse zeearend is algemeen aan de kust, vooral in Brits-Columbia, en de roodstaartbuizerd speurt vanaf palen langs de weg over het akkerland."
+      }
+    },
+    "owls": {
+      "here": {
+        "en": "Three owls: Great Horned, Barred and Northern Saw-whet Owl. You are most likely to hear them at dusk and at night, mainly late winter and spring.",
+        "nl": "Drie uilen: Amerikaanse oehoe, gestreepte bosuil en zaaguil. Je hoort ze het vaakst in de schemering en 's nachts, vooral in de late winter en het voorjaar."
+      }
+    },
+    "kingfishers": {
+      "here": {
+        "en": "Belted Kingfisher is the kingfisher here. Listen for a loud rattle along rivers and lake shores.",
+        "nl": "De bandijsvogel is hier de ijsvogel. Luister langs rivieren en meren naar een luid geratel."
+      }
+    },
+    "woodpeckers": {
+      "here": {
+        "en": "Six woodpeckers. Downy and Hairy Woodpecker visit feeders, Northern Flicker feeds on lawns, and Black-backed Woodpecker favours burnt conifer forest.",
+        "nl": "Zes spechten. Donsspecht en haarspecht komen bij voederplaatsen, de gouden grondspecht zoekt op gazons en de zwartrugspecht houdt van verbrand naaldbos."
+      }
+    },
+    "falcons-and-caracaras": {
+      "here": {
+        "en": "Three falcons. American Kestrel sits on wires in open country, Merlin now nests in many towns, and Peregrine Falcon hunts along cliffs and city towers.",
+        "nl": "Drie valken. De Amerikaanse torenvalk zit op draden in open land, het smelleken broedt nu in veel steden en de slechtvalk jaagt langs kliffen en hoge gebouwen."
+      }
+    },
+    "tyrant-flycatchers-pewees-kingbirds-and-allies": {
+      "here": {
+        "en": "Eight tyrant flycatchers, all summer visitors. Eastern Kingbird is easy to see; several small ones look alike and are best told by song.",
+        "nl": "Acht tirannen, allemaal zomergasten. De oostelijke koningstiran is makkelijk te zien; een paar kleine lijken sterk op elkaar en herken je het best aan de zang."
+      }
+    },
+    "vireos": {
+      "here": {
+        "en": "Four vireos, summer visitors to leafy woods. Red-eyed Vireo is the one you will hear most, repeating short phrases all day.",
+        "nl": "Vier vireo's, zomergasten van loofbos. De roodoogvireo hoor je het meest, met korte zinnetjes die hij de hele dag herhaalt."
+      }
+    },
+    "shrikes": {
+      "here": {
+        "en": "Northern Shrike nests in the far north and moves south for winter, when you find it on a treetop over open ground.",
+        "nl": "De noordelijke klapekster broedt in het hoge noorden en trekt in de winter zuidwaarts. Je vindt hem dan in een boomtop boven open terrein."
+      }
+    },
+    "jays-magpies-crows-and-ravens": {
+      "here": {
+        "en": "Four birds of the crow family. Common Raven lives almost everywhere, Blue Jay in eastern and central woods, and the tame Canada Jay in the northern spruce forest.",
+        "nl": "Vier kraaiachtigen. De raaf leeft bijna overal, de blauwe gaai in bossen van Oost- en Midden-Canada en de tamme Canadese gaai in de noordelijke sparrenbossen."
+      }
+    },
+    "tits-chickadees-and-titmice": {
+      "here": {
+        "en": "Two chickadees. Black-capped Chickadee comes to every feeder; Boreal Chickadee, with its brown cap, keeps to spruce forest.",
+        "nl": "Twee mezen. De Amerikaanse matkop komt bij elke voederplaats; de Hudsonmees, met zijn bruine kap, blijft in sparrenbos."
+      }
+    },
+    "larks": {
+      "here": {
+        "en": "Shore Lark (Horned Lark in Canada) is the only lark, a bird of bare fields, roadsides and tundra.",
+        "nl": "De strandleeuwerik (in Canada Horned Lark) is de enige leeuwerik, een vogel van kale akkers, bermen en toendra."
+      }
+    },
+    "martins-and-swallows": {
+      "here": {
+        "en": "Six swallows and martins, all summer visitors. Tree Swallow is the first back in spring, and Barn Swallow nests under bridges and on buildings.",
+        "nl": "Zes zwaluwen, allemaal zomergasten. De boomzwaluw is in het voorjaar als eerste terug, en de boerenzwaluw broedt onder bruggen en aan gebouwen."
+      }
+    },
+    "kinglets": {
+      "here": {
+        "en": "Two kinglets, tiny birds of conifers. The long, rolling song of Ruby-crowned Kinglet is a familiar sound of the northern forest in spring.",
+        "nl": "Twee goudhaantjes, piepkleine vogels van naaldbomen. De lange, rollende zang van de roodkroonhaan is in het voorjaar een vertrouwd geluid van het noordelijke bos."
+      }
+    },
+    "nuthatches": {
+      "here": {
+        "en": "Two nuthatches. Red-breasted Nuthatch lives in conifers, White-breasted Nuthatch in leafy woods; both come to feeders.",
+        "nl": "Twee boomklevers. De Canadese boomklever leeft in naaldbomen, de witborstboomklever in loofbos; beide komen op voederplaatsen."
+      }
+    },
+    "treecreepers": {
+      "here": {
+        "en": "Brown Creeper is the only treecreeper, a bird of mature forest that spirals up trunks.",
+        "nl": "De Amerikaanse boomkruiper is de enige boomkruiper, een vogel van oud bos die in spiralen langs stammen omhoog klimt."
+      }
+    },
+    "wrens": {
+      "here": {
+        "en": "Three wrens: Northern House Wren in gardens, Winter Wren in damp forest and Eastern Marsh Wren in cattail marshes.",
+        "nl": "Drie winterkoninkjes: de huiswinterkoning in tuinen, de Oost-Amerikaanse winterkoning in vochtig bos en de moeraswinterkoning in lisdoddemoerassen."
+      }
+    },
+    "starlings-and-mynas": {
+      "here": {
+        "en": "Common Starling was brought to North America in the 19th century and now lives in towns and farmland.",
+        "nl": "De spreeuw werd in de 19e eeuw naar Noord-Amerika gebracht en leeft nu in steden en op akkerland."
+      }
+    },
+    "catbirds-mockingbirds-and-thrashers": {
+      "here": {
+        "en": "Grey Catbird is a summer visitor to dense shrubs in the south, where its cat-like mew gives it away.",
+        "nl": "De katvogel is een zomergast van dicht struikgewas in het zuiden, waar zijn miauwende roep hem verraadt."
+      }
+    },
+    "thrushes": {
+      "here": {
+        "en": "Five thrushes. American Robin hops on every lawn; Hermit Thrush, Swainson's Thrush and Veery sing from the forest, and Eastern Bluebird lives in open country in the south.",
+        "nl": "Vijf lijsters. De roodborstlijster hupt op elk gazon; heremietlijster, dwerglijster en veery zingen in het bos, en de roodkeelsialia leeft in open land in het zuiden."
+      }
+    },
+    "waxwings": {
+      "here": {
+        "en": "Two waxwings. Cedar Waxwing is the summer one; flocks of Bohemian Waxwings visit berry trees in towns in winter.",
+        "nl": "Twee pestvogels. De cederpestvogel is die van de zomer; groepen pestvogels bezoeken in de winter bessenbomen in de stad."
+      }
+    },
+    "old-world-sparrows": {
+      "here": {
+        "en": "House Sparrow was introduced and lives around buildings and farms.",
+        "nl": "De huismus is ingevoerd en leeft bij gebouwen en boerderijen."
+      }
+    },
+    "wagtails-and-pipits": {
+      "here": {
+        "en": "Buff-bellied Pipit (American Pipit in Canada) nests on tundra and high mountains and passes through fields and shores on migration.",
+        "nl": "De Amerikaanse waterpieper broedt op toendra en hoog in de bergen en trekt door over akkers en oevers."
+      }
+    },
+    "finches-euphonias-and-allies": {
+      "here": {
+        "en": "Nine finches. American Goldfinch is the bright one at feeders; crossbills, siskins, redpolls and grosbeaks wander with the seed crop, so numbers differ from year to year.",
+        "nl": "Negen vinken. De goudsijs is de felgekleurde bij de voederplaats; kruisbekken, sijzen, barmsijzen en de avonddikbek en haakbek zwerven met de zaadoogst mee, dus de aantallen verschillen per jaar."
+      }
+    },
+    "longspurs-and-snow-buntings": {
+      "here": {
+        "en": "Two birds of the Arctic. Snow Bunting flocks sweep over southern fields in winter, and Lapland Bunting (Lapland Longspur) passes through open country on migration.",
+        "nl": "Twee vogels van het Noordpoolgebied. Groepen sneeuwgorzen zwermen in de winter over zuidelijke akkers, en de IJsgors trekt door open land."
+      }
+    },
+    "new-world-sparrows": {
+      "here": {
+        "en": "Twelve New World sparrows. Song, Chipping and White-throated Sparrow are the ones you meet first; Dark-eyed Junco is the grey one under winter feeders in the south.",
+        "nl": "Twaalf gorzen van de Nieuwe Wereld. Zanggors, musgors en witkeelgors zie je het eerst; de grijze junco zit in de winter in het zuiden onder voederplaatsen."
+      }
+    },
+    "blackbirds": {
+      "here": {
+        "en": "Six birds of this family. Red-winged Blackbird sings in every marsh and Common Grackle walks in parks; most leave for winter.",
+        "nl": "Zes soorten uit deze familie. De epauletspreeuw zingt in elk moeras en de glanstroepiaal loopt door parken; de meeste vertrekken voor de winter."
+      }
+    },
+    "wood-warblers": {
+      "here": {
+        "en": "Twenty-one wood-warblers, the stars of a Canadian spring. Most breed in the forests from late May into summer, and Point Pelee in Ontario is famous for their arrival in May.",
+        "nl": "Eenentwintig Amerikaanse zangers, de sterren van het Canadese voorjaar. De meeste broeden van eind mei tot in de zomer in de bossen, en Point Pelee in Ontario is beroemd om hun aankomst in mei."
+      }
+    },
+    "cardinals-grosbeaks-and-allies": {
+      "here": {
+        "en": "Two summer visitors: Rose-breasted Grosbeak in leafy woods and Indigo Bunting at woodland edges in the south-east.",
+        "nl": "Twee zomergasten: de roodborstkardinaal in loofbos en de indigogors langs bosranden in het zuidoosten."
+      }
+    }
+  },
+  "units": {
+    "waterfowl-1": {
+      "title": {
+        "en": "Geese, swans and Wood Duck",
+        "nl": "Ganzen, zwanen en carolinaeend"
+      },
+      "intro": {
+        "en": "Flocks of geese and swans cross Canada in spring and autumn; Snow Geese by the thousand stop at Cap Tourmente in Quebec. Compare size, neck and bill, and look for the colourful Wood Duck on wooded ponds.",
+        "nl": "Groepen ganzen en zwanen trekken in voor- en najaar over Canada; sneeuwganzen stoppen met duizenden bij Cap Tourmente in Quebec. Vergelijk formaat, hals en snavel, en zoek de kleurrijke carolinaeend op bosvijvers."
+      }
+    },
+    "waterfowl-2": {
+      "title": {
+        "en": "Dabbling ducks",
+        "nl": "Grondeleenden"
+      },
+      "intro": {
+        "en": "These ducks feed at the surface or tip up in shallow water, and prairie ponds are full of them in summer. The males are easiest: look at head pattern, bill shape and the colour under the tail.",
+        "nl": "Deze eenden eten aan het oppervlak of grondelen in ondiep water, en de prairieplassen zitten er in de zomer vol mee. De mannetjes zijn het makkelijkst: let op koptekening, snavelvorm en de kleur onder de staart."
+      }
+    },
+    "waterfowl-3": {
+      "title": {
+        "en": "Teal and diving ducks",
+        "nl": "Wintertaling en duikeenden"
+      },
+      "intro": {
+        "en": "A small dabbler, the teal, joins five ducks that dive on lakes and marshes. Head shape, back colour and the pattern on the bill tell the divers apart.",
+        "nl": "Een kleine grondeleend, de wintertaling, samen met vijf eenden die op meren en in moerassen duiken. Kopvorm, rugkleur en snaveltekening onderscheiden de duikeenden."
+      }
+    },
+    "waterfowl-4": {
+      "title": {
+        "en": "Sea ducks and Bufflehead",
+        "nl": "Zee-eenden en buffelkopeend"
+      },
+      "intro": {
+        "en": "Most of these ducks nest on northern waters or fast rivers and spend winter on the coasts. White patches on head and wings are the things to check.",
+        "nl": "De meeste van deze eenden broeden bij noordelijke wateren of snelle rivieren en overwinteren aan de kust. Let op witte vlekken op kop en vleugels."
+      }
+    },
+    "waterfowl-5": {
+      "title": {
+        "en": "Goldeneyes, mergansers and Ruddy Duck",
+        "nl": "Brilduikers, zaagbekken en stekelstaart"
+      },
+      "intro": {
+        "en": "Goldeneyes and mergansers dive on lakes and rivers, and several nest in tree holes. The small Ruddy Duck of prairie marshes often cocks its stiff tail.",
+        "nl": "Brilduikers en zaagbekken duiken op meren en rivieren, en enkele broeden in boomholen. De kleine rosse stekelstaart van prairiemoerassen steekt zijn stijve staart vaak omhoog."
+      }
+    },
+    "grouse-quail-and-allies": {
+      "title": {
+        "en": "Turkey, grouse and doves",
+        "nl": "Kalkoen, hoen en duiven"
+      },
+      "intro": {
+        "en": "Four ground feeders of woods, farmland and towns. Size and tail shape separate them at a glance.",
+        "nl": "Vier grondeters van bos, akkerland en stad. Aan formaat en staartvorm houd je ze meteen uit elkaar."
+      }
+    },
+    "nightjars": {
+      "title": {
+        "en": "Marsh birds and summer fliers",
+        "nl": "Moerasvogels en zomervliegers"
+      },
+      "intro": {
+        "en": "First three birds of wetlands: a tall crane, a dark coot and a shy rail. Then three you mostly see in the air in summer: a nighthawk, a swift and a hummingbird.",
+        "nl": "Eerst drie vogels van natte gebieden: een hoge kraanvogel, een donkere meerkoet en een schuwe ral. Dan drie die je in de zomer vooral in de lucht ziet: een nachtzwaluw, een gierzwaluw en een kolibrie."
+      }
+    },
+    "shorebirds-1": {
+      "title": {
+        "en": "Plovers, snipe and dowitcher",
+        "nl": "Plevieren, watersnip en grijze snip"
+      },
+      "intro": {
+        "en": "Plovers run, stop and pick; snipe and dowitcher probe deep with long bills. Count the breast bands and check the bill length.",
+        "nl": "Plevieren rennen, stoppen en pikken; snip en grijze snip boren diep met hun lange snavel. Tel de borstbanden en let op de snavellengte."
+      }
+    },
+    "shorebirds-2": {
+      "title": {
+        "en": "Yellowlegs, phalarope and sandpipers",
+        "nl": "Geelpootruiters en strandlopers"
+      },
+      "intro": {
+        "en": "Yellowlegs and sandpipers work the edges of ponds and marshes, and the phalarope spins on the water. Leg colour, size and the way a bird moves help most.",
+        "nl": "Geelpootruiters en strandlopers foerageren langs plassen en moerassen, en de franjepoot draait rondjes op het water. Pootkleur, formaat en manier van bewegen helpen het meest."
+      }
+    },
+    "shorebirds-3": {
+      "title": {
+        "en": "Small sandpipers and a whimbrel",
+        "nl": "Kleine strandlopers en een regenwulp"
+      },
+      "intro": {
+        "en": "Look on mudflats and beaches, mostly from late July to September. The small sandpipers are alike, so check leg colour, bill shape and wing length; the whimbrel stands out by size.",
+        "nl": "Zoek op slikken en stranden, vooral van eind juli tot september. De kleine strandlopers lijken op elkaar, dus let op pootkleur, snavelvorm en vleugellengte; de regenwulp valt op door zijn formaat."
+      }
+    },
+    "gulls-terns-and-skimmers": {
+      "title": {
+        "en": "Gulls and terns",
+        "nl": "Meeuwen en sterns"
+      },
+      "intro": {
+        "en": "Gulls walk, swim and scavenge; terns hover and dive for fish. Check the bill colour, the wingtips and the legs.",
+        "nl": "Meeuwen lopen, zwemmen en scharrelen hun kostje bij elkaar; sterns bidden en duiken naar vis. Let op snavelkleur, vleugelpunten en poten."
+      }
+    },
+    "grebes": {
+      "title": {
+        "en": "Divers and grebes",
+        "nl": "Duikers en futen"
+      },
+      "intro": {
+        "en": "All five dive from the surface of lakes and coastal water. Divers are long and heavy with dagger bills; grebes are smaller and nearly tailless.",
+        "nl": "Alle vijf duiken vanaf het water, op meren en langs de kust. Duikers zijn lang en zwaar met een dolksnavel; futen zijn kleiner en bijna staartloos."
+      }
+    },
+    "cormorants-and-anhingas": {
+      "title": {
+        "en": "Cormorant, herons and bittern",
+        "nl": "Aalscholver, reigers en roerdomp"
+      },
+      "intro": {
+        "en": "Four fish-eaters of lakes and marshes. Look on rocks and posts for the cormorant, in shallows for the herons and deep in the reeds for the bittern.",
+        "nl": "Vier viseters van meren en moerassen. Zoek de aalscholver op rotsen en palen, de reigers in ondiep water en de roerdomp diep in het riet."
+      }
+    },
+    "vultures-hawks-and-allies-1": {
+      "title": {
+        "en": "Vulture, Osprey, harrier and hawks",
+        "nl": "Gier, visarend, kiekendief en sperwers"
+      },
+      "intro": {
+        "en": "Watch how they fly: the vulture rocks, the harrier glides low, the Osprey hovers over water and the two small hawks flap and glide through woods.",
+        "nl": "Let op de vlucht: de gier wiebelt, de kiekendief glijdt laag, de visarend bidt boven water en de twee kleine roofvogels slaan en glijden door het bos."
+      }
+    },
+    "vultures-hawks-and-allies-2": {
+      "title": {
+        "en": "Eagle, buzzards and goshawk",
+        "nl": "Zeearend, buizerds en havik"
+      },
+      "intro": {
+        "en": "Large raptors that soar or sit in the open, except the goshawk, which keeps to forest. Tail pattern and the underside of the wings are your best clues.",
+        "nl": "Grote roofvogels die zweven of open zitten, behalve de havik, die in het bos blijft. Staarttekening en ondervleugel zijn de beste aanwijzingen."
+      }
+    },
+    "owls": {
+      "title": {
+        "en": "Owls and a kingfisher",
+        "nl": "Uilen en een ijsvogel"
+      },
+      "intro": {
+        "en": "Three owls of the woods, heard more than seen, and the noisy kingfisher of rivers and lakes. Size and ear tufts sort the owls.",
+        "nl": "Drie uilen van het bos, vaker gehoord dan gezien, en de luidruchtige ijsvogel van rivieren en meren. Formaat en oorpluimen onderscheiden de uilen."
+      }
+    },
+    "woodpeckers": {
+      "title": {
+        "en": "Woodpeckers",
+        "nl": "Spechten"
+      },
+      "intro": {
+        "en": "Listen for drumming and tapping in any woodland. Check the back, the head and the length of the bill.",
+        "nl": "Luister in elk bos naar geroffel en getik. Let op de rug, de kop en de lengte van de snavel."
+      }
+    },
+    "falcons-and-caracaras": {
+      "title": {
+        "en": "Falcons",
+        "nl": "Valken"
+      },
+      "intro": {
+        "en": "Falcons have pointed wings and fly fast. Size and the face pattern separate these three.",
+        "nl": "Valken hebben puntige vleugels en vliegen snel. Formaat en koptekening onderscheiden deze drie."
+      }
+    },
+    "tyrant-flycatchers-pewees-kingbirds-and-allies-1": {
+      "title": {
+        "en": "Forest flycatchers",
+        "nl": "Tirannen van het bos"
+      },
+      "intro": {
+        "en": "These sit upright and dart out after insects in forest, bog and thicket. They look much alike, so learn the songs.",
+        "nl": "Ze zitten rechtop en schieten uit op insecten, in bos, veen en struweel. Ze lijken sterk op elkaar, dus leer de zang."
+      }
+    },
+    "tyrant-flycatchers-pewees-kingbirds-and-allies-2": {
+      "title": {
+        "en": "Kingbird, phoebe and small flycatchers",
+        "nl": "Koningstiran, phoebe en kleine tirannen"
+      },
+      "intro": {
+        "en": "The kingbird and phoebe perch in the open. The two small flycatchers are near twins; song and habitat tell them apart.",
+        "nl": "Koningstiran en phoebe zitten open en bloot. De twee kleine tirannen zijn bijna tweelingen; zang en leefgebied maken het verschil."
+      }
+    },
+    "vireos": {
+      "title": {
+        "en": "Vireos and a shrike",
+        "nl": "Vireo's en een klapekster"
+      },
+      "intro": {
+        "en": "Vireos move slowly through the leaves and have a thick, hooked bill. The shrike is a masked hunter that sits high over open ground.",
+        "nl": "Vireo's bewegen rustig door het gebladerte en hebben een dikke snavel met een haakje. De klapekster is een gemaskerde jager die hoog boven open terrein zit."
+      }
+    },
+    "jays-magpies-crows-and-ravens": {
+      "title": {
+        "en": "Jays, crow and raven",
+        "nl": "Gaaien, kraai en raaf"
+      },
+      "intro": {
+        "en": "Two black birds and two jays, all bold and noisy. Tail shape and voice separate raven from crow.",
+        "nl": "Twee zwarte vogels en twee gaaien, allemaal brutaal en luidruchtig. Staartvorm en stem onderscheiden raaf en kraai."
+      }
+    },
+    "tits-chickadees-and-titmice": {
+      "title": {
+        "en": "Chickadees and Shore Lark",
+        "nl": "Mezen en strandleeuwerik"
+      },
+      "intro": {
+        "en": "The chickadees are small, curious birds of the woods with a dark cap and bib. The lark walks on bare ground.",
+        "nl": "De twee mezen zijn kleine, nieuwsgierige bosvogels met een donkere kap en bef. De leeuwerik loopt over kale grond."
+      }
+    },
+    "martins-and-swallows": {
+      "title": {
+        "en": "Swallows and martins",
+        "nl": "Zwaluwen"
+      },
+      "intro": {
+        "en": "Look over water and fields on summer days. Tail shape, the throat, the rump and any breast band tell them apart.",
+        "nl": "Kijk in de zomer boven water en velden. Staartvorm, keel, stuit en een eventuele borstband onderscheiden ze."
+      }
+    },
+    "kinglets": {
+      "title": {
+        "en": "Kinglets and nuthatches",
+        "nl": "Goudhaantjes en boomklevers"
+      },
+      "intro": {
+        "en": "Small woodland birds: kinglets flit at the tips of branches, nuthatches climb trunks, often head down. Look at the head stripes.",
+        "nl": "Kleine bosvogels: goudhaantjes fladderen aan de takpunten, boomklevers klimmen langs stammen, vaak met de kop omlaag. Let op de koptekening."
+      }
+    },
+    "treecreepers": {
+      "title": {
+        "en": "Wrens, creeper, Catbird and Starling",
+        "nl": "Winterkoningen, katvogel en spreeuw"
+      },
+      "intro": {
+        "en": "A mixed set: three cocked-tailed wrens, a creeper on tree trunks, a grey catbird in the shrubs and the starling of towns.",
+        "nl": "Een gemengd groepje: drie winterkoninkjes met opgewipte staart, een boomkruiper op stammen, een grijze katvogel in de struiken en de spreeuw van de stad."
+      }
+    },
+    "thrushes": {
+      "title": {
+        "en": "Robin, bluebird and thrushes",
+        "nl": "Lijsters en roodkeelsialia"
+      },
+      "intro": {
+        "en": "Robin and bluebird are easy. The three spotted forest thrushes differ in the warmth of the back and tail, and in their songs.",
+        "nl": "Roodborstlijster en sialia zijn makkelijk. De drie gevlekte boslijsters verschillen in de kleur van rug en staart, en in hun zang."
+      }
+    },
+    "waxwings": {
+      "title": {
+        "en": "Waxwings, pipit and House Sparrow",
+        "nl": "Pestvogels, pieper en huismus"
+      },
+      "intro": {
+        "en": "Two sleek, crested fruit-eaters, a slim ground bird that wags its tail and the sparrow of towns.",
+        "nl": "Twee gladde bessenaters met een kuif, een slanke grondvogel die met zijn staart wipt en de mus van de stad."
+      }
+    },
+    "finches-euphonias-and-allies-1": {
+      "title": {
+        "en": "Grosbeaks, redpoll and red finches",
+        "nl": "Dikbekken en rode vinken"
+      },
+      "intro": {
+        "en": "Finches with stout seed-cracking bills, many with red or pink males. Size and bill shape sort them quickly.",
+        "nl": "Vinken met een stevige zaadsnavel, vaak met rode of roze mannetjes. Formaat en snavelvorm brengen je snel op weg."
+      }
+    },
+    "finches-euphonias-and-allies-2": {
+      "title": {
+        "en": "Buntings, crossbills and siskins",
+        "nl": "Gorzen, kruisbekken en sijzen"
+      },
+      "intro": {
+        "en": "Flocking seed-eaters: two buntings of open ground, crossbills and siskins in conifers, and the goldfinch in weedy fields and gardens.",
+        "nl": "Zaadeters in groepen: twee gorzen van open terrein, kruisbekken en sijzen in naaldbomen en de goudsijs in ruige velden en tuinen."
+      }
+    },
+    "new-world-sparrows-1": {
+      "title": {
+        "en": "Junco and northern sparrows",
+        "nl": "Junco en noordelijke gorzen"
+      },
+      "intro": {
+        "en": "Streaky or plain ground birds of woods, gardens and shrubs. Start with the head: cap, eye stripe and the colour of the bill.",
+        "nl": "Gestreepte of effen grondvogels van bos, tuin en struweel. Begin bij de kop: kruin, oogstreep en snavelkleur."
+      }
+    },
+    "new-world-sparrows-2": {
+      "title": {
+        "en": "White-throat and streaky sparrows",
+        "nl": "Witkeelgors en gestreepte gorzen"
+      },
+      "intro": {
+        "en": "Six sparrows of forest edges, grassland and marsh. Check the throat, the breast streaks and the tail; many are best found by song, such as the White-throated Sparrow's clear whistle.",
+        "nl": "Zes gorzen van bosrand, grasland en moeras. Let op keel, borststrepen en staart; veel vind je het best op de zang, zoals het heldere gefluit van de witkeelgors."
+      }
+    },
+    "blackbirds": {
+      "title": {
+        "en": "Blackbirds, oriole and Bobolink",
+        "nl": "Troepialen en Bobolink"
+      },
+      "intro": {
+        "en": "Marsh, farm and park birds with pointed bills. Males are easy by colour; the brown females take more care.",
+        "nl": "Vogels van moeras, boerenland en park met een spitse snavel. De mannetjes herken je aan de kleur; de bruine vrouwtjes vragen meer aandacht."
+      }
+    },
+    "wood-warblers-1": {
+      "title": {
+        "en": "Plain and ground-loving warblers",
+        "nl": "Sobere zangers en grondzangers"
+      },
+      "intro": {
+        "en": "Some of these are quietly coloured, some live on or near the ground, and one creeps along trunks. Check head pattern and eye-ring, and learn the loud songs.",
+        "nl": "Sommige zijn rustig gekleurd, andere leven op of bij de grond en één kruipt langs stammen. Let op koptekening en oogring, en leer de luide zang."
+      }
+    },
+    "wood-warblers-2": {
+      "title": {
+        "en": "Colourful warblers",
+        "nl": "Kleurrijke zangers"
+      },
+      "intro": {
+        "en": "Bright males with yellow, orange or chestnut, some in low shrubs and some high in spruce. Look for wing patches and the pattern on the flanks.",
+        "nl": "Felle mannetjes met geel, oranje of kastanjebruin, sommige in lage struiken en andere hoog in sparren. Let op vleugelvlekken en flanktekening."
+      }
+    },
+    "wood-warblers-3": {
+      "title": {
+        "en": "Yellow-rump, Blackpoll and friends",
+        "nl": "Geelstuit, zwartkop en andere zangers"
+      },
+      "intro": {
+        "en": "Seven more warblers, from treetops to bog shrubs. The crown, the throat and what the tail does are useful clues.",
+        "nl": "Nog zeven zangers, van boomtop tot veenstruik. Kruin, keel en wat de staart doet zijn goede aanwijzingen."
+      }
+    },
+    "cardinals-grosbeaks-and-allies": {
+      "title": {
+        "en": "Grosbeak and bunting",
+        "nl": "Kardinaal en indigogors"
+      },
+      "intro": {
+        "en": "Two colourful summer birds with thick bills. The males are unmistakable; the females are brown.",
+        "nl": "Twee kleurrijke zomervogels met een dikke snavel. De mannetjes zijn onmiskenbaar; de vrouwtjes zijn bruin."
+      }
+    }
+  },
+  "species": {},
+  "first_day": {
+    "title": {
+      "en": "Your first day in Canada",
+      "nl": "Je eerste dag in Canada"
+    },
+    "intro": {
+      "en": "Twenty birds you are likely to meet early on a summer trip: in parks and gardens, at feeders, on lakes and along the roads. In winter several of them are away.",
+      "nl": "Twintig vogels die je op een zomerreis al snel tegenkomt: in parken en tuinen, bij voederplaatsen, op meren en langs de weg. In de winter zijn er verschillende weg."
+    }
+  }
+}

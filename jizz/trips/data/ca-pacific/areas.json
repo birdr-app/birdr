@@ -1,0 +1,149 @@
+{
+  "note": "Sample areas for GeoModel scores: the busiest eBird hotspots of the regions below. Edit by hand to add or drop places; weight 1 unless a place matters more.",
+  "source": "eBird hotspots (eBird API, Cornell Lab of Ornithology)",
+  "ebird_regions": [
+    "CA-BC"
+  ],
+  "areas": [
+    {
+      "name": "Stanley Park",
+      "lat": 49.303,
+      "lon": -123.1433,
+      "weight": 1,
+      "loc_id": "L275701",
+      "region": "CA-BC",
+      "checklists": 24773,
+      "species": 264
+    },
+    {
+      "name": "Reifel Bird Sanctuary",
+      "lat": 49.1,
+      "lon": -123.185,
+      "weight": 1,
+      "loc_id": "L124345",
+      "region": "CA-BC",
+      "checklists": 24720,
+      "species": 274
+    },
+    {
+      "name": "Salmon Arm Bay (General)",
+      "lat": 50.7097,
+      "lon": -119.2804,
+      "weight": 1,
+      "loc_id": "L285875",
+      "region": "CA-BC",
+      "checklists": 16857,
+      "species": 281
+    },
+    {
+      "name": "Delta—Boundary Bay",
+      "lat": 49.0659,
+      "lon": -122.9678,
+      "weight": 1,
+      "loc_id": "L339316",
+      "region": "CA-BC",
+      "checklists": 16145,
+      "species": 273
+    },
+    {
+      "name": "Victoria--Swan Lake Nature Sanctuary",
+      "lat": 48.4646,
+      "lon": -123.3738,
+      "weight": 1,
+      "loc_id": "L348441",
+      "region": "CA-BC",
+      "checklists": 14868,
+      "species": 233
+    },
+    {
+      "name": "Coquitlam—ƛ̓éxətəm (tla-hut-um) Regional Park",
+      "lat": 49.2343,
+      "lon": -122.7996,
+      "weight": 1,
+      "loc_id": "L298193",
+      "region": "CA-BC",
+      "checklists": 12213,
+      "species": 228
+    },
+    {
+      "name": "Vaseux Lake",
+      "lat": 49.2898,
+      "lon": -119.5311,
+      "weight": 1,
+      "loc_id": "L122408",
+      "region": "CA-BC",
+      "checklists": 10516,
+      "species": 280
+    },
+    {
+      "name": "East Sooke Regional Park",
+      "lat": 48.3396,
+      "lon": -123.6721,
+      "weight": 1,
+      "loc_id": "L341500",
+      "region": "CA-BC",
+      "checklists": 8086,
+      "species": 222
+    },
+    {
+      "name": "Englishman River Estuary (general)",
+      "lat": 49.3308,
+      "lon": -124.2949,
+      "weight": 1,
+      "loc_id": "L290591",
+      "region": "CA-BC",
+      "checklists": 7657,
+      "species": 250
+    },
+    {
+      "name": "Nanaimo--Buttertubs Marsh",
+      "lat": 49.1709,
+      "lon": -123.9708,
+      "weight": 1,
+      "loc_id": "L282183",
+      "region": "CA-BC",
+      "checklists": 7524,
+      "species": 192
+    },
+    {
+      "name": "Pacific Rim National Park--Long Beach (general)--use more specific hotspot if possible",
+      "lat": 49.0594,
+      "lon": -125.7355,
+      "weight": 1,
+      "loc_id": "L343583",
+      "region": "CA-BC",
+      "checklists": 7312,
+      "species": 241
+    },
+    {
+      "name": "Ucluelet (general)",
+      "lat": 48.9416,
+      "lon": -125.543,
+      "weight": 1,
+      "loc_id": "L669021",
+      "region": "CA-BC",
+      "checklists": 7182,
+      "species": 252
+    },
+    {
+      "name": "Central Saanich--ȾIKEL (Maber Flats)",
+      "lat": 48.5725,
+      "lon": -123.4305,
+      "weight": 1,
+      "loc_id": "L833055",
+      "region": "CA-BC",
+      "checklists": 6863,
+      "species": 195
+    },
+    {
+      "name": "Penticton--West Bench",
+      "lat": 49.4908,
+      "lon": -119.6274,
+      "weight": 1,
+      "loc_id": "L294579",
+      "region": "CA-BC",
+      "checklists": 6347,
+      "species": 180
+    }
+  ]
+}

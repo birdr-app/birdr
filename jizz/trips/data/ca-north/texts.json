@@ -1,0 +1,69 @@
+{
+  "country": "CA-NORTH",
+  "intro": {
+    "en": "Yukon, the Northwest Territories and Nunavut are tundra, boreal forest, mountains and Arctic sea, with few roads. Go from early June to July, when the snow melts and birds display around the clock. This pack adds 29 species to the Canada trip; several, such as Ivory Gull, Ross's Gull and Gyr Falcon, are very hard to find even here.",
+    "nl": "Yukon, de Northwest Territories en Nunavut zijn toendra, boreaal bos, bergen en Arctische zee, met weinig wegen. Ga van begin juni tot juli, als de sneeuw smelt en de vogels dag en nacht baltsen. Dit pakket voegt 29 soorten toe aan de reis naar Canada; sommige, zoals ivoormeeuw, Ross' meeuw en giervalk, zijn zelfs hier heel moeilijk te vinden."
+  },
+  "units": {
+    "waterfowl": {
+      "title": {
+        "en": "Goose, eider and grouse",
+        "nl": "Gans, eider en sneeuwhoenders"
+      },
+      "intro": {
+        "en": "Greater White-fronted Goose and King Eider breed on the tundra and along Arctic coasts. Willow Ptarmigan prefers shrubby tundra, Rock Ptarmigan higher and barer ground. Spruce Grouse sits quietly in northern conifer forest and often lets you come close.",
+        "nl": "Kolgans en koningseider broeden op de toendra en langs Arctische kusten. Het moerassneeuwhoen houdt van toendra met struiken, het alpensneeuwhoen van hogere, kalere grond. Het bossneeuwhoen zit stil in het noordelijke naaldbos en laat je vaak dichtbij komen."
+      }
+    },
+    "shorebirds": {
+      "title": {
+        "en": "Tundra waders",
+        "nl": "Steltlopers van de toendra"
+      },
+      "intro": {
+        "en": "In June these waders are in their bright breeding colours. Red Knot and Grey Phalarope turn deep rufous, and Baird's Sandpiper has long wings and a scaly back. Common Ringed Plover nests in the eastern Arctic.",
+        "nl": "In juni dragen deze steltlopers hun kleurige zomerkleed. Kanoet en rosse franjepoot kleuren diep roestrood, en Bairds strandloper heeft lange vleugels en een geschubde rug. De bontbekplevier broedt in het oosten van het Arctisch gebied."
+      }
+    },
+    "skuas-and-jaegers": {
+      "title": {
+        "en": "Skuas, a fulmar and a guillemot",
+        "nl": "Jagers, stormvogel en zeekoet"
+      },
+      "intro": {
+        "en": "Three skuas chase other birds or hunt lemmings over the tundra; look at the shape of the central tail feathers. Brünnich's Guillemot breeds in very large colonies on Arctic sea cliffs, which are reached mostly by boat or expedition cruise. Northern Fulmar glides past on stiff wings.",
+        "nl": "Drie jagers zitten andere vogels achterna of jagen op lemmingen boven de toendra; let op de vorm van de middelste staartpennen. De kortbekzeekoet broedt in enorme kolonies op Arctische zeekliffen, die je vooral per boot of expeditiecruise bereikt. De Noordse stormvogel zweeft op stijve vleugels voorbij."
+      }
+    },
+    "gulls-terns-and-skimmers": {
+      "title": {
+        "en": "Arctic gulls and a tern",
+        "nl": "Arctische meeuwen en een stern"
+      },
+      "intro": {
+        "en": "Glaucous Gull is the big pale gull of the coasts, and Short-billed Gull is common around lakes in the west. Arctic Tern and Sabine's Gull nest on wet tundra. Ivory Gull and Ross's Gull breed at very few remote sites, so count yourself lucky to see one.",
+        "nl": "De grote burgemeester is de grote bleke meeuw van de kust, en de Amerikaanse stormmeeuw is gewoon bij meren in het westen. Noordse stern en vorkstaartmeeuw broeden op natte toendra. Ivoormeeuw en Ross' meeuw broeden op heel weinig afgelegen plekken, dus wie er een ziet heeft geluk."
+      }
+    },
+    "loons": {
+      "title": {
+        "en": "Two divers of the tundra",
+        "nl": "Twee duikers van de toendra"
+      },
+      "intro": {
+        "en": "Pacific Diver and the rarer White-billed Diver nest on tundra lakes and fish on the sea outside the breeding season. Check the colour and shape of the bill.",
+        "nl": "De Pacifische parelduiker en de zeldzamere geelsnavelduiker broeden op toendrameren en vissen buiten de broedtijd op zee. Let op kleur en vorm van de snavel."
+      }
+    },
+    "land-birds-of-the-north": {
+      "title": {
+        "en": "Owls, a falcon and northern songbirds",
+        "nl": "Uilen, een valk en noordelijke vogels"
+      },
+      "intro": {
+        "en": "Snowy Owl hunts on the open tundra, Tengmalm's Owl calls in the boreal forest in early spring and Gyr Falcon nests on cliffs, all thinly spread. American Three-toed Woodpecker flakes bark from dead spruces. Grey-cheeked Thrush sings from thickets, Smith's Longspur breeds near the tree line and Northern Wheatear bobs on stony slopes.",
+        "nl": "De sneeuwuil jaagt op de open toendra, de ruigpootuil roept vroeg in het voorjaar in het boreale bos en de giervalk broedt op kliffen, allemaal dun gezaaid. De Amerikaanse drieteenspecht bikt schors van dode sparren. De grijswangdwerglijster zingt in struweel, de bonte ijsgors broedt bij de boomgrens en de tapuit wipt op stenige hellingen."
+      }
+    }
+  }
+}

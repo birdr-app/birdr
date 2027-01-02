@@ -1,0 +1,59 @@
+{
+  "country": "CA-ATLANTIC",
+  "intro": {
+    "en": "New Brunswick, Nova Scotia, Prince Edward Island and Newfoundland and Labrador are coast country, with seabird cliffs, salt marshes and spruce forest. Go from June to August for puffins, gannets, whale-watching boats and shearwaters; winter brings Little Auks and rare gulls. This pack adds 28 species to the Canada trip.",
+    "nl": "New Brunswick, Nova Scotia, Prince Edward Island en Newfoundland en Labrador zijn kustland, met zeevogelkliffen, kwelders en sparrenbos. Ga van juni tot augustus voor papegaaiduikers, jan-van-genten, walvistochten en pijlstormvogels; de winter brengt kleine alken en zeldzame meeuwen. Dit pakket voegt 28 soorten toe aan de reis naar Canada."
+  },
+  "units": {
+    "waterfowl": {
+      "title": {
+        "en": "Ducks and shorebirds of the coast",
+        "nl": "Eenden en steltlopers van de kust"
+      },
+      "intro": {
+        "en": "Common Eider rafts off rocky shores and American Black Duck feeds in salt marshes. Piping Plover nests on a few sandy beaches, where you should keep well away from roped areas. Saltmarsh Willet is noisy in summer, and Purple Sandpiper and Ruddy Turnstone work the weedy rocks.",
+        "nl": "Eiders dobberen in groepen voor rotskusten en de Amerikaanse zwarte eend foerageert in kwelders. De dwergplevier broedt op een paar zandstranden, blijf daar ver van de afzettingen. De moeraswillet is in de zomer luidruchtig, en paarse strandloper en steenloper zoeken tussen het wier op de rotsen."
+      }
+    },
+    "alcids": {
+      "title": {
+        "en": "Puffins and other auks",
+        "nl": "Papegaaiduikers en andere alken"
+      },
+      "intro": {
+        "en": "Boat trips in early summer take you close to the colonies, for example in Witless Bay in Newfoundland or off Cape Breton. Puffin, Common Guillemot and Razorbill nest in numbers, and Black Guillemot sits close to harbours. Little Auk is a winter bird of the open sea and rarely seen from land.",
+        "nl": "Boottochten brengen je in de vroege zomer dicht bij de kolonies, bijvoorbeeld in Witless Bay op Newfoundland of bij Cape Breton. Papegaaiduiker, zeekoet en alk broeden in grote aantallen, en de zwarte zeekoet zit vaak bij havens. De kleine alk is een wintervogel van open zee en zie je zelden vanaf land."
+      }
+    },
+    "gulls-terns-and-skimmers": {
+      "title": {
+        "en": "Gulls, a kittiwake and a tern",
+        "nl": "Meeuwen en een stern"
+      },
+      "intro": {
+        "en": "Black-legged Kittiwake crowds the cliffs in summer, and Great Black-backed Gull is the largest gull here. Roseate Tern nests on only a few islands off Nova Scotia. Winter gull flocks around St. John's are worth checking for Black-headed, Common and Lesser Black-backed Gull; Laughing Gull is a rare visitor.",
+        "nl": "Drieteenmeeuwen zitten in de zomer dicht opeen op de kliffen, en de grote mantelmeeuw is hier de grootste meeuw. De Dougalls stern broedt op maar een paar eilandjes bij Nova Scotia. In de winter is het de moeite om de meeuwen rond St. John's af te zoeken op kokmeeuw, stormmeeuw en kleine mantelmeeuw; de lachmeeuw is een zeldzame gast."
+      }
+    },
+    "storm-petrels": {
+      "title": {
+        "en": "Seabirds from boat and headland",
+        "nl": "Zeevogels vanaf boot en kust"
+      },
+      "intro": {
+        "en": "Take a whale-watching or pelagic trip in summer, for instance in the Bay of Fundy. Great and Sooty Shearwater glide over the waves on stiff wings, and Leach's Storm-Petrel breeds in huge colonies in Newfoundland but comes ashore only at night. See Northern Gannet and Great Cormorant from headlands; Cape St. Mary's has a large gannet colony close to the path.",
+        "nl": "Ga in de zomer mee met een walvistocht of zeevogeltocht, bijvoorbeeld in de Fundybaai. Grote en grauwe pijlstormvogel zweven op stijve vleugels over de golven, en het vaal stormvogeltje broedt in enorme kolonies op Newfoundland, maar komt alleen 's nachts aan land. Jan-van-gent en aalscholver zie je vanaf landtongen; Cape St. Mary's heeft een grote jan-van-gentenkolonie vlak bij het pad."
+      }
+    },
+    "coast-and-forest": {
+      "title": {
+        "en": "Songbirds of forest and marsh",
+        "nl": "Zangvogels van bos en kwelder"
+      },
+      "intro": {
+        "en": "Northern Parula nests where beard lichen hangs from trees. Nelson's Sparrow skulks in salt marshes, and Bicknell's Thrush sings at dusk in stunted fir forest in the highlands.",
+        "nl": "De brilparulazanger broedt waar baardmos aan de bomen hangt. De Nelsongors houdt zich schuil in kwelders, en de Bicknelldwerglijster zingt in de schemering in laag sparrenbos in de hoogvlakten."
+      }
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "note": "Where a visitor on a normal trip goes, for GeoModel scores (trip_prep_geoscore). `packs` is the route mix; `areas` are well-known places near the entry cities, typed by hand. Edit by hand.",
+  "packs": {
+    "CA-PACIFIC": 2,
+    "CA-EAST": 2,
+    "CA-PRAIRIES": 1,
+    "CA-ATLANTIC": 1,
+    "CA-NORTH": 0.3
+  },
+  "areas": [
+    {
+      "name": "Vancouver (Stanley Park)",
+      "lat": 49.3,
+      "lon": -123.142,
+      "weight": 1
+    },
+    {
+      "name": "Calgary (Fish Creek Park)",
+      "lat": 50.92,
+      "lon": -114.08,
+      "weight": 0.5
+    },
+    {
+      "name": "Banff",
+      "lat": 51.178,
+      "lon": -115.571,
+      "weight": 0.5
+    },
+    {
+      "name": "Toronto (Tommy Thompson Park)",
+      "lat": 43.628,
+      "lon": -79.333,
+      "weight": 1
+    },
+    {
+      "name": "Point Pelee",
+      "lat": 41.955,
+      "lon": -82.515,
+      "weight": 0.5
+    },
+    {
+      "name": "Ottawa (Mud Lake)",
+      "lat": 45.372,
+      "lon": -75.79,
+      "weight": 0.5
+    },
+    {
+      "name": "Montreal (Mount Royal)",
+      "lat": 45.505,
+      "lon": -73.59,
+      "weight": 1
+    },
+    {
+      "name": "Quebec City",
+      "lat": 46.8,
+      "lon": -71.24,
+      "weight": 0.5
+    },
+    {
+      "name": "Halifax (Point Pleasant Park)",
+      "lat": 44.622,
+      "lon": -63.57,
+      "weight": 0.5
+    }
+  ]
+}

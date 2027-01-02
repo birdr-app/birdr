@@ -1,0 +1,151 @@
+{
+  "note": "Sample areas for GeoModel scores: the busiest eBird hotspots of the regions below. Edit by hand to add or drop places; weight 1 unless a place matters more.",
+  "source": "eBird hotspots (eBird API, Cornell Lab of Ornithology)",
+  "ebird_regions": [
+    "CA-AB",
+    "CA-SK",
+    "CA-MB"
+  ],
+  "areas": [
+    {
+      "name": "Fish Creek Provincial Park (general) *please use a more specific hotspot*",
+      "lat": 50.9301,
+      "lon": -114.0734,
+      "weight": 1,
+      "loc_id": "L288685",
+      "region": "CA-AB",
+      "checklists": 32855,
+      "species": 267
+    },
+    {
+      "name": "Calgary--Inglewood Bird Sanctuary",
+      "lat": 51.0304,
+      "lon": -114.0099,
+      "weight": 1,
+      "loc_id": "L161199",
+      "region": "CA-AB",
+      "checklists": 20141,
+      "species": 287
+    },
+    {
+      "name": "Frank Lake *please use more specific hotspot*",
+      "lat": 50.5449,
+      "lon": -113.714,
+      "weight": 1,
+      "loc_id": "L728322",
+      "region": "CA-AB",
+      "checklists": 17111,
+      "species": 250
+    },
+    {
+      "name": "Waterton Lakes National Park",
+      "lat": 49.0489,
+      "lon": -113.9156,
+      "weight": 1,
+      "loc_id": "L287659",
+      "region": "CA-AB",
+      "checklists": 9783,
+      "species": 264
+    },
+    {
+      "name": "Churchill  (Please use more specific location if possible)",
+      "lat": 58.7688,
+      "lon": -94.1634,
+      "weight": 1,
+      "loc_id": "L799230",
+      "region": "CA-MB",
+      "checklists": 9548,
+      "species": 242
+    },
+    {
+      "name": "Beaverhill Bird Observatory",
+      "lat": 53.3806,
+      "lon": -112.5273,
+      "weight": 1,
+      "loc_id": "L1850586",
+      "region": "CA-AB",
+      "checklists": 8125,
+      "species": 257
+    },
+    {
+      "name": "Calgary--Griffith Woods Park",
+      "lat": 51.0099,
+      "lon": -114.2078,
+      "weight": 1,
+      "loc_id": "L364690",
+      "region": "CA-AB",
+      "checklists": 7824,
+      "species": 215
+    },
+    {
+      "name": "Regina--Wascana Lake (between Broad St. & Albert St.)",
+      "lat": 50.4324,
+      "lon": -104.6101,
+      "weight": 1,
+      "loc_id": "L2239509",
+      "region": "CA-SK",
+      "checklists": 6875,
+      "species": 262
+    },
+    {
+      "name": "FortWhyte Alive",
+      "lat": 49.8202,
+      "lon": -97.225,
+      "weight": 1,
+      "loc_id": "L189097",
+      "region": "CA-MB",
+      "checklists": 5411,
+      "species": 259
+    },
+    {
+      "name": "Last Mountain Lake NWA (General area, use more specific hotspots)",
+      "lat": 51.3918,
+      "lon": -105.2195,
+      "weight": 1,
+      "loc_id": "L268020",
+      "region": "CA-SK",
+      "checklists": 5079,
+      "species": 275
+    },
+    {
+      "name": "Oak Hammock Marsh PWMA",
+      "lat": 50.1933,
+      "lon": -97.1379,
+      "weight": 1,
+      "loc_id": "L17696",
+      "region": "CA-MB",
+      "checklists": 4476,
+      "species": 287
+    },
+    {
+      "name": "Grasslands NP--West Block (General area, use more specific hotspots)",
+      "lat": 49.1618,
+      "lon": -107.6208,
+      "weight": 1,
+      "loc_id": "L303008",
+      "region": "CA-SK",
+      "checklists": 4079,
+      "species": 224
+    },
+    {
+      "name": "Winnipeg--Kildonan Drive/Fraser's Grove Park",
+      "lat": 49.9382,
+      "lon": -97.1027,
+      "weight": 1,
+      "loc_id": "L7902083",
+      "region": "CA-MB",
+      "checklists": 3606,
+      "species": 222
+    },
+    {
+      "name": "Prince Albert NP--(General area, use more specific hotspots)",
+      "lat": 53.8772,
+      "lon": -106.3468,
+      "weight": 1,
+      "loc_id": "L4974136",
+      "region": "CA-SK",
+      "checklists": 3399,
+      "species": 236
+    }
+  ]
+}

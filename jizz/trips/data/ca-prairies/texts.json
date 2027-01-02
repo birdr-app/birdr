@@ -1,0 +1,109 @@
+{
+  "country": "CA-PRAIRIES",
+  "intro": {
+    "en": "Alberta, Saskatchewan and Manitoba hold native grassland, countless small wetlands, boreal forest and, in the west, the Rocky Mountains. Go in May and June, when ducks, waders and grassland songbirds are singing and displaying; autumn brings geese and cranes. This pack adds 52 species to the Canada trip, and a few are very hard to find.",
+    "nl": "Alberta, Saskatchewan en Manitoba hebben oorspronkelijk grasland, talloze kleine moerassen, boreaal bos en in het westen de Rocky Mountains. Ga in mei en juni, als eenden, steltlopers en graslandvogels zingen en baltsen; de herfst brengt ganzen en kraanvogels. Dit pakket voegt 52 soorten toe aan de reis naar Canada, en een paar zijn heel lastig te vinden."
+  },
+  "units": {
+    "waterfowl": {
+      "title": {
+        "en": "Geese, grouse, a crane and a rail",
+        "nl": "Ganzen, hoenders, kraanvogel en ral"
+      },
+      "intro": {
+        "en": "Ross's Goose passes through in large flocks with Snow Geese in spring and autumn. Sharp-tailed Grouse dances on open ground at dawn in spring, and White-tailed Ptarmigan lives above the tree line in the Rockies. Whooping Crane is very rare, seen mostly on migration through Saskatchewan, and Yellow Rail is heard at night far more than seen.",
+        "nl": "Ross' ganzen trekken in voorjaar en herfst in grote groepen met sneeuwganzen door. Het stekelstaarthoen danst in het voorjaar bij zonsopkomst op open grond, en het witstaartsneeuwhoen leeft boven de boomgrens in de Rockies. De trompetkraanvogel is heel zeldzaam, vooral te zien tijdens de trek door Saskatchewan, en de gele ral hoor je 's nachts veel vaker dan je hem ziet."
+      }
+    },
+    "shorebirds-1": {
+      "title": {
+        "en": "Long bills and long legs",
+        "nl": "Lange snavels en lange poten"
+      },
+      "intro": {
+        "en": "These large waders breed around prairie wetlands and in grassland. American Avocet and Black-necked Stilt feed in shallow water, Long-billed Curlew and Upland Sandpiper walk in the grass. Hudsonian Godwit passes in spring and breeds far north, around Churchill.",
+        "nl": "Deze grote steltlopers broeden bij prairiemoerassen en in grasland. Amerikaanse kluut en steltkluut foerageren in ondiep water, Amerikaanse wulp en Bartrams ruiter lopen door het gras. De rode grutto trekt in het voorjaar door en broedt ver naar het noorden, bij Churchill."
+      }
+    },
+    "shorebirds-2": {
+      "title": {
+        "en": "Waders of the prairie pools",
+        "nl": "Steltlopers van de prairiepoelen"
+      },
+      "intro": {
+        "en": "Check shallow pools from spring to late summer. Marbled Godwit is large and cinnamon brown, dowitchers probe with a sewing-machine action, and Wilson's Phalarope spins on the water. Stilt Sandpiper wades belly deep and is mostly a migrant here.",
+        "nl": "Kijk van voorjaar tot nazomer op ondiepe poelen. De marmergrutto is groot en kaneelbruin, grote grijze snippen prikken als een naaimachine, en de grote franjepoot draait rondjes op het water. De steltstrandloper waadt tot aan zijn buik en is hier vooral een doortrekker."
+      }
+    },
+    "gulls-terns-and-skimmers": {
+      "title": {
+        "en": "Grebes, terns and a gull",
+        "nl": "Futen, sterns en een meeuw"
+      },
+      "intro": {
+        "en": "Large marshy lakes are the place in summer. Western Grebe has a long white neck and does a running display; Clark's Grebe is very rare and has white around the eye. Black Tern and Forster's Tern feed over the marsh, and Franklin's Gull follows ploughs in flocks.",
+        "nl": "Grote moerasmeren zijn in de zomer de plek. De zwanenhalsfuut heeft een lange witte hals en rent baltsend over het water; de Clarkfuut is heel zeldzaam en heeft wit rond het oog. Zwarte stern en Forsters stern jagen boven het moeras, en Franklins meeuwen volgen in groepen de ploeg."
+      }
+    },
+    "herons-ibis-and-allies": {
+      "title": {
+        "en": "Pelican, ibis, hawks and an eagle",
+        "nl": "Pelikaan, ibis, buizerds en arend"
+      },
+      "intro": {
+        "en": "American White Pelican fishes in groups on lakes and rivers. Swainson's Hawk sits on fence posts along farm roads; the larger, pale Ferruginous Hawk and the Golden Eagle are scarcer. White-faced Ibis turns up in southern marshes.",
+        "nl": "De witte pelikaan vist in groepjes op meren en rivieren. De prairiebuizerd zit op weidepalen langs boerenwegen; de grotere, bleke rosse ruigpootbuizerd en de steenarend zijn schaarser. De witmaskeribis duikt op in moerassen in het zuiden."
+      }
+    },
+    "owls": {
+      "title": {
+        "en": "Owls, a falcon and two flycatchers",
+        "nl": "Uilen, een valk en twee tirannen"
+      },
+      "intro": {
+        "en": "Open country birds, mostly of the south. Short-eared Owl quarters low over grass at dusk, Long-eared Owl hides by day in dense bushes. Prairie Falcon hunts over badlands and fields, while Western Kingbird and Say's Phoebe perch on wires and buildings.",
+        "nl": "Vogels van open land, vooral in het zuiden. De velduil vliegt in de schemering laag over het gras, de ransuil zit overdag verscholen in dichte struiken. De prairievalk jaagt boven erosiedalen en akkers, terwijl westelijke koningstiran en rosse phoebe op draden en gebouwen zitten."
+      }
+    },
+    "shrikes": {
+      "title": {
+        "en": "Magpie, shrike and two wrens",
+        "nl": "Ekster, klapekster en winterkoningen"
+      },
+      "intro": {
+        "en": "Black-billed Magpie is easy to find around farms and towns. Loggerhead Shrike watches from bushes in dry grassland, Rock Wren bounces on the rocks of the badlands and Sedge Wren rattles from wet sedge meadows.",
+        "nl": "De Amerikaanse ekster vind je makkelijk bij boerderijen en dorpen. De Amerikaanse klapekster houdt de wacht vanuit struiken in droog grasland, de Amerikaanse rotswinterkoning wipt op de rotsen van de erosiedalen en de zeggewinterkoning ratelt vanuit natte zeggeweiden."
+      }
+    },
+    "thrushes": {
+      "title": {
+        "en": "Longspurs, pipit, bluebird and finch",
+        "nl": "IJsgorzen, pieper, sialia en vink"
+      },
+      "intro": {
+        "en": "In the short grass of the far south, Sprague's Pipit sings very high in the sky and the two longspurs display in flight. Mountain Bluebird uses nest boxes along roads. Grey-crowned Rosy-Finch feeds by snow patches in the mountains and visits lower ground in winter.",
+        "nl": "In het korte gras van het uiterste zuiden zingt de prairiepieper heel hoog in de lucht en baltsen roodhalsgors en prairieijsgors in zangvlucht. De bergsialia gebruikt nestkastjes langs de weg. De grijskruinbergvink foerageert in de bergen bij sneeuwvelden en komt in de winter lager."
+      }
+    },
+    "new-world-sparrows": {
+      "title": {
+        "en": "Sparrows of grass and bush",
+        "nl": "Gorzen van gras en struweel"
+      },
+      "intro": {
+        "en": "Small brown birds that you find by song. Look at the head pattern and the streaks on the breast. Baird's, Grasshopper and LeConte's Sparrow stay low in the grass; the male Lark Bunting is black with white wing patches. Harris's Sparrow passes through on its way to and from the northern tree line.",
+        "nl": "Kleine bruine vogels die je op zang vindt. Let op de koptekening en de strepen op de borst. Bairdgors, sprinkhaangors en Lecontegors blijven laag in het gras; het mannetje prairiegors is zwart met witte vleugelvlekken. De zwartkruingors trekt door van en naar de noordelijke boomgrens."
+      }
+    },
+    "blackbirds": {
+      "title": {
+        "en": "Blackbirds and a bog warbler",
+        "nl": "Troepialen en een moeraszanger"
+      },
+      "intro": {
+        "en": "Yellow-headed Blackbird creaks from the reeds, Western Meadowlark sings from fence posts and Brewer's Blackbird walks around car parks and fields. Connecticut Warbler is a shy bird of boreal bogs and aspen woods; its loud song gives it away.",
+        "nl": "De geelkoptroepiaal knarst vanuit het riet, de geelkaakweidespreeuw zingt op weidepalen en de Brewertroepiaal loopt rond op parkeerplaatsen en akkers. De Connecticutzanger is een schuwe vogel van boreale venen en ratelpopulierenbos; zijn luide zang verraadt hem."
+      }
+    }
+  }
+}

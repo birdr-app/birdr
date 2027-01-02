@@ -1,0 +1,152 @@
+{
+  "note": "Sample areas for GeoModel scores: the busiest eBird hotspots of the regions below. Edit by hand to add or drop places; weight 1 unless a place matters more.",
+  "source": "eBird hotspots (eBird API, Cornell Lab of Ornithology)",
+  "ebird_regions": [
+    "CA-NB",
+    "CA-NS",
+    "CA-PE",
+    "CA-NL"
+  ],
+  "areas": [
+    {
+      "name": "Cape Sable Island (please use a more specific hotspot)",
+      "lat": 43.457,
+      "lon": -65.6168,
+      "weight": 1,
+      "loc_id": "L151836",
+      "region": "CA-NS",
+      "checklists": 13876,
+      "species": 342
+    },
+    {
+      "name": "White Head Island (please use a more specific hotspot)",
+      "lat": 44.6283,
+      "lon": -66.7064,
+      "weight": 1,
+      "loc_id": "L165058",
+      "region": "CA-NB",
+      "checklists": 13172,
+      "species": 283
+    },
+    {
+      "name": "Hartlen Point",
+      "lat": 44.5939,
+      "lon": -63.4497,
+      "weight": 1,
+      "loc_id": "L151222",
+      "region": "CA-NS",
+      "checklists": 7386,
+      "species": 310
+    },
+    {
+      "name": "Brier Island (Please use a more specific hotspot)",
+      "lat": 44.2494,
+      "lon": -66.3688,
+      "weight": 1,
+      "loc_id": "L153234",
+      "region": "CA-NS",
+      "checklists": 6843,
+      "species": 319
+    },
+    {
+      "name": "St. John's--Virginia Lake",
+      "lat": 47.6044,
+      "lon": -52.7049,
+      "weight": 1,
+      "loc_id": "L633509",
+      "region": "CA-NL",
+      "checklists": 6289,
+      "species": 202
+    },
+    {
+      "name": "Grand Pré--general area",
+      "lat": 45.1222,
+      "lon": -64.3105,
+      "weight": 1,
+      "loc_id": "L1018798",
+      "region": "CA-NS",
+      "checklists": 6140,
+      "species": 245
+    },
+    {
+      "name": "Miners Marsh",
+      "lat": 45.079,
+      "lon": -64.4905,
+      "weight": 1,
+      "loc_id": "L2088179",
+      "region": "CA-NS",
+      "checklists": 5855,
+      "species": 195
+    },
+    {
+      "name": "Forteau--Townsite and Harbour Drive",
+      "lat": 51.4726,
+      "lon": -56.958,
+      "weight": 1,
+      "loc_id": "L3086030",
+      "region": "CA-NL",
+      "checklists": 5817,
+      "species": 243
+    },
+    {
+      "name": "Renews--General Location",
+      "lat": 46.928,
+      "lon": -52.9476,
+      "weight": 1,
+      "loc_id": "L1460628",
+      "region": "CA-NL",
+      "checklists": 4992,
+      "species": 264
+    },
+    {
+      "name": "Sackville--Waterfowl Park",
+      "lat": 45.9028,
+      "lon": -64.3675,
+      "weight": 1,
+      "loc_id": "L285886",
+      "region": "CA-NB",
+      "checklists": 4944,
+      "species": 231
+    },
+    {
+      "name": "NL--Cape Race",
+      "lat": 46.66,
+      "lon": -53.074,
+      "weight": 1,
+      "loc_id": "L1403323",
+      "region": "CA-NL",
+      "checklists": 4827,
+      "species": 273
+    },
+    {
+      "name": "Mt. Pearl--Bonfoy place",
+      "lat": 47.5236,
+      "lon": -52.8221,
+      "weight": 1,
+      "loc_id": "L2225156",
+      "region": "CA-NL",
+      "checklists": 4557,
+      "species": 85
+    },
+    {
+      "name": "Cape Breton Highlands NP (Please use a more specific location where appropriate)",
+      "lat": 46.7384,
+      "lon": -60.6377,
+      "weight": 1,
+      "loc_id": "L129653",
+      "region": "CA-NS",
+      "checklists": 4407,
+      "species": 219
+    },
+    {
+      "name": "Corner Brook--general location",
+      "lat": 48.9523,
+      "lon": -57.9456,
+      "weight": 1,
+      "loc_id": "L8293219",
+      "region": "CA-NL",
+      "checklists": 3762,
+      "species": 175
+    }
+  ]
+}
