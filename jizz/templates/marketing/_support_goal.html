@@ -5,7 +5,7 @@
       <span style="width: {{ funding.percent }}%"></span>
     </div>
     <p class="support-goal-figure">{% mt "€{raised} of €{goal} raised" raised=funding.raised_eur goal=funding.goal_eur %}</p>
-    <p class="support-goal-note">{% mt "Hosting and AI tokens cost about €{monthly} a month." monthly=funding.monthly_cost_eur %}</p>
+    <p class="support-goal-note">{% mt "Running Motmot costs about €{monthly} a month." monthly=funding.monthly_cost_eur %}</p>
   {% endif %}
   {% if not hide_button %}<a class="btn btn-support" href="https://buy.stripe.com/9B63cxbog6bzgWJ1gv7Vm00" target="_blank" rel="noopener noreferrer">{% mt "Support Motmot" %}</a>{% endif %}
 </div>
