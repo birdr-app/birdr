@@ -34,6 +34,7 @@ def _hiscore_qs(country):
                 Game.GAME_TYPE_PAIR_PRACTICE,
                 Game.GAME_TYPE_SPECIES_PRACTICE,
                 Game.GAME_TYPE_MIXUP_PRACTICE,
+                Game.GAME_TYPE_MONTH_PRACTICE,
             ]
         )
         .select_related('player', 'game')

@@ -653,3 +653,47 @@ class StartMixupPracticeSerializer(serializers.Serializer):
             record_player_score_client_from_request(host, game, request)
         game.add_question()
         return {'game': game, 'player': host}
+
+
+class StartMonthPracticeSerializer(serializers.Serializer):
+    country_code = serializers.CharField()
+
+    def validate(self, attrs):
+        from jizz.services.month_birds import month_bird_ids
+
+        country = Country.objects.filter(code=attrs['country_code'].strip().upper()).first()
+        ids = month_bird_ids(country.code) if country else []
+        if len(ids) < 2:
+            raise ValidationError({'error': 'No birds for this month in this country yet.'})
+        attrs['country'] = country
+        attrs['species_ids'] = ids
+        return attrs
+
+    def create(self, validated_data):
+        from jizz.services.month_birds import PRACTICE_LENGTH, practice_targets
+
+        user = self.context['request'].user
+        host = get_or_create_player_for_user(user)
+        targets = practice_targets(user, validated_data['species_ids'])
+
+        game = Game.objects.create(
+            country=validated_data['country'],
+            level='beginner',
+            length=min(len(targets), PRACTICE_LENGTH),
+            media='images',
+            rarity=Game.RARIT_EXCEPTIONAL,
+            include_escapes=False,
+            multiplayer=False,
+            game_type=Game.GAME_TYPE_MONTH_PRACTICE,
+            host=host,
+            language=_profile_language(user),
+        )
+        game.mixup_species.set(targets)
+        PlayerScore.objects.get_or_create(player=host, game=game, defaults={'score': 0})
+        request = self.context.get('request')
+        if request is not None:
+            from jizz.client_info import record_player_score_client_from_request
+
+            record_player_score_client_from_request(host, game, request)
+        game.add_question()
+        return {'game': game, 'player': host}

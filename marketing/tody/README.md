@@ -54,3 +54,10 @@ python3 marketing/tody/cutout.py marketing/tody/masters marketing/tody/cutout
 
 The script flood-fills the white background from the edges, so keep the pose off the image border.
 It also processes the app icon; delete `cutout/tody-app-icon.png` afterwards.
+
+## Button icons
+
+Buttons use objects, not Tody: see `../icons/`. `masters/<style>.png` are 4×4 sheets
+(Figma file "Motmot icon library"), `python3 marketing/icons/slice.py` cuts them into
+`app/public/images/icons/` and `mobile/assets/icons/`. Use `<AppIcon name="…" />` in both
+apps; the `none` visual style draws the line paths in `icon-paths.ts` / `iconPaths.ts`.

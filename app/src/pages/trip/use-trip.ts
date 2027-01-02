@@ -1,6 +1,7 @@
 import { useCallback, useContext, useEffect, useMemo, useState } from 'react';
 import { useIntl } from 'react-intl';
 import {
+  type TripRegion,
   TRIP_LOCALES,
   fetchTrip,
   fetchTripProgress,
@@ -123,4 +124,44 @@ export function useTrip(country: string): TripData {
 
   const shown = useMemo(() => (trip ? trimPlus(trip, local.regions) : null), [trip, local.regions]);
   return { trip: shown, progress, local, error, reload, setLocal, setProgress, known, knownGroups };
+}
+
+/** What to do next in a trip: first day, families, lookalikes, then the next open unit (Plus units last). */
+export function tripNextStep(
+  trip: Trip,
+  local: TripLocalState,
+  known: Set<string>,
+  knownGroups: Set<string>
+): { kind: 'families' } | { kind: 'lookalikes' } | { kind: 'first_day' | 'unit'; unit: TripUnit } | null {
+  const done = new Set(local.units_done);
+  const isDone = (unit: TripUnit) => done.has(unit.slug) || unitKnown(unit.species, known);
+  // A region pack only has units.
+  if (!trip.parent) {
+    if (!isDone(trip.first_day)) return { kind: 'first_day', unit: trip.first_day };
+    if (!(local.families_done || trip.groups.every((g) => knownGroups.has(g.slug)))) return { kind: 'families' };
+    if ((trip.lookalikes ?? []).length && !local.lookalikes_done) return { kind: 'lookalikes' };
+  }
+  const unit = [...orderedUnits(trip, knownGroups), ...(trip.plus?.units ?? [])].find((u) => !isDone(u));
+  return unit ? { kind: 'unit', unit } : null;
+}
+
+/** How many birds of each region pack the player knows: from their answers anywhere, plus this device. */
+export function useRegionKnown(regions: TripRegion[]): Record<string, number> {
+  const [known, setKnown] = useState<Record<string, number>>({});
+  const key = regions.map((r) => r.country).join(',');
+  useEffect(() => {
+    let live = true;
+    regions.forEach((region) => {
+      fetchTripProgress(region.country).then((progress) => {
+        const right = loadTripState(region.country).right;
+        const count = new Set([...progress.known, ...right]).size;
+        if (live) setKnown((old) => ({ ...old, [region.country]: count }));
+      });
+    });
+    return () => {
+      live = false;
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [key]);
+  return known;
 }

@@ -232,6 +232,8 @@ export type TripLocalState = {
   shaky: string[];
   /** Species answered right in a trip quiz on this device (counts even when saving failed). */
   right: string[];
+  /** Longest run in the trip's survival test. */
+  survival_best?: number;
 };
 
 const stateKey = (country: string) => `trip:${country}:state`;

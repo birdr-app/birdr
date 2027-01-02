@@ -223,3 +223,25 @@ export async function startCustomPickPractice(
   }
   return startMixupPractice(speciesIds, countryCode);
 }
+
+export type BirdsThisMonth = { country: string; country_name: string; month: number; total: number; known: number };
+
+export async function fetchBirdsThisMonth(countryCode: string): Promise<BirdsThisMonth> {
+  const headers = await getAuthHeaders();
+  const response = await fetch(apiUrl(`/api/practice/birds-this-month/?country_code=${countryCode}`), {
+    headers: { Accept: 'application/json', ...headers },
+  });
+  if (!response.ok) throw new Error(await readApiErrorMessage(response, 'Request failed'));
+  return (await response.json()) as BirdsThisMonth;
+}
+
+export async function startMonthPractice(countryCode: string): Promise<StartPairPracticeResponse> {
+  const headers = await getAuthHeaders();
+  const response = await fetch(apiUrl('/api/practice/birds-this-month/start/'), {
+    method: 'POST',
+    headers: { Accept: 'application/json', 'Content-Type': 'application/json', ...headers },
+    body: JSON.stringify({ country_code: countryCode }),
+  });
+  if (!response.ok) throw new Error(await readApiErrorMessage(response, 'Practice request failed'));
+  return (await response.json()) as StartPairPracticeResponse;
+}

@@ -9,8 +9,10 @@ import { UnderConstruction } from '../components/UnderConstruction';
 import { useRegionKnown, useTrip } from '../hooks/useTrip';
 import { useTripMonth } from '../hooks/useTripMonth';
 import { useTranslation } from '../i18n/TranslationContext';
-import { leagueFlag } from '../lib/league';
-import { orderedUnits, tripComplete } from '../lib/tripQuiz';
+import { orderedUnits, tripComplete, tripNextStep } from '../lib/tripQuiz';
+import { rememberTrip, tripFlag } from '../lib/currentTrip';
+import type { TestMode } from '../lib/tripTest';
+import { TripChecks } from '../components/TripChecks';
 import { TripCelebration } from '../components/TripCelebration';
 import { colors } from '../theme';
 
@@ -18,6 +20,7 @@ export type TripRoutes = {
   TripHome: { country: string };
   TripFamilies: { country: string };
   TripUnit: { country: string; slug: string };
+  TripTest: { country: string; mode: TestMode };
   TripEndemics: { country: string };
 };
 
@@ -40,8 +43,14 @@ export function TripHomeScreen() {
   }, [trip?.parent, country]);
 
   useEffect(() => {
-    if (trip) navigation.setOptions({ title: `${leagueFlag(trip.parent || country)} ${trip.name}` });
+    if (trip) navigation.setOptions({ title: `${tripFlag(trip.parent || country)} ${trip.name}` });
   }, [trip, country, navigation]);
+
+  // The trip you opened last is the one the home screen follows.
+  const opened = trip ? trip.parent || country : null;
+  useEffect(() => {
+    if (opened) void rememberTrip(opened);
+  }, [opened]);
 
   if (!trip) return <TripLoading error={error} onRetry={reload} />;
 
@@ -78,16 +87,19 @@ export function TripHomeScreen() {
 
   // What to do next: the first day, then the families, then the next unit.
   let next: { label: string; title: string; go: () => void } | null = null;
-  if (!isPack && !done.has(trip.first_day.slug)) {
-    next = { label: t('trip_start_here'), title: trip.first_day.title, go: () => openUnit(trip.first_day.slug) };
-  } else if (!isPack && !familiesDone) {
+  const step = tripNextStep(trip, local, knownGroups);
+  // After the country's own units: the regions the player added, in order.
+  const region = added.find((r) => (regionKnown[r.country] ?? 0) < r.species_count);
+  if (step?.kind === 'families') {
     next = { label: t('trip_next'), title: t('trip_families_title'), go: () => navigation.navigate('TripFamilies', { country }) };
-  } else {
-    const unit = units.find((u) => !done.has(u.slug)) ?? plusOpen[0];
-    // After the country's own units: the regions the player added, in order.
-    const region = added.find((r) => (regionKnown[r.country] ?? 0) < r.species_count);
-    if (unit) next = { label: t('trip_next'), title: unit.title, go: () => openUnit(unit.slug) };
-    else if (region) next = { label: t('trip_next'), title: region.name, go: () => navigation.push('TripHome', { country: region.country }) };
+  } else if (step) {
+    next = {
+      label: t(step.kind === 'first_day' ? 'trip_start_here' : 'trip_next'),
+      title: step.unit.title,
+      go: () => openUnit(step.unit.slug),
+    };
+  } else if (region) {
+    next = { label: t('trip_next'), title: region.name, go: () => navigation.push('TripHome', { country: region.country }) };
   }
 
   return (
@@ -147,6 +159,8 @@ export function TripHomeScreen() {
           </TouchableOpacity>
         </View>
       ) : null}
+
+      <TripChecks country={country} trip={trip} local={local} known={known} />
 
       <FoldedAbout folded={!trip.parent && familiesDone}>
         {trip.intro ? <Text style={tripStyles.body}>{trip.intro}</Text> : null}

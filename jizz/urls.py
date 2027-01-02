@@ -38,7 +38,7 @@ from jizz.marketing import taxa as marketing_taxa
 
 from jizz.views import CountryDetailView, CountryViewSet, SpeciesListView, SpeciesDetailView, SpeciesBySlugView, SpeciesCoverView, GameCreateView, \
     GameDetailView, GameDetailWithAnswersByPlayerTokenView, QuestionMediaReadyView, QuestionNextMediaView, PlayerCreateView, PlayerView, PlayerLinkView, AnswerView, AnswerDetail, \
-    PlayerScoreListView, \
+    PlayerScoreListView, MyHighscoreView, \
     PlayerStatsView, MemberStatsView, FeedbackListView, QuestionView, \
     ReactionView, \
     FamilyListView, OrderListView, SpeciesGroupListView, LanguageListView, RegisterView, ProfileView, \
@@ -96,6 +96,8 @@ from jizz.practice_views import (
     GlobalTroubleSpotsView,
     StartConfusionPairPracticeView,
     StartMixupPracticeView,
+    BirdsThisMonthView,
+    StartMonthPracticeView,
     StartSpeciesPracticeView,
     TroubleSpotsView,
 )
@@ -599,6 +601,7 @@ urlpatterns = [
     re_path(r"^api/questions/(?P<pk>\d+)/next-media/$", QuestionNextMediaView.as_view(), name="question-next-media"),
     re_path(r"^api/questions/(?P<pk>\d+)/media-ready/$", QuestionMediaReadyView.as_view(), name="question-media-ready"),
     re_path(r"^api/scores/$", PlayerScoreListView.as_view(), name="scores"),
+    path("api/scores/mine/", MyHighscoreView.as_view(), name="my-highscore"),
 
     re_path(r"^api/feedback/$", FeedbackListView.as_view(), name="feedback"),
     path('api/app-version/', AppVersionView.as_view(), name='app-version'),
@@ -646,6 +649,12 @@ urlpatterns = [
         'api/practice/mixup-flock/start/',
         StartMixupPracticeView.as_view(),
         name='practice-mixup-flock-start',
+    ),
+    path('api/practice/birds-this-month/', BirdsThisMonthView.as_view(), name='practice-birds-this-month'),
+    path(
+        'api/practice/birds-this-month/start/',
+        StartMonthPracticeView.as_view(),
+        name='practice-birds-this-month-start',
     ),
     path('api/league/', LeagueOverviewView.as_view(), name='league-overview'),
     path('api/league/attempts/<int:attempt_id>/complete/', LeagueCompleteView.as_view(), name='league-complete'),

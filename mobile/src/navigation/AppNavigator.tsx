@@ -62,6 +62,7 @@ import { TripListScreen } from '../screens/TripListScreen';
 import { TripHomeScreen } from '../screens/TripHomeScreen';
 import { TripFamiliesScreen } from '../screens/TripFamiliesScreen';
 import { TripUnitScreen } from '../screens/TripUnitScreen';
+import { TripTestScreen } from '../screens/TripTestScreen';
 import { TripEndemicsScreen } from '../screens/TripEndemicsScreen';
 import { SurvivalPlayScreen } from '../screens/SurvivalPlayScreen';
 import { SurvivalResultScreen } from '../screens/SurvivalResultScreen';
@@ -90,6 +91,7 @@ const SCREENS: { name: string; titleKey: string; component: React.ComponentType<
   { name: 'TripHome', titleKey: 'trip_title', component: TripHomeScreen },
   { name: 'TripFamilies', titleKey: 'trip_families_title', component: TripFamiliesScreen },
   { name: 'TripUnit', titleKey: 'trip_title', component: TripUnitScreen },
+  { name: 'TripTest', titleKey: 'trip_title', component: TripTestScreen },
   { name: 'TripEndemics', titleKey: 'trip_title', component: TripEndemicsScreen },
   { name: 'Scores', titleKey: 'high_scores', component: ScoresScreen },
   { name: 'BirdrJourneyList', titleKey: 'country_challenge', component: BirdrJourneyListScreen },

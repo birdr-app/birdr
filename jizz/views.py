@@ -985,6 +985,25 @@ class PlayerScoreListView(ListAPIView):
         )
 
 
+class MyHighscoreView(APIView):
+    """Your place on the highscore list of ?country=, for the settings you usually play."""
+
+    permission_classes = [AllowAny]
+
+    def get(self, request):
+        from jizz.services.my_highscore import my_highscore
+
+        country = request.query_params.get('country', '').strip().upper()
+        if request.user and request.user.is_authenticated:
+            owner = {'player__user': request.user}
+        elif request.auth:
+            owner = {'player__token': str(request.auth)}
+        else:
+            owner = None
+        result = my_highscore(country, **owner) if country and owner else None
+        return Response(result or {})
+
+
 class FeedbackListView(ListCreateAPIView):
     serializer_class = FeedbackSerializer
     queryset = Feedback.objects.select_related('user', 'player').all()

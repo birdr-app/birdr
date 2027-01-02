@@ -1319,6 +1319,7 @@ class GameSerializer(serializers.ModelSerializer):
             Game.GAME_TYPE_PAIR_PRACTICE,
             Game.GAME_TYPE_SPECIES_PRACTICE,
             Game.GAME_TYPE_MIXUP_PRACTICE,
+            Game.GAME_TYPE_MONTH_PRACTICE,
         ):
             representation['current_highscore'] = None
         if instance.game_type == Game.GAME_TYPE_MIXUP_PRACTICE:

@@ -63,3 +63,22 @@ export async function loadScores(params: {
   const data: ScoresResponse = await response.json();
   return data.results ?? [];
 }
+
+export type MyHighscore = {
+  play_level: PlayLevel;
+  length: number;
+  media: string;
+  score: number;
+  rank: number;
+};
+
+/** Your highscore place in a country, for the settings you usually play; null without one. */
+export async function fetchMyHighscore(country: string): Promise<MyHighscore | null> {
+  const response = await fetch(apiUrl(`/api/scores/mine/?country=${encodeURIComponent(country)}`), {
+    headers: await scoresAuthHeaders(),
+    cache: 'no-store',
+  });
+  if (!response.ok) return null;
+  const data = await response.json();
+  return data?.rank ? data : null;
+}

@@ -273,3 +273,17 @@ export function nextUnit(trip: Trip, current: TripUnit, knownGroups: Set<string>
   }
   return [...orderedUnits(trip, knownGroups), ...(trip.plus?.units ?? [])].find(isOpen) ?? null;
 }
+
+/** What to do next in a trip: the first day, the families, then the next open unit (Plus units last). */
+export function tripNextStep(
+  trip: Trip,
+  local: TripLocalState,
+  knownGroups: Set<string>
+): { kind: 'families' } | { kind: 'first_day' | 'unit'; unit: TripUnit } | null {
+  const done = new Set(local.units_done);
+  // A region pack only has units.
+  if (!trip.parent && !done.has(trip.first_day.slug)) return { kind: 'first_day', unit: trip.first_day };
+  if (!trip.parent && !(local.families_done || trip.groups.every((g) => knownGroups.has(g.slug)))) return { kind: 'families' };
+  const unit = [...orderedUnits(trip, knownGroups), ...(trip.plus?.units ?? [])].find((u) => !done.has(u.slug));
+  return unit ? { kind: 'unit', unit } : null;
+}

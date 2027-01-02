@@ -1,15 +1,10 @@
-import { Box, Flex, Text } from '@chakra-ui/react';
-import { useContext, useEffect, useState } from 'react';
+import { Flex, Text } from '@chakra-ui/react';
 import { FormattedMessage, useIntl } from 'react-intl';
-import { Link as RouterLink } from 'react-router-dom';
-import { getLeagueOverview, getLeaguePath, type LeagueCaps } from '../api/league';
-import { countryCodeToFlag } from '../api/birdrJourney';
-import AppContext from '../core/app-context';
-import { getCountryDisplayName } from '../data/country-names-nl';
+import { type LeagueCaps } from '../api/league';
 
 type Props = {
   caps: LeagueCaps | null | undefined;
-  /** `compact` (leaderboard rows): "🏆7 ⭐35". `full` (profile/league home): "🏆 7× week champ · ⭐ 35 daily wins". */
+  /** `compact` (leaderboard rows): "🏆7 ⭐35". `full` (league pages): "🏆 7× week champ · ⭐ 35 daily wins". */
   variant?: 'compact' | 'full';
   /** Show "No caps yet" instead of nothing when both counts are zero (full variant only). */
   showEmpty?: boolean;
@@ -69,54 +64,3 @@ export function LeagueCapsBadge({ caps, variant = 'compact', showEmpty = false }
 }
 
 export default LeagueCapsBadge;
-
-/** Profile section: my National League caps per country (renders nothing without any). */
-export function ProfileLeagueCaps() {
-  const { appLanguage } = useContext(AppContext);
-  const locale = appLanguage || 'en';
-  const [entries, setEntries] = useState<{ code: string; name: string; caps: LeagueCaps }[]>([]);
-
-  useEffect(() => {
-    let cancelled = false;
-    getLeagueOverview()
-      .then((overview) => {
-        if (cancelled) return;
-        const names = new Map(
-          [...overview.memberships.map((m) => m.country), ...overview.suggested].map((c) => [c.code.toUpperCase(), c.name]),
-        );
-        setEntries(
-          overview.caps
-            .filter((c) => c.week_champion || c.daily_wins)
-            .map((c) => ({
-              code: c.country_code.toUpperCase(),
-              name: names.get(c.country_code.toUpperCase()) ?? c.country_code.toUpperCase(),
-              caps: c,
-            })),
-        );
-      })
-      .catch(() => {});
-    return () => {
-      cancelled = true;
-    };
-  }, []);
-
-  if (!entries.length) return null;
-
-  return (
-    <Box bg="#fff7ed" borderWidth="1px" borderColor="#fcd34d" borderRadius="xl" p={4}>
-      <Text fontWeight="800" color="primary.800" mb={2}>
-        <FormattedMessage id="league_caps_title" defaultMessage="National League caps" />
-      </Text>
-      <Flex direction="column" gap={2}>
-        {entries.map((e) => (
-          <Flex key={e.code} as={RouterLink} {...{ to: getLeaguePath(e.code) }} align="center" gap={2} flexWrap="wrap">
-            <Text as="span" fontWeight="600" minW="8em">
-              {countryCodeToFlag(e.code)} {getCountryDisplayName({ code: e.code, name: e.name }, locale)}
-            </Text>
-            <LeagueCapsBadge caps={e.caps} variant="full" />
-          </Flex>
-        ))}
-      </Flex>
-    </Box>
-  );
-}

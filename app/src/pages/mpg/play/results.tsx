@@ -6,6 +6,12 @@ import AppContext, {type Game, type MultiPlayer, type Player} from "../../../cor
 import {PlayerItem} from "./player-item"
 import {useNavigate} from "react-router-dom"
 import {GameRow} from "../../../components/game-row"
+import { GameDetailModal } from "../../../components/game-detail-modal"
+import {
+  startConfusionPairPractice,
+  startMixupPractice,
+  startSpeciesPractice,
+} from '../../../api/practice'
 import { apiUrl } from '../../../api/baseUrl'
 import { authService } from "../../../api/services/auth.service"
 import {
@@ -65,7 +71,10 @@ export const ResultsComponent = () => {
 
   const intl = useIntl()
   const {players, socket, clearQuestion} = useContext(WebsocketContext)
-  const {game, player, createRematchGame, setGame} = useContext(AppContext)
+  const {game, player, createRematchGame, setGame, loadGame, loadPlayer} = useContext(AppContext)
+  const [retrying, setRetrying] = useState(false)
+  const [retryFailed, setRetryFailed] = useState(false)
+  const [showAnswers, setShowAnswers] = useState(false)
   const navigate = useNavigate()
   const [rematchInvitation, setRematchInvitation] = useState<{new_game_token: string, host_name: string} | null>(null)
   const [isRematchLoading, setIsRematchLoading] = useState(false)
@@ -188,6 +197,34 @@ export const ResultsComponent = () => {
     isPracticeGame &&
     displayGame != null &&
     (displayGame.correct_count ?? 0) >= PRACTICE_PASS_CORRECT
+
+  // Start the same practice again: same birds, same country.
+  const handleTryAgain = async () => {
+    if (!game) return
+    const country = game.country?.code
+    setRetrying(true)
+    setRetryFailed(false)
+    try {
+      const result = isSpeciesPractice
+        ? await startSpeciesPractice(game.focus_species_id!, country)
+        : isMixupPractice
+          ? await startMixupPractice((game.mixup_species ?? []).map((sp) => sp.id), country)
+          : await startConfusionPairPractice(game.pair_species_low_id!, game.pair_species_high_id!, country)
+      socket?.close()
+      clearQuestion()
+      setGame(undefined)
+      localStorage.setItem('player-token', result.player_token)
+      localStorage.setItem('game-token', result.game.token)
+      await loadPlayer(result.player_token)
+      const next = await loadGame(result.game.token)
+      if (next) setGame(next)
+      navigate('/game/play')
+    } catch (e) {
+      console.error('Failed to restart practice:', e)
+      setRetryFailed(true)
+      setRetrying(false)
+    }
+  }
 
   const createGame = () => {
     navigate('/start')
@@ -479,15 +516,40 @@ export const ResultsComponent = () => {
               </Flex>
             ) : null}
             <Flex direction="column" gap={3} w="full">
-              <Button colorPalette="primary" onClick={() => navigate('/trouble-spots')}>
-                <FormattedMessage id="back_to_trouble_spots" defaultMessage="Back to tricky birds" />
-              </Button>
-              {displayGame && (
-                <GameRow
-                  game={displayGame}
-                  emphasizeClickable
-                  playerToken={gameDetailPlayerToken}
-                />
+              {practicePassed ? (
+                <>
+                  <Button colorPalette="primary" onClick={() => navigate('/trouble-spots')}>
+                    <FormattedMessage id="back_to_trouble_spots" defaultMessage="Back to tricky birds" />
+                  </Button>
+                  <GameRow
+                    game={displayGame}
+                    emphasizeClickable
+                    playerToken={gameDetailPlayerToken}
+                  />
+                </>
+              ) : (
+                <>
+                  <Button colorPalette="primary" loading={retrying} onClick={() => void handleTryAgain()}>
+                    <FormattedMessage id="try_again" defaultMessage="Try again" />
+                  </Button>
+                  {retryFailed ? (
+                    <Text fontSize="sm" color="red.600" textAlign="center">
+                      <FormattedMessage id="practice_retry_failed" defaultMessage="Could not start a new round. Please try again." />
+                    </Text>
+                  ) : null}
+                  <Button variant="outline" colorPalette="primary" onClick={() => setShowAnswers(true)}>
+                    <FormattedMessage id="review_answers" defaultMessage="Review Your Answers" />
+                  </Button>
+                  <Button variant="ghost" colorPalette="primary" onClick={() => navigate('/trouble-spots')}>
+                    <FormattedMessage id="back_to_trouble_spots" defaultMessage="Back to tricky birds" />
+                  </Button>
+                  <GameDetailModal
+                    isOpen={showAnswers}
+                    onClose={() => setShowAnswers(false)}
+                    gameToken={displayGame.token}
+                    playerToken={gameDetailPlayerToken}
+                  />
+                </>
               )}
             </Flex>
           </Flex>

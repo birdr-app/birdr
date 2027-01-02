@@ -68,6 +68,7 @@ def country_statuses_for_game(game: Game) -> list[str]:
         Game.GAME_TYPE_SPECIES_PRACTICE,
         Game.GAME_TYPE_PAIR_PRACTICE,
         Game.GAME_TYPE_MIXUP_PRACTICE,
+        Game.GAME_TYPE_MONTH_PRACTICE,
     ):
         # Match trouble-spots checklist (_allowed_species_ids_for_country).
         return ['native', 'endemic', 'rare', 'extirpated']
@@ -901,6 +902,29 @@ def create_mixup_practice_question(game: Game) -> Question:
     return question
 
 
+def create_month_practice_question(game: Game) -> Question:
+    """Ask one of the month's birds still to learn; the wrong answers are other birds of the month."""
+    from jizz.services.month_birds import month_bird_ids
+
+    targets = sorted(game.mixup_species.values_list('id', flat=True))
+    if not targets:
+        raise ValueError(f'Month practice game {game.id} has no species')
+    sequence, question_count = _next_sequence_and_question_count(game)
+    pick_pool, used_ids = _pick_target_pool(game, targets, question_count)
+    species, number = pick_species_with_eligible_media(game, pick_pool, used_ids)
+
+    option_pool = month_bird_ids(game.country_id) or targets
+    # Four choices like a beginner game, but the lookalikes an advanced game would offer.
+    others = [opt for opt in advanced_option_species(option_pool, species) if opt.id != species.id]
+    options = random.sample(others, min(3, len(others))) + [species]
+    random.shuffle(options)
+    question = game.questions.create(species=species, number=number, sequence=sequence)
+    QuestionOption.objects.bulk_create(
+        [QuestionOption(question=question, species=opt, order=index) for index, opt in enumerate(options)]
+    )
+    return question
+
+
 def _without_earlier_placement_birds(game: Game, pool: list[int]) -> list[int]:
     """The second block of the level check shows other birds than the first."""
     if not game.host_id:
@@ -921,6 +945,8 @@ def create_question_for_game(game: Game) -> Question:
         return create_species_practice_question(game)
     if game.game_type == Game.GAME_TYPE_MIXUP_PRACTICE:
         return create_mixup_practice_question(game)
+    if game.game_type == Game.GAME_TYPE_MONTH_PRACTICE:
+        return create_month_practice_question(game)
 
     option_ids = candidate_species_ids(game)
     target_ids = question_target_species_ids(game, option_ids)

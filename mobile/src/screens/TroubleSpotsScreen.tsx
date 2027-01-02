@@ -311,28 +311,34 @@ export function TroubleSpotsScreen({ scope = 'me' }: { scope?: TroubleSpotsScope
   const customSection =
     activeTab === 'species' ? null : (
       <View style={styles.customSection}>
-        <View style={styles.customCreateRow}>
+        <TouchableOpacity
+          style={styles.customCreateRow}
+          onPress={() =>
+            navigation.navigate('TroubleSpotCustom', { countryCode: effectiveCountryCode })
+          }
+          accessibilityRole="button"
+          testID="troubleSpots.customCreate"
+        >
           <View style={styles.rowText}>
             <Text style={styles.customCreateTitle}>{t('trouble_spots_custom_create')}</Text>
             <Text style={styles.customCreateHint}>{t('trouble_spots_custom_intro')}</Text>
           </View>
-          <TouchableOpacity
-            style={styles.practiceButtonCompact}
-            onPress={() =>
-              navigation.navigate('TroubleSpotCustom', { countryCode: effectiveCountryCode })
-            }
-            accessibilityRole="button"
-            testID="troubleSpots.customCreate"
-          >
-            <Text style={styles.practiceButtonTextCompact}>
+          <View style={styles.customCreateButton}>
+            <Text style={styles.customCreateButtonText}>
               {t('trouble_spots_custom_create_button')}
             </Text>
-          </TouchableOpacity>
-        </View>
+          </View>
+        </TouchableOpacity>
         {customPicksForTab(customPicks, activeTab).map((pick) => {
           const busy = startingCustomKey === pick.key;
           return (
-            <View key={pick.key} style={styles.speciesRow}>
+            <TouchableOpacity
+              key={pick.key}
+              style={styles.speciesRow}
+              onPress={() => void handlePracticeCustom(pick)}
+              disabled={busy || startingCustomKey != null}
+              accessible={false}
+            >
               <View style={styles.rowText}>
                 <View style={styles.customBadge}>
                   <Text style={styles.customBadgeText}>{t('trouble_spots_custom_badge')}</Text>
@@ -366,7 +372,7 @@ export function TroubleSpotsScreen({ scope = 'me' }: { scope?: TroubleSpotsScope
                   <Text style={styles.removeButtonTextCompact}>{t('trouble_spots_custom_remove')}</Text>
                 </TouchableOpacity>
               </View>
-            </View>
+            </TouchableOpacity>
           );
         })}
       </View>
@@ -388,9 +394,8 @@ export function TroubleSpotsScreen({ scope = 'me' }: { scope?: TroubleSpotsScope
             <View key={row.species_id} style={styles.speciesRow}>
               <TouchableOpacity
                 style={styles.speciesRowMain}
-                onPress={() => openSpecies(row)}
-                disabled={everyone}
-                accessibilityRole={everyone ? undefined : 'button'}
+                onPress={() => (everyone ? void handlePracticeSpecies(row.species_id) : openSpecies(row))}
+                accessibilityRole="button"
               >
                 <SpeciesCoverThumb
                   speciesId={row.species_id}
@@ -415,6 +420,7 @@ export function TroubleSpotsScreen({ scope = 'me' }: { scope?: TroubleSpotsScope
                       .replace('{rate}', formatRate(row.error_rate))}
                   </Text>
                 </View>
+                {everyone ? null : <Text style={styles.rowChevron}>›</Text>}
               </TouchableOpacity>
               <TouchableOpacity
                 style={[styles.practiceButtonCompact, busy && styles.practiceButtonDisabled]}
@@ -441,7 +447,13 @@ export function TroubleSpotsScreen({ scope = 'me' }: { scope?: TroubleSpotsScope
           const flockKey = flock.species.map((member) => member.species_id).join('-');
           const busy = startingFlockKey === flockKey;
           return (
-            <View key={flockKey} style={styles.speciesRow}>
+            <TouchableOpacity
+              key={flockKey}
+              style={styles.speciesRow}
+              onPress={() => void handlePracticeFlock(flock)}
+              disabled={busy || startingFlockKey != null}
+              accessible={false}
+            >
               <View style={styles.rowText}>
                 {flock.species.map((member) => (
                   <Text key={member.species_id} style={styles.rowTitle} numberOfLines={1}>
@@ -471,7 +483,7 @@ export function TroubleSpotsScreen({ scope = 'me' }: { scope?: TroubleSpotsScope
                   </Text>
                 )}
               </TouchableOpacity>
-            </View>
+            </TouchableOpacity>
           );
         })
       )
@@ -487,9 +499,8 @@ export function TroubleSpotsScreen({ scope = 'me' }: { scope?: TroubleSpotsScope
           <View key={key} style={styles.speciesRow}>
             <TouchableOpacity
               style={styles.pairRowMain}
-              onPress={() => openPair(pair)}
-              disabled={everyone}
-              accessibilityRole={everyone ? undefined : 'button'}
+              onPress={() => (everyone ? void handlePracticePair(pair) : openPair(pair))}
+              accessibilityRole="button"
             >
               <View style={styles.rowText}>
                 <Text style={styles.rowTitle} numberOfLines={1}>{lowName}</Text>
@@ -503,6 +514,7 @@ export function TroubleSpotsScreen({ scope = 'me' }: { scope?: TroubleSpotsScope
                   {t('trouble_spots_pair_wrong').replace('{count}', String(pair.total_wrong))}
                 </Text>
               </View>
+              {everyone ? null : <Text style={styles.rowChevron}>›</Text>}
             </TouchableOpacity>
             <TouchableOpacity
               style={[styles.practiceButtonCompact, busy && styles.practiceButtonDisabled]}
@@ -684,9 +696,12 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     gap: 10,
-    paddingVertical: 8,
-    borderBottomWidth: StyleSheet.hairlineWidth,
-    borderBottomColor: colors.primary[200],
+    padding: 10,
+    marginBottom: 8,
+    borderRadius: 12,
+    borderWidth: 1,
+    borderColor: colors.primary[200],
+    backgroundColor: colors.primary[50],
   },
   speciesRowMain: {
     flex: 1,
@@ -697,6 +712,9 @@ const styles = StyleSheet.create({
   },
   pairRowMain: {
     flex: 1,
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 10,
     minWidth: 0,
   },
   fixedBadge: {
@@ -724,15 +742,16 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     gap: 10,
-    padding: 12,
-    marginBottom: 4,
-    borderRadius: 10,
-    borderWidth: 1,
-    borderColor: colors.primary[200],
-    backgroundColor: colors.primary[50],
+    padding: 14,
+    marginBottom: 8,
+    borderRadius: 12,
+    backgroundColor: colors.secondary[700],
   },
-  customCreateTitle: { fontSize: 15, fontWeight: '700', color: colors.primary[800] },
-  customCreateHint: { fontSize: 12, color: colors.primary[600], marginTop: 2 },
+  customCreateTitle: { fontSize: 15, fontWeight: '700', color: '#fff' },
+  customCreateHint: { fontSize: 12, color: colors.secondary[100], marginTop: 2 },
+  customCreateButton: { backgroundColor: '#fff', paddingVertical: 8, paddingHorizontal: 12, borderRadius: 6 },
+  customCreateButtonText: { color: colors.secondary[700], fontSize: 13, fontWeight: '700' },
+  rowChevron: { fontSize: 24, color: colors.primary[500] },
   customBadge: {
     alignSelf: 'flex-start',
     backgroundColor: colors.primary[50],
