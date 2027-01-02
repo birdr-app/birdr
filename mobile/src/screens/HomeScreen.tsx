@@ -498,6 +498,16 @@ export function HomeScreen() {
               <>
                 {modes.league === 'full' && leagueCard}
                 {mainFlock && modes.flocks === 'full' ? <FlockHomeCard flock={mainFlock} /> : null}
+                {modes.flocks === 'full' && !mainFlock ? (
+                  <DashTile
+                    wide
+                    icon="flock"
+                    title={t('flocks')}
+                    hint={t('flocks_home_my_cta')}
+                    onPress={() => navigation.navigate(isAuthenticated ? 'FlockList' : 'FlockIntro')}
+                    testID="home.flocks"
+                  />
+                ) : null}
                 <View style={styles.tileRow}>
                   {modes.survival === 'full' && (
                     <DashTile
@@ -507,14 +517,6 @@ export function HomeScreen() {
                       hint={survival.leader}
                       onPress={() => navigation.navigate('SurvivalStart')}
                       testID="home.survival"
-                    />
-                  )}
-                  {modes.flocks === 'full' && !mainFlock && (
-                    <DashTile
-                      icon="flock"
-                      title={t('flocks')}
-                      onPress={() => navigation.navigate(isAuthenticated ? 'FlockList' : 'FlockIntro')}
-                      testID="home.flocks"
                     />
                   )}
                   <DashTile
