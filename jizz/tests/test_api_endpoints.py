@@ -4,7 +4,7 @@ Auth/profile/my-games/scores are covered in test_auth_and_profile and test_playe
 """
 from unittest.mock import patch
 
-from django.core.cache import cache
+from django.core.cache import cache, caches
 from django.db import connection
 from django.test import TestCase, override_settings
 from django.test.utils import CaptureQueriesContext
@@ -892,6 +892,7 @@ class ApiFeedbackTestCase(TestCase):
     def setUp(self):
         self.client = APIClient()
         self.player = Player.objects.create(name='P', language='en')
+        caches['shared'].clear()
 
     def test_feedback_list_returns_200(self):
         response = self.client.get('/api/feedback/')
@@ -927,6 +928,18 @@ class ApiFeedbackTestCase(TestCase):
         self.assertIn('Love the checklist', mail.outbox[0].body)
         self.assertIn('fb@example.com', mail.outbox[0].body)
         self.assertEqual(mail.outbox[0].reply_to, ['fbuser <fb@example.com>'])
+
+    def test_feedback_is_limited_to_five_a_day(self):
+        for _ in range(5):
+            response = self.client.post('/api/feedback/', {'comment': 'Hi'}, format='json')
+            self.assertEqual(response.status_code, status.HTTP_201_CREATED)
+        # A made-up first X-Forwarded-For entry does not get a new allowance.
+        response = self.client.post(
+            '/api/feedback/', {'comment': 'Hi'}, format='json',
+            HTTP_X_FORWARDED_FOR='1.2.3.4, 127.0.0.1',
+        )
+        self.assertEqual(response.status_code, status.HTTP_429_TOO_MANY_REQUESTS)
+        self.assertEqual(Feedback.objects.count(), 5)
 
     def test_feedback_requires_comment(self):
         response = self.client.post(

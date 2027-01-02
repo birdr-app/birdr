@@ -78,6 +78,7 @@ from jizz.models import (
     DailyChallengeRound,
     DeviceToken,
 )
+from jizz.marketing.feedback import DAILY_LIMIT, count_feedback, daily_limit_reached
 from media.collect import collect_more_photos
 from media.models import IMAGE_SOURCES, Media, MediaReview, FlagMedia
 from jizz.serializers import (
@@ -1009,6 +1010,16 @@ class FeedbackListView(ListCreateAPIView):
     queryset = Feedback.objects.select_related('user', 'player').all()
     permission_classes = [AllowAny]
     authentication_classes = [JWTAuthentication]
+
+    def create(self, request, *args, **kwargs):
+        if daily_limit_reached(request):
+            return Response(
+                {'detail': f'You can send {DAILY_LIMIT} messages a day. Please try again tomorrow.'},
+                status=status.HTTP_429_TOO_MANY_REQUESTS,
+            )
+        response = super().create(request, *args, **kwargs)
+        count_feedback(request)
+        return response
 
 
 class UpdatePagination(PageNumberPagination):

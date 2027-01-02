@@ -52,6 +52,7 @@
       come first. Leave your email if you want to hear when it is ready.
     </p>
     {% if sent == 'missing' %}<p class="form-error">Please fill in a country or region.</p>
+    {% elif sent == 'limit' %}<p class="form-error">You have sent the maximum number of messages for today. Please try again tomorrow.</p>
     {% elif sent == 'email' %}<p class="form-error">That email address does not look valid.</p>{% endif %}
     <form class="feedback-form" method="post" action="{{ '/site/feedback/'|mpath }}">
       {% csrf_token %}

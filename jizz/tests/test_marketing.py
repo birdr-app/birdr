@@ -11,7 +11,7 @@ from django.utils import timezone
 from django.utils.formats import date_format
 from django.utils import translation
 from django.conf import settings
-from django.core.cache import cache
+from django.core.cache import cache, caches
 from django.test import SimpleTestCase, TestCase, override_settings
 
 from compare.ai_service import HANDBOOK_MODEL, comparison_model_name, comparison_prompt_version
@@ -2042,12 +2042,25 @@ def _started_token(seconds_ago=3):
 
 class MarketingFeedbackFormTests(TestCase):
     def setUp(self):
+        caches['shared'].clear()
         self.ratings_patcher = patch(
             'jizz.store_ratings.get_store_ratings',
             return_value={'ios': None, 'android': None},
         )
         self.ratings_patcher.start()
         self.addCleanup(self.ratings_patcher.stop)
+
+    def test_sixth_message_of_the_day_is_refused_with_a_message(self):
+        from jizz.models import Feedback
+
+        data = {'comment': 'Hi', 'next': '/site/', 'anchor': 'help', 'started': _started_token()}
+        for _ in range(5):
+            self.client.post('/site/feedback/', data)
+        response = self.client.post('/site/feedback/', data)
+        self.assertEqual(response['Location'], '/site/?sent=limit#help')
+        self.assertEqual(Feedback.objects.count(), 5)
+        html = self.client.get('/site/?sent=limit').content.decode()
+        self.assertIn('maximum number of messages for today', html)
 
     def test_community_shows_form(self):
         html = self.client.get('/site/community/').content.decode()

@@ -6,10 +6,11 @@
   {% if request.GET.sent == '1' %}
   <p class="form-note">{{ b.thanks }}</p>
   {% else %}
-  <details{% if request.GET.sent == 'missing' or request.GET.sent == 'email' %} open{% endif %}>
+  <details{% if request.GET.sent == 'missing' or request.GET.sent == 'email' or request.GET.sent == 'limit' %} open{% endif %}>
     <summary>{{ b.cta }}</summary>
     <p>{{ b.intro }}</p>
     {% if request.GET.sent == 'missing' %}<p class="form-error">{{ b.missing }}</p>
+    {% elif request.GET.sent == 'limit' %}<p class="form-error">{% mt "You have sent the maximum number of messages for today. Please try again tomorrow." %}</p>
     {% elif request.GET.sent == 'email' %}<p class="form-error">{{ b.email_error }}</p>{% endif %}
     <form class="feedback-form" method="post" action="{{ '/site/feedback/'|mpath }}">
       {% csrf_token %}

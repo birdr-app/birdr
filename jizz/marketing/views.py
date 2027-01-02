@@ -988,7 +988,13 @@ def compare_community(request, pair: str):
 def site_feedback(request):
     from django.core.exceptions import ValidationError
     from jizz.feedback_email import send_feedback_notification
-    from jizz.marketing.feedback import clean_email, looks_like_spam, safe_next_path
+    from jizz.marketing.feedback import (
+        clean_email,
+        count_feedback,
+        daily_limit_reached,
+        looks_like_spam,
+        safe_next_path,
+    )
 
     next_path = safe_next_path(request.POST.get('next'), _loc(request, SITE_HOME))
     anchor = (request.POST.get('anchor') or 'help').strip()
@@ -1014,7 +1020,7 @@ def site_feedback(request):
             subject += f' in {course_language}'
         comment = f'{subject}\n\n{comment}' if comment else subject
 
-    if looks_like_spam(website=website, token=token, request=request):
+    if looks_like_spam(website=website, token=token):
         return done()
     if not comment:
         return done('missing')
@@ -1022,6 +1028,8 @@ def site_feedback(request):
         email = clean_email(request.POST.get('email') or '')
     except ValidationError:
         return done('email')
+    if daily_limit_reached(request):
+        return done('limit')
 
     # A form can say which feature the feedback is about (e.g. an early preview).
     topic = (request.POST.get('topic') or '').strip()[:80]
@@ -1032,6 +1040,7 @@ def site_feedback(request):
         contact_name=name,
         contact_email=email,
     )
+    count_feedback(request)
     try:
         send_feedback_notification(feedback)
     except Exception:
