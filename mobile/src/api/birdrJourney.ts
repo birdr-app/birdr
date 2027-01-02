@@ -540,3 +540,9 @@ export async function fetchCountryChallengeLeaderboard(
   }
   return (data as { leaderboard?: CountryChallengeLeaderboardRow[] }).leaderboard ?? [];
 }
+
+/** The player's challenges, or none when there is no one to ask for yet. */
+export async function findBirdrJourneys(): Promise<BirdrJourneyListItem[]> {
+  if (!(await canQueryBirdrJourney())) return [];
+  return listBirdrJourneys().catch(() => []);
+}

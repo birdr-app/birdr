@@ -728,6 +728,8 @@ class Game(models.Model):
     GAME_TYPE_PAIR_PRACTICE = 'pair_practice'
     GAME_TYPE_SPECIES_PRACTICE = 'species_practice'
     GAME_TYPE_MIXUP_PRACTICE = 'mixup_practice'
+    # The birds of the host's country this month that they don't know yet (jizz/services/month_birds.py).
+    GAME_TYPE_MONTH_PRACTICE = 'month_practice'
     GAME_TYPE_FLOCK_CHALLENGE = 'flock_challenge'
     GAME_TYPE_SURVIVAL = 'survival'
     GAME_TYPE_LEAGUE = 'league'
@@ -741,6 +743,7 @@ class Game(models.Model):
         (GAME_TYPE_PAIR_PRACTICE, 'Pair practice'),
         (GAME_TYPE_SPECIES_PRACTICE, 'Species practice'),
         (GAME_TYPE_MIXUP_PRACTICE, 'Mixed-up flock practice'),
+        (GAME_TYPE_MONTH_PRACTICE, 'Birds this month'),
         (GAME_TYPE_FLOCK_CHALLENGE, 'Flock challenge'),
         (GAME_TYPE_SURVIVAL, 'Survival'),
         (GAME_TYPE_LEAGUE, 'National league'),
@@ -784,7 +787,7 @@ class Game(models.Model):
         'jizz.Species',
         blank=True,
         related_name='mixup_practice_games',
-        help_text='The 3-6 species of a mixup_practice (mixed-up flock) game.',
+        help_text='The species a mixup_practice (mixed-up flock) or month_practice game asks about.',
     )
     speed_seconds = models.PositiveSmallIntegerField(
         null=True,
@@ -1181,6 +1184,7 @@ class PlayerScore(models.Model):
         Game.GAME_TYPE_PAIR_PRACTICE,
         Game.GAME_TYPE_SPECIES_PRACTICE,
         Game.GAME_TYPE_MIXUP_PRACTICE,
+        Game.GAME_TYPE_MONTH_PRACTICE,
         Game.GAME_TYPE_SURVIVAL,
         Game.GAME_TYPE_LEAGUE,
         Game.GAME_TYPE_TRIP_PREP,

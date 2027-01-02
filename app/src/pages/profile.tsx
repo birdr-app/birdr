@@ -33,7 +33,6 @@ import type { AppLocale } from "../i18n/app-locales";
 import { speciesLanguageFromAppLocale } from "../i18n/app-locales";
 import AppContext from "../core/app-context";
 import { useAuthProfile } from "../core/auth-profile-context";
-import { ProfileLeagueCaps } from "../components/league-caps-badge";
 import { DEFAULT_VISUAL_STYLE, parseVisualStyle, type VisualStyle } from "../user/visual-style";
 import { MemberStatsModal } from "../components/member-stats-modal";
 
@@ -308,8 +307,6 @@ export const ProfilePage = () => {
                 </Link>
               </Box>
             </VStack>
-
-            <ProfileLeagueCaps />
 
             <Button
               type="button"

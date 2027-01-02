@@ -11,6 +11,7 @@ import {
   type LeagueDetail,
 } from '../api/league';
 import { countryCodeToFlag } from '../api/birdrJourney';
+import { AppIcon } from './app-icon';
 import AppContext from '../core/app-context';
 import { useAuthProfile } from '../core/auth-profile-context';
 import { formatChallengeCountdown, getChallengeTimeRemaining } from '../core/challenge-countdown';
@@ -67,7 +68,7 @@ export function LeagueHomeCard() {
   const country =
     state.kind === 'member' ? state.league.country : state.kind === 'suggest' ? state.country : null;
   const countryName = country ? getCountryDisplayName(country, locale) : '';
-  const flag = country ? countryCodeToFlag(country.code) : '🏆';
+  const flag = country ? countryCodeToFlag(country.code) : '';
   const remaining = getChallengeTimeRemaining(closesAt, new Date(now));
   const countdown = remaining ? formatChallengeCountdown(remaining) : null;
 
@@ -132,12 +133,10 @@ export function LeagueHomeCard() {
       whiteSpace="normal"
     >
       <Flex align="center" gap={3} width="full" textAlign="left">
-        <Flex boxSize="56px" align="center" justify="center" fontSize="4xl" flexShrink={0} lineHeight="1">
-          {flag}
-        </Flex>
+        <AppIcon name={state.kind === 'member' && state.league.today.played ? 'star' : 'trophy'} color="primary.50" />
         <Flex direction="column" flex={1} minW={0}>
           <Text fontSize="lg" fontWeight="700" color="primary.50" lineClamp={2}>
-            {title}
+            {flag} {title}
           </Text>
           <Text fontSize="sm" fontWeight="600" color="#fcd34d" lineClamp={2}>
             {subtitle}

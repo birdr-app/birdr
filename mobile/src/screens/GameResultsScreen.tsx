@@ -15,6 +15,8 @@ import { hiscoresParamsFromGame } from '../game/hiscoresLink';
 import { MegaConfetti } from '../components/MegaConfetti';
 import { BirdrMoodHero } from '../components/BirdrMoodHero';
 import { PracticeSpeciesLinks } from '../components/PracticeSpeciesLinks';
+import { startConfusionPairPractice, startMixupPractice, startSpeciesPractice } from '../api/practice';
+import * as playerApi from '../api/player';
 import { canShareGameResult, gameShareUrl, buildGameResultShareMessage } from '../api/gameShare';
 import { SharedGameResultCard } from '../components/SharedGameResultCard';
 import { useReviewPrompt } from '../hooks/useReviewPrompt';
@@ -69,7 +71,9 @@ export function GameResultsScreen() {
   const route = useRoute();
   const dailyChallengeId = (route.params as { dailyChallengeId?: number })?.dailyChallengeId;
   const { isAuthenticated } = useAuth();
-  const { game, player, clearGame, setGame, loadGame } = useGame();
+  const { game, player, clearGame, setGame, loadGame, setPlayer } = useGame();
+  const [retrying, setRetrying] = useState(false);
+  const [retryFailed, setRetryFailed] = useState(false);
   const { bumpGamesPlayed } = useGameModes();
 
   useEffect(() => {
@@ -269,6 +273,32 @@ export function GameResultsScreen() {
     });
   };
 
+  // Start the same practice again: same birds, same country.
+  const handleTryAgain = async () => {
+    if (!game) return;
+    const country = game.country?.code;
+    setRetrying(true);
+    setRetryFailed(false);
+    try {
+      const result = isSpeciesPractice
+        ? await startSpeciesPractice(game.focus_species_id!, country)
+        : isMixupPractice
+          ? await startMixupPractice((game.mixup_species ?? []).map((sp) => sp.id), country)
+          : await startConfusionPairPractice(game.pair_species_low_id!, game.pair_species_high_id!, country);
+      joinGame(null, null, setGame);
+      clearQuestion();
+      const p = await playerApi.getPlayer(result.player_token);
+      if (p) setPlayer(p);
+      const next = await loadGame(result.game.token);
+      if (!next) throw new Error('no game');
+      setGame(next);
+      (navigation as any).replace('GamePlay');
+    } catch {
+      setRetryFailed(true);
+      setRetrying(false);
+    }
+  };
+
   if (isPracticeGame && resultsStats) {
     const scoreText = t('pair_practice_score')
       .replace('{correct}', String(resultsStats.correctCount))
@@ -363,12 +393,35 @@ export function GameResultsScreen() {
             </View>
           ) : null}
           <View style={styles.buttons}>
-            <TouchableOpacity style={styles.primaryButton} onPress={handleBackToTroubleSpots}>
-              <Text style={styles.primaryButtonText}>{t('back_to_trouble_spots')}</Text>
-            </TouchableOpacity>
+            {practicePassed ? (
+              <TouchableOpacity style={styles.primaryButton} onPress={handleBackToTroubleSpots}>
+                <Text style={styles.primaryButtonText}>{t('back_to_trouble_spots')}</Text>
+              </TouchableOpacity>
+            ) : (
+              <>
+                <TouchableOpacity
+                  style={styles.primaryButton}
+                  onPress={() => void handleTryAgain()}
+                  disabled={retrying}
+                  testID="practiceResults.tryAgain"
+                >
+                  {retrying ? (
+                    <ActivityIndicator size="small" color="#fff" />
+                  ) : (
+                    <Text style={styles.primaryButtonText}>{t('try_again')}</Text>
+                  )}
+                </TouchableOpacity>
+                {retryFailed ? <Text style={styles.retryError}>{t('failed_load')}</Text> : null}
+              </>
+            )}
             {game?.token && (isAuthenticated || player?.token) && (
               <TouchableOpacity style={styles.outlineButton} onPress={handleGameDetails}>
                 <Text style={styles.outlineButtonText}>{t('review_answers')}</Text>
+              </TouchableOpacity>
+            )}
+            {practicePassed ? null : (
+              <TouchableOpacity style={styles.outlineButton} onPress={handleBackToTroubleSpots}>
+                <Text style={styles.outlineButtonText}>{t('back_to_trouble_spots')}</Text>
               </TouchableOpacity>
             )}
           </View>
@@ -546,6 +599,7 @@ const styles = StyleSheet.create({
   container: { flex: 1 },
   content: { padding: 24, paddingBottom: 48 },
   pairPracticeContent: { padding: 24, paddingBottom: 48, alignItems: 'center' },
+  retryError: { color: '#b00020', fontSize: 14, textAlign: 'center' },
   pairPracticeScore: {
     fontSize: 18,
     fontWeight: '600',

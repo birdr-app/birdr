@@ -1,4 +1,4 @@
-import { EXPERIENCED_AFTER, modeVisibility, parseGamesPlayed } from '../game/gameModes';
+import { COMPETE_AFTER, EXPERIENCED_AFTER, modeVisibility, parseGamesPlayed } from '../game/gameModes';
 import { translations } from '../i18n/translations';
 
 const beginner = {
@@ -11,49 +11,48 @@ const beginner = {
 };
 
 describe('modeVisibility', () => {
-  it('shows tiles and no menu extras to a fresh guest', () => {
+  it('gives a new player Learn and Practise only', () => {
     expect(modeVisibility(beginner)).toEqual({
-      stage: 'beginner',
-      league: 'tile',
-      survival: 'tile',
+      league: 'locked',
+      survival: 'locked',
+      flocks: 'locked',
       showMenuExtras: false,
-      hasTiles: true,
+      hasLocked: true,
+      dashboard: false,
       showUnlockBanner: false,
     });
   });
 
-  it('keeps modes the player already uses as full cards', () => {
-    const v = modeVisibility({ ...beginner, isAuthenticated: true, inLeague: true, playedSurvival: true });
-    expect(v.stage).toBe('beginner');
-    expect(v.league).toBe('full');
-    expect(v.survival).toBe('full');
-    expect(v.hasTiles).toBe(false);
-    expect(v.showMenuExtras).toBe(false);
+  it('turns into a dashboard for regulars and for league or flock members', () => {
+    expect(modeVisibility({ ...beginner, gamesPlayed: COMPETE_AFTER }).dashboard).toBe(true);
+    expect(modeVisibility({ ...beginner, inLeague: true }).dashboard).toBe(true);
+    expect(modeVisibility({ ...beginner, inFlock: true }).dashboard).toBe(true);
+    expect(modeVisibility({ ...beginner, playedSurvival: true }).dashboard).toBe(false);
   });
 
-  it('switches to the full stage at the threshold and celebrates once', () => {
-    expect(modeVisibility({ ...beginner, gamesPlayed: EXPERIENCED_AFTER - 1 }).stage).toBe('beginner');
-    const v = modeVisibility({ ...beginner, gamesPlayed: EXPERIENCED_AFTER });
-    expect(v.stage).toBe('full');
-    expect(v.league).toBe('full');
-    expect(v.survival).toBe('full');
-    expect(v.showMenuExtras).toBe(true);
+  it('keeps modes the player already uses', () => {
+    const v = modeVisibility({ ...beginner, inLeague: true, playedSurvival: true });
+    expect([v.league, v.survival, v.flocks]).toEqual(['full', 'full', 'locked']);
+    expect(modeVisibility({ ...beginner, inFlock: true }).flocks).toBe('full');
+  });
+
+  it('adds menu extras first, then the ways to compete', () => {
+    const early = modeVisibility({ ...beginner, gamesPlayed: EXPERIENCED_AFTER });
+    expect([early.showMenuExtras, early.league]).toEqual([true, 'locked']);
+    expect(modeVisibility({ ...beginner, gamesPlayed: COMPETE_AFTER - 1 }).hasLocked).toBe(true);
+    const v = modeVisibility({ ...beginner, gamesPlayed: COMPETE_AFTER });
+    expect([v.league, v.survival, v.flocks]).toEqual(['full', 'full', 'full']);
     expect(v.showUnlockBanner).toBe(true);
-    expect(modeVisibility({ ...beginner, gamesPlayed: 5, unlockSeen: true }).showUnlockBanner).toBe(false);
   });
 
-  it('shows everything when the player chooses to, without a banner', () => {
+  it('keeps them for players who were already shown them', () => {
+    const v = modeVisibility({ ...beginner, gamesPlayed: 5, unlockSeen: true });
+    expect([v.league, v.hasLocked, v.showUnlockBanner]).toEqual(['full', false, false]);
+  });
+
+  it('shows everything when you choose to, without a banner', () => {
     const v = modeVisibility({ ...beginner, showAll: true });
-    expect(v.stage).toBe('full');
-    expect(v.league).toBe('full');
-    expect(v.survival).toBe('full');
-    expect(v.showMenuExtras).toBe(true);
-    expect(v.showUnlockBanner).toBe(false);
-  });
-
-  it('has no tiles left once modes are disclosed', () => {
-    expect(modeVisibility({ ...beginner, gamesPlayed: 2 }).hasTiles).toBe(true);
-    expect(modeVisibility({ ...beginner, gamesPlayed: 10 }).hasTiles).toBe(false);
+    expect([v.league, v.hasLocked, v.showMenuExtras, v.showUnlockBanner]).toEqual(['full', false, true, false]);
   });
 });
 

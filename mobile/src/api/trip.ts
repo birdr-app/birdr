@@ -260,6 +260,8 @@ export type TripLocalState = {
   shaky: string[];
   /** Species answered right in a trip quiz on this device (counts even when saving failed). */
   right: string[];
+  /** Longest run in the trip's survival test. */
+  survival_best?: number;
 };
 
 export const EMPTY_TRIP_STATE: TripLocalState = { units_done: [], cards_seen: [], families_done: false, regions: [], shaky: [], right: [] };

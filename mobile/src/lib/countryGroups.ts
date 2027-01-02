@@ -93,3 +93,21 @@ export function groupCountriesForPicker<T extends RegionCountry>(
     standalone: countries.filter(isCountryListEntry),
   };
 }
+
+/** The country a code belongs to: US-CA gives US, a country gives itself. */
+export function placeParent<T extends RegionCountry>(code: string, countries: T[]): string {
+  const found = countries.find((country) => country.code === code);
+  if (found) return found.parent && (isAggregate(found) || isSubnational(found)) ? found.parent : code;
+  return code.split('-')[0];
+}
+
+/** The states, provinces or zones of a country that can be picked; empty for most countries. */
+export function placeRegions<T extends RegionCountry>(parentCode: string, countries: T[]): T[] {
+  const { aggregates, subnationals } = regionsForParent(countries, parentCode);
+  return [...aggregates, ...subnationals];
+}
+
+/** "Argentina – Patagonia" is just Patagonia where the flag already names the country. */
+export function shortRegionName(name: string): string {
+  return name.replace(/^.+? [–—] /, '');
+}

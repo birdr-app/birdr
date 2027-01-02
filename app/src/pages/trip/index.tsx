@@ -12,7 +12,9 @@ import { TripMonthPicker, useTripMonth } from './month';
 import { TripStory } from './story';
 import { UnderConstruction } from '../../components/under-construction';
 import { TripCelebration } from './celebration';
-import { orderedUnits, tripComplete, useTrip, useTripLang, useTripText } from './use-trip';
+import { TripChecks } from './checks';
+import { orderedUnits, tripComplete, tripNextStep, useRegionKnown, useTrip, useTripLang, useTripText } from './use-trip';
+import { rememberTrip } from '../../core/current-trip';
 
 /** /trips: the countries with Trip prep. */
 export function TripListPage() {
@@ -87,27 +89,6 @@ export function TripListPage() {
   );
 }
 
-/** How many birds of each region pack the player knows: from their answers anywhere, plus this device. */
-function useRegionKnown(regions: TripRegion[]): Record<string, number> {
-  const [known, setKnown] = useState<Record<string, number>>({});
-  const key = regions.map((r) => r.country).join(',');
-  useEffect(() => {
-    let live = true;
-    regions.forEach((region) => {
-      fetchTripProgress(region.country).then((progress) => {
-        const right = loadTripState(region.country).right;
-        const count = new Set([...progress.known, ...right]).size;
-        if (live) setKnown((old) => ({ ...old, [region.country]: count }));
-      });
-    });
-    return () => {
-      live = false;
-    };
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [key]);
-  return known;
-}
-
 /** /trips/:country: the trip's home, with the main progress number and what to do next. */
 export function TripHomePage() {
   const { country: countryParam = '' } = useParams();
@@ -126,6 +107,12 @@ export function TripHomePage() {
   useEffect(() => {
     if (trip?.parent) setInParent(loadTripState(trip.parent).regions.includes(country));
   }, [trip?.parent, country]);
+
+  // The trip you opened last is the one the home screen follows.
+  const opened = trip ? trip.parent || country : null;
+  useEffect(() => {
+    if (opened) rememberTrip(opened);
+  }, [opened]);
 
   if (!trip) return <TripLoading error={error} onRetry={reload} />;
 
@@ -176,18 +163,21 @@ export function TripHomePage() {
 
   // What to do next: the first day, the families, the lookalikes, then the next unit.
   let next: { label: string; title: string; go: () => void } | null = null;
-  if (!isPack && !isDone(trip.first_day)) {
-    next = { label: t('trip_start_here', 'Start here'), title: trip.first_day.title, go: () => navigate(`/trips/${country}/units/${trip.first_day.slug}`) };
-  } else if (!isPack && !familiesDone) {
+  const step = tripNextStep(trip, local, known, knownGroups);
+  // After the country's own units: the regions the player added, in order.
+  const region = added.find((r) => (regionKnown[r.country] ?? 0) < r.species_count);
+  if (step?.kind === 'families') {
     next = { label: t('trip_next', 'Next'), title: t('trip_families_title', 'Meet the families'), go: () => navigate(`/trips/${country}/families`) };
-  } else if (!isPack && lookalikes.length && !local.lookalikes_done) {
+  } else if (step?.kind === 'lookalikes') {
     next = { label: t('trip_next', 'Next'), title: t('trip_lookalikes_title', 'Lookalikes from home'), go: () => navigate(`/trips/${country}/lookalikes`) };
-  } else {
-    const unit = units.find((u) => !isDone(u)) ?? plusOpen[0];
-    // After the country's own units: the regions the player added, in order.
-    const region = added.find((r) => (regionKnown[r.country] ?? 0) < r.species_count);
-    if (unit) next = { label: t('trip_next', 'Next'), title: unit.title, go: () => navigate(`/trips/${country}/units/${unit.slug}`) };
-    else if (region) next = { label: t('trip_next', 'Next'), title: region.name, go: () => navigate(`/trips/${region.country}`) };
+  } else if (step) {
+    next = {
+      label: step.kind === 'first_day' ? t('trip_start_here', 'Start here') : t('trip_next', 'Next'),
+      title: step.unit.title,
+      go: () => navigate(`/trips/${country}/units/${step.unit.slug}`),
+    };
+  } else if (region) {
+    next = { label: t('trip_next', 'Next'), title: region.name, go: () => navigate(`/trips/${region.country}`) };
   }
 
   return (
@@ -260,6 +250,8 @@ export function TripHomePage() {
               </Button>
             </Flex>
           ) : null}
+
+          <TripChecks country={country} trip={trip} local={local} known={known} />
 
           <FoldedAbout folded={!isPack && familiesDone}>
             {trip.intro ? <Text color="primary.800">{trip.intro}</Text> : null}

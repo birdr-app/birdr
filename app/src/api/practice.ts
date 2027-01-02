@@ -194,3 +194,17 @@ export async function startCustomPickPractice(
   }
   return startMixupPractice(speciesIds, countryCode);
 }
+
+export type BirdsThisMonth = { country: string; country_name: string; month: number; total: number; known: number };
+
+export async function fetchBirdsThisMonth(countryCode: string): Promise<BirdsThisMonth> {
+  const { data } = await axios.get<BirdsThisMonth>(`/api/practice/birds-this-month/?country_code=${countryCode}`);
+  return data;
+}
+
+export async function startMonthPractice(countryCode: string): Promise<StartPairPracticeResponse> {
+  const { data } = await axios.post<StartPairPracticeResponse>('/api/practice/birds-this-month/start/', {
+    country_code: countryCode,
+  });
+  return data;
+}

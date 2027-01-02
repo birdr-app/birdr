@@ -4,8 +4,6 @@ import { authService } from './services/auth.service';
 /** The beginners course. Its texts are Dutch, so it is offered in the Dutch app only (same as mobile/src/api/course.ts). */
 export const COURSE_SLUG = 'nl-beginners';
 export const COURSE_LOCALES = ['nl'];
-/** The home-screen button is off for now: the course is on the website (motmot.club/nl/site/vogelcursus/). */
-export const COURSE_ON_HOME = false;
 
 export type CourseMedia = {
   id: number;
@@ -97,7 +95,8 @@ export async function fetchLesson(week: number): Promise<CourseLesson> {
 export type LessonResult = { score: number; total: number; completedAt: string };
 export type CourseProgress = { completed: Record<string, LessonResult> };
 
-const PROGRESS_KEY = `course:${COURSE_SLUG}:progress`;
+const progressKey = (slug: string) => `course:${slug}:progress`;
+const PROGRESS_KEY = progressKey(COURSE_SLUG);
 
 export function loadProgress(): CourseProgress {
   try {
@@ -168,4 +167,32 @@ export function isLessonOpen(week: number, progress: CourseProgress): boolean {
 export function currentWeek(lessons: { week: number }[], progress: CourseProgress): number {
   const open = lessons.find((l) => !progress.completed[String(l.week)]);
   return open ? open.week : lessons[lessons.length - 1]?.week ?? 1;
+}
+
+/**
+ * How many lessons of any course are done: first what this device knows (the website stores it
+ * under the same key), then merged with the account's copy when signed in.
+ */
+export async function lessonsDone(slug: string, report: (done: number) => void): Promise<void> {
+  let completed: Record<string, { score: number; total: number; completedAt?: string }> = {};
+  try {
+    completed = JSON.parse(window.localStorage.getItem(progressKey(slug)) || '{}').completed ?? {};
+  } catch {
+    // A broken entry counts as not started.
+  }
+  report(Object.keys(completed).length);
+  try {
+    await authService.ensureValidAccessToken();
+    const jwt = authService.getAccessToken();
+    if (!jwt) return;
+    const results = Object.entries(completed).map(([week, r]) => ({ week: Number(week), ...r }));
+    const res = await fetch(`${getApiBaseUrl()}/api/courses/${slug}/progress/`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Accept: 'application/json', Authorization: `Bearer ${jwt}` },
+      body: JSON.stringify({ results }),
+    });
+    if (res.ok) report(Object.keys((await res.json()).completed ?? {}).length);
+  } catch {
+    // Offline: the device's own count stays.
+  }
 }

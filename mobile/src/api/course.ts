@@ -6,8 +6,6 @@ import { fromApi, mergeStores, recordAnswer, toApi, type SrsStore } from '../lib
 /** The Dutch beginners course: the first course, and the one the home screen offers. */
 export const COURSE_SLUG = 'nl-beginners';
 export const COURSE_LOCALES = ['nl'];
-/** The home-screen button is off for now: courses are in the left menu (Courses). */
-export const COURSE_ON_HOME = false;
 
 /** What is known about the plumage a photo shows (set by people, or guessed). */
 export type MediaPlumage = { sex: string; stage: string; season: string; source: string };

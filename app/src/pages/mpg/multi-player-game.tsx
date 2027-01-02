@@ -15,6 +15,7 @@ const SOLO_GAME_TYPES = new Set([
   'pair_practice',
   'species_practice',
   'mixup_practice',
+  'month_practice',
 ])
 
 const MultiPlayerGame: React.FC = () => {

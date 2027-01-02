@@ -1,48 +1,58 @@
 /**
- * Gradual disclosure of game modes: new players see one big "Start a game" button and the
- * Country Challenge, with Survival and the National league as small tiles. After
- * EXPERIENCED_AFTER finished games (or when they choose "Show all game modes") those become
- * full cards and the menus show their extras. Modes a player already uses always stay full.
+ * Gradual disclosure on the home screen: new players get Learn and Practise only.
+ * After EXPERIENCED_AFTER finished games the menus show their extras and the Tricky birds
+ * card can appear; after COMPETE_AFTER the National league, Survival and Flocks join the
+ * home screen. "Show all game modes" skips the wait, and a mode a player already uses
+ * always stays visible.
  */
 
 export const EXPERIENCED_AFTER = 3;
+export const COMPETE_AFTER = 10;
 
-export type ModeSize = 'full' | 'tile';
+export type ModeSize = 'full' | 'locked';
 
 export type ModeVisibilityInput = {
   gamesPlayed: number;
   showAll: boolean;
   inLeague: boolean;
   playedSurvival: boolean;
+  inFlock?: boolean;
   /** One-time "unlocked" banner already dismissed or shown. */
   unlockSeen?: boolean;
 };
 
 export type ModeVisibility = {
-  stage: 'beginner' | 'full';
   league: ModeSize;
   survival: ModeSize;
+  flocks: ModeSize;
   /** Extra items in the menus (leaderboards, tricky birds, review media, …). */
   showMenuExtras: boolean;
-  /** Small "More ways to play" tiles exist and the "Show all game modes" link applies. */
-  hasTiles: boolean;
+  /** Something is still locked: show the "more arrives later" note. */
+  hasLocked: boolean;
+  /** Regular players get the dashboard: country progress and compact tiles. */
+  dashboard: boolean;
   /** Show the one-time "New game modes unlocked" banner. */
   showUnlockBanner: boolean;
 };
 
 export function modeVisibility(input: ModeVisibilityInput): ModeVisibility {
-  const experienced = input.gamesPlayed >= EXPERIENCED_AFTER;
-  const full = experienced || input.showAll;
-  const league: ModeSize = full || input.inLeague ? 'full' : 'tile';
-  const survival: ModeSize = full || input.playedSurvival ? 'full' : 'tile';
+  const experienced = input.showAll || input.gamesPlayed >= EXPERIENCED_AFTER;
+  const earned = input.gamesPlayed >= COMPETE_AFTER;
+  // unlockSeen: players who were shown these modes under the old threshold keep them.
+  const open = input.showAll || earned || !!input.unlockSeen;
+  const size = (used?: boolean): ModeSize => (open || used ? 'full' : 'locked');
+  const league = size(input.inLeague);
+  const survival = size(input.playedSurvival);
+  const flocks = size(input.inFlock);
   return {
-    stage: full ? 'full' : 'beginner',
     league,
     survival,
-    showMenuExtras: full,
-    hasTiles: league === 'tile' || survival === 'tile',
+    flocks,
+    showMenuExtras: experienced,
+    dashboard: open || !!input.inLeague || !!input.inFlock,
+    hasLocked: [league, survival, flocks].includes('locked'),
     // Only an earned unlock is celebrated; flipping the switch yourself needs no banner.
-    showUnlockBanner: experienced && !input.unlockSeen,
+    showUnlockBanner: earned && !input.unlockSeen,
   };
 }
 

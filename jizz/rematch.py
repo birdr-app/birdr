@@ -36,4 +36,17 @@ def create_rematch_game(game_token: str, player_token: str) -> tuple:
         language=old_game.language or "en",
         repeat=old_game.repeat,
     )
+    if new_game.game_type == Game.GAME_TYPE_MONTH_PRACTICE:
+        _set_month_birds(new_game, old_game, player)
     return new_game, player
+
+
+def _set_month_birds(new_game: Game, old_game: Game, player: Player) -> None:
+    """Play again asks the month's birds still to learn, which the last round may have changed."""
+    from jizz.services.month_birds import PRACTICE_LENGTH, month_bird_ids, practice_targets
+
+    ids = month_bird_ids(new_game.country_id)
+    targets = practice_targets(player.user, ids) if ids else list(old_game.mixup_species.all())
+    new_game.mixup_species.set(targets)
+    new_game.length = min(len(targets), PRACTICE_LENGTH)
+    new_game.save(update_fields=['length'])

@@ -609,3 +609,9 @@ export function countryCodeToFlag(rawCode: string): string {
   if (c1 < 0 || c1 > 25 || c2 < 0 || c2 > 25) return code;
   return String.fromCodePoint(base + c1, base + c2);
 }
+
+/** The player's challenges, or none when there is no one to ask for yet. */
+export async function findBirdrJourneys(): Promise<BirdrJourneyListItem[]> {
+  if (!canQueryBirdrJourney()) return [];
+  return listBirdrJourneys().catch(() => []);
+}

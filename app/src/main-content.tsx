@@ -71,6 +71,7 @@ import { TripEndemicsPage } from "./pages/trip/endemics"
 import { TripFamiliesPage } from "./pages/trip/families"
 import { TripLookalikesPage } from "./pages/trip/lookalikes"
 import { TripUnitPage } from "./pages/trip/unit"
+import { TripTestPage } from "./pages/trip/test"
 import { SurvivalPlayPage } from "./pages/survival/play"
 import { SurvivalResultPage } from "./pages/survival/result"
 import { SurvivalHiscoresPage } from "./pages/survival/hiscores"
@@ -205,6 +206,7 @@ export const MainContent = () => {
             <Route path="/trips/:country/endemics" element={<TripEndemicsPage />} />
             <Route path="/trips/:country/lookalikes" element={<TripLookalikesPage />} />
             <Route path="/trips/:country/units/:slug" element={<TripUnitPage />} />
+            <Route path="/trips/:country/test/:mode" element={<TripTestPage />} />
             <Route path="/survival" element={<SurvivalStartPage />} />
             <Route path="/survival/play" element={<SurvivalPlayPage />} />
             <Route path="/survival/result" element={<SurvivalResultPage />} />

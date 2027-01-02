@@ -1,40 +1,50 @@
-import { EXPERIENCED_AFTER, modeVisibility } from '../core/game-modes';
+import { COMPETE_AFTER, EXPERIENCED_AFTER, modeVisibility } from '../core/game-modes';
 
 const beginner = { gamesPlayed: 0, showAll: false, inLeague: false, playedSurvival: false };
 
 describe('modeVisibility', () => {
-  it('keeps a new player simple', () => {
+  it('gives a new player Learn and Practise only', () => {
     expect(modeVisibility(beginner)).toEqual({
-      stage: 'beginner',
-      league: 'tile',
-      survival: 'tile',
+      league: 'locked',
+      survival: 'locked',
+      flocks: 'locked',
       showMenuExtras: false,
-      hasTiles: true,
+      hasLocked: true,
+      dashboard: false,
       showUnlockBanner: false,
     });
   });
 
-  it('shows modes you already use full size', () => {
+  it('turns into a dashboard for regulars and for league or flock members', () => {
+    expect(modeVisibility({ ...beginner, gamesPlayed: COMPETE_AFTER }).dashboard).toBe(true);
+    expect(modeVisibility({ ...beginner, inLeague: true }).dashboard).toBe(true);
+    expect(modeVisibility({ ...beginner, inFlock: true }).dashboard).toBe(true);
+    expect(modeVisibility({ ...beginner, playedSurvival: true }).dashboard).toBe(false);
+  });
+
+  it('keeps modes the player already uses', () => {
     const v = modeVisibility({ ...beginner, inLeague: true, playedSurvival: true });
-    expect([v.league, v.survival]).toEqual(['full', 'full']);
-    expect(v.stage).toBe('beginner');
-    expect(v.showMenuExtras).toBe(false);
+    expect([v.league, v.survival, v.flocks]).toEqual(['full', 'full', 'locked']);
+    expect(modeVisibility({ ...beginner, inFlock: true }).flocks).toBe('full');
   });
 
-  it(`unlocks after ${EXPERIENCED_AFTER} finished games, with a one-time banner`, () => {
-    const v = modeVisibility({ ...beginner, gamesPlayed: EXPERIENCED_AFTER });
-    expect(v.stage).toBe('full');
-    expect([v.league, v.survival]).toEqual(['full', 'full']);
-    expect(v.showMenuExtras).toBe(true);
+  it('adds menu extras first, then the ways to compete', () => {
+    const early = modeVisibility({ ...beginner, gamesPlayed: EXPERIENCED_AFTER });
+    expect([early.showMenuExtras, early.league]).toEqual([true, 'locked']);
+    expect(modeVisibility({ ...beginner, gamesPlayed: COMPETE_AFTER - 1 }).hasLocked).toBe(true);
+    const v = modeVisibility({ ...beginner, gamesPlayed: COMPETE_AFTER });
+    expect([v.league, v.survival, v.flocks]).toEqual(['full', 'full', 'full']);
     expect(v.showUnlockBanner).toBe(true);
-    expect(modeVisibility({ ...beginner, gamesPlayed: EXPERIENCED_AFTER, unlockSeen: true }).showUnlockBanner).toBe(false);
-    expect(modeVisibility({ ...beginner, gamesPlayed: EXPERIENCED_AFTER - 1 }).stage).toBe('beginner');
   });
 
-  it('shows everything full size when you choose to', () => {
+  it('keeps them for players who were already shown them', () => {
+    const v = modeVisibility({ ...beginner, gamesPlayed: 5, unlockSeen: true });
+    expect([v.league, v.hasLocked, v.showUnlockBanner]).toEqual(['full', false, false]);
+  });
+
+  it('shows everything when you choose to, without a banner', () => {
     const v = modeVisibility({ ...beginner, showAll: true });
-    expect([v.league, v.survival]).toEqual(['full', 'full']);
-    expect(v.hasTiles).toBe(false);
-    expect(v.showUnlockBanner).toBe(false); // chosen, not earned
+    expect([v.league, v.hasLocked, v.showMenuExtras, v.showUnlockBanner]).toEqual(['full', false, true, false]);
   });
 });
+

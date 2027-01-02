@@ -5,7 +5,7 @@ import { NativeStackNavigationProp } from '@react-navigation/native-stack';
 import { useAuth } from '../context/AuthContext';
 import { useProfile } from '../context/ProfileContext';
 import { useTranslation } from '../i18n/TranslationContext';
-import { getChallengeCountryName, getCountryDisplayName } from '../i18n/countryNames';
+import { getCountryDisplayName } from '../i18n/countryNames';
 import { loadUpdates, UpdateListItem } from '../api/updates';
 import { UpdateListItemCard } from '../components/UpdateListItemCard';
 import {
@@ -13,14 +13,31 @@ import {
   getStoredBirdrJourneyCountryCode,
   type BirdrJourneyListItem,
 } from '../api/birdrJourney';
-import { BirdrLevelImage } from '../components/BirdrLevelImage';
+import { loadCountries, type Country } from '../api/countries';
+import { AppIcon } from '../components/AppIcon';
 import { GameArtImage } from '../components/GameArtImage';
 import { colors } from '../theme';
 import { getMoodImage } from '../constants/birdrMoodImages';
-import { getStartGameImage, getSurvivalImage } from '../constants/birdrFlockImages';
+import { getStartGameImage } from '../constants/birdrFlockImages';
 import { useVisualStyle } from '../context/VisualStyleContext';
+import { useGame } from '../context/GameContext';
 import { useGameModes } from '../context/GameModesContext';
 import { modeVisibility } from '../game/gameModes';
+import { TRIP_LOCALES } from '../api/trip';
+import { DashTile, HomeSwitch, TrickyTile } from '../components/HomeDashboard';
+import { ChallengeCard } from '../components/ChallengeCard';
+import { TripSection } from '../components/TripSection';
+import { CourseCard } from '../components/CourseCard';
+import type { PlayLevel } from '../game/playLevel';
+import { useMyHighscore } from '../components/useMyHighscore';
+import { HomeCountryShortcut } from '../components/HomeCountryShortcut';
+import { shortRegionName } from '../lib/countryGroups';
+import { MonthBirdsCard } from '../components/MonthBirdsCard';
+import { loadCurrentTrip, saveCurrentTrip, tripFlag, type CurrentTrip } from '../lib/currentTrip';
+import { TrickyBirdsCard } from '../components/TrickyBirdsCard';
+import { listFlocks, pickMainFlock, type Flock } from '../api/flocks';
+import { FlockHomeCard } from '../components/FlockHomeCard';
+import { useSurvivalHint } from '../components/useSurvivalHint';
 import { FeedbackForm } from '../components/FeedbackForm';
 import { isNewVisitor, sawOnboarding } from '../lib/onboarding';
 import { useSoftUpdateAvailable } from '../hooks/useSoftUpdateAvailable';
@@ -31,19 +48,10 @@ import {
   getChallengeTimeRemaining,
 } from '../utils/challengeCountdown';
 
-function levelTitle(
-  level: { title: string; title_nl?: string } | null | undefined,
-  locale: string
-): string {
-  if (!level) return '';
-  if (locale === 'nl' && level.title_nl?.trim()) return level.title_nl;
-  return level.title;
-}
-
 type RootStackParamList = {
   Home: undefined;
   Start: undefined;
-  Scores: undefined;
+  Scores: { countryCode?: string; playLevel?: PlayLevel; length?: string; media?: string } | undefined;
   BirdrJourneyIntro: undefined;
   BirdrJourneyProgress: { countryCode: string };
   Course: undefined;
@@ -53,36 +61,22 @@ type RootStackParamList = {
   Help: undefined;
   Login: undefined;
   SurvivalStart: undefined;
+  TripList: undefined;
+  FlockList: undefined;
+  FlockIntro: undefined;
   SurvivalScores: { countryCode?: string } | undefined;
   League: { countryCode?: string } | undefined;
 };
 
-function ModeTile({
-  label,
-  art,
-  tileStyle,
-  onPress,
-  testID,
-}: {
-  label: string;
-  art: React.ReactNode;
-  tileStyle: object;
-  onPress: () => void;
-  testID: string;
-}) {
+/** Heading of one of the three ways to use the app: learn, practise, compete. */
+function SectionHeader({ title, aside }: { title: string; aside?: React.ReactNode }) {
   return (
-    <TouchableOpacity
-      style={[styles.modeTile, tileStyle]}
-      onPress={onPress}
-      testID={testID}
-      accessibilityRole="button"
-      accessibilityLabel={label}
-    >
-      {art}
-      <Text style={styles.modeTileLabel} numberOfLines={2}>
-        {label}
-      </Text>
-    </TouchableOpacity>
+    <View style={styles.sectionHeader}>
+      <View style={styles.sectionHeaderText}>
+        <Text style={styles.sectionTitle} accessibilityRole="header">{title}</Text>
+      </View>
+      {aside}
+    </View>
   );
 }
 
@@ -95,11 +89,29 @@ export function HomeScreen() {
   const softUpdate = useSoftUpdateAvailable();
   const [updates, setUpdates] = useState<UpdateListItem[]>([]);
   const [activeJourney, setActiveJourney] = useState<BirdrJourneyListItem | null>(null);
-  const [journeyLoading, setJourneyLoading] = useState(true);
   const [leagueDetail, setLeagueDetail] = useState<LeagueDetail | null>(null);
   const [leagueSuggested, setLeagueSuggested] = useState<LeagueCountry | null>(null);
   const [leagueLoaded, setLeagueLoaded] = useState(false);
   const gameModes = useGameModes();
+  const { country } = useGame();
+  const homeCountry = profile?.country_code?.toUpperCase();
+  // The country the learn section is about: your profile's, or else the one you play in.
+  const learnCountry = homeCountry ?? (country?.code?.toUpperCase() || undefined);
+  const [countries, setCountries] = useState<Country[]>([]);
+  useEffect(() => {
+    loadCountries().then(setCountries).catch(() => {});
+  }, []);
+  const countryName = (code: string | undefined) =>
+    code ? shortRegionName(getCountryDisplayName(countries.find((c) => c.code === code) ?? country, locale)) : '';
+  const survival = useSurvivalHint(homeCountry);
+  const highscore = useMyHighscore(homeCountry);
+  // Once you have a streak it takes the heart's place.
+  const survivalBest = survival.best ? (
+    <Text style={styles.survivalBest} accessibilityLabel={survival.bestLabel}>{survival.best}</Text>
+  ) : undefined;
+  const [inFlock, setInFlock] = useState(false);
+  const [mainFlock, setMainFlock] = useState<Flock | null>(null);
+  const [currentTrip, setCurrentTrip] = useState<CurrentTrip | null>(null);
   // 'checking' keeps the full page from flashing up before a first visit moves to Welcome.
   const [visit, setVisit] = useState<'checking' | 'welcomed' | 'returning'>('checking');
 
@@ -141,7 +153,6 @@ export function HomeScreen() {
   }, []);
 
   const loadActiveJourney = useCallback(async () => {
-    setJourneyLoading(true);
     try {
       const storedCountry = await getStoredBirdrJourneyCountryCode();
       const journey = await findInProgressBirdrJourney([
@@ -151,8 +162,6 @@ export function HomeScreen() {
       setActiveJourney(journey);
     } catch {
       setActiveJourney(null);
-    } finally {
-      setJourneyLoading(false);
     }
   }, [profile?.country_code, profileReady, isAuthenticated]);
 
@@ -161,7 +170,19 @@ export function HomeScreen() {
       loadUpdates(undefined, locale).then(setUpdates).catch(() => {});
       loadActiveJourney();
       void loadLeagueSummary();
-    }, [loadActiveJourney, loadLeagueSummary, locale])
+      void loadCurrentTrip().then(setCurrentTrip);
+      if (isAuthenticated) {
+        listFlocks()
+          .then(async (flocks) => {
+            setInFlock(flocks.length > 0);
+            setMainFlock(await pickMainFlock(flocks));
+          })
+          .catch(() => {});
+      } else {
+        setInFlock(false);
+        setMainFlock(null);
+      }
+    }, [loadActiveJourney, loadLeagueSummary, locale, isAuthenticated])
   );
 
   useEffect(() => {
@@ -172,19 +193,6 @@ export function HomeScreen() {
       loadActiveJourney();
     }
   }, [isAuthenticated, profileReady, profile?.country_code, loadActiveJourney]);
-
-  const goJourneyProgress = () => {
-    if (!activeJourney?.country?.code) return;
-    navigation.navigate('BirdrJourneyProgress', { countryCode: activeJourney.country.code });
-  };
-
-  const countryCode = activeJourney?.country?.code ?? '';
-  const countryLabel = activeJourney?.country
-    ? getChallengeCountryName(activeJourney.country, locale)
-    : '';
-  const flag = leagueFlag(countryCode);
-  const currentLevelTitle = levelTitle(activeJourney?.current_level, locale);
-  // The beginners course is written in Dutch, so only the Dutch app offers it for now.
 
   const leagueToday = leagueDetail?.today;
   const needsCountdown = !!leagueToday && !leagueToday.played;
@@ -222,6 +230,7 @@ export function HomeScreen() {
     gamesPlayed: gameModes.gamesPlayed,
     showAll: gameModes.showAll,
     inLeague: !!leagueDetail,
+    inFlock,
     hasJourney: !!activeJourney,
     playedSurvival: gameModes.playedSurvival,
     isAuthenticated,
@@ -248,15 +257,19 @@ export function HomeScreen() {
       style={styles.survivalHeroButton}
       onPress={() => navigation.navigate('SurvivalStart')}
       testID="home.survival"
-      accessibilityLabel={`${t('survival')}, ${t('survival_home_hint')}`}
+      accessibilityLabel={[t('survival'), survival.best ? survival.bestLabel : '', survival.leader ?? t('survival_home_hint')].filter(Boolean).join(', ')}
     >
-      <GameArtImage source={getSurvivalImage(visualStyle)} style={styles.journeyNewHeroImage} resizeMode="contain" />
+      {survivalBest ? (
+        <Text style={[styles.survivalBest, styles.survivalBestOnDark]}>{survival.best}</Text>
+      ) : (
+        <AppIcon name="survival" color="#fff" />
+      )}
       <View style={styles.journeyHeroText}>
         <Text style={styles.journeyHeroLevel} numberOfLines={2}>
           {t('survival')}
         </Text>
-        <Text style={styles.survivalHeroHint} numberOfLines={2}>
-          {t('survival_home_hint')}
+        <Text style={styles.survivalHeroHint} numberOfLines={3}>
+          {survival.leader ?? t('survival_home_hint')}
         </Text>
       </View>
     </TouchableOpacity>
@@ -272,7 +285,7 @@ export function HomeScreen() {
       testID="home.league"
       accessibilityLabel={`${leagueTitle}, ${leagueStatusLine}`}
     >
-      <Text style={styles.leagueHeroEmoji}>{leagueToday?.played ? '⭐' : '🏆'}</Text>
+      <AppIcon name={leagueToday?.played ? 'star' : 'trophy'} color="#fff" />
       <View style={styles.journeyHeroText}>
         <Text style={styles.journeyHeroLevel} numberOfLines={2}>
           {leagueTitle}
@@ -285,11 +298,40 @@ export function HomeScreen() {
   );
 
 
+  const startCard = (
+    <TouchableOpacity
+      style={styles.startHeroButton}
+      onPress={() => navigation.navigate('Start')}
+      testID="home.startNewGame"
+      accessibilityLabel={t('start_new_game')}
+    >
+      <GameArtImage
+        source={getStartGameImage(visualStyle)}
+        style={styles.startHeroImage}
+        resizeMode="contain"
+      />
+      <View style={styles.startHeroText}>
+        <Text style={styles.startHeroTitle}>{t('start_new_game')}</Text>
+        <Text style={styles.startHeroHint}>{t('start_game_home_hint')}</Text>
+      </View>
+    </TouchableOpacity>
+  );
+
   if (visit === 'checking') return <View style={styles.container} />;
 
   // Until the first finished game, someone who came through Welcome gets one thing to do.
   const newcomer =
     visit === 'welcomed' && gameModes.gamesPlayed === 0 && !gameModes.showAll && !leagueDetail && !activeJourney;
+
+  // A trip you opened gets its own tab next to home.
+  const trip = !newcomer && TRIP_LOCALES.includes(locale) ? currentTrip : null;
+  const tripTab = trip?.tab === 'trip';
+  const changeTrip = (value: CurrentTrip | null) => {
+    setCurrentTrip(value);
+    void saveCurrentTrip(value);
+  };
+  const dashboard = !newcomer && !modesLoading && modes.dashboard;
+  const language = (profile?.language?.trim() || locale).toLowerCase();
 
   return (
     <ScrollView style={styles.container} contentContainerStyle={styles.content}>
@@ -336,32 +378,191 @@ export function HomeScreen() {
           </TouchableOpacity>
         </View>
       )}
-      <TouchableOpacity
-        style={styles.startHeroButton}
-        onPress={() => navigation.navigate('Start')}
-        testID="home.startNewGame"
-        accessibilityLabel={t('start_new_game')}
-      >
-        <GameArtImage
-          source={getStartGameImage(visualStyle)}
-          style={styles.startHeroImage}
-          resizeMode="contain"
+      {trip && (
+        <HomeSwitch
+          tab={trip.tab}
+          homeLabel={`${homeCountry ? `${leagueFlag(homeCountry)} ` : ''}${t('home_tab_home')}`}
+          tripLabel={`${tripFlag(trip.country)} ${t('home_tab_trip')}`}
+          onChange={(tab) => changeTrip({ ...trip, tab })}
         />
-        <View style={styles.startHeroText}>
-          <Text style={styles.startHeroTitle}>{t('start_new_game')}</Text>
-          <Text style={styles.startHeroHint}>{t('start_game_home_hint')}</Text>
-        </View>
-      </TouchableOpacity>
-
-      {newcomer ? (
+      )}
+      {trip && tripTab ? (
+        <TripSection
+          country={trip.country}
+          onSwitch={(code) => changeTrip({ country: code, tab: 'trip' })}
+          onRemove={() => changeTrip(null)}
+        />
+      ) : (
         <>
-          <TouchableOpacity
-            style={styles.ghostButton}
-            onPress={() => navigation.navigate('Welcome' as never)}
-            testID="home.checkLevel"
-          >
-            <Text style={styles.ghostButtonText}>{t('onb_check_level')}</Text>
-          </TouchableOpacity>
+      <SectionHeader
+        title={countryName(learnCountry) || t('home_learn')}
+        aside={learnCountry ? <HomeCountryShortcut countryCode={learnCountry} /> : null}
+      />
+      <CourseCard
+        countryCode={learnCountry}
+        fallback={
+          learnCountry ? (
+            <ChallengeCard countryCode={learnCountry} countryName={countryName(learnCountry)} />
+          ) : (
+            <TouchableOpacity
+              style={[styles.journeyHeroButton, styles.learnLast]}
+              onPress={() => navigation.navigate('BirdrJourneyIntro')}
+              testID="home.birdrJourney"
+              accessibilityLabel={`${t('country_challenge')}, ${t('country_challenge_new_improved')}`}
+            >
+              <GameArtImage source={getMoodImage('success', visualStyle)} style={styles.journeyNewHeroImage} resizeMode="contain" />
+              <View style={styles.journeyHeroText}>
+                <Text style={styles.journeyHeroLevel} numberOfLines={2}>{t('country_challenge')}</Text>
+                <Text style={styles.journeyHeroHint} numberOfLines={2}>{t('country_challenge_new_improved')}</Text>
+              </View>
+            </TouchableOpacity>
+          )
+        }
+      />
+      {!newcomer && !trip && TRIP_LOCALES.includes(locale) && (
+        <TouchableOpacity
+          style={[styles.outlineCard, styles.learnLast]}
+          onPress={() => navigation.navigate('TripList')}
+          testID="home.trips"
+          accessibilityRole="button"
+          accessibilityLabel={`${t('trip_title')}, ${t('trip_home_hint')}`}
+        >
+          <AppIcon name="trip" />
+          <View style={styles.journeyHeroText}>
+            <Text style={styles.outlineCardTitle}>{t('trip_title')}</Text>
+            <Text style={styles.outlineCardHint}>{t('trip_home_hint')}</Text>
+          </View>
+        </TouchableOpacity>
+      )}
+      <SectionHeader title={t('home_practise')} />
+      {dashboard ? (
+        <View style={styles.tileStack}>
+          <DashTile
+            wide
+            icon="play"
+            title={t('home_quick_game')}
+            tone="brown"
+            art={<GameArtImage source={getStartGameImage(visualStyle)} style={styles.quickGameImage} resizeMode="contain" />}
+            hint={t('start_game_home_hint')}
+            onPress={() => navigation.navigate('Start')}
+            testID="home.startNewGame"
+          />
+          {isAuthenticated && gameModes.showMenuExtras ? (
+            <TrickyTile countryCode={homeCountry} language={language} />
+          ) : null}
+        </View>
+      ) : (
+        <>
+          {!newcomer && isAuthenticated && gameModes.showMenuExtras && (
+            <TrickyBirdsCard countryCode={homeCountry} language={language} />
+          )}
+          {startCard}
+        </>
+      )}
+      {dashboard && isAuthenticated && homeCountry ? <MonthBirdsCard countryCode={homeCountry} /> : null}
+      {newcomer ? (
+        <TouchableOpacity
+          style={styles.ghostButton}
+          onPress={() => navigation.navigate('Welcome' as never)}
+          testID="home.checkLevel"
+        >
+          <Text style={styles.ghostButtonText}>{t('onb_check_level')}</Text>
+        </TouchableOpacity>
+      ) : (
+        <>
+      {!modesLoading && (modes.survival === 'full' || modes.league === 'full' || modes.flocks === 'full') && (
+        <SectionHeader title={t('home_compete')} />
+      )}
+      <View style={styles.secondaryHeroColumn}>
+        {modesLoading ? (
+          <View style={styles.secondaryLoadingWrap}>
+            <ActivityIndicator size="small" color={colors.primary[500]} />
+          </View>
+        ) : (
+          <>
+            {dashboard ? (
+              <>
+                {modes.league === 'full' && leagueCard}
+                {mainFlock && modes.flocks === 'full' ? <FlockHomeCard flock={mainFlock} /> : null}
+                <View style={styles.tileRow}>
+                  {modes.survival === 'full' && (
+                    <DashTile
+                      icon="survival"
+                      title={t('survival')}
+                      art={survivalBest}
+                      hint={survival.leader}
+                      onPress={() => navigation.navigate('SurvivalStart')}
+                      testID="home.survival"
+                    />
+                  )}
+                  {modes.flocks === 'full' && !mainFlock && (
+                    <DashTile
+                      icon="flock"
+                      title={t('flocks')}
+                      onPress={() => navigation.navigate(isAuthenticated ? 'FlockList' : 'FlockIntro')}
+                      testID="home.flocks"
+                    />
+                  )}
+                  <DashTile
+                    icon="trophy"
+                    title={t('home_highscores')}
+                    art={highscore ? <Text style={styles.survivalBest}>#{highscore.rank}</Text> : undefined}
+                    hint={highscore ? `${leagueFlag(homeCountry)} ${t(highscore.play_level)} · ${highscore.length}` : undefined}
+                    onPress={() =>
+                      navigation.navigate(
+                        'Scores',
+                        homeCountry
+                          ? {
+                              countryCode: homeCountry,
+                              ...(highscore && {
+                                playLevel: highscore.play_level,
+                                length: String(highscore.length),
+                                media: highscore.media,
+                              }),
+                            }
+                          : undefined
+                      )
+                    }
+                    testID="home.highscores"
+                  />
+                </View>
+              </>
+            ) : (
+              <>
+                {modes.survival === 'full' && survivalCard}
+                {modes.league === 'full' && leagueCard}
+                {modes.flocks === 'full' && mainFlock ? <FlockHomeCard flock={mainFlock} /> : null}
+                {modes.flocks === 'full' && !mainFlock && (
+                  <TouchableOpacity
+                    style={styles.outlineCard}
+                    onPress={() => navigation.navigate(isAuthenticated ? 'FlockList' : 'FlockIntro')}
+                    testID="home.flocks"
+                    accessibilityRole="button"
+                    accessibilityLabel={`${t('flocks')}, ${t('flocks_home_my_cta')}`}
+                  >
+                    <AppIcon name="flock" />
+                    <View style={styles.journeyHeroText}>
+                      <Text style={styles.outlineCardTitle}>{t('flocks')}</Text>
+                      <Text style={styles.outlineCardHint}>{t('flocks_home_my_cta')}</Text>
+                    </View>
+                  </TouchableOpacity>
+                )}
+              </>
+            )}
+          </>
+        )}
+      </View>
+      {newcomer || (!modesLoading && modes.hasLocked) ? (
+        <View style={styles.lockedNote}>
+          {modes.hasLocked && (
+            <Text style={styles.lockedText}>
+              {t(
+                modes.survival === 'locked' && modes.league === 'locked' && modes.flocks === 'locked'
+                  ? 'home_locked_all'
+                  : 'home_locked_more'
+              )}
+            </Text>
+          )}
           <TouchableOpacity
             style={styles.showAllLink}
             onPress={() => gameModes.setShowAll(true)}
@@ -370,121 +571,14 @@ export function HomeScreen() {
           >
             <Text style={styles.showAllLinkText}>{t('show_all_game_modes')}</Text>
           </TouchableOpacity>
-        </>
-      ) : (
-        <>
-      <View style={styles.secondaryHeroColumn}>
-        {journeyLoading ? (
-          <View style={styles.secondaryLoadingWrap}>
-            <ActivityIndicator size="small" color={colors.primary[500]} />
-          </View>
-        ) : activeJourney ? (
-          <TouchableOpacity
-            style={styles.journeyHeroButton}
-            onPress={goJourneyProgress}
-            testID="home.birdrJourneyContinue"
-            accessibilityLabel={`${t('country_challenge')}, ${currentLevelTitle}, ${countryLabel}`}
-          >
-            <BirdrLevelImage
-              iconUrl={activeJourney.current_level?.icon_url}
-              sequence={activeJourney.current_level?.sequence}
-              variant="current"
-              size={56}
-              framed={false}
-            />
-            <View style={styles.journeyHeroText}>
-              <Text style={styles.journeyHeroLevel} numberOfLines={2}>
-                {currentLevelTitle || t('country_challenge')}
-              </Text>
-              <Text style={styles.journeyHeroCountry} numberOfLines={1}>
-                {flag ? `${flag} ` : ''}{countryLabel}
-              </Text>
-            </View>
-          </TouchableOpacity>
-        ) : (
-          <TouchableOpacity
-            style={styles.journeyHeroButton}
-            onPress={() => navigation.navigate('BirdrJourneyIntro')}
-            testID="home.birdrJourney"
-            accessibilityLabel={`${t('country_challenge')}, ${t('country_challenge_new_improved')}`}
-          >
-            <GameArtImage source={getMoodImage('success', visualStyle)} style={styles.journeyNewHeroImage} resizeMode="contain" />
-            <View style={styles.journeyHeroText}>
-              <Text style={styles.journeyHeroLevel} numberOfLines={2}>
-                {t('country_challenge')}
-              </Text>
-              <Text style={styles.journeyHeroHint} numberOfLines={2}>
-                {t('country_challenge_new_improved')}
-              </Text>
-            </View>
-          </TouchableOpacity>
-        )}
-
-        {modesLoading ? (
-          <View style={styles.secondaryLoadingWrap}>
-            <ActivityIndicator size="small" color={colors.primary[500]} />
-          </View>
-        ) : (
-          <>
-            {modes.survival === 'full' && survivalCard}
-            {modes.league === 'full' && leagueCard}
-            {modes.hasTiles && (
-              <View style={styles.moreModes}>
-                <Text style={styles.moreModesTitle}>{t('more_ways_to_play')}</Text>
-                <View style={styles.modeTileRow}>
-                  {modes.survival === 'tile' && (
-                    <ModeTile
-                      testID="home.survivalTile"
-                      label={t('survival')}
-                      tileStyle={styles.survivalTile}
-                      art={<GameArtImage source={getSurvivalImage(visualStyle)} style={styles.modeTileImage} resizeMode="contain" />}
-                      onPress={() => navigation.navigate('SurvivalStart')}
-                    />
-                  )}
-                  {modes.league === 'tile' && (
-                    <ModeTile
-                      testID="home.leagueTile"
-                      label={t('league')}
-                      tileStyle={styles.leagueTile}
-                      art={<Text style={styles.modeTileEmoji}>🏆</Text>}
-                      onPress={goLeague}
-                    />
-                  )}
-                </View>
-                {modes.stage === 'beginner' && (
-                  <TouchableOpacity
-                    style={styles.showAllLink}
-                    onPress={() => gameModes.setShowAll(true)}
-                    testID="home.showAllModes"
-                    accessibilityRole="button"
-                  >
-                    <Text style={styles.showAllLinkText}>{t('show_all_game_modes')}</Text>
-                  </TouchableOpacity>
-                )}
-              </View>
-            )}
-          </>
-        )}
-      </View>
-      <TouchableOpacity
-        style={styles.coursesLink}
-        onPress={() => navigation.navigate('Courses')}
-        testID="home.courses"
-        accessibilityRole="button"
-        accessibilityLabel={`${t('courses_title')} (${t('beta')}): ${t('courses_home_hint')}`}
-      >
-        <View style={styles.coursesLinkBody}>
-          <Text style={styles.coursesLinkText} numberOfLines={1}>
-            <Text style={styles.coursesLinkTitle}>{t('courses_title')}</Text>
-            {'  ·  '}
-            {t('courses_home_hint')}
-          </Text>
-          <View style={styles.coursesBeta}>
-            <Text style={styles.coursesBetaText}>{t('beta')}</Text>
-          </View>
         </View>
-        <Text style={styles.coursesLinkChevron}>›</Text>
-      </TouchableOpacity>
+      ) : null}
+        </>
+      )}
+        </>
+      )}
+      {!newcomer && (
+        <>
       <FeedbackForm />
       {updates.length > 0 && (
         <UpdateListItemCard
@@ -587,6 +681,9 @@ const styles = StyleSheet.create({
     borderWidth: 2,
     borderColor: colors.primary[400],
   },
+  quickGameImage: { width: 72, height: 72 },
+  survivalBest: { fontSize: 40, lineHeight: 48, minWidth: 56, textAlign: 'center', fontWeight: '800', color: colors.primary[800] },
+  survivalBestOnDark: { color: '#fff' },
   startHeroImage: {
     width: 88,
     height: 88,
@@ -692,50 +789,6 @@ const styles = StyleSheet.create({
     color: colors.primary[200],
     lineHeight: 20,
   },
-  coursesLink: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    justifyContent: 'space-between',
-    gap: 8,
-    paddingVertical: 11,
-    paddingHorizontal: 14,
-    marginBottom: 12,
-    borderRadius: 12,
-    backgroundColor: colors.primary[200],
-  },
-  coursesLinkBody: {
-    flex: 1,
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: 8,
-    minWidth: 0,
-  },
-  coursesBeta: {
-    paddingHorizontal: 6,
-    paddingVertical: 2,
-    borderRadius: 4,
-    backgroundColor: colors.primary[500],
-  },
-  coursesBetaText: {
-    fontSize: 10,
-    fontWeight: '800',
-    letterSpacing: 0.5,
-    textTransform: 'uppercase',
-    color: '#fff',
-  },
-  coursesLinkText: {
-    flexShrink: 1,
-    fontSize: 14,
-    color: colors.primary[700],
-  },
-  coursesLinkTitle: {
-    fontWeight: '700',
-    color: colors.primary[800],
-  },
-  coursesLinkChevron: {
-    fontSize: 20,
-    color: colors.primary[400],
-  },
   unlockBanner: {
     flexDirection: 'row',
     alignItems: 'center',
@@ -760,51 +813,67 @@ const styles = StyleSheet.create({
     fontWeight: '700',
     color: '#8A4A12',
   },
-  moreModes: {
+  sectionHeaderText: { flex: 1 },
+  sectionHeader: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    marginTop: 8,
+    marginBottom: 10,
+  },
+  sectionTitle: {
+    fontSize: 20,
+    fontWeight: '800',
+    color: colors.primary[800],
+  },
+  outlineCard: {
     width: '100%',
-    marginTop: 4,
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 12,
+    backgroundColor: '#fff',
+    paddingVertical: 12,
+    paddingHorizontal: 16,
+    borderRadius: 16,
+    borderWidth: 2,
+    borderColor: colors.secondary[300],
   },
-  moreModesTitle: {
-    fontSize: 15,
+  outlineCardTitle: {
+    fontSize: 18,
     fontWeight: '700',
-    color: colors.primary[700],
-    marginBottom: 8,
+    color: colors.primary[800],
+    lineHeight: 22,
+    marginBottom: 2,
   },
-  modeTileRow: {
+  outlineCardHint: {
+    fontSize: 14,
+    fontWeight: '600',
+    color: colors.primary[700],
+    lineHeight: 20,
+  },
+  learnLast: {
+    marginBottom: 12,
+  },
+  tileStack: { gap: 10, marginBottom: 14 },
+  tileRow: {
     flexDirection: 'row',
     gap: 10,
+    marginBottom: 14,
   },
-  modeTile: {
-    flex: 1,
-    alignItems: 'center',
-    gap: 6,
-    paddingVertical: 12,
-    paddingHorizontal: 6,
-    borderRadius: 14,
+  lockedNote: {
     borderWidth: 2,
-    borderColor: colors.primary[400],
+    borderStyle: 'dashed',
+    borderColor: colors.secondary[200],
+    borderRadius: 14,
+    paddingHorizontal: 14,
+    paddingTop: 12,
+    marginBottom: 12,
+    alignItems: 'center',
   },
-  survivalTile: {
-    backgroundColor: colors.primary[700],
-  },
-  leagueTile: {
-    backgroundColor: colors.primary[900],
-    borderColor: '#f59e0b',
-  },
-  modeTileImage: {
-    width: 40,
-    height: 40,
-  },
-  modeTileEmoji: {
-    fontSize: 30,
-    lineHeight: 40,
+  lockedText: {
+    fontSize: 14,
+    color: colors.primary[800],
     textAlign: 'center',
-  },
-  modeTileLabel: {
-    fontSize: 13,
-    fontWeight: '700',
-    color: colors.primary[50],
-    textAlign: 'center',
+    lineHeight: 20,
   },
   showAllLink: {
     alignSelf: 'center',

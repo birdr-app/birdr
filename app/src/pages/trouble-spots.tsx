@@ -428,34 +428,29 @@ export default function TroubleSpotsPage({ scope = 'me' }: { scope?: TroubleSpot
               <Flex
                 align="center"
                 gap={3}
-                px={3}
-                py={3}
-                borderRadius="lg"
-                borderWidth="1px"
-                borderColor="primary.200"
-                bg="primary.50"
+                px={4}
+                py={4}
+                borderRadius="xl"
+                bg="secondary.700"
+                cursor="pointer"
+                onClick={() => navigate('/trouble-spots/custom')}
                 data-testid="trouble-spots-custom-create"
               >
                 <Box flex={1} minW={0}>
-                  <Text fontWeight="bold" color="primary.800">
+                  <Text fontWeight="bold" color="white">
                     <FormattedMessage
                       id="trouble_spots_custom_create"
                       defaultMessage="Create your own pick"
                     />
                   </Text>
-                  <Text fontSize="xs" color="primary.700" mt={0.5}>
+                  <Text fontSize="xs" color="secondary.100" mt={0.5}>
                     <FormattedMessage
                       id="trouble_spots_custom_intro"
                       defaultMessage="Pick 2 to 6 birds and quiz yourself on just those."
                     />
                   </Text>
                 </Box>
-                <Button
-                  size="sm"
-                  colorPalette="primary"
-                  flexShrink={0}
-                  onClick={() => navigate('/trouble-spots/custom')}
-                >
+                <Button size="sm" bg="white" color="secondary.700" _hover={{ bg: 'secondary.50' }} flexShrink={0}>
                   <FormattedMessage
                     id="trouble_spots_custom_create_button"
                     defaultMessage="Create"
@@ -467,11 +462,20 @@ export default function TroubleSpotsPage({ scope = 'me' }: { scope?: TroubleSpot
                 return (
                   <Flex
                     key={pick.key}
-                    align="flex-start"
+                    align="center"
                     gap={3}
-                    py={3}
-                    borderBottomWidth="1px"
-                    borderColor="primary.100"
+                    p={3}
+                    borderRadius="xl"
+                    borderWidth="1px"
+                    borderColor="primary.200"
+                    bg="primary.50"
+                    cursor="pointer"
+                    _hover={{ borderColor: 'primary.500' }}
+                    onClick={(e: React.MouseEvent) => {
+                      if (!(e.target as HTMLElement).closest('button') && startingCustomKey == null) {
+                        void handlePracticeCustom(pick);
+                      }
+                    }}
                   >
                     <Box flex={1} minW={0}>
                       <Text
@@ -531,7 +535,7 @@ export default function TroubleSpotsPage({ scope = 'me' }: { scope?: TroubleSpot
                 <FormattedMessage id="trouble_spots_no_species" defaultMessage="No species yet." />
               </Text>
             ) : (
-              <VStack gap={0} align="stretch">
+              <VStack gap={3} align="stretch">
                 {visibleSpecies.map((row) => {
                   const busy = startingSpeciesId === row.species_id;
                   return (
@@ -539,12 +543,15 @@ export default function TroubleSpotsPage({ scope = 'me' }: { scope?: TroubleSpot
                       key={row.species_id}
                       align="center"
                       gap={3}
-                      py={2}
-                      borderBottomWidth="1px"
-                      borderColor="primary.100"
+                    p={3}
+                    borderRadius="xl"
+                    borderWidth="1px"
+                    borderColor="primary.200"
+                    bg="primary.50"
+                      _hover={{ borderColor: 'primary.500' }}
                     >
                       <Box
-                        as={everyone ? 'div' : 'button'}
+                        as="button"
                         flex={1}
                         minW={0}
                         display="flex"
@@ -552,9 +559,11 @@ export default function TroubleSpotsPage({ scope = 'me' }: { scope?: TroubleSpot
                         gap={3}
                         textAlign="left"
                         bg="transparent"
-                        cursor={everyone ? 'default' : 'pointer'}
-                        onClick={everyone ? undefined : () =>
-                          navigate(
+                        cursor="pointer"
+                        onClick={() =>
+                          everyone
+                            ? void handlePracticeSpecies(row.species_id)
+                            : navigate(
                             `/trouble-spots/species/${row.species_id}${
                               effectiveCountryCode
                                 ? `?country=${encodeURIComponent(effectiveCountryCode)}`
@@ -613,6 +622,11 @@ export default function TroubleSpotsPage({ scope = 'me' }: { scope?: TroubleSpot
                             />
                           </Text>
                         </Box>
+                        {everyone ? null : (
+                          <Text fontSize="2xl" color="primary.500" flexShrink={0}>
+                            ›
+                          </Text>
+                        )}
                       </Box>
                       <Button
                         size="xs"
@@ -645,11 +659,20 @@ export default function TroubleSpotsPage({ scope = 'me' }: { scope?: TroubleSpot
                   return (
                     <Flex
                       key={flockKey}
-                      align="flex-start"
+                      align="center"
                       gap={3}
-                      py={3}
-                      borderBottomWidth="1px"
-                      borderColor="primary.100"
+                    p={3}
+                    borderRadius="xl"
+                    borderWidth="1px"
+                    borderColor="primary.200"
+                    bg="primary.50"
+                      cursor="pointer"
+                      _hover={{ borderColor: 'primary.500' }}
+                      onClick={(e: React.MouseEvent) => {
+                        if (!(e.target as HTMLElement).closest('button') && startingFlockKey == null) {
+                          void handlePracticeFlock(flock);
+                        }
+                      }}
                     >
                       <Box flex={1} minW={0}>
                         {flock.species.map((member) => (
@@ -699,27 +722,36 @@ export default function TroubleSpotsPage({ scope = 'me' }: { scope?: TroubleSpot
                 return (
                   <Flex
                     key={key}
-                    align="flex-start"
+                    align="center"
                     gap={3}
-                    py={3}
-                    borderBottomWidth="1px"
-                    borderColor="primary.100"
+                    p={3}
+                    borderRadius="xl"
+                    borderWidth="1px"
+                    borderColor="primary.200"
+                    bg="primary.50"
+                    _hover={{ borderColor: 'primary.500' }}
                   >
                     <Box
-                      as={everyone ? 'div' : 'button'}
+                      as="button"
                       flex={1}
                       minW={0}
                       textAlign="left"
                       bg="transparent"
-                      cursor={everyone ? 'default' : 'pointer'}
+                      cursor="pointer"
                       border="none"
                       p={0}
-                      onClick={everyone ? undefined : () =>
-                        navigate(`/trouble-spots/pair/${pair.low_id}/${pair.high_id}${countryQuery}`, {
+                      display="flex"
+                      alignItems="center"
+                      gap={3}
+                      onClick={() =>
+                        everyone
+                          ? void handlePracticePair(pair)
+                          : navigate(`/trouble-spots/pair/${pair.low_id}/${pair.high_id}${countryQuery}`, {
                           state: { pair },
                         })
                       }
                     >
+                      <Box flex={1} minW={0}>
                       <Flex align="flex-start" gap={2} flexWrap="wrap" mb={1}>
                         <Text fontWeight="semibold">
                           {pairDisplayName(
@@ -764,6 +796,12 @@ export default function TroubleSpotsPage({ scope = 'me' }: { scope?: TroubleSpot
                           values={{ count: pair.total_wrong }}
                         />
                       </Text>
+                      </Box>
+                      {everyone ? null : (
+                        <Text fontSize="2xl" color="primary.500" flexShrink={0}>
+                          ›
+                        </Text>
+                      )}
                     </Box>
                     <Button
                       size="sm"
