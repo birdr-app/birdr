@@ -238,10 +238,14 @@ def sync_regions(country, code):
                 species_id__in=ids,
             ).values_list('species_id', 'status', 'frequency', 'frequency_pct')
         }
+    # eBird lists every escaped cage bird too. A region's species that its country does not
+    # list is therefore not assumed to be native, which keeps it out of the quizzes. Without
+    # country rows there is nothing to compare with.
+    parent_has_list = bool(parent_id) and CountrySpecies.objects.filter(country_id=parent_id).exists()
     specs = []
     for species_id in ids:
         parent_row = parent_attrs.get(species_id)
-        status = 'native'
+        status = 'uncertain' if parent_has_list and not parent_row else 'native'
         frequency = None
         frequency_pct = None
         if parent_row:
