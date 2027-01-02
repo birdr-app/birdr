@@ -195,6 +195,18 @@ const HomePage = () => {
   const homeCountry = isAuthenticated ? profile?.country_code?.toUpperCase() : undefined;
   const language = (profile?.language || player?.language || locale).toLowerCase();
 
+  // A challenge you are busy with stays on home, whichever country the Learn section shows.
+  const challengeCard = activeJourney ? (
+    <ChallengeCard
+      key={activeJourney.country.code}
+      countryCode={activeJourney.country.code}
+      countryName={countryName(activeJourney.country.code)}
+      locale={locale}
+    />
+  ) : null;
+  // The Learn country's own card already shows a challenge of that country.
+  const otherChallengeCard = activeJourney?.country.code === learnCountry ? null : challengeCard;
+
   return (
     <Page>
       <Page.Header>
@@ -253,8 +265,10 @@ const HomePage = () => {
               <CourseCard
                 countryCode={learnCountry}
                 locale={locale}
+                beside={challengeCard}
                 fallback={
-                  learnCountry ? (
+                  <>
+                  {learnCountry ? (
                     <ChallengeCard countryCode={learnCountry} countryName={countryName(learnCountry)} locale={locale} />
                   ) : (
                     <Button
@@ -272,7 +286,9 @@ const HomePage = () => {
                         <FormattedMessage id="country_challenge" defaultMessage="Country challenge" />
                       </Text>
                     </Button>
-                  )
+                  )}
+                  {otherChallengeCard}
+                  </>
                 }
               />
               {showTrips && !newcomer && !trip ? (

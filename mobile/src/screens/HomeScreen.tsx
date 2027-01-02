@@ -332,6 +332,16 @@ export function HomeScreen() {
   };
   const dashboard = !newcomer && !modesLoading && modes.dashboard;
   const language = (profile?.language?.trim() || locale).toLowerCase();
+  // A challenge you are busy with stays on home, whichever country the Learn section shows.
+  const challengeCard = activeJourney ? (
+    <ChallengeCard
+      key={activeJourney.country.code}
+      countryCode={activeJourney.country.code}
+      countryName={countryName(activeJourney.country.code)}
+    />
+  ) : null;
+  // The Learn country's own card already shows a challenge of that country.
+  const otherChallengeCard = activeJourney?.country.code === learnCountry ? null : challengeCard;
 
   return (
     <ScrollView style={styles.container} contentContainerStyle={styles.content}>
@@ -400,8 +410,10 @@ export function HomeScreen() {
       />
       <CourseCard
         countryCode={learnCountry}
+        beside={challengeCard}
         fallback={
-          learnCountry ? (
+          <>
+          {learnCountry ? (
             <ChallengeCard countryCode={learnCountry} countryName={countryName(learnCountry)} />
           ) : (
             <TouchableOpacity
@@ -416,7 +428,9 @@ export function HomeScreen() {
                 <Text style={styles.journeyHeroHint} numberOfLines={2}>{t('country_challenge_new_improved')}</Text>
               </View>
             </TouchableOpacity>
-          )
+          )}
+          {otherChallengeCard}
+          </>
         }
       />
       {!newcomer && !trip && TRIP_LOCALES.includes(locale) && (

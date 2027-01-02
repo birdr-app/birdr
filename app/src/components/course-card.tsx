@@ -11,8 +11,11 @@ import CountryCombobox from './country-combobox';
 
 type CourseRow = CoursePickRow & { title: string; href: string; lessons: number; beta: boolean };
 
-/** The course that fits this player's level and country, or else `fallback`. */
-export function CourseCard({ countryCode, locale, fallback }: { countryCode?: string; locale: string; fallback?: ReactNode }) {
+/**
+ * The course that fits this player's level and country, or else `fallback`. `beside` goes under
+ * the course card; without a course the fallback has to include it.
+ */
+export function CourseCard({ countryCode, locale, fallback, beside }: { countryCode?: string; locale: string; fallback?: ReactNode; beside?: ReactNode }) {
   const navigate = useNavigate();
   const t = useTripText();
   const { playLevel, setCountry } = useContext(AppContext);
@@ -86,50 +89,53 @@ export function CourseCard({ countryCode, locale, fallback }: { countryCode?: st
   };
 
   return (
-    <Button
-      onClick={open}
-      height="auto"
-      w="full"
-      p={4}
-      bg="secondary.700"
-      borderRadius="xl"
-      whiteSpace="normal"
-      data-testid="home-course"
-    >
-      <Flex align="center" gap={3} w="full" textAlign="left">
-        <Box flex={1} minW={0}>
-          <Text color="secondary.100" fontSize="sm" fontWeight="700">
-            {row.level === 'Beginners'
-              ? t('home_course_beginners', 'Beginners course')
-              : t('home_course_advanced', 'Advanced course')}
-            {row.language === courseLanguage(locale)
-              ? ''
-              : ` · ${t(`home_course_in_${row.language.toLowerCase()}`, `in ${row.language}`)}`}
-          </Text>
-          <Text color="white" fontSize="2xl" fontWeight="800">
-            {regionName(row.region, locale)}
-          </Text>
-          {fresh ? (
-            <Text color="white" fontSize="sm" fontWeight="700" mt={2}>
-              {t('home_start_course', 'Start the {region} course', { region: regionName(row.region, locale) })}
-              {row.beta ? ` · ${t('beta', 'Beta')}` : ''}
+    <>
+      <Button
+        onClick={open}
+        height="auto"
+        w="full"
+        p={4}
+        bg="secondary.700"
+        borderRadius="xl"
+        whiteSpace="normal"
+        data-testid="home-course"
+      >
+        <Flex align="center" gap={3} w="full" textAlign="left">
+          <Box flex={1} minW={0}>
+            <Text color="secondary.100" fontSize="sm" fontWeight="700">
+              {row.level === 'Beginners'
+                ? t('home_course_beginners', 'Beginners course')
+                : t('home_course_advanced', 'Advanced course')}
+              {row.language === courseLanguage(locale)
+                ? ''
+                : ` · ${t(`home_course_in_${row.language.toLowerCase()}`, `in ${row.language}`)}`}
             </Text>
-          ) : (
-            <>
-              <Box h="8px" my={2} bg="whiteAlpha.300" borderRadius="full" overflow="hidden">
-                <Box h="full" bg="white" w={`${Math.min(100, (done / row.lessons) * 100)}%`} />
-              </Box>
-              <Text color="secondary.100" fontSize="sm">
-                {t('home_course_progress', '{done} of {total} lessons', { done, total: row.lessons })}
+            <Text color="white" fontSize="2xl" fontWeight="800">
+              {regionName(row.region, locale)}
+            </Text>
+            {fresh ? (
+              <Text color="white" fontSize="sm" fontWeight="700" mt={2}>
+                {t('home_start_course', 'Start the {region} course', { region: regionName(row.region, locale) })}
                 {row.beta ? ` · ${t('beta', 'Beta')}` : ''}
               </Text>
-            </>
-          )}
-        </Box>
-        <Text color="white" fontSize="2xl">
-          ›
-        </Text>
-      </Flex>
-    </Button>
+            ) : (
+              <>
+                <Box h="8px" my={2} bg="whiteAlpha.300" borderRadius="full" overflow="hidden">
+                  <Box h="full" bg="white" w={`${Math.min(100, (done / row.lessons) * 100)}%`} />
+                </Box>
+                <Text color="secondary.100" fontSize="sm">
+                  {t('home_course_progress', '{done} of {total} lessons', { done, total: row.lessons })}
+                  {row.beta ? ` · ${t('beta', 'Beta')}` : ''}
+                </Text>
+              </>
+            )}
+          </Box>
+          <Text color="white" fontSize="2xl">
+            ›
+          </Text>
+        </Flex>
+      </Button>
+      {beside}
+    </>
   );
 }

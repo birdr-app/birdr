@@ -9,8 +9,11 @@ import { courseLanguage, pickCourse, regionName, shouldAskCountry } from '../lib
 import { colors } from '../theme';
 import { CountrySelect } from './CountrySelect';
 
-/** The course that fits this player's level and country, or else `fallback`. */
-export function CourseCard({ countryCode, fallback }: { countryCode?: string; fallback?: React.ReactNode }) {
+/**
+ * The course that fits this player's level and country, or else `fallback`. `beside` goes under
+ * the course card; without a course the fallback has to include it.
+ */
+export function CourseCard({ countryCode, fallback, beside }: { countryCode?: string; fallback?: React.ReactNode; beside?: React.ReactNode }) {
   const navigation = useNavigation<any>();
   const { t, locale } = useTranslation();
   const { playLevel, setCountry } = useGame();
@@ -77,41 +80,44 @@ export function CourseCard({ countryCode, fallback }: { countryCode?: string; fa
   }
   if (!row) return <>{fallback}</>;
   return (
-    <TouchableOpacity
-      style={styles.card}
-      onPress={() => {
-        navigation.navigate('Course', { course: row.course });
-        // Starting goes on into the first lesson; back then shows the whole course.
-        if (fresh) navigation.navigate('CourseLesson', { course: row.course, week: 1 });
-      }}
-      accessibilityRole="button"
-      testID="home.course"
-    >
-      <View style={styles.body}>
-        <Text style={styles.kicker}>
-          {t(row.level === 'Beginners' ? 'home_course_beginners' : 'home_course_advanced')}
-          {row.language === courseLanguage(locale) ? '' : ` · ${t(`home_course_in_${row.language.toLowerCase()}`)}`}
-        </Text>
-        <Text style={styles.title}>{regionName(row.region, locale)}</Text>
-        {fresh ? (
-          <Text style={styles.start}>
-            {t('home_start_course', { region: regionName(row.region, locale) })}
-            {row.beta ? ` · ${t('beta')}` : ''}
+    <>
+      <TouchableOpacity
+        style={styles.card}
+        onPress={() => {
+          navigation.navigate('Course', { course: row.course });
+          // Starting goes on into the first lesson; back then shows the whole course.
+          if (fresh) navigation.navigate('CourseLesson', { course: row.course, week: 1 });
+        }}
+        accessibilityRole="button"
+        testID="home.course"
+      >
+        <View style={styles.body}>
+          <Text style={styles.kicker}>
+            {t(row.level === 'Beginners' ? 'home_course_beginners' : 'home_course_advanced')}
+            {row.language === courseLanguage(locale) ? '' : ` · ${t(`home_course_in_${row.language.toLowerCase()}`)}`}
           </Text>
-        ) : (
-          <>
-            <View style={styles.bar}>
-              <View style={[styles.barFill, { width: `${Math.min(100, (done / row.lessons) * 100)}%` }]} />
-            </View>
-            <Text style={styles.hint}>
-              {t('home_course_progress', { done, total: row.lessons })}
+          <Text style={styles.title}>{regionName(row.region, locale)}</Text>
+          {fresh ? (
+            <Text style={styles.start}>
+              {t('home_start_course', { region: regionName(row.region, locale) })}
               {row.beta ? ` · ${t('beta')}` : ''}
             </Text>
-          </>
-        )}
-      </View>
-      <Text style={styles.chevron}>›</Text>
-    </TouchableOpacity>
+          ) : (
+            <>
+              <View style={styles.bar}>
+                <View style={[styles.barFill, { width: `${Math.min(100, (done / row.lessons) * 100)}%` }]} />
+              </View>
+              <Text style={styles.hint}>
+                {t('home_course_progress', { done, total: row.lessons })}
+                {row.beta ? ` · ${t('beta')}` : ''}
+              </Text>
+            </>
+          )}
+        </View>
+        <Text style={styles.chevron}>›</Text>
+      </TouchableOpacity>
+      {beside}
+    </>
   );
 }
 
