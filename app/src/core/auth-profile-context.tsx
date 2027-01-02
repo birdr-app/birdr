@@ -10,6 +10,7 @@ import React, {
 import { linkStoredPlayerToAccount } from '../api/player';
 import { AUTH_CHANGED_EVENT, authService } from '../api/services/auth.service';
 import { profileService, type UserProfile } from '../api/services/profile.service';
+import { readCache, writeCache } from './home-cache';
 
 const AUTH_STORAGE_KEYS = ['access_token', 'refresh_token', 'jw_token'];
 const ACCESS_REFRESH_SKEW_SEC = 120;
@@ -57,7 +58,10 @@ function jwtEmail(accessToken: string): string | null {
 export function AuthProfileProvider({ children }: { children: ReactNode }) {
   const [isAuthenticated, setIsAuthenticated] = useState(() => !!authService.getAccessToken());
   const [ready, setReady] = useState(false);
-  const [profile, setProfile] = useState<UserProfile | null>(null);
+  // Starts from the last visit, so pages can draw before the profile has been fetched again.
+  const [profile, setProfile] = useState<UserProfile | null>(() =>
+    authService.getAccessToken() ? readCache<UserProfile>('profile') ?? null : null,
+  );
   const [userEmail, setUserEmail] = useState<string | null>(() => {
     const token = authService.getAccessToken();
     return token ? jwtEmail(token) : null;
@@ -69,6 +73,7 @@ export function AuthProfileProvider({ children }: { children: ReactNode }) {
 
   const applyProfile = useCallback((next: UserProfile | null) => {
     setProfile(next);
+    if (next) writeCache('profile', next);
   }, []);
 
   const refresh = useCallback(() => {
@@ -107,10 +112,13 @@ export function AuthProfileProvider({ children }: { children: ReactNode }) {
           }
         }
         try {
-          setProfile(await profileService.getProfile());
+          const fetched = await profileService.getProfile();
+          setProfile(fetched);
+          writeCache('profile', fetched);
         } catch {
-          setProfile(null);
+          // Keep the cached profile unless we turn out to be signed out.
           if (!authService.getAccessToken()) {
+            setProfile(null);
             linkedRef.current = false;
             setIsAuthenticated(false);
             setUserEmail(null);

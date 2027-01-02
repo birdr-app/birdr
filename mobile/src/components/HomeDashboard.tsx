@@ -12,6 +12,7 @@ import { AppIcon } from './AppIcon';
 import type { AppIconName } from '../constants/iconPaths';
 import { TripChecks, testsProgress } from './TripChecks';
 import { TripRing } from './TripParts';
+import { useCachedState } from '../lib/homeCache';
 
 /** "At home" or the trip you are preparing. */
 export function HomeSwitch({
@@ -88,14 +89,14 @@ export function DashTile({
 export function TrickyTile({ countryCode, language }: { countryCode?: string; language: string }) {
   const navigation = useNavigation<any>();
   const { t } = useTranslation();
-  const [data, setData] = useState<TroubleSpotsResponse | null>(null);
+  const [data, setData] = useCachedState<TroubleSpotsResponse | null>(`tricky:${countryCode}:${language}`, null);
 
   useFocusEffect(
     useCallback(() => {
       let cancelled = false;
       fetchTroubleSpots(countryCode, language)
         .then((response) => !cancelled && setData(response))
-        .catch(() => !cancelled && setData(null));
+        .catch(() => {});
       return () => {
         cancelled = true;
       };

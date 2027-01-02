@@ -47,6 +47,7 @@ import {
   formatChallengeCountdown,
   getChallengeTimeRemaining,
 } from '../utils/challengeCountdown';
+import { useCachedState } from '../lib/homeCache';
 
 type RootStackParamList = {
   Home: undefined;
@@ -87,20 +88,20 @@ export function HomeScreen() {
   const { isAuthenticated } = useAuth();
   const { profile, ready: profileReady } = useProfile();
   const softUpdate = useSoftUpdateAvailable();
-  const [updates, setUpdates] = useState<UpdateListItem[]>([]);
-  const [activeJourney, setActiveJourney] = useState<BirdrJourneyListItem | null>(null);
-  const [leagueDetail, setLeagueDetail] = useState<LeagueDetail | null>(null);
-  const [leagueSuggested, setLeagueSuggested] = useState<LeagueCountry | null>(null);
-  const [leagueLoaded, setLeagueLoaded] = useState(false);
+  const [updates, setUpdates] = useCachedState<UpdateListItem[]>(`updates:${locale}`, []);
+  const [activeJourney, setActiveJourney] = useCachedState<BirdrJourneyListItem | null>('journey', null);
+  const [leagueDetail, setLeagueDetail] = useCachedState<LeagueDetail | null>('league', null);
+  const [leagueSuggested, setLeagueSuggested] = useCachedState<LeagueCountry | null>('league-suggested', null);
+  const [leagueLoaded, setLeagueLoaded] = useCachedState('league-loaded', false);
   const gameModes = useGameModes();
   const { country } = useGame();
   const homeCountry = profile?.country_code?.toUpperCase();
   // The country the learn section is about: your profile's, or else the one you play in.
   const learnCountry = homeCountry ?? (country?.code?.toUpperCase() || undefined);
-  const [countries, setCountries] = useState<Country[]>([]);
+  const [countries, setCountries] = useCachedState<Country[]>('countries', []);
   useEffect(() => {
-    loadCountries().then(setCountries).catch(() => {});
-  }, []);
+    loadCountries().then((list) => list.length && setCountries(list)).catch(() => {});
+  }, [setCountries]);
   const countryName = (code: string | undefined) =>
     code ? shortRegionName(getCountryDisplayName(countries.find((c) => c.code === code) ?? country, locale)) : '';
   const survival = useSurvivalHint(homeCountry);
@@ -109,9 +110,9 @@ export function HomeScreen() {
   const survivalBest = survival.best ? (
     <Text style={styles.survivalBest} accessibilityLabel={survival.bestLabel}>{survival.best}</Text>
   ) : undefined;
-  const [inFlock, setInFlock] = useState(false);
-  const [mainFlock, setMainFlock] = useState<Flock | null>(null);
-  const [currentTrip, setCurrentTrip] = useState<CurrentTrip | null>(null);
+  const [inFlock, setInFlock] = useCachedState('in-flock', false);
+  const [mainFlock, setMainFlock] = useCachedState<Flock | null>('main-flock', null);
+  const [currentTrip, setCurrentTrip] = useCachedState<CurrentTrip | null>('current-trip', null);
   // 'checking' keeps the full page from flashing up before a first visit moves to Welcome.
   const [visit, setVisit] = useState<'checking' | 'welcomed' | 'returning'>('checking');
 
@@ -145,8 +146,7 @@ export function HomeScreen() {
         setLeagueSuggested(overview.suggested[0] ?? null);
       }
     } catch {
-      setLeagueDetail(null);
-      setLeagueSuggested(null);
+      // Offline: keep the card as it was.
     } finally {
       setLeagueLoaded(true);
     }
@@ -161,7 +161,7 @@ export function HomeScreen() {
       ]);
       setActiveJourney(journey);
     } catch {
-      setActiveJourney(null);
+      // Offline: keep the one shown.
     }
   }, [profile?.country_code, profileReady, isAuthenticated]);
 

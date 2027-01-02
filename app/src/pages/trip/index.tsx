@@ -5,6 +5,7 @@ import { countryCodeToFlag } from '../../api/birdrJourney';
 import { unitKnown } from '../../core/trip-quiz';
 import { fetchTrips, fetchTripProgress, loadTripState, tripSections, updateTripState, withTravelMonth, type TripContinent, type TripCountryLink, type TripRegion, type TripSummary, type TripUnit } from '../../api/trip';
 import { Page } from '../../shared/components/layout';
+import CountryCombobox from '../../components/country-combobox';
 import { Kicker } from '../course/parts';
 import { FoldedAbout, ProgressRing, TripBackLink, TripLoading, UnitRow } from './parts';
 import { TripRequestForm } from './request';
@@ -20,6 +21,7 @@ import { rememberTrip } from '../../core/current-trip';
 export function TripListPage() {
   const t = useTripText();
   const lang = useTripLang();
+  const navigate = useNavigate();
   const [trips, setTrips] = useState<TripSummary[] | null>(null);
   const [error, setError] = useState(false);
   const load = () => {
@@ -53,6 +55,9 @@ export function TripListPage() {
       ))}
     </Flex>
   );
+  const sections = tripSections(trips, lang);
+  // Every country you can prepare for, also those that are part of a larger trip.
+  const available = sections.flatMap((s) => [...s.countries, ...s.groups.flatMap((g) => g.countries)]);
   return (
     <Page>
       <Page.Header>
@@ -65,20 +70,51 @@ export function TripListPage() {
           <Text color="primary.800">
             {t('trip_list_intro', "Going abroad? Learn the birds before you go: first the kinds of birds, then the species, group by group. Birds you already know from other games count straight away.")}
           </Text>
+          <CountryCombobox
+            countries={available.map((c) => ({ code: c.code, name: c.name }))}
+            value={null}
+            onChange={(picked) => {
+              const match = available.find((c) => c.code === picked?.code);
+              if (match) navigate(`/trips/${match.trip.country}`);
+            }}
+          />
           <UnderConstruction feature="Trip prep" lang={lang} />
-          {tripSections(trips, lang).map((section) => (
-            <Box key={section.continent} mt={2}>
-              <Text as="h2" fontSize="lg" fontWeight="700" color="primary.800" borderBottomWidth="1px" borderColor="primary.200" mb={1}>
+          {sections.map((section) => (
+            <Box key={section.continent} mt={5}>
+              <Heading as="h2" size="2xl" color="primary.600" borderBottomWidth="3px" borderColor="primary.300" pb={1} mb={2}>
                 {continents[section.continent]}
-              </Text>
+              </Heading>
               {section.countries.length ? countryLinks(section.countries) : null}
               {section.groups.map((group) => (
-                <Box key={group.trip.country} mt={1.5}>
-                  <Text fontSize="xs" color="primary.600">
-                    {group.trip.name}
-                  </Text>
-                  {countryLinks(group.countries)}
-                </Box>
+                // A trip over several countries is played as a whole: one link, its countries only named.
+                <Link
+                  asChild
+                  key={group.trip.country}
+                  display="block"
+                  mt={2}
+                  px={3}
+                  py={2}
+                  bg="white"
+                  borderWidth="1px"
+                  borderColor="primary.200"
+                  borderRadius="lg"
+                  textDecoration="none"
+                  _hover={{ textDecoration: 'none', borderColor: 'primary.500' }}
+                >
+                  <RouterLink to={`/trips/${group.trip.country}`}>
+                    <Flex align="center" justify="space-between" gap={2}>
+                      <Text fontWeight="700" color="primary.800">
+                        {group.trip.name}
+                      </Text>
+                      <Box as="span" aria-hidden="true" color="primary.500" fontSize="xl">
+                        ›
+                      </Box>
+                    </Flex>
+                    <Text fontSize="sm" fontWeight="400" color="primary.700">
+                      {group.countries.map((c) => c.name).join(', ')}
+                    </Text>
+                  </RouterLink>
+                </Link>
               ))}
             </Box>
           ))}

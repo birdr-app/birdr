@@ -11,6 +11,7 @@ import { colors } from '../theme';
 import { ChallengeCard } from './ChallengeCard';
 import { HomeCountryShortcut } from './HomeCountryShortcut';
 import { TripDashboard } from './HomeDashboard';
+import { useCachedState } from '../lib/homeCache';
 
 /**
  * The trip tab under the name of where you are going. Switching goes to the trip prep of that
@@ -27,10 +28,10 @@ export function TripSection({
 }) {
   const { t, locale } = useTranslation();
   const { country: gameCountry } = useGame();
-  const [trips, setTrips] = useState<TripSummary[] | null>(null);
+  const [trips, setTrips] = useCachedState<TripSummary[] | null>(`trips:${locale}`, null);
   const [countries, setCountries] = useState<Country[]>([]);
   useEffect(() => {
-    fetchTrips(tripLanguage(locale)).then(setTrips).catch(() => setTrips([]));
+    fetchTrips(tripLanguage(locale)).then(setTrips).catch(() => setTrips(trips ?? []));
     loadCountries().then(setCountries).catch(() => {});
   }, [locale]);
 

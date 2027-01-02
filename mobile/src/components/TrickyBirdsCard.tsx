@@ -5,19 +5,20 @@ import { fetchTroubleSpots, type TroubleSpotsResponse } from '../api/practice';
 import { useTranslation } from '../i18n/TranslationContext';
 import { colors } from '../theme';
 import { trickyRows } from '../lib/trickyRows';
+import { useCachedState } from '../lib/homeCache';
 
 /** Home card with the player's worst mix-ups; renders nothing while there is nothing to fix. */
 export function TrickyBirdsCard({ countryCode, language }: { countryCode?: string; language: string }) {
   const navigation = useNavigation<any>();
   const { t } = useTranslation();
-  const [data, setData] = useState<TroubleSpotsResponse | null>(null);
+  const [data, setData] = useCachedState<TroubleSpotsResponse | null>(`tricky:${countryCode}:${language}`, null);
 
   useFocusEffect(
     useCallback(() => {
       let cancelled = false;
       fetchTroubleSpots(countryCode, language)
         .then((response) => !cancelled && setData(response))
-        .catch(() => !cancelled && setData(null));
+        .catch(() => {});
       return () => {
         cancelled = true;
       };

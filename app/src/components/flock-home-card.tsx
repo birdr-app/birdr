@@ -4,12 +4,13 @@ import { useNavigate } from 'react-router-dom';
 import { getChallengeDetail, type Flock, type ChallengeDetail } from '../api/flocks';
 import { useTripText } from '../pages/trip/use-trip';
 import { AppIcon } from './app-icon';
+import { useCachedState } from '../core/home-cache';
 
 /** Your Flock, with how its league stands this week. */
 export function FlockHomeCard({ flock }: { flock: Flock }) {
   const navigate = useNavigate();
   const t = useTripText();
-  const [detail, setDetail] = useState<ChallengeDetail | null>(null);
+  const [detail, setDetail] = useCachedState<ChallengeDetail | null>(`flock:${flock.slug}`, null);
   const challenge = flock.active_challenge?.status === 'active' ? flock.active_challenge : null;
   const challengeId = challenge?.id;
 
@@ -20,9 +21,7 @@ export function FlockHomeCard({ flock }: { flock: Flock }) {
       .then((response) => {
         if (!cancelled) setDetail(response);
       })
-      .catch(() => {
-        if (!cancelled) setDetail(null);
-      });
+      .catch(() => {});
     return () => {
       cancelled = true;
     };

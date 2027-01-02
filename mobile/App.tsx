@@ -1,4 +1,5 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, useState } from 'react';
+import { loadHomeCache } from './src/lib/homeCache';
 import { StatusBar } from 'expo-status-bar';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 import { NavigationContainer } from '@react-navigation/native';
@@ -25,6 +26,12 @@ import { subscribeMemoryReleaseOnBackground } from './src/lib/releaseMemory';
 installAppIdentityFetch();
 
 export default function App() {
+  // Read what the home screen showed last time before drawing anything (a few milliseconds).
+  const [cacheLoaded, setCacheLoaded] = useState(false);
+  useEffect(() => {
+    void loadHomeCache().finally(() => setCacheLoaded(true));
+  }, []);
+
   useEffect(() => {
     return setupNotificationResponseHandler();
   }, []);
@@ -43,6 +50,8 @@ export default function App() {
       offlineAccess: !!webClientId,
     });
   }, []);
+
+  if (!cacheLoaded) return null;
 
   return (
     <SafeAreaProvider>

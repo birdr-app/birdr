@@ -4,6 +4,7 @@ import { fetchSurvivalRecord, type SurvivalRecordResponse } from '../api/surviva
 import { useGame } from '../context/GameContext';
 import { useTranslation } from '../i18n/TranslationContext';
 import { leagueFlag } from '../lib/league';
+import { useCachedState } from '../lib/homeCache';
 
 /** Your best Survival streak (0: not played) and the leader's line, for the country Survival starts in. */
 export function useSurvivalHint(homeCountry?: string): { best: number; bestLabel: string; leader?: string } {
@@ -11,7 +12,7 @@ export function useSurvivalHint(homeCountry?: string): { best: number; bestLabel
   const { country, player } = useGame();
   const code = country?.code ?? homeCountry;
   const token = player?.token ?? null;
-  const [data, setData] = useState<(SurvivalRecordResponse & { code: string }) | null>(null);
+  const [data, setData] = useCachedState<(SurvivalRecordResponse & { code: string }) | null>(`survival:${code}`, null);
 
   useFocusEffect(
     useCallback(() => {
@@ -19,7 +20,7 @@ export function useSurvivalHint(homeCountry?: string): { best: number; bestLabel
       let cancelled = false;
       fetchSurvivalRecord(code, token)
         .then((record) => !cancelled && setData({ ...record, code }))
-        .catch(() => !cancelled && setData(null));
+        .catch(() => {});
       return () => {
         cancelled = true;
       };

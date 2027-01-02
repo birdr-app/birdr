@@ -8,6 +8,7 @@ import { courseLanguage, pickCourse, regionName, shouldAskCountry, type CoursePi
 import { useTripText } from '../pages/trip/use-trip';
 import { UseCountries } from '../user/use-countries';
 import CountryCombobox from './country-combobox';
+import { useCachedState } from '../core/home-cache';
 
 type CourseRow = CoursePickRow & { title: string; href: string; lessons: number; beta: boolean };
 
@@ -20,7 +21,7 @@ export function CourseCard({ countryCode, locale, fallback, beside }: { countryC
   const t = useTripText();
   const { playLevel, setCountry } = useContext(AppContext);
   const { countries } = UseCountries();
-  const [rows, setRows] = useState<CourseRow[] | null>(null);
+  const [rows, setRows] = useCachedState<CourseRow[] | null>('courses', null);
 
   useEffect(() => {
     let cancelled = false;
@@ -30,7 +31,7 @@ export function CourseCard({ countryCode, locale, fallback, beside }: { countryC
         if (!cancelled) setRows(data.courses ?? []);
       })
       .catch(() => {
-        if (!cancelled) setRows([]);
+        if (!cancelled) setRows(rows ?? []);
       });
     return () => {
       cancelled = true;
@@ -39,7 +40,7 @@ export function CourseCard({ countryCode, locale, fallback, beside }: { countryC
 
   const row = pickCourse(rows ?? [], { playLevel, countryCode, locale });
   const course = row?.course;
-  const [progress, setProgress] = useState<{ course: string; done: number } | null>(null);
+  const [progress, setProgress] = useCachedState<{ course: string; done: number } | null>(`course:${course}`, null);
 
   useEffect(() => {
     if (!course) return undefined;

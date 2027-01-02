@@ -16,6 +16,7 @@ import AppContext from '../core/app-context';
 import { useAuthProfile } from '../core/auth-profile-context';
 import { formatChallengeCountdown, getChallengeTimeRemaining } from '../core/challenge-countdown';
 import { getCountryDisplayName } from '../data/country-names-nl';
+import { useCachedState } from '../core/home-cache';
 
 type CardState =
   | { kind: 'member'; league: LeagueDetail }
@@ -28,7 +29,7 @@ export function LeagueHomeCard() {
   const { appLanguage } = useContext(AppContext);
   const locale = appLanguage || 'en';
   const { isAuthenticated, profile, ready } = useAuthProfile();
-  const [state, setState] = useState<CardState | null>(null);
+  const [state, setState] = useCachedState<CardState | null>('league-card', null);
   const [now, setNow] = useState(() => Date.now());
 
   useEffect(() => {
@@ -48,7 +49,7 @@ export function LeagueHomeCard() {
           overview.suggested?.find((c) => c.code.toUpperCase() === favourite) ?? overview.suggested?.[0];
         if (!cancelled) setState(suggestion ? { kind: 'suggest', country: suggestion } : { kind: 'browse' });
       } catch {
-        if (!cancelled) setState(null);
+        // Offline: keep the card as it was.
       }
     })();
     return () => {

@@ -7,6 +7,7 @@ import * as playerApi from '../api/player';
 import { GoogleSignin } from '@react-native-google-signin/google-signin';
 import * as AppleAuthentication from 'expo-apple-authentication';
 import { syncPushRegistrationIfPermittedAsync } from '../lib/notifications';
+import { clearHomeCache, wasSignedIn } from '../lib/homeCache';
 
 type AuthContextType = {
   isAuthenticated: boolean;
@@ -29,6 +30,7 @@ const AuthContext = createContext<AuthContextType | undefined>(undefined);
  * via createPlayer(..., accessToken), the backend already links it (POST /api/player/ with Auth).
  */
 function afterAuthSuccess(): void {
+  void clearHomeCache();
   void linkStoredPlayerToAccount();
   void syncPushRegistrationIfPermittedAsync();
 }
@@ -73,7 +75,8 @@ function parseOAuthRedirect(url: string): { provider: 'google-oauth2' | 'apple-i
 }
 
 export function AuthProvider({ children }: { children: ReactNode }) {
-  const [isAuthenticated, setIsAuthenticated] = useState(false);
+  // A stored sign-in counts until checked, so signed-in players don't first see the guest screens.
+  const [isAuthenticated, setIsAuthenticated] = useState(wasSignedIn);
   const [isLoading, setIsLoading] = useState(true);
 
   const checkAuth = useCallback(async () => {
@@ -85,6 +88,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       }
       const access = await authApi.ensureFreshAccessToken();
       const authed = !!access;
+      if (!authed) await clearHomeCache();
       setIsAuthenticated(authed);
       if (authed) {
         void linkStoredPlayerToAccount();
@@ -220,6 +224,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       // Ignore
     }
     await clearLocalSessionData();
+    await clearHomeCache();
     setIsAuthenticated(false);
   }, []);
 

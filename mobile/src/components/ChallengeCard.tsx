@@ -21,6 +21,7 @@ import { runBirdrJourneyPushOnboarding } from '../lib/notifications';
 import { colors } from '../theme';
 import { BirdrLevelImage } from './BirdrLevelImage';
 import { GameArtImage } from './GameArtImage';
+import { useCachedState } from '../lib/homeCache';
 
 function levelTitle(
   level: { title: string; title_nl?: string } | null | undefined,
@@ -38,7 +39,7 @@ export function ChallengeCard({ countryCode, countryName }: { countryCode: strin
   const { isAuthenticated } = useAuth();
   const { language } = useGame();
   const { visualStyle } = useVisualStyle();
-  const [found, setFound] = useState<{ country: string; journey: BirdrJourneyListItem | null } | null>(null);
+  const [found, setFound] = useCachedState<{ country: string; journey: BirdrJourneyListItem | null } | null>(`challenge:${countryCode}`, null);
   const [starting, setStarting] = useState(false);
 
   // Read again on every visit: a level may just have been finished.

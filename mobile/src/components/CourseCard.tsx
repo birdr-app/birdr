@@ -8,6 +8,7 @@ import { useTranslation } from '../i18n/TranslationContext';
 import { courseLanguage, pickCourse, regionName, shouldAskCountry } from '../lib/coursePick';
 import { colors } from '../theme';
 import { CountrySelect } from './CountrySelect';
+import { useCachedState } from '../lib/homeCache';
 
 /**
  * The course that fits this player's level and country, or else `fallback`. `beside` goes under
@@ -17,13 +18,13 @@ export function CourseCard({ countryCode, fallback, beside }: { countryCode?: st
   const navigation = useNavigation<any>();
   const { t, locale } = useTranslation();
   const { playLevel, setCountry } = useGame();
-  const [rows, setRows] = useState<CourseOverviewRow[] | null>(null);
+  const [rows, setRows] = useCachedState<CourseOverviewRow[] | null>('courses', null);
 
   useEffect(() => {
     let cancelled = false;
     fetchCourseOverview()
       .then((response) => !cancelled && setRows(response))
-      .catch(() => !cancelled && setRows([]));
+      .catch(() => !cancelled && setRows(rows ?? []));
     return () => {
       cancelled = true;
     };
@@ -31,7 +32,7 @@ export function CourseCard({ countryCode, fallback, beside }: { countryCode?: st
 
   const row = pickCourse(rows ?? [], { playLevel, countryCode, locale });
   const course = row?.course;
-  const [progress, setProgress] = useState<{ course: string; done: number } | null>(null);
+  const [progress, setProgress] = useCachedState<{ course: string; done: number } | null>(`course:${course}`, null);
 
   // Read again on every visit: a lesson may just have been finished.
   useFocusEffect(
